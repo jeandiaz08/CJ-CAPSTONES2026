@@ -359,9 +359,16 @@ Además se crea un aviso interno (`kind: despacho_incompleto`) para el Jefe y el
 
 | Método | Ruta | Detalle |
 | --- | --- | --- |
-| GET | `/v1/integrations` | Sin secretos |
-| POST | `/v1/integrations` | `{companyId, provider, kind: channel\|courier, channel?, defaultCourier?}` → devuelve `secret` **una sola vez** y `webhookPath` |
+| GET | `/v1/integrations` | Sin secretos ni tokens. Cada conexión trae `syncMode` (`poll` \| `webhook`), `hasAccessToken`, `lastSyncAt`, `lastSyncNew`, `lastSyncError?` y la actividad de las últimas 24 h: `lastEventAt`, `events24h`, `errors24h` |
+| POST | `/v1/integrations` | `{companyId, provider, kind: channel\|courier, channel?, defaultCourier?, accessToken?}` → devuelve `secret` **una sola vez** y `webhookPath`. `accessToken` solo en `shopify` y `mercadolibre` (se guarda cifrado; nunca se devuelve) |
 | POST | `/v1/integrations/{id}/rotate-secret` · `/enable` · `/disable` | |
+| PUT | `/v1/integrations/{id}/access-token` | `{accessToken}` guarda el token del canal del cliente; `""` lo quita (la conexión deja de consultarse) |
+| POST | `/v1/integrations/{id}/sync` | Consulta el canal ahora → `{newOrders, seen, error?}`. 422 si la conexión no se consulta o no tiene token; 409 si está deshabilitada |
+| GET | `/v1/integrations/{id}/events` | Últimos 20 avisos u órdenes consultadas: `[{id, externalId, status: received\|processed\|duplicate\|error, error?, orderId, attempts, receivedAt, processedAt}]` (sin el cuerpo) |
+
+**Consulta periódica de canales (API Mock de Ismael, reunión del 12-11-2026).** Shopify y Mercado Libre no avisan por webhook en el mock: Nexus consulta cada `CHANNEL_SYNC_EVERY` (5 min) las órdenes pagadas de cada conexión activa con token (`GET /admin/api/2026-10/orders.json` con `X-Shopify-Access-Token`; `GET /marketplace/orders/search` con Bearer y el despacho en `GET /marketplace/shipments/{id}`). Cada orden **nueva** entra por la misma bandeja que los webhooks (`webhook_inbox` → trabajo `process_webhook`): no se duplica (una orden ya consultada no vuelve a entrar y la orden tiene clave empresa + canal + referencia) y pasa por la validación automática. Referencia de la orden: el `id` de Shopify; en Mercado Libre `results[].orders[].id`. Courier: el de la conexión (`defaultCourier`); en Mercado Libre, `mercadoenvios` si la conexión no tiene uno. Los webhooks siguen funcionando igual.
+
+**Blue Express e Invas por API (credenciales globales en `.env`).** Con `BLUEXPRESS_ACCESS_TOKEN` y `BLUEXPRESS_API_KEY`, la etiqueta de las órdenes `blueexpress` se emite en `POST /cmkin/customer/corp/emission/v1/emission`: se guarda el número de seguimiento real y, si el courier no entrega el PDF, Nexus arma la etiqueta con ese seguimiento. Los demás couriers siguen simulados. Con `INVAS_USER` e `INVAS_PASSWORD`, al asignar la ola se carga la Orden de Salida en `POST /api/invas/rest/os/upload` (`idOs` = `NX-{orden}`; si Invas ya la tiene, 409, se da por cargada). Stock, olas y avance de preparación siguen **simulados**: el API Mock no los expone.
 
 **Webhook de entrada** `POST /webhooks/{provider}/{id}` (sin JWT):
 

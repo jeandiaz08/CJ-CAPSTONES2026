@@ -5,8 +5,9 @@
 //   · soon: «Próximamente», sin adaptador;
 //   · none: sin integración propia;
 //   · server: se configura una sola vez en el servidor (variables de entorno), no por cliente.
-// TODO(api): el backend no publica esta lista. Cuando Cristopher agregue un proveedor (por ejemplo
-// shopify, que el API Mock de Ismael incluye), basta cambiar su `status` a "supported" aquí.
+// El backend no publica esta lista: al agregar un proveedor en ChannelProviders o CourierProviders,
+// se cambia su `status` a "supported" aquí. Shopify y Mercado Libre se consultan con el token del
+// canal del cliente (API Mock de Ismael); el resto llega por webhook.
 import type { BadgeTone } from "@/components/StatusBadge";
 import type { IntegrationKind } from "@/services/integrations";
 
@@ -24,9 +25,9 @@ export type Provider = {
 };
 
 export const PROVIDERS: Provider[] = [
-  { code: "shopify", kind: "channel", name: "Shopify", description: "Sincroniza tus órdenes de Shopify en tiempo real.", status: "soon", logo: "/integrations/shopify.svg", note: "Sin adaptador" },
+  { code: "shopify", kind: "channel", name: "Shopify", description: "Trae las órdenes pagadas de Shopify cada pocos minutos.", status: "supported", logo: "/integrations/shopify.svg" },
   { code: "woocommerce", kind: "channel", name: "WooCommerce", description: "Sincroniza tus órdenes de WooCommerce en tiempo real.", status: "soon", logo: "/integrations/woocommerce.svg", note: "Sin adaptador" },
-  { code: "mercadolibre", kind: "channel", name: "Mercado Libre", description: "Sincroniza tus órdenes de Mercado Libre en tiempo real.", status: "supported", logo: "/integrations/mercadolibre.webp" },
+  { code: "mercadolibre", kind: "channel", name: "Mercado Libre", description: "Trae las órdenes pagadas de Mercado Libre cada pocos minutos.", status: "supported", logo: "/integrations/mercadolibre.webp" },
   { code: "generic", kind: "channel", name: "API Nexus", description: "Formato propio de NexusWST para cualquier tienda o sistema.", status: "supported", logo: "/brand/nexuswst.png" },
   { code: "chilexpress", kind: "courier", name: "Chilexpress", description: "Recibe el seguimiento de tus entregas de Chilexpress.", status: "supported", logo: "/couriers/chilexpress.svg" },
   { code: "blueexpress", kind: "courier", name: "BlueExpress", description: "Recibe el seguimiento de tus entregas de BlueExpress.", status: "supported", logo: "/couriers/blueexpress.svg" },

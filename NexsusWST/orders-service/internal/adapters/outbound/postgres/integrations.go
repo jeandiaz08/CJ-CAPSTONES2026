@@ -22,14 +22,17 @@ func NewIntegrationRepository(db *pgxpool.Pool) *IntegrationRepository {
 
 var _ ports.IntegrationRepository = (*IntegrationRepository)(nil)
 
-const integCols = `id, company_id, provider, kind, channel, COALESCE(default_courier,''), active, secret_enc, created_by, created_at`
+const integCols = `id, company_id, provider, kind, channel, COALESCE(default_courier,''), active, secret_enc, created_by, created_at,
+	COALESCE(access_token_enc,''), last_sync_at, COALESCE(last_sync_error,''), last_sync_new`
 
 func scanInteg(row pgx.Row) (ports.Integration, error) {
 	var i ports.Integration
-	err := row.Scan(&i.ID, &i.CompanyID, &i.Provider, &i.Kind, &i.Channel, &i.DefaultCourier, &i.Active, &i.SecretEnc, &i.CreatedBy, &i.CreatedAt)
+	err := row.Scan(&i.ID, &i.CompanyID, &i.Provider, &i.Kind, &i.Channel, &i.DefaultCourier, &i.Active, &i.SecretEnc, &i.CreatedBy, &i.CreatedAt,
+		&i.AccessTokenEnc, &i.LastSyncAt, &i.LastSyncError, &i.LastSyncNew)
 	if errors.Is(err, pgx.ErrNoRows) {
 		return i, domain.ErrNotFound
 	}
+	i.HasAccessToken = i.AccessTokenEnc != ""
 	return i, err
 }
 
@@ -208,4 +211,85 @@ func (r *NotificationRepository) MarkRead(ctx context.Context, ids []int64, user
 	_, err := r.db.Exec(ctx, `INSERT INTO notification_reads (notification_id, user_id)
 		SELECT id, $2 FROM notifications WHERE id = ANY($1) ON CONFLICT DO NOTHING`, ids, userID)
 	return err
+}
+
+// SetAccessToken guarda (o borra, con "") el token cifrado del canal del cliente.
+func (r *IntegrationRepository) SetAccessToken(ctx context.Context, id int64, enc string) error {
+	tag, err := r.db.Exec(ctx, `UPDATE integrations SET access_token_enc=NULLIF($2,''), last_sync_error=NULL, updated_at=now() WHERE id=$1`, id, enc)
+	if err == nil && tag.RowsAffected() == 0 {
+		return domain.ErrNotFound
+	}
+	return err
+}
+
+// MarkSync deja el resultado de la última consulta al canal.
+func (r *IntegrationRepository) MarkSync(ctx context.Context, id int64, newOrders int, errMsg string) error {
+	_, err := r.db.Exec(ctx, `UPDATE integrations SET last_sync_at=now(), last_sync_new=$2, last_sync_error=NULLIF($3,'') WHERE id=$1`,
+		id, newOrders, errMsg)
+	return err
+}
+
+// KnownExternalIDs: cuáles de esas órdenes del canal ya entraron por la bandeja.
+func (r *IntegrationRepository) KnownExternalIDs(ctx context.Context, integrationID int64, ids []string) (map[string]bool, error) {
+	out := map[string]bool{}
+	if len(ids) == 0 {
+		return out, nil
+	}
+	rows, err := r.db.Query(ctx, `SELECT DISTINCT external_id FROM webhook_inbox WHERE integration_id=$1 AND external_id = ANY($2)`, integrationID, ids)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	for rows.Next() {
+		var id string
+		if err := rows.Scan(&id); err != nil {
+			return nil, err
+		}
+		out[id] = true
+	}
+	return out, rows.Err()
+}
+
+// Stats - último evento y volumen de las últimas 24 h por conexión (M9).
+func (r *IntegrationRepository) Stats(ctx context.Context, integrationIDs []int64) (map[int64]ports.IntegrationStats, error) {
+	out := map[int64]ports.IntegrationStats{}
+	if len(integrationIDs) == 0 {
+		return out, nil
+	}
+	rows, err := r.db.Query(ctx, `SELECT integration_id, max(received_at),
+			count(*) FILTER (WHERE received_at > now() - interval '24 hours'),
+			count(*) FILTER (WHERE received_at > now() - interval '24 hours' AND status = 'error')
+		FROM webhook_inbox WHERE integration_id = ANY($1) GROUP BY integration_id`, integrationIDs)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	for rows.Next() {
+		var id int64
+		var st ports.IntegrationStats
+		if err := rows.Scan(&id, &st.LastEventAt, &st.Events24h, &st.Errors24h); err != nil {
+			return nil, err
+		}
+		out[id] = st
+	}
+	return out, rows.Err()
+}
+
+// Events - últimos avisos u órdenes consultadas de la conexión, sin el cuerpo.
+func (r *IntegrationRepository) Events(ctx context.Context, integrationID int64, limit int) ([]ports.InboxEvent, error) {
+	rows, err := r.db.Query(ctx, `SELECT id, COALESCE(external_id,''), status, COALESCE(error,''), order_id, attempts, received_at, processed_at
+		FROM webhook_inbox WHERE integration_id=$1 ORDER BY received_at DESC, id DESC LIMIT $2`, integrationID, limit)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	out := []ports.InboxEvent{}
+	for rows.Next() {
+		var e ports.InboxEvent
+		if err := rows.Scan(&e.ID, &e.ExternalID, &e.Status, &e.Error, &e.OrderID, &e.Attempts, &e.ReceivedAt, &e.ProcessedAt); err != nil {
+			return nil, err
+		}
+		out = append(out, e)
+	}
+	return out, rows.Err()
 }

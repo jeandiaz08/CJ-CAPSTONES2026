@@ -111,6 +111,9 @@ func (h *Handler) Register(mux *http.ServeMux, auth func(http.Handler) http.Hand
 	r("POST /v1/integrations/{id}/rotate-secret", h.rotateSecret)
 	r("POST /v1/integrations/{id}/enable", h.enableIntegration)
 	r("POST /v1/integrations/{id}/disable", h.disableIntegration)
+	r("PUT /v1/integrations/{id}/access-token", h.setIntegrationToken)
+	r("POST /v1/integrations/{id}/sync", h.syncIntegration)
+	r("GET /v1/integrations/{id}/events", h.integrationEvents)
 	r("GET /v1/notifications", h.notifications)
 	r("POST /v1/notifications/read", h.readNotifications)
 
@@ -1128,11 +1131,14 @@ func (h *Handler) listIntegrations(w http.ResponseWriter, r *http.Request) {
 
 func (h *Handler) createIntegration(w http.ResponseWriter, r *http.Request) {
 	id, _ := tenant.From(r.Context())
-	var body ports.Integration
+	var body struct {
+		ports.Integration
+		AccessToken string `json:"accessToken"`
+	}
 	if !decode(w, r, &body) {
 		return
 	}
-	res, err := h.svc.CreateIntegration(r.Context(), id, body)
+	res, err := h.svc.CreateIntegration(r.Context(), id, body.Integration, body.AccessToken)
 	if err != nil {
 		h.writeErr(w, r, err)
 		return
@@ -1155,6 +1161,64 @@ func (h *Handler) rotateSecret(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	httpx.JSON(w, http.StatusOK, res)
+}
+
+// setIntegrationToken - token del canal del cliente para la consulta periódica ("" lo borra).
+func (h *Handler) setIntegrationToken(w http.ResponseWriter, r *http.Request) {
+	id, ids, ok := scope(w, r)
+	if !ok {
+		return
+	}
+	iid, ok := pathInt(w, r, "id")
+	if !ok {
+		return
+	}
+	var body struct {
+		AccessToken string `json:"accessToken"`
+	}
+	if !decode(w, r, &body) {
+		return
+	}
+	res, err := h.svc.SetIntegrationAccessToken(r.Context(), id, ids, iid, body.AccessToken)
+	if err != nil {
+		h.writeErr(w, r, err)
+		return
+	}
+	httpx.JSON(w, http.StatusOK, res)
+}
+
+func (h *Handler) syncIntegration(w http.ResponseWriter, r *http.Request) {
+	id, ids, ok := scope(w, r)
+	if !ok {
+		return
+	}
+	iid, ok := pathInt(w, r, "id")
+	if !ok {
+		return
+	}
+	res, err := h.svc.SyncIntegrationNow(r.Context(), id, ids, iid)
+	if err != nil {
+		h.writeErr(w, r, err)
+		return
+	}
+	httpx.JSON(w, http.StatusOK, res)
+}
+
+func (h *Handler) integrationEvents(w http.ResponseWriter, r *http.Request) {
+	id, ids, ok := scope(w, r)
+	if !ok {
+		return
+	}
+	iid, ok := pathInt(w, r, "id")
+	if !ok {
+		return
+	}
+	list, err := h.svc.IntegrationEvents(r.Context(), id, ids, iid)
+	if err != nil {
+		h.writeErr(w, r, err)
+		return
+	}
+	httpx.JSON(w, http.StatusOK, map[string]any{"data": list})
 }
 
 func (h *Handler) enableIntegration(w http.ResponseWriter, r *http.Request) {

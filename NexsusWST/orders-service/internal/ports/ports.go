@@ -363,6 +363,47 @@ type Integration struct {
 	SecretEnc      string    `json:"-"`
 	CreatedBy      string    `json:"createdBy"`
 	CreatedAt      time.Time `json:"createdAt"`
+
+	// Consulta periódica (Shopify y Mercado Libre del API Mock): token del canal
+	// del cliente, cifrado; nunca se devuelve. Ver ChannelSync.
+	AccessTokenEnc string     `json:"-"`
+	HasAccessToken bool       `json:"hasAccessToken"`
+	LastSyncAt     *time.Time `json:"lastSyncAt"`
+	LastSyncError  string     `json:"lastSyncError,omitempty"`
+	LastSyncNew    *int       `json:"lastSyncNew"`
+}
+
+// IntegrationStats - actividad de la conexión para la pantalla (M9): sale de webhook_inbox.
+type IntegrationStats struct {
+	LastEventAt *time.Time `json:"lastEventAt"`
+	Events24h   int        `json:"events24h"`
+	Errors24h   int        `json:"errors24h"`
+}
+
+// InboxEvent - un aviso o una orden consultada, sin el cuerpo (puede traer datos personales).
+type InboxEvent struct {
+	ID          int64      `json:"id"`
+	ExternalID  string     `json:"externalId"`
+	Status      string     `json:"status"` // received, processed, duplicate, error
+	Error       string     `json:"error,omitempty"`
+	OrderID     *int64     `json:"orderId"`
+	Attempts    int        `json:"attempts"`
+	ReceivedAt  time.Time  `json:"receivedAt"`
+	ProcessedAt *time.Time `json:"processedAt"`
+}
+
+// PolledOrder - orden pagada que entrega el canal al consultarlo, ya llevada al
+// borrador de Nexus. ExternalID identifica la orden en el canal (sin duplicados).
+type PolledOrder struct {
+	ExternalID string
+	Draft      domain.Draft
+}
+
+// ChannelPoller - consulta de órdenes pagadas de un canal con el token del cliente
+// (Shopify, Mercado Libre). Solo lectura (DAS §5.4).
+type ChannelPoller interface {
+	Supports(provider string) bool
+	PollOrders(ctx context.Context, provider, accessToken string) ([]PolledOrder, error)
 }
 
 type InboxItem struct {
@@ -388,6 +429,13 @@ type IntegrationRepository interface {
 	Tracking(ctx context.Context, orderID int64) ([]TrackingEvent, error)
 	FindOrderByRef(ctx context.Context, companyID int64, ref string) (int64, error)
 	FindOrderByCourierCode(ctx context.Context, courier, code string) (int64, error)
+
+	// Consulta periódica y actividad (API Mock, M9).
+	SetAccessToken(ctx context.Context, id int64, enc string) error
+	MarkSync(ctx context.Context, id int64, newOrders int, errMsg string) error
+	KnownExternalIDs(ctx context.Context, integrationID int64, ids []string) (map[string]bool, error)
+	Stats(ctx context.Context, integrationIDs []int64) (map[int64]IntegrationStats, error)
+	Events(ctx context.Context, integrationID int64, limit int) ([]InboxEvent, error)
 }
 
 type Notification struct {
