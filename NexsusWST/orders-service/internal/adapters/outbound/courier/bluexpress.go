@@ -36,7 +36,47 @@ type BlueExpressConfig struct {
 	PickupStateID                                   int
 	PickupContact, PickupEmail, PickupPhone         string
 	ServiceType                                     string
-	HTTP                                            *http.Client
+	// Destino: Blue Express exige el código de comuna (districtId) también en la
+	// entrega. Districts mapea comuna → código («Santiago=STG,Providencia=PRO»); si
+	// la comuna no está, va DropoffDistrictID y, sin él, el de la bodega de retiro.
+	Districts                          map[string]string
+	DropoffDistrictID, DropoffAgencyID string
+	HTTP                               *http.Client
+}
+
+// ParseDistricts lee «Comuna=CODIGO,Otra comuna=COD2» (BLUEXPRESS_DISTRICTS).
+func ParseDistricts(s string) map[string]string {
+	out := map[string]string{}
+	for _, part := range strings.Split(s, ",") {
+		k, v, ok := strings.Cut(part, "=")
+		if k, v = normCommune(k), strings.TrimSpace(v); ok && k != "" && v != "" {
+			out[k] = v
+		}
+	}
+	return out
+}
+
+func normCommune(s string) string {
+	r := strings.NewReplacer("á", "a", "é", "e", "í", "i", "ó", "o", "ú", "u", "ñ", "n", "ü", "u")
+	return r.Replace(strings.ToLower(strings.TrimSpace(s)))
+}
+
+// dropoffDistrict - código de comuna y agencia para la entrega.
+func (b *BlueExpress) dropoffDistrict(commune string) (string, string) {
+	agency := firstNonEmpty(b.cfg.DropoffAgencyID, b.cfg.PickupAgencyID)
+	if code, ok := b.cfg.Districts[normCommune(commune)]; ok {
+		return code, agency
+	}
+	return firstNonEmpty(b.cfg.DropoffDistrictID, b.cfg.PickupDistrictID), agency
+}
+
+func firstNonEmpty(v ...string) string {
+	for _, s := range v {
+		if strings.TrimSpace(s) != "" {
+			return strings.TrimSpace(s)
+		}
+	}
+	return ""
 }
 
 type BlueExpress struct{ cfg BlueExpressConfig }
@@ -95,6 +135,7 @@ func (b *BlueExpress) emission(o domain.Order, packages []domain.Package) map[st
 	if len(pk) == 0 {
 		pk = append(pk, bxPackage{WeightUnit: "KG", LengthUnit: "CM", Weight: 1, Length: 20, Width: 20, Height: 20, Quantity: 1})
 	}
+	district, agency := b.dropoffDistrict(o.Commune)
 	var tracking *string
 	if o.CourierCode != "" {
 		tracking = &o.CourierCode // reintento: se pide el mismo envío
@@ -109,8 +150,9 @@ func (b *BlueExpress) emission(o domain.Order, packages []domain.Package) map[st
 			"contact":  bxContact{Fullname: b.cfg.PickupContact, Email: b.cfg.PickupEmail, Phone: b.cfg.PickupPhone},
 		},
 		"dropoff": map[string]any{
-			"contact":  bxContact{Fullname: o.RecipientName, Email: o.RecipientEmail, Phone: o.RecipientPhone},
-			"location": bxLocation{StateID: b.cfg.PickupStateID, Address: strings.TrimSpace(o.AddressLine + ", " + o.Commune), DistrictName: o.Commune},
+			"contact": bxContact{Fullname: o.RecipientName, Email: o.RecipientEmail, Phone: o.RecipientPhone},
+			"location": bxLocation{StateID: b.cfg.PickupStateID, DistrictID: district, AgencyID: agency,
+				Address: strings.TrimSpace(o.AddressLine + ", " + o.Commune), DistrictName: o.Commune},
 		},
 		"packages": pk, "comments": nilIfEmpty(o.CustomerNotes), "clientAccount": b.cfg.ClientAccount, "parameters": nil,
 	}

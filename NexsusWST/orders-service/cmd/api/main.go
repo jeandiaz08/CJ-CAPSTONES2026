@@ -114,7 +114,9 @@ func main() {
 		PickupAddress: os.Getenv("BLUEXPRESS_PICKUP_ADDRESS"), PickupStateID: atoiOr("BLUEXPRESS_PICKUP_STATE_ID", 13),
 		PickupDistrictID: os.Getenv("BLUEXPRESS_PICKUP_DISTRICT_ID"), PickupAgencyID: os.Getenv("BLUEXPRESS_PICKUP_AGENCY_ID"),
 		PickupContact: envOr("BLUEXPRESS_PICKUP_CONTACT", "Bodega WeStorage"), PickupEmail: os.Getenv("BLUEXPRESS_PICKUP_EMAIL"),
-		PickupPhone: os.Getenv("BLUEXPRESS_PICKUP_PHONE"),
+		PickupPhone:       os.Getenv("BLUEXPRESS_PICKUP_PHONE"),
+		Districts:         courier.ParseDistricts(os.Getenv("BLUEXPRESS_DISTRICTS")),
+		DropoffDistrictID: os.Getenv("BLUEXPRESS_DROPOFF_DISTRICT_ID"), DropoffAgencyID: os.Getenv("BLUEXPRESS_DROPOFF_AGENCY_ID"),
 	})
 	if bx.Configured() {
 		couriers.Use("blueexpress", bx)

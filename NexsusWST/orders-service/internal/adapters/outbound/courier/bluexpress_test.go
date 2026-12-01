@@ -33,6 +33,15 @@ func bxServer(t *testing.T, labelB64 string, status int) *httptest.Server {
 		if len(refs) != 1 || refs[0] != "REF-9" || body["clientAccount"] != "96787360-1-8" {
 			t.Errorf("cuerpo: references=%v clientAccount=%v", body["references"], body["clientAccount"])
 		}
+		// Como el mock: districtId obligatorio en retiro y entrega.
+		for _, side := range []string{"pickup", "dropoff"} {
+			loc, _ := body[side].(map[string]any)["location"].(map[string]any)
+			if loc["districtId"] == "" || loc["districtId"] == nil {
+				w.WriteHeader(400)
+				fmt.Fprintf(w, `{"title":"Bad Request","status":400,"detail":"%s.Location.DistrictID required"}`, side)
+				return
+			}
+		}
 		if pk, _ := body["packages"].([]any); len(pk) != 2 {
 			t.Errorf("un paquete por bulto: %v", body["packages"])
 		}
@@ -56,7 +65,7 @@ func bxOrder() (domain.Order, []domain.Package) {
 
 func TestBlueExpressLabel(t *testing.T) {
 	o, pk := bxOrder()
-	cfg := BlueExpressConfig{AccessToken: "tok", APIKey: "key", ClientAccount: "96787360-1-8"}
+	cfg := BlueExpressConfig{AccessToken: "tok", APIKey: "key", ClientAccount: "96787360-1-8", PickupDistrictID: "ZLY", PickupAgencyID: "41"}
 
 	// Sin etiqueta del courier (como el mock): Nexus arma la etiqueta con el seguimiento real.
 	cfg.BaseURL = bxServer(t, "", 201).URL
@@ -91,7 +100,7 @@ func TestBlueExpressLabel(t *testing.T) {
 func TestRouter(t *testing.T) {
 	sim := NewSimulated(0)
 	r := NewRouter(sim)
-	cfg := BlueExpressConfig{AccessToken: "tok", APIKey: "key", ClientAccount: "96787360-1-8", BaseURL: bxServer(t, "", 201).URL}
+	cfg := BlueExpressConfig{AccessToken: "tok", APIKey: "key", ClientAccount: "96787360-1-8", PickupDistrictID: "ZLY", BaseURL: bxServer(t, "", 201).URL}
 	r.Use("blueexpress", NewBlueExpress(cfg))
 	o, pk := bxOrder()
 	if _, tr, err := r.Label(context.Background(), o, pk, 1); err != nil || tr != "7108580658" {
@@ -100,5 +109,20 @@ func TestRouter(t *testing.T) {
 	o.Courier = "starken"
 	if pdf, tr, err := r.Label(context.Background(), o, pk, 1); err != nil || !strings.HasPrefix(tr, "SIM") || !bytes.Contains(pdf, []byte("SIMULACION")) {
 		t.Fatalf("starken sigue simulado: %v %q", err, tr)
+	}
+}
+
+func TestBlueExpressDropoffDistrict(t *testing.T) {
+	b := NewBlueExpress(BlueExpressConfig{PickupDistrictID: "ZLY", PickupAgencyID: "41",
+		Districts: ParseDistricts(" Ñuñoa = NUN , Santiago=STG,mala")})
+	cases := map[string][2]string{"Ñuñoa": {"NUN", "41"}, "nunoa": {"NUN", "41"}, "SANTIAGO": {"STG", "41"}, "Maipú": {"ZLY", "41"}}
+	for commune, want := range cases {
+		if d, a := b.dropoffDistrict(commune); d != want[0] || a != want[1] {
+			t.Errorf("%s: %s/%s, se esperaba %v", commune, d, a, want)
+		}
+	}
+	b.cfg.DropoffDistrictID, b.cfg.DropoffAgencyID = "DEF", "9"
+	if d, a := b.dropoffDistrict("Maipú"); d != "DEF" || a != "9" {
+		t.Errorf("por defecto: %s/%s", d, a)
 	}
 }
