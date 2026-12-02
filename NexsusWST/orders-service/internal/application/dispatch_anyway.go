@@ -20,7 +20,12 @@ import (
 // Límite conocido: los bultos no registran qué productos lleva cada uno, así
 // que se informa qué bultos faltaron, no qué productos iban en ellos.
 
-const minDispatchReason = 5
+const (
+	minDispatchReason = 5
+	// maxDispatchReason: el motivo va al historial, al aviso y al correo; sin tope
+	// se podía guardar un texto de cualquier largo (QA-07 IC-04).
+	maxDispatchReason = 500
+)
 
 // DispatchAnyway - autorización para una orden del manifiesto.
 type DispatchAnyway struct {
@@ -86,6 +91,8 @@ func checkDispatchAnyway(id tenant.Identity, m ports.Manifest, in []DispatchAnyw
 			return nil, fail(domain.ErrInvalid, "La orden #%d viene repetida.", d.OrderID)
 		case len([]rune(reason)) < minDispatchReason:
 			return nil, fail(domain.ErrInvalid, "Escribe el motivo para despachar la orden #%d con bultos faltantes.", d.OrderID)
+		case len([]rune(reason)) > maxDispatchReason:
+			return nil, fail(domain.ErrInvalid, "El motivo de la orden #%d supera %d caracteres.", d.OrderID, maxDispatchReason)
 		}
 		scanned, missing := splitPackages(l.Packages)
 		switch {

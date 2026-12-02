@@ -86,7 +86,7 @@ func (s *Service) Provision(ctx context.Context, c auth.Claims) (tenant.Profile,
 		if err := s.users.LinkKeycloak(ctx, u.ID, c.Subject); err != nil {
 			return tenant.Profile{}, err
 		}
-		_ = s.users.Audit(ctx, nil, u.ID, "linked", map[string]any{"keycloakId": c.Subject})
+		s.audit(ctx, nil, u.ID, "linked", map[string]any{"keycloakId": c.Subject})
 		s.log.Info("perfil vinculado a Keycloak en su primer ingreso", "user", u.ID, "email", email)
 	case err == nil:
 		// El correo ya está vinculado a OTRA cuenta de Keycloak. Solo se vuelve
@@ -103,7 +103,7 @@ func (s *Service) Provision(ctx context.Context, c auth.Claims) (tenant.Profile,
 		if err := s.users.RelinkKeycloak(ctx, u.ID, u.KeycloakID, c.Subject); err != nil {
 			return tenant.Profile{}, err
 		}
-		_ = s.users.Audit(ctx, nil, u.ID, "relinked", map[string]any{"from": u.KeycloakID, "to": c.Subject})
+		s.audit(ctx, nil, u.ID, "relinked", map[string]any{"from": u.KeycloakID, "to": c.Subject})
 		s.log.Warn("perfil vuelto a vincular: su cuenta anterior ya no existe en Keycloak", "user", u.ID, "email", email)
 	case errors.Is(err, domain.ErrNotFound):
 		role := c.BaseRole(domain.Roles...)
@@ -122,7 +122,7 @@ func (s *Service) Provision(ctx context.Context, c auth.Claims) (tenant.Profile,
 		if err != nil {
 			return tenant.Profile{}, err
 		}
-		_ = s.users.Audit(ctx, nil, u.ID, "provisioned", map[string]any{"role": role, "source": "primer ingreso"})
+		s.audit(ctx, nil, u.ID, "provisioned", map[string]any{"role": role, "source": "primer ingreso"})
 		s.log.Info("perfil creado en el primer ingreso", "user", u.ID, "email", email, "role", role)
 	default:
 		return tenant.Profile{}, err
@@ -242,7 +242,7 @@ func (s *Service) Create(ctx context.Context, actor tenant.Identity, d domain.Dr
 		undo()
 		return UserView{}, err
 	}
-	_ = s.users.Audit(ctx, &actor.UserID, u.ID, "created", map[string]any{
+	s.audit(ctx, &actor.UserID, u.ID, "created", map[string]any{
 		"role": d.Role, "permissions": d.Permissions, "companies": d.Companies, "allCompanies": d.AllCompanies})
 
 	if err := s.idp.SendSetPasswordEmail(ctx, kcID); err != nil {
@@ -281,7 +281,7 @@ func (s *Service) Update(ctx context.Context, actor tenant.Identity, id int64, c
 	if err := s.users.Update(ctx, id, d, actor.UserID); err != nil {
 		return UserView{}, err
 	}
-	_ = s.users.Audit(ctx, &actor.UserID, id, "updated", diff(u, d))
+	s.audit(ctx, &actor.UserID, id, "updated", diff(u, d))
 	u, err = s.users.GetByID(ctx, id)
 	return View(u), err
 }
@@ -323,7 +323,7 @@ func (s *Service) setActive(ctx context.Context, actor tenant.Identity, id int64
 	if !active {
 		action = "disabled"
 	}
-	_ = s.users.Audit(ctx, &actor.UserID, id, action, map[string]any{"reason": strings.TrimSpace(reason)})
+	s.audit(ctx, &actor.UserID, id, action, map[string]any{"reason": strings.TrimSpace(reason)})
 	u.Active = active
 	return View(u), nil
 }
@@ -362,7 +362,7 @@ func (s *Service) createWithoutEmail(ctx context.Context, actor tenant.Identity,
 		undo()
 		return UserView{}, err
 	}
-	_ = s.users.Audit(ctx, &actor.UserID, u.ID, "created", map[string]any{
+	s.audit(ctx, &actor.UserID, u.ID, "created", map[string]any{
 		"role": d.Role, "permissions": d.Permissions, "companies": d.Companies, "allCompanies": d.AllCompanies,
 		"username": d.Username, "withoutEmail": true})
 	v := View(u)
@@ -398,7 +398,7 @@ func (s *Service) ResetPassword(ctx context.Context, actor tenant.Identity, id i
 	if err := s.idp.Logout(ctx, u.KeycloakID); err != nil {
 		s.log.Warn("no se pudieron cerrar las sesiones tras restablecer la contraseña", "user", id, "err", err)
 	}
-	_ = s.users.Audit(ctx, &actor.UserID, id, "password_reset", map[string]any{"temporary": true})
+	s.audit(ctx, &actor.UserID, id, "password_reset", map[string]any{"temporary": true})
 	return temp, nil
 }
 
@@ -420,7 +420,7 @@ func (s *Service) ResendSetPassword(ctx context.Context, actor tenant.Identity, 
 	if err := s.idp.SendSetPasswordEmail(ctx, u.KeycloakID); err != nil {
 		return err
 	}
-	_ = s.users.Audit(ctx, &actor.UserID, id, "password_email_sent", map[string]any{})
+	s.audit(ctx, &actor.UserID, id, "password_email_sent", map[string]any{})
 	return nil
 }
 
@@ -439,4 +439,13 @@ func diff(u domain.User, d domain.Draft) map[string]any {
 		out["companies"] = map[string]any{"from": u.Companies, "to": d.Companies, "allCompanies": d.AllCompanies}
 	}
 	return out
+}
+
+// audit registra la acción en la auditoría de usuarios. Un fallo no deshace la
+// acción (ya quedó hecha) pero se deja en el log: antes se descartaba en silencio
+// y se perdía la trazabilidad sin que nadie se enterara (QA-07 IC-03).
+func (s *Service) audit(ctx context.Context, actorID *int64, targetID int64, action string, detail map[string]any) {
+	if err := s.users.Audit(ctx, actorID, targetID, action, detail); err != nil {
+		s.log.Error("no se pudo registrar la acción en la auditoría", "action", action, "user", targetID, "err", err)
+	}
 }

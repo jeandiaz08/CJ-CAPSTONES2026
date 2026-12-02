@@ -36,7 +36,7 @@ func TestNotesOwnershipAndPartialUpdates(t *testing.T) {
 	}
 	rows.Close()
 	if len(ids) < 2 {
-		t.Fatal("requiere dos perfiles locales")
+		t.Skip("requiere dos perfiles locales (seed de demo); en una base vacía la prueba no aplica")
 	}
 	body := "Prueba temporal de aislamiento"
 	date := "2026-11-02"
