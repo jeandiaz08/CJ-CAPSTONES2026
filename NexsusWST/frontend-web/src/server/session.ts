@@ -107,9 +107,17 @@ export function clearSessionCookies(req: { headers: Headers }): string[] {
 }
 
 // Defensa contra otros sitios, además de SameSite: las peticiones que cambian algo llegan desde la app.
+// Sin APP_PUBLIC_URL se compara con el host al que llegó la petición (antes se aceptaba cualquier origen).
 export function sameOrigin(req: Request) {
   const origin = req.headers.get("origin");
   if (!origin) return true;
   const app = process.env.APP_PUBLIC_URL;
-  return !app || origin === new URL(app).origin;
+  if (app) return origin === new URL(app).origin;
+  const host = req.headers.get("x-forwarded-host") ?? req.headers.get("host");
+  if (!host) return false;
+  try {
+    return new URL(origin).host === host;
+  } catch {
+    return false;
+  }
 }
