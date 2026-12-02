@@ -15,6 +15,12 @@
 #     ENTRA_CLIENT_SECRET del .env. Si falta alguno, queda deshabilitado y el
 #     botón «Continuar con Microsoft» se ve deshabilitado.
 #
+#  3. Cabeceras de seguridad del login (DEF-SEG-01, QA-06): CSP con default-src,
+#     form-action y base-uri, tomada de browserSecurityHeaders del archivo del realm;
+#     ${KC_APP_URL} se reemplaza por APP_PUBLIC_URL del .env (origen de la app al que
+#     Keycloak redirige tras el login y el cierre de sesión).
+#     Solo este paso:  ./scripts/keycloak-update.sh --solo-cabeceras
+#
 #  Es idempotente: se puede correr las veces que haga falta.
 #  Necesita python3 en el equipo (lee el perfil de usuario del archivo del realm).
 #  Variables opcionales: COMPOSE (p. ej. "docker compose -f docker-compose.yml -f docker-compose.prod.yml").
@@ -31,6 +37,10 @@ envval() { grep -E "^$1=" .env 2>/dev/null | tail -n1 | cut -d= -f2- | sed -e 's
 TENANT=${ENTRA_TENANT_ID:-$(envval ENTRA_TENANT_ID)}
 CLIENT=${ENTRA_CLIENT_ID:-$(envval ENTRA_CLIENT_ID)}
 SECRET=${ENTRA_CLIENT_SECRET:-$(envval ENTRA_CLIENT_SECRET)}
+APP_URL=${APP_PUBLIC_URL:-$(envval APP_PUBLIC_URL)}
+APP_URL=${APP_URL:-http://localhost}
+SOLO_CABECERAS=false
+if [ "${1:-}" = "--solo-cabeceras" ]; then SOLO_CABECERAS=true; fi
 ENABLED=false
 if [ -n "$TENANT" ] && [ -n "$CLIENT" ] && [ -n "$SECRET" ]; then ENABLED=true; fi
 
@@ -40,7 +50,8 @@ $COMPOSE exec -T keycloak sh -c '/opt/keycloak/bin/kcadm.sh config credentials -
   --server "http://localhost:8080${KC_HTTP_RELATIVE_PATH:-}" --realm master \
   --user "$KC_BOOTSTRAP_ADMIN_USERNAME" --password "$KC_BOOTSTRAP_ADMIN_PASSWORD"' > /dev/null
 
-echo "1/2 Usuarios sin correo (usuario propio, correo opcional), tema del login y textos de los correos en español"
+if [ "$SOLO_CABECERAS" = false ]; then
+echo "1/3 Usuarios sin correo (usuario propio, correo opcional), tema del login y textos de los correos en español"
 kc update "realms/$REALM" -s registrationEmailAsUsername=false -s loginTheme=nexuswst -s emailTheme=nexuswst-email
 python3 - "$REALM_FILE" <<'EOF' | kc update users/profile -r "$REALM" -f -
 import json, sys
@@ -48,7 +59,7 @@ realm = json.load(open(sys.argv[1], encoding="utf-8"))
 print(realm["components"]["org.keycloak.userprofile.UserProfileProvider"][0]["config"]["kc.user.profile.config"][0])
 EOF
 
-echo "2/2 Ingreso con Microsoft 365: $([ "$ENABLED" = true ] && echo "habilitado (tenant $TENANT)" || echo "deshabilitado (faltan datos de Entra ID en el .env)")"
+echo "2/3 Ingreso con Microsoft 365: $([ "$ENABLED" = true ] && echo "habilitado (tenant $TENANT)" || echo "deshabilitado (faltan datos de Entra ID en el .env)")"
 IDP=$(python3 - "$ENABLED" "$TENANT" "$CLIENT" "$SECRET" <<'EOF'
 import json, sys
 enabled, tenant, client, secret = sys.argv[1:5]
@@ -66,5 +77,14 @@ if kc get "identity-provider/instances/microsoft" -r "$REALM" > /dev/null 2>&1; 
 else
   echo "$IDP" | kc create "identity-provider/instances" -r "$REALM" -f -
 fi
+fi
+
+echo "3/3 Cabeceras de seguridad del login (CSP; form-action hacia $APP_URL)"
+python3 - "$REALM_FILE" "$APP_URL" <<'EOF' | kc update "realms/$REALM" -f -
+import json, re, sys
+realm = json.load(open(sys.argv[1], encoding="utf-8"))
+headers = {k: re.sub(r"\$\{KC_APP_URL(:[^}]*)?\}", lambda _: sys.argv[2], v) for k, v in realm["browserSecurityHeaders"].items()}
+print(json.dumps({"browserSecurityHeaders": headers}))
+EOF
 $COMPOSE exec -T keycloak rm -f /tmp/kcadm.config
 echo "Listo."

@@ -5,7 +5,9 @@
 #    target "prod" -> binario estático en imagen distroless, usuario sin root
 # =============================================================================
 
-ARG GO_VERSION=1.26
+# Versión de parche fija: 1.26.11 corrige GO-2026-6859 (net/http). Subirla con cada
+# parche de seguridad de Go y repetir govulncheck.
+ARG GO_VERSION=1.26.11
 
 # ---------- Base común --------------------------------------------------------
 FROM golang:${GO_VERSION}-alpine AS base
