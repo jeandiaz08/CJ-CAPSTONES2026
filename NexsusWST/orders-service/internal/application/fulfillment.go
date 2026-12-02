@@ -12,6 +12,7 @@ import (
 	"path"
 	"strings"
 	"time"
+	"unicode/utf8"
 
 	"github.com/nexuswst/orders-service/internal/domain"
 	"github.com/nexuswst/orders-service/internal/ports"
@@ -65,6 +66,37 @@ func (s *Service) PackingQueue(ctx context.Context, id tenant.Identity, scope []
 	}
 	// Las órdenes de usuarios deshabilitados solo las ven quienes pueden soltarlas.
 	return s.Fulfillment.PackingQueue(ctx, scope, id.UserID, id.HasRole(tenant.RoleAdmin, tenant.RoleJefeOps))
+}
+
+// ClaimSweeper devuelve a la bandeja («Preparada») las órdenes «En empaque» tomadas por
+// usuarios que hoy están deshabilitados (H-02 criterio 2). Core solo marca el perfil inactivo;
+// Órdenes lo lee (DA-12) y registra la devolución en el historial. Usa la misma transición que
+// «Devolver a la bandeja» con control de versión: si alguien la tomó antes, se omite.
+type ClaimSweeper struct{ svc *Service }
+
+func NewClaimSweeper(svc *Service) *ClaimSweeper { return &ClaimSweeper{svc: svc} }
+
+func (c *ClaimSweeper) RunOnce(ctx context.Context) {
+	s := c.svc
+	orders, err := s.Fulfillment.PackingClaimsOfInactiveUsers(ctx, 50)
+	if err != nil {
+		s.Log.Warn("no se pudieron revisar las tomas de usuarios deshabilitados", "err", err)
+		return
+	}
+	for _, o := range orders {
+		if o.ClaimedBy == nil {
+			continue
+		}
+		reason := fmt.Sprintf("Vuelve a la bandeja: la tenía tomada el usuario #%d, hoy deshabilitado", *o.ClaimedBy)
+		from, err := o.Apply(domain.EvReleasePacking)
+		if err != nil {
+			continue
+		}
+		o.ClaimedBy, o.ClaimedAt = nil, nil
+		if _, err := s.move(ctx, o, from, domain.EvReleasePacking, "system:worker", reason, ports.TransitionOpts{}); err != nil && !errors.Is(err, domain.ErrConflict) {
+			s.Log.Warn("no se pudo devolver la orden a la bandeja", "order_id", o.ID, "err", err)
+		}
+	}
 }
 
 // TakeForPacking - Empaque toma la orden (pasa a «En empaque»). Si dos
@@ -359,9 +391,26 @@ func (s *Service) CreateManifest(ctx context.Context, id tenant.Identity, scope 
 	if err != nil {
 		return ManifestResult{}, err
 	}
+	// Sin etiqueta no se entrega (Traspaso Órdenes A1). Si el operador eligió las
+	// órdenes, se rechaza todo antes de tocar nada; si no, se dejan fuera.
+	if len(orderIDs) > 0 {
+		var blocked []string
+		for _, o := range orders {
+			if reason := labelBlock(o); reason != "" {
+				blocked = append(blocked, fmt.Sprintf("#%d %s: %s", o.ID, o.ExternalRef, reason))
+			}
+		}
+		if len(blocked) > 0 {
+			return ManifestResult{}, fail(domain.ErrInvalid, "Sin etiqueta no se entrega al courier. Quita del manifiesto: %s.", strings.Join(blocked, "; "))
+		}
+	}
 	var include []int64
 	res := ManifestResult{Excluded: []string{}}
 	for _, o := range orders {
+		if reason := labelBlock(o); reason != "" {
+			res.Excluded = append(res.Excluded, fmt.Sprintf("#%d: %s", o.ID, reason))
+			continue
+		}
 		if !cs.CoversAll && !containsFold(cs.Communes, o.Commune) {
 			reason := fmt.Sprintf("El courier %s no tiene cobertura en %s", courier, o.Commune)
 			if from, err := o.Incident(domain.IncidentCourierCover); err == nil {
@@ -379,7 +428,9 @@ func (s *Service) CreateManifest(ctx context.Context, id tenant.Identity, scope 
 	return res, err
 }
 
-func (s *Service) Manifest(ctx context.Context, id tenant.Identity, manifestID int64) (ports.Manifest, error) {
+// Manifest es el detalle de un manifiesto. Con alcance por empresas (RF-03) solo
+// se ven sus órdenes; si no tiene ninguna, el manifiesto «no existe».
+func (s *Service) Manifest(ctx context.Context, id tenant.Identity, scope []int64, manifestID int64) (ports.Manifest, error) {
 	if !canDispatch(id) && !id.HasRole(tenant.RoleAdmin, tenant.RoleJefeOps) {
 		return ports.Manifest{}, domain.ErrForbidden
 	}
@@ -387,15 +438,72 @@ func (s *Service) Manifest(ctx context.Context, id tenant.Identity, manifestID i
 	if err != nil {
 		return m, err
 	}
+	if !scopeManifest(&m, scope) {
+		return ports.Manifest{}, domain.ErrNotFound
+	}
 	s.summarize(ctx, &m)
 	return m, nil
 }
 
-func (s *Service) Manifests(ctx context.Context, id tenant.Identity, status string) ([]ports.Manifest, error) {
+const (
+	manifestsDefaultLimit = 20
+	manifestsMaxLimit     = 100
+)
+
+// Manifests lista los manifiestos con alcance por empresas, filtro por estado y
+// courier, y paginación (Traspaso Órdenes A2). Devuelve el total y el límite usado.
+func (s *Service) Manifests(ctx context.Context, id tenant.Identity, f ports.ManifestFilter) ([]ports.Manifest, int, int, error) {
 	if !canDispatch(id) && !id.HasRole(tenant.RoleAdmin, tenant.RoleJefeOps) {
-		return nil, domain.ErrForbidden
+		return nil, 0, 0, domain.ErrForbidden
 	}
-	return s.Fulfillment.Manifests(ctx, status, 50)
+	switch f.Status = strings.TrimSpace(f.Status); f.Status {
+	case "", "open", "closed":
+	default:
+		return nil, 0, 0, fail(domain.ErrInvalid, "Estado de manifiesto inválido: usa open o closed.")
+	}
+	f.Courier = strings.ToLower(strings.TrimSpace(f.Courier))
+	f.Limit, f.Offset = clampPage(f.Limit, f.Offset)
+	list, total, err := s.Fulfillment.Manifests(ctx, f)
+	if err != nil {
+		return nil, 0, 0, err
+	}
+	for i := range list {
+		scopeManifest(&list[i], f.CompanyIDs)
+	}
+	return list, total, f.Limit, nil
+}
+
+func clampPage(limit, offset int) (int, int) {
+	if limit <= 0 {
+		limit = manifestsDefaultLimit
+	}
+	if limit > manifestsMaxLimit {
+		limit = manifestsMaxLimit
+	}
+	if offset < 0 {
+		offset = 0
+	}
+	return limit, offset
+}
+
+// scopeManifest deja solo las líneas de las empresas del alcance (nil = todas) y
+// dice si quedó alguna.
+func scopeManifest(m *ports.Manifest, scope []int64) bool {
+	if scope == nil {
+		return true
+	}
+	allowed := map[int64]bool{}
+	for _, c := range scope {
+		allowed[c] = true
+	}
+	lines := m.Lines[:0:0]
+	for _, l := range m.Lines {
+		if allowed[l.CompanyID] {
+			lines = append(lines, l)
+		}
+	}
+	m.Lines = lines
+	return len(lines) > 0
 }
 
 // ScanPackage marca un bulto como verificado (marcándolo o con lector).
@@ -415,17 +523,59 @@ type CloseResult struct {
 	Pending   []int64 `json:"pending"` // bultos incompletos: quedan para el siguiente retiro
 	// Incomplete: entregadas con bultos faltantes por «Despachar igual» (también están en Delivered).
 	Incomplete []int64 `json:"incomplete"`
+	// NoLabel: sin etiqueta utilizable al cerrar (también están en Pending).
+	NoLabel []int64 `json:"noLabel"`
+}
+
+// labelBlock dice por qué la orden no puede entregarse al courier por su
+// etiqueta, o "" si puede: etiqueta lista, o courier con estrategia «Buscar en
+// oficina» (no lleva etiqueta de API).
+func labelBlock(o domain.Order) string {
+	if o.LabelStrategy == domain.LabelStrategyOffice {
+		return ""
+	}
+	switch o.LabelStatus {
+	case domain.LabelReady, domain.LabelOffice:
+		return ""
+	case domain.LabelPending:
+		return "la etiqueta aún se está generando"
+	case domain.LabelFailed:
+		return "la etiqueta falló (reintenta o corrige los datos)"
+	default:
+		return "no tiene etiqueta"
+	}
 }
 
 // CloseManifest - el courier retira: se registran los datos de quien retira y
 // las órdenes completas pasan a «Entregada al courier». Una orden con bultos
 // faltantes queda para el siguiente retiro (H-13 escenario 2), salvo que venga
 // en anyway: «Despachar igual» autorizado por Jefe o Admin con motivo (H-13-T08).
-func (s *Service) CloseManifest(ctx context.Context, id tenant.Identity, manifestID int64, pickerName, pickerID, plate, notes string, anyway []DispatchAnyway) (CloseResult, error) {
+// CloseInput son los datos del cierre del manifiesto (POST /close).
+type CloseInput struct {
+	PickerName   string `json:"pickerName"`
+	PickerID     string `json:"pickerId"`
+	VehiclePlate string `json:"vehiclePlate"`
+	// TransportCompany: empresa del transporte de quien retira (A3).
+	TransportCompany string `json:"transportCompany"`
+	Notes            string `json:"notes"`
+	// Observations: observación opcional por orden del manifiesto (A4).
+	Observations []ports.ManifestObservation `json:"observations"`
+	// «Despachar igual» (H-13-T08): órdenes con bultos faltantes que se autorizan.
+	DispatchAnyway []DispatchAnyway `json:"dispatchAnyway"`
+}
+
+const (
+	maxTransportCompany = 120
+	maxObservation      = 500
+	transportPrefix     = "Empresa del transporte:"
+	observationPrefix   = "Observación · #"
+)
+
+func (s *Service) CloseManifest(ctx context.Context, id tenant.Identity, manifestID int64, in CloseInput) (CloseResult, error) {
 	if !canDispatch(id) {
 		return CloseResult{}, fail(domain.ErrForbidden, "Necesitas el permiso Despacho.")
 	}
-	pickerName, pickerID, plate = strings.TrimSpace(pickerName), strings.TrimSpace(pickerID), strings.ToUpper(strings.TrimSpace(plate))
+	pickerName, pickerID, plate := strings.TrimSpace(in.PickerName), strings.TrimSpace(in.PickerID), strings.ToUpper(strings.TrimSpace(in.VehiclePlate))
 	if pickerName == "" {
 		return CloseResult{}, fail(domain.ErrInvalid, "Registra el nombre de quien retira.")
 	}
@@ -436,11 +586,15 @@ func (s *Service) CloseManifest(ctx context.Context, id tenant.Identity, manifes
 	if m.Status != "open" {
 		return CloseResult{}, fail(domain.ErrConflict, "El manifiesto ya está cerrado.")
 	}
-	authorized, err := checkDispatchAnyway(id, m, anyway)
+	company, notes, obs, err := closeDetails(m, in)
 	if err != nil {
 		return CloseResult{}, err
 	}
-	res := CloseResult{Delivered: []int64{}, Pending: []int64{}, Incomplete: []int64{}}
+	authorized, err := checkDispatchAnyway(id, m, in.DispatchAnyway)
+	if err != nil {
+		return CloseResult{}, err
+	}
+	res := CloseResult{Delivered: []int64{}, Pending: []int64{}, Incomplete: []int64{}, NoLabel: []int64{}}
 	evidence := fmt.Sprintf("Manifiesto #%d · retira %s", m.ID, pickerName)
 	if pickerID != "" {
 		evidence += " (" + pickerID + ")"
@@ -459,6 +613,14 @@ func (s *Service) CloseManifest(ctx context.Context, id tenant.Identity, manifes
 		o, err := s.Orders.Get(ctx, nil, l.OrderID)
 		if err != nil {
 			return res, err
+		}
+		// La etiqueta pudo fallar o anularse después de armar el manifiesto: la
+		// orden queda para el siguiente retiro y «Despachar igual» no lo salta.
+		if labelBlock(o) != "" {
+			_ = s.Fulfillment.SetLineStatus(ctx, m.ID, l.OrderID, "pending_packages", "")
+			res.Pending = append(res.Pending, l.OrderID)
+			res.NoLabel = append(res.NoLabel, l.OrderID)
+			continue
 		}
 		if reason, ok := authorized[l.OrderID]; ok && !complete && o.Status == domain.StatusReadyPickup {
 			if err := s.dispatchIncomplete(ctx, id, m, l, o, reason, evidence); err != nil {
@@ -488,6 +650,56 @@ func (s *Service) CloseManifest(ctx context.Context, id tenant.Identity, manifes
 		_ = s.Fulfillment.SetLineStatus(ctx, m.ID, l.OrderID, "delivered", "")
 		res.Delivered = append(res.Delivered, l.OrderID)
 	}
-	m.PickerName, m.PickerID, m.VehiclePlate, m.Notes = pickerName, pickerID, plate, strings.TrimSpace(notes)
-	return res, s.Fulfillment.CloseManifest(ctx, m, id.Actor())
+	m.PickerName, m.PickerID, m.VehiclePlate, m.TransportCompany, m.Notes = pickerName, pickerID, plate, company, notes
+	return res, s.Fulfillment.CloseManifest(ctx, m, obs, id.Actor())
+}
+
+// closeDetails valida la empresa del transporte y las observaciones del cierre.
+// Compatibilidad con el front que las manda dentro de notes: si los campos
+// vienen vacíos, saca de notes la línea «Empresa del transporte: X» y las
+// líneas «Observación · #ref · texto» de órdenes del manifiesto.
+func closeDetails(m ports.Manifest, in CloseInput) (company, notes string, obs []ports.ManifestObservation, err error) {
+	company = strings.TrimSpace(in.TransportCompany)
+	byRef := map[string]int64{}
+	inManifest := map[int64]bool{}
+	for _, l := range m.Lines {
+		byRef[l.ExternalRef] = l.OrderID
+		inManifest[l.OrderID] = true
+	}
+	var keep []string
+	for _, line := range strings.Split(in.Notes, "\n") {
+		t := strings.TrimSpace(line)
+		switch {
+		case company == "" && strings.HasPrefix(t, transportPrefix):
+			company = strings.TrimSpace(strings.TrimPrefix(t, transportPrefix))
+			continue
+		case len(in.Observations) == 0 && strings.HasPrefix(t, observationPrefix):
+			ref, text, ok := strings.Cut(strings.TrimPrefix(t, observationPrefix), " · ")
+			if oid, found := byRef[ref]; ok && found {
+				obs = append(obs, ports.ManifestObservation{OrderID: oid, Text: text})
+				continue
+			}
+		}
+		keep = append(keep, line)
+	}
+	notes = strings.TrimSpace(strings.Join(keep, "\n"))
+	if utf8.RuneCountInString(company) > maxTransportCompany {
+		return "", "", nil, fail(domain.ErrInvalid, "La empresa del transporte admite hasta %d caracteres.", maxTransportCompany)
+	}
+	obs = append(obs, in.Observations...)
+	out := make([]ports.ManifestObservation, 0, len(obs))
+	for _, o := range obs {
+		o.Text = strings.TrimSpace(o.Text)
+		if o.Text == "" {
+			continue
+		}
+		if !inManifest[o.OrderID] {
+			return "", "", nil, fail(domain.ErrInvalid, "La orden #%d no está en el manifiesto #%d.", o.OrderID, m.ID)
+		}
+		if utf8.RuneCountInString(o.Text) > maxObservation {
+			return "", "", nil, fail(domain.ErrInvalid, "La observación de la orden #%d admite hasta %d caracteres.", o.OrderID, maxObservation)
+		}
+		out = append(out, o)
+	}
+	return company, notes, out, nil
 }

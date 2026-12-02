@@ -41,12 +41,17 @@ type Deps struct {
 	WMS           ports.WMSGateway
 	Couriers      ports.CourierGateway
 	Channels      ports.ChannelGateway
-	Secrets       SecretBox
-	Log           *slog.Logger
-	Now           func() time.Time // reloj; en las pruebas se fija
-	DevMode       bool             // permite simular eventos de Invas (pick_confirmed) en desarrollo
+	// Pollers consulta las órdenes pagadas de Shopify y Mercado Libre con el token del
+	// cliente (API Mock de Ismael). nil = sin consulta; solo webhooks.
+	Pollers ports.ChannelPoller
+	Secrets SecretBox
+	Log     *slog.Logger
+	Now     func() time.Time // reloj; en las pruebas se fija
+	DevMode bool             // permite simular eventos de Invas (pick_confirmed) en desarrollo
 	// LabelRetryEvery: «cada N minutos» del reintento de etiquetas (H-16-T06). 0 = 5 minutos.
 	LabelRetryEvery time.Duration
+	// ChannelSyncEvery: cada cuánto se consulta cada canal (CHANNEL_SYNC_EVERY). 0 = 5 minutos.
+	ChannelSyncEvery time.Duration
 }
 
 type Service struct {

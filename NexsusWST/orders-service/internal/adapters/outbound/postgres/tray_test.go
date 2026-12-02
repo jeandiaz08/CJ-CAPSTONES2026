@@ -34,6 +34,7 @@ func TestTrayRegistryAndFilters(t *testing.T) {
  CREATE TEMP TABLE job_outbox (LIKE public.job_outbox INCLUDING DEFAULTS);
  CREATE TEMP TABLE cutoffs (LIKE public.cutoffs INCLUDING DEFAULTS);
  CREATE TEMP TABLE cutoff_couriers (LIKE public.cutoff_couriers INCLUDING DEFAULTS);
+ `+tempOrdersStatusTrigger+`
  INSERT INTO ops_settings(key,value) VALUES('assignment_deadline','12:00');`); err != nil {
 		t.Fatal(err)
 	}
@@ -128,6 +129,23 @@ func TestTrayRegistryAndFilters(t *testing.T) {
 	}
 	if s[domain.StatusPending] != 1 || s[domain.StatusValidated] != 0 {
 		t.Fatalf("resumen por empresa: %v", s)
+	}
+
+	// DEF-PLN-060: cada KPI cuenta lo mismo que el listado que abre, para cada alcance.
+	for _, scope := range [][]int64{nil, {1}, {2}} {
+		s, err := repo.Summary(ctx, scope)
+		if err != nil {
+			t.Fatal(err)
+		}
+		for st := range domain.Labels {
+			_, total, err := repo.List(ctx, ports.ListFilter{CompanyIDs: scope, Statuses: []string{string(st)}, Limit: 1})
+			if err != nil {
+				t.Fatal(err)
+			}
+			if s[st] != total {
+				t.Fatalf("alcance %v, %s: KPI %d y listado %d", scope, st, s[st], total)
+			}
+		}
 	}
 }
 

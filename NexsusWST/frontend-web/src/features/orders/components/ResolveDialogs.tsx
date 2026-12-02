@@ -8,7 +8,7 @@ import { showToast } from "@/components/Toast";
 import { ApiError, apiErrorMessage } from "@/services/api";
 import { getCatalog, type CatalogItem, type Product } from "@/services/core";
 import { cancelOrder, recoverVoided, resolveIncident, type Order, type OrderEvent, type ResolveCorrections } from "@/services/orders";
-import { originLabel } from "../format";
+import { ADDRESS_TOO_LONG, MAX_ADDRESS, originLabel } from "../format";
 import { useOrderResource } from "../hooks/useOrderResources";
 import { resolveConfig, type ResolveOption } from "../resolveOptions";
 import { dateLabel } from "./OrderDetail";
@@ -175,6 +175,7 @@ export function ResolveIncidentDialog({ order, events, courierName, couriers, la
     if (!note.trim()) found.note = "Deja escrito qué se hizo.";
     if (option === "address") {
       if (address.trim().length < 5 || !/\d/.test(address)) found.addressLine = "Indica calle y número.";
+      else if (address.trim().length > MAX_ADDRESS && address.trim() !== order.addressLine) found.addressLine = ADDRESS_TOO_LONG;
       if (!communeName.trim()) found.commune = "Elige la comuna.";
       else if (communes.data && !commune) found.commune = "Elige una comuna de la lista.";
     }

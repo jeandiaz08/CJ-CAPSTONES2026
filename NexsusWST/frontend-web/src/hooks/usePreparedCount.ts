@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { getSummary } from "@/services/orders";
 import { useAuth } from "@/state/auth";
-import { useOrdersSocket } from "./useOrdersSocket";
+import { LIVE_REFRESH_MS, useOrdersSocket } from "./useOrdersSocket";
 
 // Órdenes Preparadas pendientes de empacar, en vivo, para el contador del sidebar.
 export function usePreparedCount(enabled: boolean) {
@@ -21,6 +21,6 @@ export function usePreparedCount(enabled: boolean) {
   useEffect(() => {
     load();
   }, [load]);
-  useOrdersSocket(() => load());
+  useOrdersSocket(() => load(), LIVE_REFRESH_MS);
   return enabled ? count : 0;
 }

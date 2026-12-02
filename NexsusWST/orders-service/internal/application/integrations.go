@@ -17,7 +17,7 @@ import (
 // Proveedores con adaptador. «generic» = formato propio de Nexus (la orden
 // completa en JSON, firmada); «mercadolibre» avisa solo la referencia y el
 // detalle se consulta por API (solo lectura, DAS §5.4).
-var ChannelProviders = []string{"generic", "mercadolibre"}
+var ChannelProviders = []string{"generic", "mercadolibre", "shopify"}
 var CourierProviders = []string{"generic", "chilexpress", "blueexpress", "starken"}
 
 var reProvider = regexp.MustCompile(`^[a-z0-9_-]{2,30}$`)
@@ -30,6 +30,17 @@ type IntegrationWithSecret struct {
 	ports.Integration
 	Secret     string `json:"secret,omitempty"` // se muestra UNA vez, al crear o rotar
 	WebhookURL string `json:"webhookPath"`
+	// SyncMode: «poll» si Nexus consulta el canal con el token del cliente; si no, «webhook».
+	SyncMode string `json:"syncMode"`
+	ports.IntegrationStats
+}
+
+func (s *Service) withSecret(i ports.Integration, secret string) IntegrationWithSecret {
+	out := IntegrationWithSecret{Integration: i, Secret: secret, WebhookURL: webhookPath(i), SyncMode: "webhook"}
+	if s.pollable(i) && i.HasAccessToken {
+		out.SyncMode = "poll"
+	}
+	return out
 }
 
 func webhookPath(i ports.Integration) string {
@@ -41,14 +52,29 @@ func (s *Service) ListIntegrations(ctx context.Context, id tenant.Identity, scop
 		return nil, domain.ErrForbidden
 	}
 	list, err := s.Integrations.List(ctx, scope)
+	if err != nil {
+		return nil, err
+	}
+	ids := make([]int64, 0, len(list))
+	for _, i := range list {
+		ids = append(ids, i.ID)
+	}
+	stats, err := s.Integrations.Stats(ctx, ids)
+	if err != nil {
+		return nil, err
+	}
 	out := make([]IntegrationWithSecret, 0, len(list))
 	for _, i := range list {
-		out = append(out, IntegrationWithSecret{Integration: i, WebhookURL: webhookPath(i)})
+		w := s.withSecret(i, "")
+		w.IntegrationStats = stats[i.ID]
+		out = append(out, w)
 	}
-	return out, err
+	return out, nil
 }
 
-func (s *Service) CreateIntegration(ctx context.Context, id tenant.Identity, in ports.Integration) (IntegrationWithSecret, error) {
+// CreateIntegration crea la conexión. accessToken (opcional) es el token del canal del
+// cliente para que Nexus consulte sus órdenes (Shopify, Mercado Libre).
+func (s *Service) CreateIntegration(ctx context.Context, id tenant.Identity, in ports.Integration, accessToken string) (IntegrationWithSecret, error) {
 	if !id.HasRole(tenant.RoleAdmin) {
 		return IntegrationWithSecret{}, domain.ErrForbidden
 	}
@@ -89,6 +115,12 @@ func (s *Service) CreateIntegration(ctx context.Context, id tenant.Identity, in 
 	} else {
 		in.Channel = in.Provider
 	}
+	accessToken = strings.TrimSpace(accessToken)
+	if accessToken != "" {
+		if err := s.checkAccessToken(in, accessToken); err != nil {
+			return IntegrationWithSecret{}, err
+		}
+	}
 	secret := NewSecret()
 	enc, err := s.Secrets.Seal(secret)
 	if err != nil {
@@ -99,7 +131,17 @@ func (s *Service) CreateIntegration(ctx context.Context, id tenant.Identity, in 
 	if err != nil {
 		return IntegrationWithSecret{}, err
 	}
-	return IntegrationWithSecret{Integration: saved, Secret: secret, WebhookURL: webhookPath(saved)}, nil
+	if accessToken != "" {
+		tokenEnc, err := s.Secrets.Seal(accessToken)
+		if err != nil {
+			return IntegrationWithSecret{}, err
+		}
+		if err := s.Integrations.SetAccessToken(ctx, saved.ID, tokenEnc); err != nil {
+			return IntegrationWithSecret{}, err
+		}
+		saved.AccessTokenEnc, saved.HasAccessToken = tokenEnc, true
+	}
+	return s.withSecret(saved, secret), nil
 }
 
 func (s *Service) RotateIntegrationSecret(ctx context.Context, id tenant.Identity, scope []int64, integrationID int64) (IntegrationWithSecret, error) {
@@ -115,7 +157,7 @@ func (s *Service) RotateIntegrationSecret(ctx context.Context, id tenant.Identit
 		return IntegrationWithSecret{}, err
 	}
 	saved, err := s.Integrations.Save(ctx, in)
-	return IntegrationWithSecret{Integration: saved, Secret: secret, WebhookURL: webhookPath(saved)}, err
+	return s.withSecret(saved, secret), err
 }
 
 func (s *Service) SetIntegrationActive(ctx context.Context, id tenant.Identity, scope []int64, integrationID int64, active bool) error {
@@ -215,8 +257,10 @@ func (s *Service) processChannelOrder(ctx context.Context, in ports.Integration,
 		return s.Integrations.FinishInbox(ctx, item.ID, "error", "JSON inválido: "+err.Error(), nil)
 	}
 	var d domain.Draft
-	switch in.Provider {
-	case "mercadolibre":
+	switch {
+	case in.Provider == "mercadolibre" && msg.ExternalRef == "":
+		// Webhook de Mercado Libre: solo trae la referencia; el detalle se consulta.
+		// (Las órdenes que trae la consulta periódica ya vienen completas: van abajo.)
 		if msg.Resource == "" {
 			return s.Integrations.FinishInbox(ctx, item.ID, "error", "aviso sin recurso", nil)
 		}

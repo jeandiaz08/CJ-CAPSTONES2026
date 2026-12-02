@@ -35,10 +35,15 @@ func (s Simulated) Label(ctx context.Context, o domain.Order, packages []domain.
 	if tracking == "" {
 		tracking = fmt.Sprintf("SIM%s%06d", strings.ToUpper(firstN(o.Courier, 3)), o.ID)
 	}
+	return labelPDF(o, packages, tracking, "SIMULACION - NO VALIDA PARA DESPACHO"), tracking, nil
+}
+
+// labelPDF - una página por bulto con el seguimiento, el bulto y el destino.
+func labelPDF(o domain.Order, packages []domain.Package, tracking, header string) []byte {
 	pages := make([][]string, 0, len(packages))
 	for i, p := range packages {
 		pages = append(pages, []string{
-			"SIMULACION - NO VALIDA PARA DESPACHO",
+			header,
 			"Courier: " + strings.ToUpper(o.Courier) + "   Seguimiento: " + tracking,
 			fmt.Sprintf("Bulto %d de %d   Codigo: %s", i+1, len(packages), p.Code),
 			"Orden NexusWST #" + fmt.Sprint(o.ID) + "   Ref: " + o.ExternalRef,
@@ -48,7 +53,7 @@ func (s Simulated) Label(ctx context.Context, o domain.Order, packages []domain.
 			"Generada: " + time.Now().Format("2006-01-02 15:04"),
 		})
 	}
-	return simplePDF(pages), tracking, nil
+	return simplePDF(pages)
 }
 
 func firstN(s string, n int) string {

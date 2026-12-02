@@ -10,7 +10,7 @@ import { ApiError, apiErrorMessage } from "@/services/api";
 import { getCatalog, listProducts, type CatalogItem, type Company } from "@/services/core";
 import { createOrder, updateOrder, uploadDocument, type Order, type OrderChanges } from "@/services/orders";
 import { useOrderResource } from "../hooks/useOrderResources";
-import { DISPATCH_LABELS, DOCUMENT_KINDS } from "../format";
+import { ADDRESS_TOO_LONG, DISPATCH_LABELS, DOCUMENT_KINDS, MAX_ADDRESS } from "../format";
 
 const MAX_REASON = 140;
 const MAX_DOCUMENT_BYTES = 10 << 20;
@@ -119,6 +119,7 @@ export function OrderFormModal({ order, companies, couriers, defaultCompanyId, o
     if (form.recipientPhone.trim() && !RE_PHONE.test(form.recipientPhone.trim())) found.recipientPhone = "Teléfono inválido. Ejemplo: +56 9 1234 5678.";
     if (form.recipientEmail.trim() && !RE_EMAIL.test(form.recipientEmail.trim())) found.recipientEmail = "Correo inválido.";
     if (!pickup && (form.addressLine.trim().length < 5 || !/\d/.test(form.addressLine))) found.addressLine = "Indica calle y número.";
+    else if (form.addressLine.trim().length > MAX_ADDRESS && form.addressLine.trim() !== order?.addressLine) found.addressLine = ADDRESS_TOO_LONG;
     if (!form.commune.trim()) found.commune = "Elige la comuna.";
     else if (communes.data && !commune) found.commune = "Elige una comuna de la lista.";
     if (!itemsLocked) {

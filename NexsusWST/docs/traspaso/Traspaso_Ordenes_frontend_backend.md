@@ -93,6 +93,23 @@
 
 ## 3. Pendientes de BACKEND (por prioridad)
 
+> **Hechos por Cristopher (18-11-2026):** A1, A2, A3 y A4 ya están en el backend
+> (ver `docs/API.md`, sección Retiro). Migraciones: Órdenes 000012 (`manifests.transport_company`
+> y vista `activity_log` con `transportCompany`), Órdenes 000013 (`orders.status_changed_at`, la
+> bandeja y el registro histórico ~50 veces más rápidos) y Core 000014 (índice de `user_audit`).
+> El front puede seguir mandando la empresa y las observaciones dentro de `notes`: el backend las
+> separa solo. Cuando el front mande `transportCompany` y `observations[]`, se pueden quitar esas
+> líneas de `notes`. `GET /v1/dispatch/manifests` ahora responde `{data, total, limit, offset}`
+> (20 por defecto) y acepta `?courier=`. Queda A5 (bodegas por usuario) a la espera de Ismael.
+>
+> **M9 hecho (18-11-2026), junto con la integración del API Mock de Ismael:** `GET /v1/integrations`
+> trae `lastEventAt`, `events24h`, `errors24h`, `lastSyncAt` y `syncMode`; `GET /v1/integrations/{id}/events`
+> los últimos eventos; Shopify y Mercado Libre se consultan con el token del cliente (`accessToken`
+> al conectar o `PUT /v1/integrations/{id}/access-token`; `POST …/sync` para «Sincronizar ahora»).
+> Blue Express (emisión y seguimiento) e Invas (carga de OS) usan el mock si hay credenciales en `.env`.
+> En el front: Shopify «Disponible», campo de token al conectar, columnas «Último evento» y «Errores 24 h»
+> y, en el panel, «Consulta de órdenes» y «Últimos eventos». Ver `docs/API.md`, Integraciones.
+
 ### Alta
 
 | # | Qué falta | Qué espera el front | TODO en el front | Qué pasa hoy |

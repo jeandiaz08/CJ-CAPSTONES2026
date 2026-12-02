@@ -17,6 +17,7 @@ import (
 
 	ordershttp "github.com/nexuswst/orders-service/internal/adapters/inbound/http"
 	"github.com/nexuswst/orders-service/internal/adapters/inbound/webhooks"
+	"github.com/nexuswst/orders-service/internal/adapters/outbound/channels"
 	"github.com/nexuswst/orders-service/internal/adapters/outbound/courier"
 	"github.com/nexuswst/orders-service/internal/adapters/outbound/mailer"
 	"github.com/nexuswst/orders-service/internal/adapters/outbound/postgres"
@@ -29,6 +30,7 @@ import (
 	"github.com/nexuswst/orders-service/internal/platform/config"
 	"github.com/nexuswst/orders-service/internal/platform/database"
 	"github.com/nexuswst/orders-service/internal/platform/httpserver"
+	"github.com/nexuswst/orders-service/internal/ports"
 	"github.com/nexuswst/orders-service/internal/shared/httpx"
 	"github.com/nexuswst/orders-service/internal/shared/tenant"
 	"github.com/nexuswst/orders-service/internal/workers"
@@ -90,6 +92,43 @@ func main() {
 		labelEvery = 5 * time.Minute
 	}
 	simCourier := courier.NewSimulated(labelPending) // [SIMULADO] hasta habilitar cada courier/canal (PV-08)
+
+	// ---- Integraciones reales (API Mock de Ismael, 10-11-2026) ----------------
+	// INTEGRATION_MOCK_URL sirve de URL para todos; cada proveedor puede tener la suya.
+	mockURL := os.Getenv("INTEGRATION_MOCK_URL")
+	pollers := channels.New(channels.Config{
+		ShopifyURL:        envOr("SHOPIFY_API_URL", mockURL),
+		ShopifyAPIVersion: envOr("SHOPIFY_API_VERSION", "2026-10"),
+		MercadoLibreURL:   envOr("MERCADOLIBRE_API_URL", mockURL),
+	})
+	channelEvery, err := time.ParseDuration(envOr("CHANNEL_SYNC_EVERY", "5m"))
+	if err != nil || channelEvery < 30*time.Second {
+		log.Warn("CHANNEL_SYNC_EVERY inválido (mínimo 30s); se usa 5m", "valor", os.Getenv("CHANNEL_SYNC_EVERY"))
+		channelEvery = 5 * time.Minute
+	}
+	couriers := courier.NewRouter(simCourier)
+	bx := courier.NewBlueExpress(courier.BlueExpressConfig{
+		BaseURL: envOr("BLUEXPRESS_API_URL", mockURL), AccessToken: os.Getenv("BLUEXPRESS_ACCESS_TOKEN"),
+		APIKey: os.Getenv("BLUEXPRESS_API_KEY"), ClientAccount: os.Getenv("BLUEXPRESS_CLIENT_ACCOUNT"),
+		CompanyID: atoiOr("BLUEXPRESS_COMPANY_ID", 0), UserName: os.Getenv("BLUEXPRESS_USER_NAME"),
+		PickupAddress: os.Getenv("BLUEXPRESS_PICKUP_ADDRESS"), PickupStateID: atoiOr("BLUEXPRESS_PICKUP_STATE_ID", 13),
+		PickupDistrictID: os.Getenv("BLUEXPRESS_PICKUP_DISTRICT_ID"), PickupAgencyID: os.Getenv("BLUEXPRESS_PICKUP_AGENCY_ID"),
+		PickupContact: envOr("BLUEXPRESS_PICKUP_CONTACT", "Bodega WeStorage"), PickupEmail: os.Getenv("BLUEXPRESS_PICKUP_EMAIL"),
+		PickupPhone:       os.Getenv("BLUEXPRESS_PICKUP_PHONE"),
+		Districts:         courier.ParseDistricts(os.Getenv("BLUEXPRESS_DISTRICTS")),
+		DropoffDistrictID: os.Getenv("BLUEXPRESS_DROPOFF_DISTRICT_ID"), DropoffAgencyID: os.Getenv("BLUEXPRESS_DROPOFF_AGENCY_ID"),
+	})
+	if bx.Configured() {
+		couriers.Use("blueexpress", bx)
+		log.Info("Blue Express por API habilitado")
+	}
+	var wmsGateway ports.WMSGateway = wms.NewSimulated(log)
+	invas := wms.NewInvas(wms.InvasConfig{BaseURL: envOr("INVAS_BASE_URL", mockURL), User: os.Getenv("INVAS_USER"),
+		Password: os.Getenv("INVAS_PASSWORD"), Site: os.Getenv("INVAS_SITE")}, wmsGateway, log)
+	if invas.Configured() {
+		wmsGateway = invas // carga de OS real; stock, olas y preparación siguen simulados
+		log.Info("Invas por API habilitado (carga de OS)")
+	}
 	svc := application.NewService(application.Deps{
 		Orders:        postgres.NewRepository(db),
 		Rules:         postgres.NewRuleRepository(db),
@@ -102,25 +141,29 @@ func main() {
 			From: envOr("SMTP_FROM", "no-reply@westorage.cl"), User: os.Getenv("SMTP_USER"),
 			Password: os.Getenv("SMTP_PASSWORD"), StartTLS: os.Getenv("SMTP_STARTTLS") == "true"}, log),
 		Files:    files,
-		WMS:      wms.NewSimulated(log), // TODO PV-03/04: adaptador real de Invas
-		Couriers: simCourier,
-		Channels: simCourier,
+		WMS:      wmsGateway,
+		Couriers: couriers,
+		Channels: simCourier, // detalle de los webhooks de Mercado Libre: [SIMULADO]
+		Pollers:  pollers,
 		Secrets:  secrets,
 		Log:      log,
 		DevMode:  cfg.IsDevelopment(),
 
-		LabelRetryEvery: labelEvery,
+		LabelRetryEvery:  labelEvery,
+		ChannelSyncEvery: channelEvery,
 	})
 	validator := application.NewValidator(svc)
 	rules := application.NewRulesEngine(svc)
 	picking := application.NewPickingSync(svc)
 	labels := application.NewLabelRetry(svc)
+	channelSync := application.NewChannelSync(svc)
+	claims := application.NewClaimSweeper(svc)
 
 	// ---- Worker (forma parte de Órdenes) --------------------------------------
 	wcfg := config.LoadWorker()
 	bgCtx, stopBg := context.WithCancel(context.Background())
 	var bg sync.WaitGroup
-	bg.Add(6)
+	bg.Add(8)
 	go func() { defer bg.Done(); workers.RunValidationLoop(bgCtx, validator, 2*time.Second) }()
 	go func() {
 		defer bg.Done()
@@ -132,6 +175,10 @@ func main() {
 	}()
 	go func() { defer bg.Done(); workers.RunEvery(bgCtx, 10*time.Second, picking.RunOnce) }()
 	go func() { defer bg.Done(); workers.RunEvery(bgCtx, 10*time.Second, labels.RunOnce) }()
+	// Órdenes «En empaque» de usuarios deshabilitados vuelven a la bandeja (H-02 criterio 2).
+	go func() { defer bg.Done(); workers.RunEvery(bgCtx, 10*time.Second, claims.RunOnce) }()
+	// Consulta de canales con token (Shopify, Mercado Libre): revisa cada 30 s cuáles vencieron.
+	go func() { defer bg.Done(); workers.RunEvery(bgCtx, 30*time.Second, channelSync.RunOnce) }()
 	go func() {
 		defer bg.Done()
 		workers.NewOutboxRelay(db, rdb, wcfg.Stream, wcfg.Batch, log).Run(bgCtx)
@@ -191,6 +238,13 @@ func newLogger(cfg config.Config) *slog.Logger {
 		h = slog.NewTextHandler(os.Stdout, &slog.HandlerOptions{Level: level})
 	}
 	return slog.New(h).With("service", cfg.ServiceName)
+}
+
+func atoiOr(k string, d int) int {
+	if v, err := strconv.Atoi(os.Getenv(k)); err == nil {
+		return v
+	}
+	return d
 }
 
 func envOr(k, d string) string {

@@ -106,6 +106,29 @@ func (r *FulfillmentRepository) PackingQueue(ctx context.Context, ids []int64, u
 	return out, loadItemsBulk(ctx, r.db, out)
 }
 
+// PackingClaimsOfInactiveUsers: «En empaque» tomadas por un usuario inactivo o inexistente.
+// users es del Core y aquí solo se lee (DA-12).
+func (r *FulfillmentRepository) PackingClaimsOfInactiveUsers(ctx context.Context, limit int) ([]domain.Order, error) {
+	rows, err := r.db.Query(ctx, `SELECT `+cols+` FROM `+fromOrders+`
+		WHERE o.status='packing' AND o.claimed_by IS NOT NULL
+		  AND NOT EXISTS (SELECT 1 FROM users u WHERE u.id=o.claimed_by AND u.active)
+		ORDER BY o.id LIMIT $1`, limit)
+	if err != nil {
+		return nil, err
+	}
+	var out []domain.Order
+	for rows.Next() {
+		o, err := scan(rows)
+		if err != nil {
+			rows.Close()
+			return nil, err
+		}
+		out = append(out, o)
+	}
+	rows.Close()
+	return out, rows.Err()
+}
+
 // ---------------- Documentos ----------------
 
 const docCols = `id, order_id, company_id, kind, filename, content_type, size_bytes, sha256, storage_key, uploaded_by, uploaded_at`
@@ -308,9 +331,9 @@ func (r *FulfillmentRepository) CreateManifest(ctx context.Context, courier stri
 func (r *FulfillmentRepository) Manifest(ctx context.Context, id int64) (ports.Manifest, error) {
 	var m ports.Manifest
 	err := r.db.QueryRow(ctx, `SELECT id, courier, status, created_by, created_at, COALESCE(closed_by,''), closed_at,
-		COALESCE(picker_name,''), COALESCE(picker_id,''), COALESCE(vehicle_plate,''), COALESCE(notes,'')
+		COALESCE(picker_name,''), COALESCE(picker_id,''), COALESCE(vehicle_plate,''), COALESCE(transport_company,''), COALESCE(notes,'')
 		FROM manifests WHERE id=$1`, id).Scan(&m.ID, &m.Courier, &m.Status, &m.CreatedBy, &m.CreatedAt, &m.ClosedBy, &m.ClosedAt,
-		&m.PickerName, &m.PickerID, &m.VehiclePlate, &m.Notes)
+		&m.PickerName, &m.PickerID, &m.VehiclePlate, &m.TransportCompany, &m.Notes)
 	if errors.Is(err, pgx.ErrNoRows) {
 		return m, domain.ErrNotFound
 	}
@@ -361,24 +384,48 @@ func (r *FulfillmentRepository) bundles(ctx context.Context, manifestID, orderID
 	return out, rows.Err()
 }
 
-func (r *FulfillmentRepository) Manifests(ctx context.Context, status string, limit int) ([]ports.Manifest, error) {
-	rows, err := r.db.Query(ctx, `SELECT id FROM manifests WHERE ($1='' OR status=$1) ORDER BY id DESC LIMIT $2`, status, limit)
+func (r *FulfillmentRepository) Manifests(ctx context.Context, f ports.ManifestFilter) ([]ports.Manifest, int, error) {
+	rows, err := r.db.Query(ctx, `
+		SELECT m.id, count(*) OVER () FROM manifests m
+		WHERE ($1='' OR m.status=$1) AND ($2='' OR m.courier=$2)
+		  AND ($3::bigint[] IS NULL OR EXISTS (SELECT 1 FROM manifest_lines l JOIN orders o ON o.id=l.order_id
+		                                       WHERE l.manifest_id=m.id AND o.company_id = ANY($3)))
+		ORDER BY m.id DESC LIMIT $4 OFFSET $5`, f.Status, f.Courier, f.CompanyIDs, f.Limit, f.Offset)
 	if err != nil {
-		return nil, err
+		return nil, 0, err
 	}
-	ids, err := collect[int64](rows)
-	if err != nil {
-		return nil, err
+	var ids []int64
+	total := 0
+	for rows.Next() {
+		var id int64
+		if err := rows.Scan(&id, &total); err != nil {
+			rows.Close()
+			return nil, 0, err
+		}
+		ids = append(ids, id)
+	}
+	if err := rows.Err(); err != nil {
+		return nil, 0, err
+	}
+	if len(ids) == 0 && f.Offset > 0 {
+		// Página fuera de rango: el total se cuenta aparte.
+		if err := r.db.QueryRow(ctx, `SELECT count(*) FROM manifests m
+			WHERE ($1='' OR m.status=$1) AND ($2='' OR m.courier=$2)
+			  AND ($3::bigint[] IS NULL OR EXISTS (SELECT 1 FROM manifest_lines l JOIN orders o ON o.id=l.order_id
+			                                       WHERE l.manifest_id=m.id AND o.company_id = ANY($3)))`,
+			f.Status, f.Courier, f.CompanyIDs).Scan(&total); err != nil {
+			return nil, 0, err
+		}
 	}
 	out := make([]ports.Manifest, 0, len(ids))
 	for _, id := range ids {
 		m, err := r.Manifest(ctx, id)
 		if err != nil {
-			return nil, err
+			return nil, 0, err
 		}
 		out = append(out, m)
 	}
-	return out, nil
+	return out, total, nil
 }
 
 func (r *FulfillmentRepository) ScanPackage(ctx context.Context, manifestID int64, code, actor string) (ports.ManifestLine, error) {
@@ -431,14 +478,26 @@ func (r *FulfillmentRepository) OpenManifestOf(ctx context.Context, orderID int6
 	return id, err
 }
 
-func (r *FulfillmentRepository) CloseManifest(ctx context.Context, m ports.Manifest, actor string) error {
-	tag, err := r.db.Exec(ctx, `UPDATE manifests SET status='closed', closed_by=$2, closed_at=now(), picker_name=$3,
-		picker_id=NULLIF($4,''), vehicle_plate=NULLIF($5,''), notes=NULLIF($6,'') WHERE id=$1 AND status='open'`,
-		m.ID, actor, m.PickerName, m.PickerID, m.VehiclePlate, m.Notes)
-	if err == nil && tag.RowsAffected() == 0 {
-		return domain.ErrConflict
-	}
-	return err
+func (r *FulfillmentRepository) CloseManifest(ctx context.Context, m ports.Manifest, obs []ports.ManifestObservation, actor string) error {
+	return pgx.BeginFunc(ctx, r.db, func(tx pgx.Tx) error {
+		tag, err := tx.Exec(ctx, `UPDATE manifests SET status='closed', closed_by=$2, closed_at=now(), picker_name=$3,
+			picker_id=NULLIF($4,''), vehicle_plate=NULLIF($5,''), transport_company=NULLIF($6,''), notes=NULLIF($7,'')
+			WHERE id=$1 AND status='open'`,
+			m.ID, actor, m.PickerName, m.PickerID, m.VehiclePlate, m.TransportCompany, m.Notes)
+		if err != nil {
+			return err
+		}
+		if tag.RowsAffected() == 0 {
+			return domain.ErrConflict
+		}
+		for _, o := range obs {
+			details := map[string]any{"kind": "observacion_entrega", "manifestId": m.ID}
+			if err := addEventDetails(ctx, tx, o.OrderID, "manifest", "observation", "", "", actor, o.Text, details); err != nil {
+				return err
+			}
+		}
+		return nil
+	})
 }
 
 // ---------------- Cargas masivas ----------------

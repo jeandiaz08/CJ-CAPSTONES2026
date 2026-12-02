@@ -29,6 +29,17 @@ func (templateCatalog) ActiveProducts(_ context.Context, companyID int64) ([]por
 	return []ports.ProductOption{{SKU: "AO-1", Description: "Linterna"}, {SKU: "AO-2", Description: "Mochila"}}, nil
 }
 
+// MissingSKUs: catálogo de la empresa 7 con AO-1, AO-2 y AO-SINSTOCK (existe, sin stock en Invas).
+func (templateCatalog) MissingSKUs(_ context.Context, companyID int64, skus []string) ([]string, error) {
+	var out []string
+	for _, s := range skus {
+		if companyID != 7 || (s != "AO-1" && s != "AO-2" && s != "AO-SINSTOCK") {
+			out = append(out, s)
+		}
+	}
+	return out, nil
+}
+
 type importOrders struct {
 	ports.OrderRepository
 	created []string
@@ -162,5 +173,49 @@ func TestImportOnlyExamplesHasNoData(t *testing.T) {
 	}
 	if len(orders.created) != 0 {
 		t.Fatalf("creó órdenes de ejemplo: %v", orders.created)
+	}
+}
+
+// DEF-PLN-010 (ING_30): la fila con SKU inexistente se informa en la carga y no crea la orden;
+// las válidas (incluida la de un producto existente sin stock) se crean.
+func TestImportReportsUnknownSKUPerRow(t *testing.T) {
+	orders := &importOrders{}
+	s := templateService(orders)
+	const csv = "referencia;courier;destinatario;direccion;comuna;sku;cantidad\n" +
+		"PED-1;recibelo;Ana;Calle 1;Maipú;AO-1;1\n" +
+		"PED-2;recibelo;Luis;Calle 2;Ñuñoa;NO-EXISTE-999;1\n" +
+		"PED-3;recibelo;Eva;Calle 3;Ñuñoa;AO-SINSTOCK;1\n" +
+		"PED-4;recibelo;Raúl;Calle 4;Maipú;AO-2;1\n" +
+		"PED-4;recibelo;Raúl;Calle 4;Maipú;NO-EXISTE-998;2\n" +
+		"PED-5;recibelo;Sol;Calle 5;Maipú;AO-2;1\n"
+	res, err := s.ImportOrders(context.Background(), admin(), 7, "ordenes.csv", strings.NewReader(csv))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got := strings.Join(orders.created, ","); got != "PED-1,PED-3,PED-5" {
+		t.Fatalf("creadas: %s", got)
+	}
+	if res.TotalRows != 6 || res.OrdersCreated != 3 || res.FailedRows != 2 || len(res.Errors) != 2 {
+		t.Fatalf("resultado: %+v", res)
+	}
+	want := []ports.RowError{
+		{Row: 3, Ref: "PED-2", Message: "el SKU NO-EXISTE-999 no existe o está inactivo en el catálogo de la empresa"},
+		{Row: 6, Ref: "PED-4", Message: "el SKU NO-EXISTE-998 no existe o está inactivo en el catálogo de la empresa"},
+	}
+	for i, e := range want {
+		if res.Errors[i] != e {
+			t.Fatalf("error %d: %+v, esperado %+v", i, res.Errors[i], e)
+		}
+	}
+}
+
+func TestImportUnknownSKUOtherCompany(t *testing.T) {
+	orders := &importOrders{}
+	s := templateService(orders)
+	// El SKU existe en la empresa 7, no en la 8: el catálogo es por empresa.
+	const csv = "referencia;courier;destinatario;direccion;comuna;sku;cantidad\nPED-1;recibelo;Ana;Calle 1;Maipú;AO-1;1\n"
+	res, err := s.ImportOrders(context.Background(), admin(), 8, "ordenes.csv", strings.NewReader(csv))
+	if err != nil || res.OrdersCreated != 0 || res.FailedRows != 1 || len(orders.created) != 0 {
+		t.Fatalf("resultado: %+v %v", res, err)
 	}
 }

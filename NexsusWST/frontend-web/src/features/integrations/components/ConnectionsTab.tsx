@@ -24,7 +24,6 @@ const loadConnections = () => listIntegrations().then((r) => ({ data: r.data, to
 
 // Pestaña «Clientes»: las conexiones de cada empresa. Búsqueda, filtros y conexión abierta
 // (?conexion=) viven en la URL. GET /v1/integrations no filtra ni pagina: se filtra aquí.
-// TODO(api): columnas «Último evento» y «Errores 24 h» cuando el backend entregue esos datos.
 export function ConnectionsTab() {
   const params = useSearchParams(), router = useRouter(), pathname = usePathname();
   const paramsKey = params.toString();
@@ -118,7 +117,7 @@ export function ConnectionsTab() {
   const activeFilters = countConnectionFilters(filters);
   const title = (i: Integration) => `${companyName(i.companyId)} · ${providerName(i.provider, i.kind)}`;
   const detail = connection
-    ? <ConnectionDetail connection={connection} companyName={companyName(connection.companyId)} inModal={mobile} onToggle={() => setToggling(connection)} onRotate={() => setRotating(connection)} />
+    ? <ConnectionDetail connection={connection} companyName={companyName(connection.companyId)} inModal={mobile} onToggle={() => setToggling(connection)} onRotate={() => setRotating(connection)} onChanged={reload} />
     : selected && loading ? <div className="detail-skeleton" aria-label="Cargando conexión" />
     : selected ? <p className="detail-empty">Esta conexión no existe.</p>
     : <p className="detail-empty">Selecciona una conexión para ver su detalle</p>;
@@ -143,7 +142,7 @@ export function ConnectionsTab() {
             : (
               <div className="orders-table-scroll" tabIndex={0} aria-label="Tabla de conexiones con desplazamiento horizontal">
                 <table>
-                  <thead><tr>{["Empresa", "Tipo", "Proveedor", "Estado", "Creada"].map((h) => <th key={h}>{h}</th>)}</tr></thead>
+                  <thead><tr>{["Empresa", "Tipo", "Proveedor", "Estado", "Último evento", "Errores 24 h", "Creada"].map((h) => <th key={h}>{h}</th>)}</tr></thead>
                   <tbody>
                     {visible.map((i) => (
                       <tr key={i.id} onClick={() => select(i.id)} className={selected === i.id ? "order-selected" : ""}>
@@ -151,6 +150,8 @@ export function ConnectionsTab() {
                         <td>{KIND_LABELS[i.kind] ?? i.kind}</td>
                         <td>{providerName(i.provider, i.kind)}</td>
                         <td><Badge tone={i.active ? "ok" : "neutral"} label={i.active ? "Activa" : "Inactiva"} /></td>
+                        <td>{i.lastEventAt ? dateLabel(i.lastEventAt) : "—"}</td>
+                        <td>{i.errors24h > 0 ? <span className="error">{i.errors24h}</span> : 0}</td>
                         <td>{dateLabel(i.createdAt)} · {actorName(i.createdBy)}</td>
                       </tr>
                     ))}
