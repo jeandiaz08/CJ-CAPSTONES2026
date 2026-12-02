@@ -11,12 +11,12 @@ import { getCatalog, listProducts, type CatalogItem, type Company } from "@/serv
 import { createOrder, updateOrder, uploadDocument, type Order, type OrderChanges } from "@/services/orders";
 import { useOrderResource } from "../hooks/useOrderResources";
 import { ADDRESS_TOO_LONG, DISPATCH_LABELS, DOCUMENT_KINDS, MAX_ADDRESS } from "../format";
+import { EMAIL_RE } from "@/lib/validation";
 
 const MAX_REASON = 140;
 const MAX_DOCUMENT_BYTES = 10 << 20;
 const DOCUMENT_EXTENSIONS = [".pdf", ".png", ".jpg", ".jpeg", ".xml"];
 const RE_REF = /^[A-Za-z0-9._:/#-]{1,80}$/;
-const RE_EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 const RE_PHONE = /^\+?[0-9 ()-]{8,20}$/;
 
 type Row = { key: number; sku: string; quantity: string };
@@ -117,7 +117,7 @@ export function OrderFormModal({ order, companies, couriers, defaultCompanyId, o
     if (!form.courier) found.courier = "Elige el courier.";
     if (!form.recipientName.trim()) found.recipientName = "Indica quién recibe.";
     if (form.recipientPhone.trim() && !RE_PHONE.test(form.recipientPhone.trim())) found.recipientPhone = "Teléfono inválido. Ejemplo: +56 9 1234 5678.";
-    if (form.recipientEmail.trim() && !RE_EMAIL.test(form.recipientEmail.trim())) found.recipientEmail = "Correo inválido.";
+    if (form.recipientEmail.trim() && !EMAIL_RE.test(form.recipientEmail.trim())) found.recipientEmail = "Correo inválido.";
     if (!pickup && (form.addressLine.trim().length < 5 || !/\d/.test(form.addressLine))) found.addressLine = "Indica calle y número.";
     else if (form.addressLine.trim().length > MAX_ADDRESS && form.addressLine.trim() !== order?.addressLine) found.addressLine = ADDRESS_TOO_LONG;
     if (!form.commune.trim()) found.commune = "Elige la comuna.";
@@ -164,7 +164,7 @@ export function OrderFormModal({ order, companies, couriers, defaultCompanyId, o
     const next = destination();
     const current = { recipientName: order.recipientName ?? "", recipientPhone: order.recipientPhone ?? "", recipientEmail: order.recipientEmail ?? "", addressLine: order.addressLine ?? "", commune: order.commune ?? "", regionCode: order.regionCode ?? "" };
     if ((Object.keys(next) as (keyof typeof next)[]).some((key) => next[key] !== current[key])) out.destination = next;
-    const canonical = (list: { sku: string; quantity: number }[]) => JSON.stringify(list.map((i) => [i.sku.toUpperCase(), i.quantity]).sort());
+    const canonical = (list: { sku: string; quantity: number }[]) => JSON.stringify(list.map((i) => [i.sku.toUpperCase(), i.quantity] as const).sort((a, b) => a[0].localeCompare(b[0]) || a[1] - b[1]));
     if (!itemsLocked && canonical(items()) !== canonical(order.items ?? [])) out.items = items();
     return out;
   };

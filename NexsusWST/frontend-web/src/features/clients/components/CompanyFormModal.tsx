@@ -6,9 +6,9 @@ import { ApiError, apiErrorMessage } from "@/services/api";
 import { createCompany, updateCompany, type AdminCompany, type CompanyInput } from "@/services/clients";
 import { normalizeRut } from "../rut";
 import { GENERAL_WAVE_VALUE, waveOptions } from "../waves";
+import { EMAIL_RE } from "@/lib/validation";
 
 type Field = "name" | "taxId" | "email" | "phone" | "waveCode" | "wmsCode";
-const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 const UNSET = ""; // ola sin elegir: el formulario no se envía
 
 // «Nueva empresa» y «Editar empresa». Lo obligatorio es lo que exige la base de datos (nombre, RUT
@@ -42,7 +42,7 @@ export function CompanyFormModal({ company, waves, wavesError, showWms, onClose,
     if (!form.name.trim()) e.name = "El nombre es obligatorio.";
     if (!form.taxId.trim()) e.taxId = "El RUT es obligatorio.";
     else if (form.taxId.trim() !== company?.taxId && !normalizeRut(form.taxId)) e.taxId = "RUT inválido: revisa el número y el dígito verificador.";
-    if (form.email.trim() && !EMAIL.test(form.email.trim())) e.email = "Correo inválido.";
+    if (form.email.trim() && !EMAIL_RE.test(form.email.trim())) e.email = "Correo inválido.";
     if (form.phone.trim() && (form.phone.trim().length < 6 || form.phone.trim().length > 30)) e.phone = "Teléfono inválido (entre 6 y 30 caracteres).";
     if (form.wave === UNSET) e.waveCode = "Elige la ola. Si no tiene una fija, elige «General (según reglas)».";
     return e;

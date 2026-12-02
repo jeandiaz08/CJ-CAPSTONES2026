@@ -12,4 +12,4 @@ export const ADDRESS_TOO_LONG=`Máximo ${MAX_ADDRESS} caracteres.`;
 export const DOCUMENT_KINDS:Record<string,string>={factura:"Factura",boleta:"Boleta",guia_despacho:"Guía de despacho",etiqueta:"Etiqueta",otro:"Otro"};
 export function originLabel(order:Pick<Order,"source"|"channel">){return order.source==="manual"?"Orden manual":order.source==="bulk"?"Carga masiva":channelLabel(order.channel)}
 // Actor de un evento: «user:{id} {nombre}» (API), «system:…», «Sistema» o «Invas» (procesos), o un nombre suelto.
-export function actorName(raw?:string){const value=(raw??"").trim();const user=value.match(/^user:(\d+)\s*(.*)$/);if(user)return user[2].trim()||`Usuario #${user[1]}`;return !value||/^system:/i.test(value)||/^(sistema|invas|worker)$/i.test(value)?"Sistema":value}
+export function actorName(raw?:string){const value=(raw??"").trim();const user=value.match(/^user:(\d+)(.*)$/);if(user)return user[2].trim()||`Usuario #${user[1]}`;return !value||/^system:/i.test(value)||/^(sistema|invas|worker)$/i.test(value)?"Sistema":value}

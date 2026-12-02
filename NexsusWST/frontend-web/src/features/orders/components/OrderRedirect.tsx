@@ -14,7 +14,8 @@ export function OrderRedirect({ id }: { id: number }) {
     listRegistry({ ids: [id], limit: 1 }, null)
       .then((r) => (r.data.length ? `/ordenes/registro?order=${id}` : listing))
       .catch(() => listing)
-      .then((href) => { if (current) router.replace(href); });
+      .then((href) => { if (current) router.replace(href); })
+      .catch(() => { /* sin navegación: el usuario sigue donde estaba */ });
     return () => { current = false; };
   }, [id, router]);
   return <p className="muted pad" role="status">Abriendo la orden…</p>;
