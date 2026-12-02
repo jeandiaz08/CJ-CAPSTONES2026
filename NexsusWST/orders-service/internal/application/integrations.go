@@ -196,6 +196,10 @@ var ErrWebhookAuth = errors.New("solicitud de integración no autenticada")
 // Libre exige HTTP 200 rápido); el procesamiento lo hace el Worker.
 func (s *Service) ReceiveWebhook(ctx context.Context, provider string, integrationID int64, body []byte, signature, token string) (int64, error) {
 	in, err := s.Integrations.Get(ctx, integrationID)
+	if err != nil && !errors.Is(err, domain.ErrNotFound) {
+		// Base caída: 500 para que el proveedor reintente (no es una firma inválida).
+		return 0, err
+	}
 	if err != nil || !in.Active || in.Provider != provider {
 		return 0, ErrWebhookAuth // no se revela si la integración existe
 	}
@@ -230,8 +234,11 @@ func (s *Service) ProcessInbox(ctx context.Context, inboxID int64) error {
 		return err
 	}
 	in, err := s.Integrations.Get(ctx, item.IntegrationID)
-	if err != nil {
+	if errors.Is(err, domain.ErrNotFound) {
 		return s.Integrations.FinishInbox(ctx, inboxID, "error", "integración inexistente", nil)
+	}
+	if err != nil {
+		return err // error transitorio: el trabajo se reintenta, el aviso no se descarta
 	}
 	if in.Kind == "courier" {
 		return s.processTracking(ctx, in, item)
