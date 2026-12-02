@@ -257,6 +257,18 @@ Contiene estos campos:
 | GET | `/v1/orders/import/template` | Plantilla `.xlsx` con hoja «Instrucciones», listas desplegables de couriers, tipos de despacho y comunas activas y filas de ejemplo; con `company_id` agrega los SKU activos de esa empresa. `?format=csv`: mismas columnas y ejemplos, sin listas. Las filas cuya referencia empieza con `EJEMPLO-` no se importan. |
 | GET | `/v1/orders/{id}` | `{order, events[], packages[], documents[], tracking{available, events[]}}` |
 
+**Largo de la dirección (DEF-PLN-040, 02-12-2026).** `addressLine` (columna `orders.address_line`) admite **200 caracteres** como máximo. Se cuentan caracteres, no bytes («ñ» y las tildes cuentan 1), después de quitar los espacios sobrantes. Nunca se recorta: si se pasa, se rechaza.
+
+| Operación | Cuándo se valida | Si supera 200 |
+| --- | --- | --- |
+| `POST /v1/orders` | Siempre, también con `retiro_oficina` | 422 `validation_error` con `fields: [{field: "addressLine", message: "máximo 200 caracteres"}]`; no se crea |
+| `POST /v1/orders/import` | Cada orden del archivo | Esa orden no se crea y va en `errors[]`: `filas N: addressLine: máximo 200 caracteres`. Las demás se crean (207) |
+| `PATCH /v1/orders/{id}` | Solo si la dirección cambia | 422 con el mismo `fields`; no se guarda ningún cambio |
+| `POST /v1/orders/{id}/resolve` con `corrections.addressLine` | Solo si la dirección cambia | 422 con el mismo `fields`; la incidencia no se resuelve |
+
+- **Canales externos (`source='webhook'`): sin límite al ingresar**, para no dejar pedidos fuera. Sus direcciones largas no bloquean la edición de otros campos, pero al **cambiar** la dirección la nueva sí debe cumplir los 200.
+- **Base de datos:** la migración Órdenes `000015_address_line_max` agrega el CHECK `orders_address_line_max` (`source = 'webhook' OR char_length(address_line) <= 200`). La columna sigue siendo TEXT y no se modifica ningún dato. Si ya existiera una orden manual o de carga masiva más larga, la migración se detiene; la consulta previa está en el comentario de `000015_address_line_max.up.sql`.
+
 ### Registro histórico (Tarea 06, RF-28) — Administrador, Jefe de Operaciones y Cliente (su empresa)
 
 Una orden entra al registro **Cancelada** (de inmediato) o cuando pasa **1 año desde su último cambio de estado** (cualquier estado; para las Entregadas cuenta `handed_over_at`). El último cambio es el último evento con `to_status` distinto de `from_status`; sin eventos, `created_at`. La bandeja (`GET /v1/orders` sin `view`) excluye exactamente esas órdenes. Empaque y Analista reciben 403; el Cliente ve solo su empresa (alcance del token, `company_id` ajeno = 403).

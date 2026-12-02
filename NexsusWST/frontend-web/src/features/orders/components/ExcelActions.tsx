@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, useState } from "react";
-import { Download, FileDown, FileSpreadsheet, ListFilter, Upload } from "lucide-react";
+import { ArrowUpFromLine, Download, FileSpreadsheet, FileUp, Upload } from "lucide-react";
 import { DropdownMenu, type DropdownItem } from "@/components/DropdownMenu";
 import { FileDrop } from "@/components/FileDrop";
 import { FormModal } from "@/components/FormModal";
@@ -223,11 +223,12 @@ export function ExcelActions({ selectedIds, filters, companies, companyOptions, 
       showToast(apiErrorMessage(e), "error");
     }
   };
+  // Convención de NexusWST (DEF-PLN-100): importar = flecha hacia abajo; exportar = flecha hacia arriba.
   const items: DropdownItem[] = [
-    { label: `Exportar seleccionadas${selectedIds.length ? ` (${selectedIds.length})` : ""}`, icon: <Download size={18} aria-hidden="true" />, disabled: selectedIds.length === 0, onSelect: exportSelected },
-    { label: "Exportar por filtros", icon: <ListFilter size={18} aria-hidden="true" />, onSelect: () => setDialog("export") },
-    ...(bulkExport ? [{ label: "Exportar masivo", icon: <FileDown size={18} aria-hidden="true" />, disabled: bulkDisabled, onSelect: bulkExport }] : []),
-    ...(canImport ? [{ label: "Importar órdenes (Excel)", icon: <Upload size={18} aria-hidden="true" />, onSelect: () => setDialog("import") }] : []),
+    { label: `Exportar seleccionadas${selectedIds.length ? ` (${selectedIds.length})` : ""}`, icon: <Upload size={18} aria-hidden="true" />, disabled: selectedIds.length === 0, onSelect: exportSelected },
+    { label: "Exportar por filtros", icon: <ArrowUpFromLine size={18} aria-hidden="true" />, onSelect: () => setDialog("export") },
+    ...(bulkExport ? [{ label: "Exportar masivo", icon: <FileUp size={18} aria-hidden="true" />, disabled: bulkDisabled, onSelect: bulkExport }] : []),
+    ...(canImport ? [{ label: "Importar órdenes (Excel)", icon: <Download size={18} aria-hidden="true" />, onSelect: () => setDialog("import") }] : []),
   ];
   return (
     <>

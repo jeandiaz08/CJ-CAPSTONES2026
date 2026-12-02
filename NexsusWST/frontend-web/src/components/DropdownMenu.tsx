@@ -1,8 +1,10 @@
 "use client";
 
-import { useEffect, useId, useRef, useState, type ReactNode } from "react";
+import { useEffect, useId, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 
 export type DropdownItem = { label: string; icon?: ReactNode; danger?: boolean; disabled?: boolean; onSelect: () => void };
+
+const MARGIN = 8; // separación mínima con los bordes de la pantalla
 
 // Menú flotante accesible: flechas para moverse, Esc o clic fuera para cerrar.
 export function DropdownMenu({ trigger, triggerClassName = "btn ghost", disabled = false, className = "", menuClassName = "", items }: {
@@ -15,7 +17,23 @@ export function DropdownMenu({ trigger, triggerClassName = "btn ghost", disabled
 }) {
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
+  const menu = useRef<HTMLDivElement>(null);
   const id = useId();
+  // Si el menú no cabe desde el botón, se corre lo justo para quedar dentro de la pantalla.
+  useLayoutEffect(() => {
+    if (!open) return;
+    const fit = () => {
+      const el = menu.current;
+      if (!el) return;
+      el.style.transform = "";
+      const { left, right } = el.getBoundingClientRect();
+      const shift = Math.max(Math.min(0, document.documentElement.clientWidth - MARGIN - right), MARGIN - left);
+      if (shift) el.style.transform = `translateX(${shift}px)`;
+    };
+    fit();
+    window.addEventListener("resize", fit);
+    return () => window.removeEventListener("resize", fit);
+  }, [open]);
   useEffect(() => {
     if (!open) return;
     const menuItems = () => Array.from(root.current?.querySelectorAll<HTMLButtonElement>('[role="menuitem"]:not(:disabled)') ?? []);
@@ -44,7 +62,7 @@ export function DropdownMenu({ trigger, triggerClassName = "btn ghost", disabled
     <div className={`dropdown ${className}`} ref={root}>
       <button type="button" className={triggerClassName} disabled={disabled} aria-haspopup="menu" aria-expanded={open} aria-controls={open ? id : undefined} onClick={() => setOpen(!open)}>{trigger}</button>
       {open && (
-        <div className={`dropdown-menu ${menuClassName}`} role="menu" id={id}>
+        <div className={`dropdown-menu ${menuClassName}`} role="menu" id={id} ref={menu}>
           {items.map((item) => (
             <button key={item.label} type="button" role="menuitem" disabled={item.disabled} className={item.danger ? "is-danger" : ""} onClick={() => { setOpen(false); item.onSelect(); }}>
               {item.icon}{item.label}
