@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useOrdersSocket } from "@/hooks/useOrdersSocket";
+import { LIVE_REFRESH_MS, useOrdersSocket } from "@/hooks/useOrdersSocket";
 import { listActivity, type ActivityFilters, type ActivityItem } from "@/services/activity";
 
 // Acciones de un apartado; se refrescan con los avisos del WebSocket sin vaciar la tabla.
@@ -33,6 +33,6 @@ export function useActivity(filters: ActivityFilters) {
     reload();
   }, [reload]);
 
-  const live = useOrdersSocket(() => reload());
+  const live = useOrdersSocket(() => reload(), LIVE_REFRESH_MS);
   return { items, total, loading, error, reload, live };
 }

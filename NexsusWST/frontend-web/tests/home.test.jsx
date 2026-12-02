@@ -7,7 +7,7 @@ const h=vi.hoisted(()=>({session:null,calls:[],notes:[],nextId:10,summary:{},int
 vi.mock('@/state/auth',()=>({useAuth:()=>({session:h.session,companyId:h.session?.user.companies?.[0]??null})}));
 vi.mock('@/components/Toast',()=>({showToast:(m,t)=>h.toasts.push([m,t??'success'])}));
 vi.mock('@/components/NotificationBell',()=>({NotificationBell:()=>null}));
-vi.mock('@/hooks/useOrdersSocket',()=>({useOrdersSocket:()=>true}));
+vi.mock('@/hooks/useOrdersSocket',()=>({useOrdersSocket:()=>true,LIVE_REFRESH_MS:1000}));
 vi.mock('@/services/api',()=>({ApiError:class extends Error{},apiErrorMessage:e=>e.message,withCompany:(p,c)=>c==null?p:p+'?company_id='+c,
   api:async(service,path,init)=>{
     const method=init?.method??'GET';h.calls.push([service,method,path,init?.body?JSON.parse(init.body):undefined]);

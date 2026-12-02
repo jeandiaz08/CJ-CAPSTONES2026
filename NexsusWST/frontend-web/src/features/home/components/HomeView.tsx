@@ -5,7 +5,7 @@ import Link from "next/link";
 import { NotificationBell } from "@/components/NotificationBell";
 import { PageHeader } from "@/components/PageHeader";
 import { LiveBadge } from "@/components/StatusBadge";
-import { useOrdersSocket } from "@/hooks/useOrdersSocket";
+import { LIVE_REFRESH_MS, useOrdersSocket } from "@/hooks/useOrdersSocket";
 import { useAuth } from "@/state/auth";
 import { homeCards, quickLinks } from "../homeConfig";
 import { HomeCards } from "./HomeCards";
@@ -15,7 +15,7 @@ import { Reminders } from "./Reminders";
 export function HomeView() {
   const { session, companyId } = useAuth();
   const [refresh, setRefresh] = useState(0);
-  const live = useOrdersSocket(useCallback(() => setRefresh((n) => n + 1), []));
+  const live = useOrdersSocket(useCallback(() => setRefresh((n) => n + 1), []), LIVE_REFRESH_MS);
   const user = session?.user;
   if (!user) return null;
   const cards = homeCards(user);

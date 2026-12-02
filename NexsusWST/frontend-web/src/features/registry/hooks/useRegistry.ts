@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useOrdersSocket } from "@/hooks/useOrdersSocket";
+import { LIVE_REFRESH_MS, useOrdersSocket } from "@/hooks/useOrdersSocket";
 import { listRegistry, type RegistryEntry, type RegistryFilters } from "@/services/registry";
 
 // Registro de órdenes que se refresca solo con los avisos del WebSocket, sin vaciar la tabla.
@@ -33,6 +33,6 @@ export function useRegistry(filters: RegistryFilters, companyId: number | null) 
     reload();
   }, [reload]);
 
-  const live = useOrdersSocket(() => reload());
+  const live = useOrdersSocket(() => reload(), LIVE_REFRESH_MS);
   return { rows, total, loading, error, reload, live };
 }

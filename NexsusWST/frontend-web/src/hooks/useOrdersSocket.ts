@@ -18,6 +18,12 @@ let retry: ReturnType<typeof setTimeout> | undefined;
 let currentUser: number | null = null;
 const RETRY_MS = 3000;
 
+// Vistas que vuelven a consultar la API con cada aviso: una importación masiva emite miles de
+// avisos en segundos y una consulta por aviso agota las conexiones del navegador
+// (ERR_INSUFFICIENT_RESOURCES, DEF-PERF-01). Con este intervalo, el primer aviso recarga al
+// instante y los siguientes se agrupan en UNA recarga al final del intervalo.
+export const LIVE_REFRESH_MS = 1000;
+
 function setConnected(c: boolean) {
   connected = c;
   statusListeners.forEach((l) => l(c));
@@ -65,7 +71,9 @@ function disconnect() {
   setConnected(false);
 }
 
-export function useOrdersSocket(onEvent: Listener) {
+// throttleMs > 0: como máximo una llamada por intervalo (la primera al instante y la última
+// siempre llega, con el aviso más reciente). Sin throttleMs, una llamada por aviso.
+export function useOrdersSocket(onEvent: Listener, throttleMs = 0) {
   const { session } = useAuth();
   const [isConnected, setIsConnected] = useState(connected);
   const handler = useRef(onEvent);
@@ -75,7 +83,25 @@ export function useOrdersSocket(onEvent: Listener) {
 
   useEffect(() => {
     if (userId == null) return;
-    const l: Listener = (e) => handler.current(e);
+    let last = 0;
+    let pending: OrderChanged | null = null;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const deliver = (e: OrderChanged) => {
+      last = Date.now();
+      handler.current(e);
+    };
+    const l: Listener = (e) => {
+      if (throttleMs <= 0) return handler.current(e);
+      const wait = last + throttleMs - Date.now();
+      if (wait <= 0 && !timer) return deliver(e);
+      pending = e;
+      timer ??= setTimeout(() => {
+        timer = undefined;
+        const next = pending;
+        pending = null;
+        if (next) deliver(next);
+      }, Math.max(wait, 0));
+    };
     listeners.add(l);
     statusListeners.add(setIsConnected);
     if (currentUser !== userId) {
@@ -83,11 +109,12 @@ export function useOrdersSocket(onEvent: Listener) {
       void connect(userId);
     }
     return () => {
+      clearTimeout(timer);
       listeners.delete(l);
       statusListeners.delete(setIsConnected);
       if (listeners.size === 0) disconnect();
     };
-  }, [userId]);
+  }, [userId, throttleMs]);
 
   return isConnected;
 }

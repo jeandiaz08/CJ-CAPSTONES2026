@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { listOrders, type Order, type OrderFilters } from "@/services/orders";
 import { useAuth } from "@/state/auth";
-import { useOrdersSocket } from "./useOrdersSocket";
+import { LIVE_REFRESH_MS, useOrdersSocket } from "./useOrdersSocket";
 
 // Lista de órdenes que se refresca sola cuando llega un aviso por WebSocket.
 export function useOrders(filters: OrderFilters) {
@@ -36,6 +36,6 @@ export function useOrders(filters: OrderFilters) {
     reload();
   }, [reload]);
 
-  const live = useOrdersSocket(() => reload());
+  const live = useOrdersSocket(() => reload(), LIVE_REFRESH_MS);
   return { orders, total, loading, error, reload, live };
 }
