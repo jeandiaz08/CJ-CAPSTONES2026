@@ -56,4 +56,22 @@ func TestPackingQueueOrderAndOrphans(t *testing.T) {
 	if got, want := queue(true), []int64{9300003, 9300002, 9300006, 9300004, 9300001}; !slices.Equal(got, want) {
 		t.Fatalf("Jefe/Admin: %v, esperado %v", got, want)
 	}
+
+	// DEF-PLN-020: solo «En empaque» de usuarios inactivos o inexistentes.
+	if _, err := db.Exec(ctx, `INSERT INTO orders(id,company_id,external_ref,channel,courier,status,priority,claimed_by,created_at,updated_at) VALUES
+ (9300008,1,'h','manual','t','packing',false,99,now(),now()),
+ (9300009,1,'i','manual','t','ready_pickup',false,3,now(),now())`); err != nil {
+		t.Fatal(err)
+	}
+	orphans, err := NewFulfillmentRepository(db).PackingClaimsOfInactiveUsers(ctx, 50)
+	if err != nil {
+		t.Fatal(err)
+	}
+	ids := []int64{}
+	for _, o := range orphans {
+		ids = append(ids, o.ID)
+	}
+	if want := []int64{9300006, 9300008}; !slices.Equal(ids, want) {
+		t.Fatalf("tomas de inactivos: %v, esperado %v", ids, want)
+	}
 }

@@ -17,6 +17,9 @@ let connected = false;
 let retry: ReturnType<typeof setTimeout> | undefined;
 let currentUser: number | null = null;
 const RETRY_MS = 3000;
+// Un handshake sin respuesta (por ejemplo, mientras Órdenes se reinicia) no avisa: el navegador espera
+// unos 4 min antes de cerrarlo. Se abandona antes y se reintenta con un ticket nuevo (DEF-PLN-030).
+const HANDSHAKE_MS = 10_000;
 
 // Vistas que vuelven a consultar la API con cada aviso: una importación masiva emite miles de
 // avisos en segundos y una consulta por aviso agota las conexiones del navegador
@@ -47,7 +50,9 @@ async function connect(userId: number) {
   if (currentUser !== userId || ws) return; // se desconectó o ya hay otra conexión mientras se pedía
   const socket = new WebSocket(wsUrl("/ws", ticket));
   ws = socket;
+  const handshake = setTimeout(() => socket.close(), HANDSHAKE_MS); // onclose programa el reintento
   socket.onopen = () => {
+    clearTimeout(handshake);
     setConnected(true);
     listeners.forEach((l) => l({ type: "reconnected", orderId: 0, companyId: 0, status: "", version: 0 }));
   };
@@ -56,6 +61,7 @@ async function connect(userId: number) {
     listeners.forEach((l) => l(e));
   };
   socket.onclose = () => {
+    clearTimeout(handshake);
     if (ws !== socket) return;
     setConnected(false);
     ws = null;

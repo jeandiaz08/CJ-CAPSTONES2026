@@ -78,3 +78,38 @@ describe('useOrdersSocket: agrupación de avisos (DEF-PERF-01)',()=>{
     expect(calls.map(c=>[c.company,c.orderId])).toEqual([[1,1],[2,20]]);
   });
 });
+
+// DEF-PLN-030: un handshake que nunca responde no debe dejar la vista minutos en «Reconectando…».
+describe('useOrdersSocket: handshake sin respuesta (DEF-PLN-030)',()=>{
+  const opened=[];let hang=true;
+  class HangWS{constructor(){opened.push(this);this.closed=false;if(!hang)setTimeout(()=>this.onopen?.(),0)}close(){this.closed=true;setTimeout(()=>this.onclose?.(),0)}}
+  const tick=ms=>act(async()=>{await vi.advanceTimersByTimeAsync(ms)});
+  beforeEach(async()=>{vi.useFakeTimers();opened.length=0;hang=true;h.user={id:9};vi.stubGlobal('WebSocket',HangWS);({useOrdersSocket}=await import('@/hooks/useOrdersSocket'));el=document.createElement('div');document.body.append(el);root=createRoot(el)});
+  afterEach(async()=>{await act(async()=>root.unmount());el.remove();vi.useRealTimers();vi.unstubAllGlobals()});
+  const start=async calls=>{await act(async()=>root.render(<Probe calls={calls} throttleMs={0} company={1}/>));await tick(1)};
+
+  it('se abandona a los 10 s y se reintenta una vez, con un ticket nuevo',async()=>{
+    const calls=[],before=h.tickets;await start(calls);
+    expect(opened).toHaveLength(1);
+    await tick(9_900);expect(opened[0].closed).toBe(false);
+    hang=false;await tick(200);expect(opened[0].closed).toBe(true);
+    await tick(3_100);
+    expect(opened).toHaveLength(2);expect(h.tickets-before).toBe(2);
+    expect(calls.map(c=>c.type)).toEqual(['reconnected']);
+    await tick(60_000); // abierta: ni se cierra ni se abren otras
+    expect(opened).toHaveLength(2);expect(opened[1].closed).toBe(false);
+  });
+
+  it('si sigue sin responder, como máximo una conexión cada 13 s',async()=>{
+    await start([]);await tick(60_000);
+    expect(opened.length).toBeLessThanOrEqual(5);
+    expect(opened.filter(s=>!s.closed)).toHaveLength(1);
+  });
+
+  it('al cerrar sesión durante el handshake no se reintenta',async()=>{
+    await start([]);h.user=null;await act(async()=>root.render(<Probe calls={[]} throttleMs={0} company={1}/>));
+    await act(async()=>root.unmount());root=createRoot(el);
+    await tick(60_000);
+    expect(opened).toHaveLength(1);expect(opened[0].closed).toBe(true);
+  });
+});

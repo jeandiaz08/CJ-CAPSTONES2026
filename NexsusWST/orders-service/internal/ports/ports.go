@@ -301,6 +301,8 @@ type FulfillmentRepository interface {
 	Packages(ctx context.Context, orderID int64) ([]domain.Package, error)
 	ReplacePackages(ctx context.Context, orderID int64, p []domain.Package, actor string, userID int64) ([]domain.Package, error)
 	PackingQueue(ctx context.Context, companyIDs []int64, userID int64, includeDisabled bool) ([]domain.Order, error)
+	// PackingClaimsOfInactiveUsers: órdenes «En empaque» tomadas por un usuario hoy inactivo (H-02).
+	PackingClaimsOfInactiveUsers(ctx context.Context, limit int) ([]domain.Order, error)
 
 	// Etiqueta de la orden. Reclamar deja un plazo para que nadie más la pida a la vez.
 	RequestLabel(ctx context.Context, o domain.Order, actor string) error

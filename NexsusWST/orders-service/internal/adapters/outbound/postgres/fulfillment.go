@@ -106,6 +106,29 @@ func (r *FulfillmentRepository) PackingQueue(ctx context.Context, ids []int64, u
 	return out, loadItemsBulk(ctx, r.db, out)
 }
 
+// PackingClaimsOfInactiveUsers: «En empaque» tomadas por un usuario inactivo o inexistente.
+// users es del Core y aquí solo se lee (DA-12).
+func (r *FulfillmentRepository) PackingClaimsOfInactiveUsers(ctx context.Context, limit int) ([]domain.Order, error) {
+	rows, err := r.db.Query(ctx, `SELECT `+cols+` FROM `+fromOrders+`
+		WHERE o.status='packing' AND o.claimed_by IS NOT NULL
+		  AND NOT EXISTS (SELECT 1 FROM users u WHERE u.id=o.claimed_by AND u.active)
+		ORDER BY o.id LIMIT $1`, limit)
+	if err != nil {
+		return nil, err
+	}
+	var out []domain.Order
+	for rows.Next() {
+		o, err := scan(rows)
+		if err != nil {
+			rows.Close()
+			return nil, err
+		}
+		out = append(out, o)
+	}
+	rows.Close()
+	return out, rows.Err()
+}
+
 // ---------------- Documentos ----------------
 
 const docCols = `id, order_id, company_id, kind, filename, content_type, size_bytes, sha256, storage_key, uploaded_by, uploaded_at`

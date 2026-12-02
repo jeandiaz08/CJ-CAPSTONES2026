@@ -249,7 +249,7 @@ Contiene estos campos:
 | Método | Ruta | Detalle |
 | --- | --- | --- |
 | GET | `/v1/orders` | Filtros: `status=a,b`, `view=` (vacío = bandeja: todo lo que **no** está en el Registro histórico · `registro` = Canceladas y órdenes con más de 1 año sin cambiar de estado, ver «Registro histórico» · `all`), `q` (n°, referencia, destinatario o código courier), `courier`, `channel`, `source=manual\|bulk\|webhook`, `situation=en_cola\|invas_agotado\|fuera_corte\|sin_regla` (valor desconocido: 422), `from`/`to` (AAAA-MM-DD), `priority=true`, `without_wave=true`, `incident_kind`, `ids=1,2`, `sort=recent\|oldest\|updated\|priority` (por defecto, lo más reciente primero; en `view=asignacion`, el orden de la cola: corte, prioridad y antigüedad), `limit` (≤200), `offset`. Respuesta `{data, total, limit, offset}` |
-| GET | `/v1/orders/summary` | Conteo por estado de todas las órdenes del alcance; respeta `company_id` y no aplica los demás filtros |
+| GET | `/v1/orders/summary` | Conteo por estado de las órdenes de la bandeja del alcance: el mismo conjunto que `GET /v1/orders` sin `view` (no incluye las del Registro, RF-10). Respeta `company_id` y no aplica los demás filtros |
 | GET | `/v1/orders/export` | Mismos filtros; `format=xlsx` (defecto) o `csv`. Con `ids=` exporta **los seleccionados**. Máx. 10.000 filas |
 | GET | `/v1/orders/warehouses` | Bodegas distintas que ya aparecen en órdenes del alcance. Solo Jefe/Admin. Sugerencias para las reglas de ola. |
 | POST | `/v1/orders` | `{companyId, externalRef?, courier, recipientName, recipientPhone?, recipientEmail?, addressLine, commune, regionCode?, dispatchType?, customerNotes?, items[{sku, quantity}]}` → 201 Pendiente. Sin `externalRef` se genera `NX-…`. Roles: admin, jefe, cliente. |

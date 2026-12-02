@@ -353,9 +353,11 @@ func (r *Repository) Warehouses(ctx context.Context, ids []int64) ([]string, err
 	return collect[string](rows)
 }
 
+// Summary cuenta por estado las órdenes de la bandeja: el mismo conjunto que List sin vista, para
+// que cada KPI coincida con el listado que abre (RF-10: lo que pasó al registro sale de las bandejas).
 func (r *Repository) Summary(ctx context.Context, ids []int64) (map[domain.Status]int, error) {
-	rows, err := r.db.Query(ctx, `SELECT status, count(*) FROM orders
-		WHERE ($1::bigint[] IS NULL OR company_id = ANY($1)) GROUP BY status`, ids)
+	rows, err := r.db.Query(ctx, `SELECT o.status, count(*) FROM orders o
+		WHERE ($1::bigint[] IS NULL OR o.company_id = ANY($1)) AND NOT `+inRegistry+` GROUP BY o.status`, ids)
 	if err != nil {
 		return nil, err
 	}

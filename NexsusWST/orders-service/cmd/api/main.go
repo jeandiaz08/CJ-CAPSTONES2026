@@ -157,12 +157,13 @@ func main() {
 	picking := application.NewPickingSync(svc)
 	labels := application.NewLabelRetry(svc)
 	channelSync := application.NewChannelSync(svc)
+	claims := application.NewClaimSweeper(svc)
 
 	// ---- Worker (forma parte de Órdenes) --------------------------------------
 	wcfg := config.LoadWorker()
 	bgCtx, stopBg := context.WithCancel(context.Background())
 	var bg sync.WaitGroup
-	bg.Add(7)
+	bg.Add(8)
 	go func() { defer bg.Done(); workers.RunValidationLoop(bgCtx, validator, 2*time.Second) }()
 	go func() {
 		defer bg.Done()
@@ -174,6 +175,8 @@ func main() {
 	}()
 	go func() { defer bg.Done(); workers.RunEvery(bgCtx, 10*time.Second, picking.RunOnce) }()
 	go func() { defer bg.Done(); workers.RunEvery(bgCtx, 10*time.Second, labels.RunOnce) }()
+	// Órdenes «En empaque» de usuarios deshabilitados vuelven a la bandeja (H-02 criterio 2).
+	go func() { defer bg.Done(); workers.RunEvery(bgCtx, 10*time.Second, claims.RunOnce) }()
 	// Consulta de canales con token (Shopify, Mercado Libre): revisa cada 30 s cuáles vencieron.
 	go func() { defer bg.Done(); workers.RunEvery(bgCtx, 30*time.Second, channelSync.RunOnce) }()
 	go func() {

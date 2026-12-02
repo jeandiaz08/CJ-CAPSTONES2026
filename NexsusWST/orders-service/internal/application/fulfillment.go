@@ -68,6 +68,37 @@ func (s *Service) PackingQueue(ctx context.Context, id tenant.Identity, scope []
 	return s.Fulfillment.PackingQueue(ctx, scope, id.UserID, id.HasRole(tenant.RoleAdmin, tenant.RoleJefeOps))
 }
 
+// ClaimSweeper devuelve a la bandeja («Preparada») las órdenes «En empaque» tomadas por
+// usuarios que hoy están deshabilitados (H-02 criterio 2). Core solo marca el perfil inactivo;
+// Órdenes lo lee (DA-12) y registra la devolución en el historial. Usa la misma transición que
+// «Devolver a la bandeja» con control de versión: si alguien la tomó antes, se omite.
+type ClaimSweeper struct{ svc *Service }
+
+func NewClaimSweeper(svc *Service) *ClaimSweeper { return &ClaimSweeper{svc: svc} }
+
+func (c *ClaimSweeper) RunOnce(ctx context.Context) {
+	s := c.svc
+	orders, err := s.Fulfillment.PackingClaimsOfInactiveUsers(ctx, 50)
+	if err != nil {
+		s.Log.Warn("no se pudieron revisar las tomas de usuarios deshabilitados", "err", err)
+		return
+	}
+	for _, o := range orders {
+		if o.ClaimedBy == nil {
+			continue
+		}
+		reason := fmt.Sprintf("Vuelve a la bandeja: la tenía tomada el usuario #%d, hoy deshabilitado", *o.ClaimedBy)
+		from, err := o.Apply(domain.EvReleasePacking)
+		if err != nil {
+			continue
+		}
+		o.ClaimedBy, o.ClaimedAt = nil, nil
+		if _, err := s.move(ctx, o, from, domain.EvReleasePacking, "system:worker", reason, ports.TransitionOpts{}); err != nil && !errors.Is(err, domain.ErrConflict) {
+			s.Log.Warn("no se pudo devolver la orden a la bandeja", "order_id", o.ID, "err", err)
+		}
+	}
+}
+
 // TakeForPacking - Empaque toma la orden (pasa a «En empaque»). Si dos
 // personas la toman a la vez, la segunda recibe un conflicto.
 func (s *Service) TakeForPacking(ctx context.Context, id tenant.Identity, scope []int64, orderID int64) (domain.Order, error) {
