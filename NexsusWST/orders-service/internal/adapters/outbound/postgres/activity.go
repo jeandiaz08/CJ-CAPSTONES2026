@@ -36,7 +36,7 @@ func (r *ActivityRepo) Activity(ctx context.Context, f ports.ActivityFilter) ([]
 		if id, err := strconv.ParseInt(a, 10, 64); err == nil {
 			add("a.actor_id = ?", id)
 		} else {
-			add("a.actor_name ILIKE '%' || ? || '%'", a)
+			add("a.actor_name ILIKE '%' || "+likeText("?")+" || '%'", a)
 		}
 	}
 	if f.Role != "" {
@@ -49,7 +49,7 @@ func (r *ActivityRepo) Activity(ctx context.Context, f ports.ActivityFilter) ([]
 		// «#12»: el manifiesto 12 (creación, cierre y las órdenes despachadas igual en él).
 		add("(a.entity_label = ? OR a.details->>'manifestId' = substr(?, 2))", q)
 	} else if q != "" {
-		add("(a.entity_id = ? OR a.entity_label ILIKE '%' || ? || '%')", q)
+		add("(a.entity_id = ? OR a.entity_label ILIKE '%' || "+likeText("?")+" || '%')", q)
 	}
 	if f.From != nil {
 		add("a.occurred_at >= ?", *f.From)

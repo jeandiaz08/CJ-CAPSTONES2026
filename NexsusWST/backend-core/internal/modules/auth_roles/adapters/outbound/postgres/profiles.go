@@ -11,6 +11,7 @@ import (
 
 	"github.com/nexuswst/backend-core/internal/modules/auth_roles/domain"
 	"github.com/nexuswst/backend-core/internal/modules/auth_roles/ports"
+	"github.com/nexuswst/backend-core/internal/shared/likeq"
 )
 
 // Profiles - perfiles de Clientes › Administración clientes (Tarea 07) y de Usuarios WeStorage (Tarea 08). Lee users con su teléfono,
@@ -55,7 +56,7 @@ func (r *Profiles) ListProfiles(ctx context.Context, f ports.ProfileFilter) ([]p
 		return nil, 0, fmt.Errorf("alcance de perfiles desconocido: %q", f.Scope)
 	}
 	if q := strings.TrimSpace(f.Query); q != "" {
-		args = append(args, q)
+		args = append(args, likeq.Escape(q))
 		n := len(args)
 		where = append(where, fmt.Sprintf(`(u.name ILIKE '%%' || $%[1]d || '%%' OR u.email ILIKE '%%' || $%[1]d || '%%'
 			OR u.username ILIKE '%%' || $%[1]d || '%%' OR c.name ILIKE '%%' || $%[1]d || '%%')`, n))

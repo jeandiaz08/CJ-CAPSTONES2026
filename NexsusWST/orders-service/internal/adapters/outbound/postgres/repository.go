@@ -265,7 +265,7 @@ func (r *Repository) List(ctx context.Context, f ports.ListFilter) ([]domain.Ord
 		where = append(where, "NOT "+inRegistry)
 	}
 	if q := strings.TrimSpace(f.Search); q != "" {
-		add(`(o.id::text = ? OR o.external_ref ILIKE '%' || ? || '%' OR o.recipient_name ILIKE '%' || ? || '%' OR o.courier_code = ?)`, q)
+		add(`(o.id::text = ? OR o.external_ref ILIKE '%' || `+likeText("?")+` || '%' OR o.recipient_name ILIKE '%' || `+likeText("?")+` || '%' OR o.courier_code = ?)`, q)
 	}
 	if f.Courier != "" {
 		add("o.courier = ?", strings.ToLower(f.Courier))

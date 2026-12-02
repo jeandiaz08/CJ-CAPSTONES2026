@@ -12,6 +12,7 @@ import (
 
 	"github.com/nexuswst/backend-core/internal/modules/auth_roles/domain"
 	"github.com/nexuswst/backend-core/internal/modules/auth_roles/ports"
+	"github.com/nexuswst/backend-core/internal/shared/likeq"
 )
 
 type Repository struct{ db *pgxpool.Pool }
@@ -54,7 +55,7 @@ func (r *Repository) List(ctx context.Context, f ports.ListFilter) ([]domain.Use
 		where = append(where, fmt.Sprintf(cond, len(args)))
 	}
 	if q := strings.TrimSpace(f.Query); q != "" {
-		add("(u.email ILIKE '%%' || $%[1]d || '%%' OR u.username ILIKE '%%' || $%[1]d || '%%' OR u.name ILIKE '%%' || $%[1]d || '%%')", q)
+		add("(u.email ILIKE '%%' || $%[1]d || '%%' OR u.username ILIKE '%%' || $%[1]d || '%%' OR u.name ILIKE '%%' || $%[1]d || '%%')", likeq.Escape(q))
 	}
 	if f.Role != "" {
 		add("u.role = $%d", f.Role)

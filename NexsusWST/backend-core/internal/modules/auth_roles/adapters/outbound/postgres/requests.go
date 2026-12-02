@@ -12,6 +12,7 @@ import (
 
 	"github.com/nexuswst/backend-core/internal/modules/auth_roles/domain"
 	"github.com/nexuswst/backend-core/internal/modules/auth_roles/ports"
+	"github.com/nexuswst/backend-core/internal/shared/likeq"
 )
 
 // Requests - solicitudes de perfiles (profile_requests, Core 000011 y 000012): de clientes (Tarea 07)
@@ -104,7 +105,7 @@ func (r *Requests) List(ctx context.Context, f ports.RequestFilter) ([]domain.Pr
 		add("pr.kind = $%d", string(f.Kind))
 	}
 	if q := strings.TrimSpace(f.Query); q != "" {
-		args = append(args, q)
+		args = append(args, likeq.Escape(q))
 		where = append(where, fmt.Sprintf("(c.name ILIKE '%%' || $%[1]d || '%%' OR pr.profile_name ILIKE '%%' || $%[1]d || '%%')", len(args)))
 	}
 	if f.From != nil {

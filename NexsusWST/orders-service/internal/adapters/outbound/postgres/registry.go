@@ -37,7 +37,7 @@ func (r *RegistryRepo) Registry(ctx context.Context, f ports.RegistryFilter) ([]
 		where = append(where, strings.ReplaceAll(cond, "?", fmt.Sprintf("$%d", len(args))))
 	}
 	if q := strings.TrimSpace(f.Search); q != "" {
-		add(`(o.id::text = ? OR o.external_ref ILIKE '%' || ? || '%')`, q)
+		add(`(o.id::text = ? OR o.external_ref ILIKE '%' || `+likeText("?")+` || '%')`, q)
 	}
 	if len(f.Statuses) > 0 {
 		add("o.status = ANY(?::text[])", f.Statuses)
