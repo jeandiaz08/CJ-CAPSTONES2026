@@ -37,6 +37,7 @@ const nextConfig: NextConfig = {
   // En dev se accede vía Traefik (http://localhost); permite el HMR por el proxy
   allowedDevOrigins: ["localhost", "127.0.0.1"],
   poweredByHeader: false,
+  devIndicators: false,
 };
 
 export default nextConfig;
