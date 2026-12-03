@@ -1,0 +1,155 @@
+{
+  "config": {
+    "configFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\playwright.final.config.ts",
+    "rootDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/frontend-web/e2e",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\global-setup.ts",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\regresion_final_2026-12-03\\03_playwright\\e2e_repo_prod_no_ejecutadas_retiro\\resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/evidencias/regresion_final_2026-12-03/03_playwright/e2e_repo_prod_no_ejecutadas_retiro/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/frontend-web/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "retiro.spec.ts",
+      "file": "retiro.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Retiro y entrega",
+          "file": "retiro.spec.ts",
+          "line": 12,
+          "column": 15,
+          "specs": [
+            {
+              "title": "Fase 3: manifiesto abierto del seed; la orden sin etiqueta queda fuera; se entrega",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 892,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T03:04:23.181Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d9a445bd67392ea947d8-6220c2fe6453e58a41c5",
+              "file": "retiro.spec.ts",
+              "line": 184,
+              "column": 7
+            },
+            {
+              "title": "Administrador: solo lectura",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1245,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T03:04:25.673Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d9a445bd67392ea947d8-bb6dbb6cf2489ba1172d",
+              "file": "retiro.spec.ts",
+              "line": 201,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T03:04:19.751Z",
+    "duration": 7447.187999999999,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

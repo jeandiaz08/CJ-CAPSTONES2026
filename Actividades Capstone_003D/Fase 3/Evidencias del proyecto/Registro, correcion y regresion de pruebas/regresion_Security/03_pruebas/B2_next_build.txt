@@ -1,0 +1,67 @@
+
+> nexuswst-frontend@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 63ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1760ms
+  Running TypeScript ...
+  Finished TypeScript in 8.3s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/36) ...
+  Generating static pages using 11 workers (9/36) 
+  Generating static pages using 11 workers (18/36) 
+  Generating static pages using 11 workers (27/36) 
+✓ Generating static pages using 11 workers (36/36) in 913ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/auth/[...nextauth]
+├ ○ /apple-icon.png
+├ ○ /ayuda
+├ ƒ /bff/[service]/[...path]
+├ ƒ /bff/logout
+├ ○ /clientes
+├ ○ /clientes/administracion
+├ ○ /clientes/perfiles-empresa
+├ ○ /configuracion
+├ ○ /configuracion/usuarios
+├ ○ /dashboard
+├ ○ /empaque
+├ ○ /facturacion
+├ ○ /icon.png
+├ ○ /incidencias
+├ ○ /integraciones
+├ ○ /inventario
+├ ○ /inventario/diferencias
+├ ○ /inventario/lpn
+├ ○ /inventario/stock
+├ ○ /login
+├ ○ /logistica
+├ ○ /olas
+├ ○ /ordenes
+├ ƒ /ordenes/[id]
+├ ○ /ordenes/empaque
+├ ƒ /ordenes/empaque/[id]
+├ ○ /ordenes/historial
+├ ○ /ordenes/registro
+├ ○ /ordenes/retiro
+├ ○ /ordenes/todas
+├ ○ /ordenes/todas/asignacion
+├ ○ /ordenes/todas/listado
+├ ○ /productos
+├ ○ /recepciones
+├ ○ /reglas-olas
+└ ○ /usuarios
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+build exit=0

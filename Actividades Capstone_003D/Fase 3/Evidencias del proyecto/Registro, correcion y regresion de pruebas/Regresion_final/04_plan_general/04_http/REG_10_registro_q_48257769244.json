@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-03T03:39:47.409Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders/registry?q=48257769244&limit=5"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "id": 644,
+          "externalRef": "48257769244",
+          "companyId": 900031,
+          "companyName": "TecnoPlus SpA (demo)",
+          "courier": "starken",
+          "courierName": "Starken",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "previousStatus": "pending",
+          "previousStatusLabel": "Pendiente",
+          "closedAt": "2025-09-03T00:34:32.105942-04:00",
+          "closedBy": {
+            "id": 2,
+            "name": "Jefe de Operaciones Demo",
+            "role": "jefe_operaciones",
+            "kind": "human"
+          },
+          "reason": "Dirección sin número",
+          "motive": "Más de 1 año sin movimiento · Dirección sin número",
+          "stale": true
+        }
+      ],
+      "limit": 5,
+      "offset": 0,
+      "total": 1
+    }
+  }
+}

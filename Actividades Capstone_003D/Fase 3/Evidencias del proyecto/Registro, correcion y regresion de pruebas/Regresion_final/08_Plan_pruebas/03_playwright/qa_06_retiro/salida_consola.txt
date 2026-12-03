@@ -1,0 +1,46 @@
+
+Running 8 tests using 1 worker
+
+Internal error: step id not found: fixture@42
+  ok 1 ..\test\qa\specs\06-retiro.spec.ts:33:7 › Retiro y entrega › RET_10 couriers y conteo (4.1s)
+  ok 2 ..\test\qa\specs\06-retiro.spec.ts:52:7 › Retiro y entrega › RET_40 generar manifiesto exige al menos un bulto escaneado (150ms)
+  ok 3 ..\test\qa\specs\06-retiro.spec.ts:62:7 › Retiro y entrega › RET_20 lector de bultos (2.5s)
+  ok 4 ..\test\qa\specs\06-retiro.spec.ts:80:7 › Retiro y entrega › RET_50 manifiesto en pantalla (dos órdenes, acordeones, 390 px) (1.8s)
+  ok 5 ..\test\qa\specs\06-retiro.spec.ts:102:7 › Retiro y entrega › RET_60 despachar igual con bultos faltantes (con permiso) (439ms)
+  x  6 ..\test\qa\specs\06-retiro.spec.ts:122:7 › Retiro y entrega › RET_70 confirmar entrega (978ms)
+  -  7 ..\test\qa\specs\06-retiro.spec.ts:155:7 › Retiro y entrega › RET_30 Recíbelo (Buscar en oficina) se puede seleccionar sin etiqueta
+  -  8 ..\test\qa\specs\06-retiro.spec.ts:166:7 › Retiro y entrega › RET_80 informar problema de cobertura
+
+
+  1) ..\test\qa\specs\06-retiro.spec.ts:122:7 › Retiro y entrega › RET_70 confirmar entrega ────────
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m0[39m
+    Received: [31m2[39m
+
+      150 |     expect(res.status()).toBe(200);
+      151 |     expect([da.status, db.status]).toEqual(["handed_over", "handed_over"]);
+    > 152 |     expect(inList).toBe(0);
+          |                    ^
+      153 |   });
+      154 |
+      155 |   test("RET_30 Recíbelo (Buscar en oficina) se puede seleccionar sin etiqueta", async () => {
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\06-retiro.spec.ts:152:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_06_retiro\test-results\06-retiro-Retiro-y-entrega-RET-70-confirmar-entrega\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_06_retiro\test-results\06-retiro-Retiro-y-entrega-RET-70-confirmar-entrega\error-context.md
+
+  1 failed
+    ..\test\qa\specs\06-retiro.spec.ts:122:7 › Retiro y entrega › RET_70 confirmar entrega ─────────
+  2 did not run
+  5 passed (17.3s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_06_retiro\html-report[39m
+[36m[39m
+EXIT=1

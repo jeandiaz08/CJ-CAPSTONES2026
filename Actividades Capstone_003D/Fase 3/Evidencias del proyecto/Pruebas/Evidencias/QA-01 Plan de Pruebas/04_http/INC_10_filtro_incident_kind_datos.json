@@ -1,0 +1,181 @@
+{
+  "at": "2026-12-02T02:56:08.221Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders?status=incident&incident_kind=datos&limit=50"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6377,
+          "companyId": 900050,
+          "externalRef": "NX-261201-60D8BE7B",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA ADM_50",
+          "addressLine": "Av. Matta 100",
+          "commune": "Santiago",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validating",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "La empresa está deshabilitada: no se aceptan órdenes nuevas",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "QA-ART-2612020251",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:54:07.227683-03:00",
+          "updatedAt": "2026-12-01T23:54:07.817248-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6373,
+          "companyId": 1,
+          "externalRef": "NX-261201-F6466D95",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA VAL_20",
+          "addressLine": "Av. Matta 100",
+          "commune": "Comuna Inexistente QA",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validating",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "Comuna «Comuna Inexistente QA» no reconocida. Corrige la comuna del destino",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:39:52.743993-03:00",
+          "updatedAt": "2026-12-01T23:39:54.057064-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6371,
+          "companyId": 1,
+          "externalRef": "QA-ING30-12012305-5",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Sku Inexistente QA",
+          "addressLine": "Av. Grecia 200",
+          "commune": "Ñuñoa",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "QA ING_30 inválida: SKU inexistente",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validating",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "Productos inexistentes o inactivos en el catálogo del cliente: NO-EXISTE-999. Corrige el SKU o crea el producto",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "NO-EXISTE-999",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:28:37.026711-03:00",
+          "updatedAt": "2026-12-01T23:28:38.07322-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 4739,
+          "companyId": 900044,
+          "externalRef": "48257769234",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Fernanda Díaz",
+          "recipientPhone": "+56912349234",
+          "recipientEmail": "fernanda@correo.cl",
+          "addressLine": "Irarrázaval 3450",
+          "commune": "Ñuñoa",
+          "regionCode": "RM",
+          "dispatchType": "retiro_oficina",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "pending",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "Dirección incompleta: falta número",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 1,
+          "items": [
+            {
+              "sku": "CB-2005",
+              "quantity": 2
+            },
+            {
+              "sku": "CB-2006",
+              "quantity": 3
+            }
+          ],
+          "createdAt": "2026-11-17T09:34:51.266824-03:00",
+          "updatedAt": "2026-11-17T09:34:51.266824-03:00"
+        }
+      ],
+      "limit": 50,
+      "offset": 0,
+      "total": 4
+    }
+  }
+}

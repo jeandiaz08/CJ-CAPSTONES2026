@@ -1,0 +1,12 @@
+-- Verificación de causas de fallos E2E #62 y #71 (solo lectura) 2026-12-01T23:12:23-03:00
+ external_ref |    status    | label_status | attempts |     updated_at      
+--------------+--------------+--------------+----------+---------------------
+ 48257769228  | ready_pickup | ready        |        2 | 2026-11-24 21:46:43
+ 48257769227  | ready_pickup | ready        |        1 | 2026-11-17 17:16:51
+(2 rows)
+
+ en_bandeja_view_vacia_aprox 
+-----------------------------
+                        1658
+(1 row)
+

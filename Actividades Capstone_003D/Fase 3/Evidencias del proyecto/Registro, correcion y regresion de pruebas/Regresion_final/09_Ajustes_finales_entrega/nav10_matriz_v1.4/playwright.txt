@@ -1,0 +1,10 @@
+
+Running 5 tests using 1 worker
+
+  ok 1 ..\test\qa\specs-ajustes\03-nav10-matriz.spec.ts:27:7 › NAV_10 menú por perfil: admin@nexus.local (28.8s)
+  ok 2 ..\test\qa\specs-ajustes\03-nav10-matriz.spec.ts:27:7 › NAV_10 menú por perfil: admin.lectura@nexus.local (5.7s)
+  ok 3 ..\test\qa\specs-ajustes\03-nav10-matriz.spec.ts:27:7 › NAV_10 menú por perfil: jefe@nexus.local (4.9s)
+  ok 4 ..\test\qa\specs-ajustes\03-nav10-matriz.spec.ts:27:7 › NAV_10 menú por perfil: empaque@nexus.local (4.8s)
+  ok 5 ..\test\qa\specs-ajustes\03-nav10-matriz.spec.ts:27:7 › NAV_10 menú por perfil: cliente1@nexus.local (4.7s)
+
+  5 passed (52.1s)

@@ -1,0 +1,77 @@
+
+Running 13 tests using 1 worker
+
+Internal error: step id not found: fixture@41
+  ok  1 ..\test\qa\specs\02-ordenes.spec.ts:35:7 › Ingreso, consulta y edición de órdenes › ING_10 crear orden manual (5.5s)
+  ok  2 ..\test\qa\specs\02-ordenes.spec.ts:69:7 › Ingreso, consulta y edición de órdenes › ING_20 validaciones del formulario de orden (4.0s)
+  ok  3 ..\test\qa\specs\02-ordenes.spec.ts:113:7 › Ingreso, consulta y edición de órdenes › ING_30 carga masiva con filas inválidas (4.2s)
+  ok  4 ..\test\qa\specs\02-ordenes.spec.ts:129:7 › Ingreso, consulta y edición de órdenes › ING_40 descarga de plantilla de importación (UI) (6.0s)
+  ok  5 ..\test\qa\specs\02-ordenes.spec.ts:142:7 › Ingreso, consulta y edición de órdenes › ING_50 adjuntar documentos (6.8s)
+  x   6 ..\test\qa\specs\02-ordenes.spec.ts:172:7 › Ingreso, consulta y edición de órdenes › ORD_10 listado, paginación, filtros en URL y KPIs (3.7s)
+  -   7 ..\test\qa\specs\02-ordenes.spec.ts:202:7 › Ingreso, consulta y edición de órdenes › ORD_30 detalle e historial (#48257769227)
+  -   8 ..\test\qa\specs\02-ordenes.spec.ts:217:7 › Ingreso, consulta y edición de órdenes › ORD_40 exportar listado filtrado por courier
+  -   9 ..\test\qa\specs\02-ordenes.spec.ts:228:7 › Ingreso, consulta y edición de órdenes › EDI_10 editar orden editable
+  -  10 ..\test\qa\specs\02-ordenes.spec.ts:248:7 › Ingreso, consulta y edición de órdenes › EDI_20 editar orden ya enviada a preparación
+  ok 11 ..\test\qa\specs\02-ordenes.spec.ts:265:7 › Perfil Cliente › ORD_20 aislamiento por empresa (Cliente) (17.3s)
+  x  12 ..\test\qa\specs\02-ordenes.spec.ts:287:7 › Perfil Cliente › ORD_40 exportar como Cliente (solo su empresa) (1.1m)
+  ok 13 ..\test\qa\specs\02-ordenes.spec.ts:299:7 › Perfil Cliente › EDI_40 Cliente no cancela una orden que ya pasó la preparación (137ms)
+
+
+  1) ..\test\qa\specs\02-ordenes.spec.ts:172:7 › Ingreso, consulta y edición de órdenes › ORD_10 listado, paginación, filtros en URL y KPIs 
+
+    Error: locator.selectOption: Error: strict mode violation: getByLabel('Courier') resolved to 2 elements:
+        1) <select id="_r_2_-courier">…</select> aka getByLabel('Courier', { exact: true })
+        2) <input type="checkbox"/> aka getByRole('checkbox', { name: 'Entregada al courier' })
+
+    Call log:
+    [2m  - waiting for getByLabel('Courier')[22m
+
+
+      179 |     await shot(page, "ORD_10", "02_pagina_2");
+      180 |     await page.getByRole("button", { name: /^Filtros/ }).click();
+    > 181 |     await page.getByLabel("Courier").selectOption("blueexpress");
+          |                                      ^
+      182 |     await page.getByRole("button", { name: "Aplicar" }).click();
+      183 |     await page.waitForLoadState("networkidle");
+      184 |     const urlFiltered = page.url();
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\02-ordenes.spec.ts:181:38
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_02_ordenes\test-results\02-ordenes-Ingreso-consult-abcc0-ación-filtros-en-URL-y-KPIs\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_02_ordenes\test-results\02-ordenes-Ingreso-consult-abcc0-ación-filtros-en-URL-y-KPIs\error-context.md
+
+  2) ..\test\qa\specs\02-ordenes.spec.ts:287:7 › Perfil Cliente › ORD_40 exportar como Cliente (solo su empresa) 
+
+    TimeoutError: page.waitForEvent: Timeout 60000ms exceeded while waiting for event "download"
+    =========================== logs ===========================
+    waiting for event "download"
+    ============================================================
+
+      290 |     await page.getByRole("button", { name: "Excel acciones" }).click();
+      291 |     await page.getByText("Exportar por filtros").click();
+    > 292 |     const [download] = await Promise.all([page.waitForEvent("download", { timeout: 60_000 }), page.locator(".form-modal").getByRole("button", { name: "Exportar" }).click()]);
+          |                                                ^
+      293 |     const file = path.join(EVID, "04_http", `ORD_40_export_cliente1_${download.suggestedFilename()}`);
+      294 |     await download.saveAs(file);
+      295 |     await shot(page, "ORD_40", "02_export_cliente1");
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\02-ordenes.spec.ts:292:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_02_ordenes\test-results\02-ordenes-Perfil-Cliente--056b4-mo-Cliente-solo-su-empresa-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_02_ordenes\test-results\02-ordenes-Perfil-Cliente--056b4-mo-Cliente-solo-su-empresa-\error-context.md
+
+  2 failed
+    ..\test\qa\specs\02-ordenes.spec.ts:172:7 › Ingreso, consulta y edición de órdenes › ORD_10 listado, paginación, filtros en URL y KPIs 
+    ..\test\qa\specs\02-ordenes.spec.ts:287:7 › Perfil Cliente › ORD_40 exportar como Cliente (solo su empresa) 
+  4 did not run
+  7 passed (2.1m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_02_ordenes\html-report[39m
+[36m[39m
+EXIT=1

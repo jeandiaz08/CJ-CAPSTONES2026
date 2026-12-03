@@ -1,0 +1,15 @@
+
+Running 2 tests using 1 worker
+
+Internal error: step id not found: fixture@44Internal error: step id not found: fixture@166Internal error: step id not found: fixture@166Internal error: step id not found: fixture@166Internal error: step id not found: fixture@166
+  ok 1 ..\test\qa\specs\13-ui-ux-exploratorio.spec.ts:66:7 › UI/UX exploratorio › UX_C menú de perfil en móvil (13.5s)
+Internal error: step id not found: fixture@273Internal error: step id not found: fixture@273Internal error: step id not found: fixture@273
+  ok 2 ..\test\qa\specs\13-ui-ux-exploratorio.spec.ts:96:7 › UI/UX exploratorio › UX_D scroll con el panel lateral derecho (27.1s)
+
+  2 passed (46.7s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_16b_ui_ux\html-report[39m
+[36m[39m
+EXIT=0

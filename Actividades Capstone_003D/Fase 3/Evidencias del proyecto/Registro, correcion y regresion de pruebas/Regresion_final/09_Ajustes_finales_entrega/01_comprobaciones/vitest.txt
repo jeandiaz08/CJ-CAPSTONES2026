@@ -1,0 +1,9 @@
+
+ RUN  v4.1.12 E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/frontend-web
+
+
+ Test Files  20 passed (20)
+      Tests  142 passed (142)
+   Start at  01:59:10
+   Duration  17.38s (transform 15.60s, setup 0ms, import 11.26s, tests 92.58s, environment 46.56s)
+

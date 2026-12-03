@@ -1,0 +1,103 @@
+# Fecha: 2026-12-02T03:17:21-03:00  Base: http://localhost
+
+=== GET http://localhost/
+HTTP/1.1 307 Temporary Redirect
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Location: http://localhost/login
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+
+=== GET http://localhost/login
+HTTP/1.1 200 OK
+Cache-Control: no-store
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Content-Type: text/html; charset=utf-8
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+
+=== GET http://localhost/ordenes/todas/listado
+HTTP/1.1 307 Temporary Redirect
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Location: http://localhost/login?[parámetros omitidos]
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+
+=== GET http://localhost/_next/static/chunks/webpack.js
+HTTP/1.1 200 OK
+Cache-Control: no-cache, must-revalidate
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Content-Type: application/javascript; charset=UTF-8
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+
+=== GET http://localhost/_next/static/css/app/layout.css
+HTTP/1.1 200 OK
+Cache-Control: no-cache, must-revalidate
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Content-Type: text/css; charset=UTF-8
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+
+=== GET http://localhost/fonts/inter-400.woff2
+HTTP/1.1 200 OK
+Cache-Control: public, max-age=0
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Content-Type: font/woff2
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+
+=== GET http://localhost/api/auth/session
+HTTP/1.1 200 OK
+Cache-Control: private, no-cache, no-store
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Content-Type: application/json
+Referrer-Policy: strict-origin-when-cross-origin
+Set-Cookie: authjs.csrf-token=[REDACTADO]; Path=/; HttpOnly; SameSite=Lax
+Set-Cookie: authjs.callback-url=[REDACTADO]; Path=/; HttpOnly; SameSite=Lax
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+
+=== GET http://localhost/bff/core/v1/auth/me
+HTTP/1.1 401 Unauthorized
+Cache-Control: no-store
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Content-Type: application/json
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+
+=== GET http://localhost/api/core/health
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Xss-Protection: 1; mode=block
+
+=== GET http://localhost/api/orders/health
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Xss-Protection: 1; mode=block
+
+=== GET http://localhost/auth/realms/nexuswst/protocol/openid-connect/auth?…
+HTTP/1.1 200 OK
+Cache-Control: no-store, must-revalidate, max-age=0
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'self'; frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self' http://localhost;
+Content-Type: text/html;charset=utf-8
+Referrer-Policy: strict-origin-when-cross-origin
+Set-Cookie: AUTH_SESSION_ID=[REDACTADO];Version=1;Path=/auth/realms/nexuswst/;Secure;HttpOnly;SameSite=None
+Set-Cookie: KC_AUTH_SESSION_HASH=[REDACTADO];Version=1;Path=/auth/realms/nexuswst/;Max-Age=60;Secure;SameSite=None
+Set-Cookie: KC_RESTART=[REDACTADO];Version=1;Path=/auth/realms/nexuswst/;Secure;HttpOnly;SameSite=None
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Xss-Protection: 1; mode=block

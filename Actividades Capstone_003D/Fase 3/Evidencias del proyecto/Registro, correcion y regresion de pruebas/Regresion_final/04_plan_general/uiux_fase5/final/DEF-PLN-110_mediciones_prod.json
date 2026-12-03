@@ -1,0 +1,533 @@
+{
+  "at": "2026-12-03T03:37:09.083Z",
+  "stage": "final",
+  "base": "http://localhost",
+  "data": [
+    {
+      "viewport": "440x956",
+      "usuario": {
+        "x": 40,
+        "y": 876,
+        "width": 256,
+        "height": 40
+      },
+      "menu": {
+        "x": 40,
+        "y": 794,
+        "width": 256,
+        "height": 64
+      },
+      "tapaAlUsuario": false,
+      "opciones": [
+        {
+          "texto": "Cerrar sesión",
+          "top": 804,
+          "bottom": 848,
+          "dentro": true,
+          "clicable": true
+        }
+      ],
+      "css": {
+        "position": "absolute",
+        "overflowY": "auto",
+        "maxHeight": "796px",
+        "zIndex": "100"
+      },
+      "conMuchasOpciones": {
+        "top": 62,
+        "bottom": 858,
+        "altoVisible": 796,
+        "altoContenido": 1384,
+        "scrollTop": 588,
+        "ultimaVisible": true
+      },
+      "cierraConEscape": true,
+      "segundoToqueCierra": true,
+      "documento": {
+        "scrollWidth": 440,
+        "clientWidth": 440
+      }
+    },
+    {
+      "viewport": "390x844",
+      "usuario": {
+        "x": 40,
+        "y": 764,
+        "width": 256,
+        "height": 40
+      },
+      "menu": {
+        "x": 40,
+        "y": 682,
+        "width": 256,
+        "height": 64
+      },
+      "tapaAlUsuario": false,
+      "opciones": [
+        {
+          "texto": "Cerrar sesión",
+          "top": 692,
+          "bottom": 736,
+          "dentro": true,
+          "clicable": true
+        }
+      ],
+      "css": {
+        "position": "absolute",
+        "overflowY": "auto",
+        "maxHeight": "684px",
+        "zIndex": "100"
+      },
+      "conMuchasOpciones": {
+        "top": 62,
+        "bottom": 746,
+        "altoVisible": 684,
+        "altoContenido": 1384,
+        "scrollTop": 700,
+        "ultimaVisible": true
+      },
+      "cierraConEscape": true,
+      "segundoToqueCierra": true,
+      "documento": {
+        "scrollWidth": 390,
+        "clientWidth": 390
+      }
+    },
+    {
+      "viewport": "360x740",
+      "usuario": {
+        "x": 40,
+        "y": 660,
+        "width": 256,
+        "height": 40
+      },
+      "menu": {
+        "x": 40,
+        "y": 578,
+        "width": 256,
+        "height": 64
+      },
+      "tapaAlUsuario": false,
+      "opciones": [
+        {
+          "texto": "Cerrar sesión",
+          "top": 588,
+          "bottom": 632,
+          "dentro": true,
+          "clicable": true
+        }
+      ],
+      "css": {
+        "position": "absolute",
+        "overflowY": "auto",
+        "maxHeight": "580px",
+        "zIndex": "100"
+      },
+      "conMuchasOpciones": {
+        "top": 62,
+        "bottom": 642,
+        "altoVisible": 580,
+        "altoContenido": 1384,
+        "scrollTop": 804,
+        "ultimaVisible": true
+      },
+      "cierraConEscape": true,
+      "segundoToqueCierra": true,
+      "documento": {
+        "scrollWidth": 360,
+        "clientWidth": 360
+      }
+    },
+    {
+      "viewport": "375x667",
+      "usuario": {
+        "x": 40,
+        "y": 587,
+        "width": 256,
+        "height": 40
+      },
+      "menu": {
+        "x": 40,
+        "y": 505,
+        "width": 256,
+        "height": 64
+      },
+      "tapaAlUsuario": false,
+      "opciones": [
+        {
+          "texto": "Cerrar sesión",
+          "top": 515,
+          "bottom": 559,
+          "dentro": true,
+          "clicable": true
+        }
+      ],
+      "css": {
+        "position": "absolute",
+        "overflowY": "auto",
+        "maxHeight": "507px",
+        "zIndex": "100"
+      },
+      "conMuchasOpciones": {
+        "top": 62,
+        "bottom": 569,
+        "altoVisible": 507,
+        "altoContenido": 1384,
+        "scrollTop": 877,
+        "ultimaVisible": true
+      },
+      "cierraConEscape": true,
+      "segundoToqueCierra": true,
+      "documento": {
+        "scrollWidth": 375,
+        "clientWidth": 375
+      }
+    },
+    {
+      "viewport": "360x560",
+      "usuario": {
+        "x": 40,
+        "y": 480,
+        "width": 256,
+        "height": 40
+      },
+      "menu": {
+        "x": 40,
+        "y": 398,
+        "width": 256,
+        "height": 64
+      },
+      "tapaAlUsuario": false,
+      "opciones": [
+        {
+          "texto": "Cerrar sesión",
+          "top": 408,
+          "bottom": 452,
+          "dentro": true,
+          "clicable": true
+        }
+      ],
+      "css": {
+        "position": "absolute",
+        "overflowY": "auto",
+        "maxHeight": "400px",
+        "zIndex": "100"
+      },
+      "conMuchasOpciones": {
+        "top": 62,
+        "bottom": 462,
+        "altoVisible": 400,
+        "altoContenido": 1384,
+        "scrollTop": 984,
+        "ultimaVisible": true
+      },
+      "cierraConEscape": true,
+      "segundoToqueCierra": true,
+      "documento": {
+        "scrollWidth": 360,
+        "clientWidth": 360
+      }
+    },
+    {
+      "viewport": "320x480",
+      "usuario": {
+        "x": 40,
+        "y": 400,
+        "width": 248,
+        "height": 40
+      },
+      "menu": {
+        "x": 40,
+        "y": 318,
+        "width": 248,
+        "height": 64
+      },
+      "tapaAlUsuario": false,
+      "opciones": [
+        {
+          "texto": "Cerrar sesión",
+          "top": 328,
+          "bottom": 372,
+          "dentro": true,
+          "clicable": true
+        }
+      ],
+      "css": {
+        "position": "absolute",
+        "overflowY": "auto",
+        "maxHeight": "320px",
+        "zIndex": "100"
+      },
+      "conMuchasOpciones": {
+        "top": 62,
+        "bottom": 382,
+        "altoVisible": 320,
+        "altoContenido": 1384,
+        "scrollTop": 1064,
+        "ultimaVisible": true
+      },
+      "cierraConEscape": true,
+      "segundoToqueCierra": true,
+      "documento": {
+        "scrollWidth": 320,
+        "clientWidth": 320
+      }
+    },
+    {
+      "viewport": "768x1024",
+      "usuario": {
+        "x": 40,
+        "y": 944,
+        "width": 256,
+        "height": 40
+      },
+      "menu": {
+        "x": 40,
+        "y": 862,
+        "width": 256,
+        "height": 64
+      },
+      "tapaAlUsuario": false,
+      "opciones": [
+        {
+          "texto": "Cerrar sesión",
+          "top": 872,
+          "bottom": 916,
+          "dentro": true,
+          "clicable": true
+        }
+      ],
+      "css": {
+        "position": "absolute",
+        "overflowY": "auto",
+        "maxHeight": "864px",
+        "zIndex": "100"
+      },
+      "conMuchasOpciones": {
+        "top": 62,
+        "bottom": 926,
+        "altoVisible": 864,
+        "altoContenido": 1384,
+        "scrollTop": 520,
+        "ultimaVisible": true
+      },
+      "cierraConEscape": true,
+      "segundoToqueCierra": true,
+      "documento": {
+        "scrollWidth": 768,
+        "clientWidth": 768
+      }
+    },
+    {
+      "viewport": "956x440",
+      "usuario": {
+        "x": 40,
+        "y": 360,
+        "width": 256,
+        "height": 40
+      },
+      "menu": {
+        "x": 40,
+        "y": 278,
+        "width": 256,
+        "height": 64
+      },
+      "tapaAlUsuario": false,
+      "opciones": [
+        {
+          "texto": "Cerrar sesión",
+          "top": 288,
+          "bottom": 332,
+          "dentro": true,
+          "clicable": true
+        }
+      ],
+      "css": {
+        "position": "absolute",
+        "overflowY": "auto",
+        "maxHeight": "280px",
+        "zIndex": "100"
+      },
+      "conMuchasOpciones": {
+        "top": 62,
+        "bottom": 342,
+        "altoVisible": 280,
+        "altoContenido": 1384,
+        "scrollTop": 1104,
+        "ultimaVisible": true
+      },
+      "cierraConEscape": true,
+      "segundoToqueCierra": true,
+      "documento": {
+        "scrollWidth": 956,
+        "clientWidth": 956
+      }
+    },
+    {
+      "viewport": "740x360",
+      "usuario": {
+        "x": 40,
+        "y": 280,
+        "width": 256,
+        "height": 40
+      },
+      "menu": {
+        "x": 40,
+        "y": 198,
+        "width": 256,
+        "height": 64
+      },
+      "tapaAlUsuario": false,
+      "opciones": [
+        {
+          "texto": "Cerrar sesión",
+          "top": 208,
+          "bottom": 252,
+          "dentro": true,
+          "clicable": true
+        }
+      ],
+      "css": {
+        "position": "absolute",
+        "overflowY": "auto",
+        "maxHeight": "200px",
+        "zIndex": "100"
+      },
+      "conMuchasOpciones": {
+        "top": 62,
+        "bottom": 262,
+        "altoVisible": 200,
+        "altoContenido": 1384,
+        "scrollTop": 1184,
+        "ultimaVisible": true
+      },
+      "cierraConEscape": true,
+      "segundoToqueCierra": true,
+      "documento": {
+        "scrollWidth": 740,
+        "clientWidth": 740
+      }
+    },
+    {
+      "viewport": "740x260",
+      "usuario": {
+        "x": 40,
+        "y": 180,
+        "width": 256,
+        "height": 40
+      },
+      "menu": {
+        "x": 40,
+        "y": 98,
+        "width": 256,
+        "height": 64
+      },
+      "tapaAlUsuario": false,
+      "opciones": [
+        {
+          "texto": "Cerrar sesión",
+          "top": 108,
+          "bottom": 152,
+          "dentro": true,
+          "clicable": true
+        }
+      ],
+      "css": {
+        "position": "absolute",
+        "overflowY": "auto",
+        "maxHeight": "100px",
+        "zIndex": "100"
+      },
+      "conMuchasOpciones": {
+        "top": 62,
+        "bottom": 162,
+        "altoVisible": 100,
+        "altoContenido": 1384,
+        "scrollTop": 1284,
+        "ultimaVisible": true
+      },
+      "cierraConEscape": true,
+      "segundoToqueCierra": true,
+      "documento": {
+        "scrollWidth": 740,
+        "clientWidth": 740
+      }
+    },
+    {
+      "viewport": "1024x768",
+      "usuario": {
+        "x": 40,
+        "y": 688,
+        "width": 240,
+        "height": 40
+      },
+      "menu": {
+        "x": 304,
+        "y": 664,
+        "width": 185,
+        "height": 64
+      },
+      "tapaAlUsuario": false,
+      "opciones": [
+        {
+          "texto": "Cerrar sesión",
+          "top": 674,
+          "bottom": 718,
+          "dentro": true,
+          "clicable": true
+        }
+      ],
+      "css": {
+        "position": "absolute",
+        "overflowY": "visible",
+        "maxHeight": "none",
+        "zIndex": "auto"
+      },
+      "conMuchasOpciones": null,
+      "cierraConEscape": true,
+      "segundoToqueCierra": true,
+      "documento": {
+        "scrollWidth": 1024,
+        "clientWidth": 1024
+      }
+    },
+    {
+      "viewport": "1440x900",
+      "usuario": {
+        "x": 40,
+        "y": 795.375,
+        "width": 240,
+        "height": 40
+      },
+      "menu": {
+        "x": 304,
+        "y": 771.375,
+        "width": 185,
+        "height": 64
+      },
+      "tapaAlUsuario": false,
+      "opciones": [
+        {
+          "texto": "Cerrar sesión",
+          "top": 781,
+          "bottom": 825,
+          "dentro": true,
+          "clicable": true
+        }
+      ],
+      "css": {
+        "position": "absolute",
+        "overflowY": "visible",
+        "maxHeight": "none",
+        "zIndex": "auto"
+      },
+      "conMuchasOpciones": null,
+      "cierraConEscape": true,
+      "segundoToqueCierra": true,
+      "documento": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "at": "2026-12-03T03:24:19.813Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/525"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [],
+      "events": [
+        {
+          "id": 2877,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-12-02T16:27:16.048094-03:00"
+        },
+        {
+          "id": 2878,
+          "type": "status_change",
+          "event": "incident",
+          "fromStatus": "pending",
+          "toStatus": "incident",
+          "actor": "Marco Rojas Pérez",
+          "reason": "Dirección incompleta: falta número",
+          "occurredAt": "2026-12-02T20:18:16.048094-03:00"
+        },
+        {
+          "id": 3155,
+          "type": "edit",
+          "event": "edit",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Dirección: «Irarrázaval 3450» → «Irarrázaval 3450 depto 12»",
+          "occurredAt": "2026-12-03T00:24:17.21805-03:00"
+        },
+        {
+          "id": 3156,
+          "type": "status_change",
+          "event": "resolve",
+          "fromStatus": "incident",
+          "toStatus": "pending",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Resuelta (Datos inconsistentes): QA INC_20: dirección corregida con el cliente",
+          "occurredAt": "2026-12-03T00:24:17.21805-03:00"
+        },
+        {
+          "id": 3157,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:24:18.171884-03:00"
+        },
+        {
+          "id": 3158,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:24:18.183635-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 0,
+        "label": {
+          "strategy": "api",
+          "status": "none"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": "fuera_corte",
+        "id": 525,
+        "companyId": 900026,
+        "externalRef": "48257769234",
+        "channel": "manual",
+        "source": "bulk",
+        "courier": "blueexpress",
+        "recipientName": "Fernanda Díaz",
+        "recipientPhone": "+56912349234",
+        "recipientEmail": "fernanda@correo.cl",
+        "addressLine": "Irarrázaval 3450 depto 12",
+        "commune": "Ñuñoa",
+        "regionCode": "RM",
+        "dispatchType": "retiro_oficina",
+        "warehouse": "principal",
+        "status": "validated",
+        "statusLabel": "Validada",
+        "priority": false,
+        "validationAttempts": 0,
+        "editable": true,
+        "itemsEditable": true,
+        "version": 5,
+        "items": [
+          {
+            "sku": "CB-2006",
+            "quantity": 3
+          },
+          {
+            "sku": "CB-2005",
+            "quantity": 2
+          }
+        ],
+        "createdAt": "2026-12-02T16:27:16.048094-03:00",
+        "updatedAt": "2026-12-03T00:24:18.183635-03:00"
+      },
+      "packages": [],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

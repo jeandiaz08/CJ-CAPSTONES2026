@@ -1,0 +1,72 @@
+{
+  "fecha": "2026-12-02T06:11:18.393Z",
+  "pasos": [
+    {
+      "paso": "formulario Keycloak",
+      "ok": true,
+      "tema": false,
+      "microsoft": false
+    },
+    {
+      "paso": "credenciales inválidas",
+      "ok": true
+    },
+    {
+      "paso": "pantalla recuperar contraseña",
+      "ok": true
+    },
+    {
+      "paso": "confirmación genérica (revisa tu correo)",
+      "ok": true,
+      "url": "http://localhost/auth/realms/nexuswst/login-actions/authenticate",
+      "texto": "NexusWST WeStorage · Plataforma logística Órdenes, empaque y despacho en un solo lugar. Enfócate en hacer crecer tus ve"
+    },
+    {
+      "paso": "pantalla de error del tema",
+      "ok": true,
+      "texto": "NexusWST WeStorage · Plataforma logística Órdenes, empaque y despacho en un solo lugar. Enfócate en"
+    },
+    {
+      "paso": "login Jefe → app",
+      "ok": true,
+      "url": "http://localhost/"
+    },
+    {
+      "paso": "consola de cuenta de Keycloak",
+      "ok": true,
+      "url": "http://localhost/auth/realms/nexuswst/account",
+      "titulo": "Account Management"
+    },
+    {
+      "paso": "pantalla confirmar cierre (Keycloak)",
+      "ok": true,
+      "url": "http://localhost/auth/realms/nexuswst/protocol/openid-connect/logout"
+    },
+    {
+      "paso": "cierre confirmado en Keycloak",
+      "ok": true,
+      "url": "http://localhost/auth/realms/nexuswst/protocol/openid-connect/logout/logout-confirm",
+      "texto": "NexusWST WeStorage · Plataforma logística Órdenes, empaque y despacho en un solo"
+    },
+    {
+      "paso": "login Cliente1 → app",
+      "ok": true
+    },
+    {
+      "paso": "logout desde la app vuelve a /login",
+      "ok": true,
+      "url": "http://localhost/login"
+    },
+    {
+      "paso": "tras logout, Keycloak pide credenciales (sin SSO residual)",
+      "ok": true
+    }
+  ],
+  "violaciones": [
+    {
+      "url": "http://localhost/auth/realms/nexuswst/account",
+      "msg": "Refused to display 'http://localhost/' in a frame because it set 'X-Frame-Options' to 'deny'."
+    }
+  ],
+  "erroresPagina": []
+}

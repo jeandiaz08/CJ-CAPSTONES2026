@@ -1,0 +1,8 @@
+2026-12-02T02:24:39-03:00 CREATE DATABASE nexuswst_qa (copia de la base operativa vía pg_dump | psql) para pruebas Go con TEST_DATABASE_URL; la base operativa solo se lee.
+errores de restauración: 0
+órdenes en la copia: 1674
+2026-12-02T02:25:27-03:00 DROP DATABASE nexuswst_qa (limpieza de la copia aislada)
+nexuswst
+postgres
+template0
+template1

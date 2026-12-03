@@ -1,0 +1,70 @@
+{
+  "at": "2026-12-02T02:54:15.767Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders?view=asignacion&situation=invas_agotado&limit=1"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "invas_agotado",
+          "id": 4740,
+          "companyId": 900045,
+          "externalRef": "48257769235",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "Benjamín Silva",
+          "recipientPhone": "+56912349235",
+          "recipientEmail": "benjamín@correo.cl",
+          "addressLine": "Av. Pajaritos 2010",
+          "commune": "Maipú",
+          "regionCode": "RM",
+          "dispatchType": "express",
+          "warehouse": "lo espejo",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validated",
+          "incidentKind": "invas",
+          "incidentLabel": "Invas no responde",
+          "priority": false,
+          "waveId": "OLA-ST",
+          "note": "Invas no respondió tras 5 intentos",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "TP-3006",
+              "quantity": 3
+            },
+            {
+              "sku": "TP-3001",
+              "quantity": 1
+            },
+            {
+              "sku": "TP-3002",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-11-17T09:31:51.266824-03:00",
+          "updatedAt": "2026-11-17T09:31:51.266824-03:00"
+        }
+      ],
+      "limit": 1,
+      "offset": 0,
+      "total": 1
+    }
+  }
+}

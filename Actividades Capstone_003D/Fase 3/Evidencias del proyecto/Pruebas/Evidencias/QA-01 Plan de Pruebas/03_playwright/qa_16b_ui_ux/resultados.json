@@ -1,0 +1,204 @@
+{
+  "config": {
+    "configFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\playwright.qa.config.ts",
+    "rootDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_16b_ui_ux\\html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_16b_ui_ux\\resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/evidencias/plan_pruebas_2026-12-01/03_playwright/qa_16b_ui_ux/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "13-ui-ux-exploratorio.spec.ts",
+      "file": "13-ui-ux-exploratorio.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UI/UX exploratorio",
+          "file": "13-ui-ux-exploratorio.spec.ts",
+          "line": 17,
+          "column": 15,
+          "specs": [
+            {
+              "title": "UX_C menú de perfil en móvil",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13474,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T03:40:57.948Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_16b_ui_ux\\test-results\\13-ui-ux-exploratorio-UI-U-8e401-X-C-menú-de-perfil-en-móvil\\test-finished-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_16b_ui_ux\\test-results\\13-ui-ux-exploratorio-UI-U-8e401-X-C-menú-de-perfil-en-móvil\\test-finished-3.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_16b_ui_ux\\test-results\\13-ui-ux-exploratorio-UI-U-8e401-X-C-menú-de-perfil-en-móvil\\test-finished-2.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_16b_ui_ux\\test-results\\13-ui-ux-exploratorio-UI-U-8e401-X-C-menú-de-perfil-en-móvil\\test-finished-4.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_16b_ui_ux\\test-results\\13-ui-ux-exploratorio-UI-U-8e401-X-C-menú-de-perfil-en-móvil\\test-finished-5.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "856985ef8cd118012a0f-1309d36445cd30dfce97",
+              "file": "13-ui-ux-exploratorio.spec.ts",
+              "line": 66,
+              "column": 7
+            },
+            {
+              "title": "UX_D scroll con el panel lateral derecho",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 27096,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T03:41:16.011Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_16b_ui_ux\\test-results\\13-ui-ux-exploratorio-UI-U-a1557-on-el-panel-lateral-derecho\\test-finished-3.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_16b_ui_ux\\test-results\\13-ui-ux-exploratorio-UI-U-a1557-on-el-panel-lateral-derecho\\test-finished-2.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_16b_ui_ux\\test-results\\13-ui-ux-exploratorio-UI-U-a1557-on-el-panel-lateral-derecho\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "856985ef8cd118012a0f-86146134b761139412e5",
+              "file": "13-ui-ux-exploratorio.spec.ts",
+              "line": 96,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T03:40:56.645Z",
+    "duration": 46713.019,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

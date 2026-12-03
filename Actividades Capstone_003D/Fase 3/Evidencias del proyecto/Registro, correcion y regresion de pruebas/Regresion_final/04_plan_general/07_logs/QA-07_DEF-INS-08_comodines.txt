@@ -1,0 +1,4 @@
+q=%25 orders /v1/orders?q=%25&limit=1 ->  "status": 200,  "total": 0
+q=%25 core /v1/products?q=%25&limit=1 ->  "status": 200,  "total": 26
+q=_ orders /v1/orders?q=_&limit=1 ->  "status": 200,  "total": 26
+q=_ core /v1/products?q=_&limit=1 ->  "status": 200,  "total": 26

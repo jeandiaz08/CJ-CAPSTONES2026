@@ -1,0 +1,235 @@
+{
+  "at": "2026-12-02T02:40:21.132Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/notifications?limit=20"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "id": 270,
+          "companyId": 900001,
+          "audience": "internal",
+          "orderId": 4723,
+          "kind": "label_ready",
+          "title": "Etiqueta lista: orden #48257769218",
+          "body": "Ya se puede imprimir.",
+          "read": false,
+          "createdAt": "2026-12-01T23:39:56.056159-03:00"
+        },
+        {
+          "id": 269,
+          "companyId": 1,
+          "audience": "all",
+          "orderId": 6373,
+          "kind": "incident",
+          "title": "Orden #NX-261201-F6466D95 en Incidencia",
+          "body": "Datos inconsistentes. Comuna «Comuna Inexistente QA» no reconocida. Corrige la comuna del destino",
+          "read": false,
+          "createdAt": "2026-12-01T23:39:54.061812-03:00"
+        },
+        {
+          "id": 268,
+          "companyId": 1,
+          "audience": "all",
+          "orderId": 6372,
+          "kind": "voided",
+          "title": "Orden #NX-261201-409F641D Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para SKU-SINSTOCK: disponible 0 (Invas 0 − comprometido 0) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-12-01T23:39:24.093844-03:00"
+        },
+        {
+          "id": 267,
+          "companyId": 1,
+          "audience": "all",
+          "orderId": 6371,
+          "kind": "incident",
+          "title": "Orden #QA-ING30-12012305-5 en Incidencia",
+          "body": "Datos inconsistentes. Productos inexistentes o inactivos en el catálogo del cliente: NO-EXISTE-999. Corrige el SKU o crea el producto",
+          "read": false,
+          "createdAt": "2026-12-01T23:28:38.079054-03:00"
+        },
+        {
+          "id": 266,
+          "companyId": 1,
+          "audience": "all",
+          "orderId": 6366,
+          "kind": "cancelled",
+          "title": "Orden #REG-E2E-1796177616898 Cancelada",
+          "body": "Cancelada por Cliente Demo Uno (cliente): Prueba del registro (e2e)",
+          "read": false,
+          "createdAt": "2026-12-01T23:13:36.927291-03:00"
+        },
+        {
+          "id": 265,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 4755,
+          "kind": "incident",
+          "title": "Orden #20005 en Incidencia",
+          "body": "Otro: Prueba de campana",
+          "read": false,
+          "createdAt": "2026-12-01T23:11:09.634929-03:00"
+        },
+        {
+          "id": 264,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5365,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00500 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1005: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:46.888274-03:00"
+        },
+        {
+          "id": 263,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5364,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00499 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1004: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:46.868636-03:00"
+        },
+        {
+          "id": 262,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5363,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00498 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1003: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:46.851015-03:00"
+        },
+        {
+          "id": 261,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5362,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00497 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1002: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:46.823377-03:00"
+        },
+        {
+          "id": 260,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5361,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00496 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1001: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:46.801593-03:00"
+        },
+        {
+          "id": 259,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5360,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00495 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1005: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:46.784305-03:00"
+        },
+        {
+          "id": 258,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5359,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00494 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1004: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:46.763966-03:00"
+        },
+        {
+          "id": 257,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5358,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00493 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1003: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:46.746216-03:00"
+        },
+        {
+          "id": 256,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5357,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00492 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1002: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:46.727948-03:00"
+        },
+        {
+          "id": 255,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5356,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00491 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1001: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:46.709265-03:00"
+        },
+        {
+          "id": 254,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5355,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00490 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1005: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:44.891599-03:00"
+        },
+        {
+          "id": 253,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5354,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00489 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1004: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:44.86666-03:00"
+        },
+        {
+          "id": 252,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5353,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00488 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1003: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:44.851418-03:00"
+        },
+        {
+          "id": 251,
+          "companyId": 900001,
+          "audience": "all",
+          "orderId": 5352,
+          "kind": "voided",
+          "title": "Orden #QA-VOL-00487 Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para AO-1002: disponible 0 (Invas 100 − comprometido 100) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-11-30T23:47:44.829228-03:00"
+        }
+      ],
+      "unread": 109
+    }
+  }
+}

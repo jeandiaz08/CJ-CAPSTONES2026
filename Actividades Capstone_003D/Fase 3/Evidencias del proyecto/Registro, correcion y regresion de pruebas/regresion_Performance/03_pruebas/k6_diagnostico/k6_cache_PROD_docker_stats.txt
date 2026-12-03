@@ -1,0 +1,57 @@
+IDLE nexuswst-frontend-perfprod 0.00% 47.27MiB / 7.718GiB
+IDLE nexuswst-orders-1 8.81% 44.64MiB / 7.718GiB
+IDLE nexuswst-core-1 10.73% 69.57MiB / 7.718GiB
+IDLE nexuswst-keycloak-1 0.10% 808.7MiB / 7.718GiB
+IDLE nexuswst-traefik-1 0.07% 81.86MiB / 7.718GiB
+IDLE nexuswst-adminer-1 0.00% 15.31MiB / 7.718GiB
+IDLE nexuswst-mailpit-1 0.00% 19.77MiB / 7.718GiB
+IDLE nexuswst-redis-1 0.35% 15.25MiB / 7.718GiB
+IDLE nexuswst-postgres-1 0.06% 130.1MiB / 7.718GiB
+nexuswst-frontend-perfprod 18.70% 52.06MiB / 7.718GiB
+nexuswst-orders-1 6.33% 45.54MiB / 7.718GiB
+nexuswst-core-1 20.52% 69.72MiB / 7.718GiB
+nexuswst-keycloak-1 0.10% 808.3MiB / 7.718GiB
+nexuswst-traefik-1 1.86% 82.64MiB / 7.718GiB
+nexuswst-redis-1 0.54% 15.3MiB / 7.718GiB
+nexuswst-postgres-1 4.69% 135.4MiB / 7.718GiB
+-- 04:17:24
+nexuswst-frontend-perfprod 6.44% 72.49MiB / 7.718GiB
+nexuswst-orders-1 4.97% 45.02MiB / 7.718GiB
+nexuswst-core-1 12.19% 69.71MiB / 7.718GiB
+nexuswst-keycloak-1 4.48% 810.1MiB / 7.718GiB
+nexuswst-traefik-1 1.83% 83.41MiB / 7.718GiB
+nexuswst-redis-1 0.42% 14.15MiB / 7.718GiB
+nexuswst-postgres-1 4.84% 136.5MiB / 7.718GiB
+-- 04:17:36
+nexuswst-frontend-perfprod 6.64% 80.89MiB / 7.718GiB
+nexuswst-orders-1 5.15% 45.23MiB / 7.718GiB
+nexuswst-core-1 13.78% 71.08MiB / 7.718GiB
+nexuswst-keycloak-1 0.08% 808.3MiB / 7.718GiB
+nexuswst-traefik-1 1.84% 83.16MiB / 7.718GiB
+nexuswst-redis-1 0.53% 15.36MiB / 7.718GiB
+nexuswst-postgres-1 0.40% 136.6MiB / 7.718GiB
+-- 04:17:49
+nexuswst-frontend-perfprod 5.96% 82.02MiB / 7.718GiB
+nexuswst-orders-1 5.81% 45.48MiB / 7.718GiB
+nexuswst-core-1 14.08% 70.55MiB / 7.718GiB
+nexuswst-keycloak-1 0.10% 808.2MiB / 7.718GiB
+nexuswst-traefik-1 1.76% 83.77MiB / 7.718GiB
+nexuswst-redis-1 0.45% 14.34MiB / 7.718GiB
+nexuswst-postgres-1 0.76% 136.3MiB / 7.718GiB
+-- 04:18:01
+nexuswst-frontend-perfprod 7.40% 82.44MiB / 7.718GiB
+nexuswst-orders-1 5.34% 44.54MiB / 7.718GiB
+nexuswst-core-1 12.97% 71.09MiB / 7.718GiB
+nexuswst-keycloak-1 0.09% 808.2MiB / 7.718GiB
+nexuswst-traefik-1 1.82% 83.89MiB / 7.718GiB
+nexuswst-redis-1 0.48% 14.31MiB / 7.718GiB
+nexuswst-postgres-1 0.47% 136.6MiB / 7.718GiB
+-- 04:18:13
+nexuswst-frontend-perfprod 0.00% 80.34MiB / 7.718GiB
+nexuswst-orders-1 5.43% 45.04MiB / 7.718GiB
+nexuswst-core-1 11.00% 70.12MiB / 7.718GiB
+nexuswst-keycloak-1 0.12% 808MiB / 7.718GiB
+nexuswst-traefik-1 0.14% 82.61MiB / 7.718GiB
+nexuswst-redis-1 0.37% 14.85MiB / 7.718GiB
+nexuswst-postgres-1 0.06% 136.2MiB / 7.718GiB
+-- 04:18:25

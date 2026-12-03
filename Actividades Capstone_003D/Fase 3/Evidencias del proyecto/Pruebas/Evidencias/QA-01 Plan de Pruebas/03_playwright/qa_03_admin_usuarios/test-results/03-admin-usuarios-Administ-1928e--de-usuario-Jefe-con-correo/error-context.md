@@ -1,0 +1,50 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - complementary "NexusWST de WeStorage" [ref=e4]:
+    - generic [ref=e5]:
+      - img [ref=e6]
+      - generic [ref=e7]:
+        - generic [ref=e8]: NexusWST
+        - generic [ref=e9]: WeStorage · Plataforma logística
+    - generic [ref=e10]:
+      - heading "Órdenes, empaque y despacho en un solo lugar." [level=2] [ref=e11]:
+        - text: Órdenes, empaque y despacho
+        - generic [ref=e12]: en un solo lugar.
+      - paragraph [ref=e13]: Enfócate en hacer crecer tus ventas, nosotros nos encargamos de tu logística.
+    - generic [ref=e14]:
+      - img "WeStorage" [ref=e15]
+      - generic [ref=e16]: © WeStorage.cl
+  - main [ref=e17]:
+    - region "Inicia sesión" [ref=e19]:
+      - heading "Inicia sesión" [level=1] [ref=e21]
+      - button "Continuar con Microsoft" [disabled] [ref=e22]:
+        - img [ref=e23]
+        - text: Continuar con Microsoft
+      - paragraph [ref=e24]: "Solo personal WeStorage: usa tu cuenta @westorage.cl"
+      - generic [ref=e26]: O con tu correo o usuario
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - generic [ref=e29]: Correo o usuario
+          - generic [ref=e30]:
+            - img
+            - textbox "Correo o usuario" [active] [ref=e31]
+        - generic [ref=e32]:
+          - generic [ref=e33]: Contraseña
+          - generic [ref=e34]:
+            - img
+            - textbox "Contraseña" [ref=e35]
+            - button "Mostrar contraseña" [ref=e36] [cursor=pointer]:
+              - img [ref=e37] [cursor=pointer]
+        - generic [ref=e40]:
+          - generic [ref=e41] [cursor=pointer]:
+            - checkbox "Mantener sesión iniciada" [ref=e42]
+            - text: Mantener sesión iniciada
+          - link "¿Olvidaste tu contraseña?" [ref=e43] [cursor=pointer]:
+            - /url: /auth/realms/nexuswst/login-actions/reset-credentials?client_id=nexus-web&tab_id=9rn10Fd0Sj8&client_data=eyJydSI6Imh0dHA6Ly9sb2NhbGhvc3QvYXBpL2F1dGgvY2FsbGJhY2sva2V5Y2xvYWsiLCJydCI6ImNvZGUiLCJzdCI6ImV5SmhiR2NpT2lKa2FYSWlMQ0psYm1NaU9pSkJNalUyUTBKRExVaFROVEV5SWl3aWEybGtJam9pTVVsTldVbEhkVnBhYkdacmNraHRTRFpRZUV0a2JXZGtTVFpTZEd0TVdHeHJkMHhqZFdsaE4zVmxZa1JsVjJkTVQzRnhNV3RIVUhGbk1rVkNVRWR3WlMxdU1rSm9hMkpSTTJoZlVteGFiMWh3V2toWFMyY2lmUS4uRTREZFZsU3lOX0M2SXNVTXlXVkp3QS5RRUFoQWlBeGpHazdmSHdrWVNLanM4ZDJjU1o2alNuUGxEdi1nVDl5RjkzQ0NOZmJGM1l1bERHNU5SN21xWlpNTEo4RGljcUhQQmJDRWppMWljaUV2UHpoZXNlb2d6S3ZkS3Z0aVlPcnM0QUlfc2FCMG1DU1BldEhhZWVzS0czOWxMc3hGdGROMTZDNzVpR0xiNG9qNkZPNWF5X2xIV1NRSk9QVVNmTG9kY1NZa1ctZVlEbHpybU9PWkZweHFfbHIuVXZoZWlaS2xUNS1DVXFFZGNsUS1Id0FnTzVsN25PdU1hYVFBMU5VWWt5SSJ9
+        - button "Ingresar" [ref=e44] [cursor=pointer]:
+          - text: Ingresar
+          - img [ref=e45] [cursor=pointer]
+      - paragraph [ref=e47]: ¿No tienes acceso a NexusWST? Contacta a un administrador para activar tu cuenta.
+```

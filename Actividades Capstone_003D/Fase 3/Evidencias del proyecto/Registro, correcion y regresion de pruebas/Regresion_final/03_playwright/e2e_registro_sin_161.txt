@@ -1,0 +1,14 @@
+[e2e] Seed de demostración recargado.
+
+Running 8 tests using 1 worker
+
+  ok 1 e2e\registro.spec.ts:24:7 › Registro histórico › API: la regla manda y la bandeja excluye lo mismo (59ms)
+  ok 2 e2e\registro.spec.ts:40:7 › Registro histórico › API: Empaque recibe 403; el Cliente ve solo lo de su empresa (190ms)
+  ok 3 e2e\registro.spec.ts:62:7 › Registro histórico › API /v1/activity: solo Admin y Jefe, por apartado, sin secretos ni nada de más de 1 año (266ms)
+  ok 4 e2e\registro.spec.ts:84:7 › Registro histórico › Jefe: menú, pestañas, tabla, panel y filtros (1.6s)
+  ok 5 e2e\registro.spec.ts:144:7 › Registro histórico › Teléfono: el registro abre en un modal de pantalla completa, sin scroll de la página (289ms)
+  ok 6 e2e\registro.spec.ts:203:7 › Registro histórico › N° de orden: abre el detalle de Todas las órdenes; /ordenes/[id] redirige (o al registro) (884ms)
+  ok 7 e2e\registro.spec.ts:217:7 › Registro histórico › Teléfono: los chips del registro de acciones se desplazan en una fila, sin scroll de la página (207ms)
+  ok 8 e2e\registro.spec.ts:228:7 › Registro histórico › Cliente: solo «Registro órdenes»; Empaque no tiene el submenú y vuelve al Home (2.7s)
+
+  8 passed (11.7s)

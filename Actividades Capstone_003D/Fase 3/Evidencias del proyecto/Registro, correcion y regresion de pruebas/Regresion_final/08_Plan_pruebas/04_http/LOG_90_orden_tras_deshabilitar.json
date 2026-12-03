@@ -1,0 +1,156 @@
+{
+  "at": "2026-12-02T02:41:59.646Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/4721"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [],
+      "events": [
+        {
+          "id": 25385,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-11-17T12:28:51.266824-03:00"
+        },
+        {
+          "id": 25386,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-11-17T13:25:51.266824-03:00"
+        },
+        {
+          "id": 25387,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "Sistema",
+          "reason": "Stock disponible en Invas",
+          "occurredAt": "2026-11-17T14:23:51.266824-03:00"
+        },
+        {
+          "id": 25388,
+          "type": "wave_requested",
+          "event": "assign_wave",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Marco Rojas Pérez",
+          "reason": "",
+          "occurredAt": "2026-11-17T15:20:51.266824-03:00"
+        },
+        {
+          "id": 25389,
+          "type": "status_change",
+          "event": "wave_confirmed",
+          "fromStatus": "validated",
+          "toStatus": "picking",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-11-17T16:18:51.266824-03:00"
+        },
+        {
+          "id": 25663,
+          "type": "status_change",
+          "event": "pick_confirmed",
+          "fromStatus": "picking",
+          "toStatus": "picked",
+          "actor": "system:invas",
+          "reason": "Invas confirmó la preparación",
+          "occurredAt": "2026-11-17T17:16:53.5738-03:00"
+        },
+        {
+          "id": 30502,
+          "type": "status_change",
+          "event": "start_packing",
+          "fromStatus": "picked",
+          "toStatus": "packing",
+          "actor": "user:3 Empaque Demo",
+          "reason": "",
+          "occurredAt": "2026-12-01T23:39:47.843334-03:00"
+        },
+        {
+          "id": 30503,
+          "type": "status_change",
+          "event": "release_packing",
+          "fromStatus": "packing",
+          "toStatus": "picked",
+          "actor": "user:3 Empaque Demo",
+          "reason": "",
+          "occurredAt": "2026-12-01T23:39:50.344375-03:00"
+        },
+        {
+          "id": 30516,
+          "type": "status_change",
+          "event": "start_packing",
+          "fromStatus": "picked",
+          "toStatus": "packing",
+          "actor": "user:933 QA Bodega 2612020235",
+          "reason": "",
+          "occurredAt": "2026-12-01T23:41:44.891356-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 0,
+        "label": {
+          "strategy": "office",
+          "status": "office"
+        },
+        "courierMaxPackages": 1,
+        "assignmentSituation": null,
+        "id": 4721,
+        "companyId": 900044,
+        "externalRef": "48257769216",
+        "channel": "manual",
+        "source": "manual",
+        "courier": "recibelo",
+        "recipientName": "Antonia Pérez",
+        "recipientPhone": "+56912349216",
+        "recipientEmail": "antonia@correo.cl",
+        "addressLine": "Av. Los Militares 5225",
+        "commune": "Las Condes",
+        "regionCode": "RM",
+        "dispatchType": "domicilio",
+        "warehouse": "principal",
+        "status": "packing",
+        "statusLabel": "En empaque",
+        "priority": false,
+        "waveId": "OLA-AM-216",
+        "wmsRef": "INV-769216",
+        "validationAttempts": 0,
+        "claimedBy": 933,
+        "claimedAt": "2026-12-01T23:41:44.891189-03:00",
+        "editable": false,
+        "itemsEditable": false,
+        "version": 5,
+        "items": [
+          {
+            "sku": "CB-2005",
+            "quantity": 2
+          },
+          {
+            "sku": "CB-2006",
+            "quantity": 3
+          }
+        ],
+        "createdAt": "2026-11-17T12:28:51.266824-03:00",
+        "updatedAt": "2026-12-01T23:41:44.891356-03:00"
+      },
+      "packages": [],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "at": "2026-12-03T03:36:43.426Z",
+  "stage": "final",
+  "base": "http://localhost",
+  "data": [
+    {
+      "viewport": "360x740",
+      "menu": {
+        "x": 16,
+        "right": 276,
+        "w": 260
+      },
+      "sobresale": 0,
+      "documentoAntes": {
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      "documentoConMenu": {
+        "scrollWidth": 360,
+        "clientWidth": 360
+      },
+      "scrollX": 0,
+      "items": [
+        {
+          "texto": "Exportar seleccionadas",
+          "dentro": true,
+          "deshabilitado": true
+        },
+        {
+          "texto": "Exportar por filtros",
+          "dentro": true,
+          "deshabilitado": false
+        },
+        {
+          "texto": "Importar órdenes (Excel)",
+          "dentro": true,
+          "deshabilitado": false
+        }
+      ],
+      "foco": [
+        "Exportar por filtros",
+        "Importar órdenes (Excel)",
+        "Excel acciones"
+      ],
+      "trasReducirAncho": {
+        "x": 16,
+        "right": 276,
+        "doc": {
+          "scrollWidth": 330,
+          "clientWidth": 330
+        }
+      }
+    },
+    {
+      "viewport": "390x844",
+      "menu": {
+        "x": 16,
+        "right": 276,
+        "w": 260
+      },
+      "sobresale": 0,
+      "documentoAntes": {
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "documentoConMenu": {
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "scrollX": 0,
+      "items": [
+        {
+          "texto": "Exportar seleccionadas",
+          "dentro": true,
+          "deshabilitado": true
+        },
+        {
+          "texto": "Exportar por filtros",
+          "dentro": true,
+          "deshabilitado": false
+        },
+        {
+          "texto": "Importar órdenes (Excel)",
+          "dentro": true,
+          "deshabilitado": false
+        }
+      ],
+      "foco": [
+        "Exportar por filtros",
+        "Importar órdenes (Excel)",
+        "Excel acciones"
+      ],
+      "trasReducirAncho": {
+        "x": 16,
+        "right": 276,
+        "doc": {
+          "scrollWidth": 360,
+          "clientWidth": 360
+        }
+      }
+    },
+    {
+      "viewport": "440x956",
+      "menu": {
+        "x": 172,
+        "right": 432,
+        "w": 260
+      },
+      "sobresale": 0,
+      "documentoAntes": {
+        "scrollWidth": 440,
+        "clientWidth": 440
+      },
+      "documentoConMenu": {
+        "scrollWidth": 440,
+        "clientWidth": 440
+      },
+      "scrollX": 0,
+      "items": [
+        {
+          "texto": "Exportar seleccionadas",
+          "dentro": true,
+          "deshabilitado": true
+        },
+        {
+          "texto": "Exportar por filtros",
+          "dentro": true,
+          "deshabilitado": false
+        },
+        {
+          "texto": "Importar órdenes (Excel)",
+          "dentro": true,
+          "deshabilitado": false
+        }
+      ],
+      "foco": [
+        "Exportar por filtros",
+        "Importar órdenes (Excel)",
+        "Excel acciones"
+      ],
+      "trasReducirAncho": {
+        "x": 16,
+        "right": 276,
+        "doc": {
+          "scrollWidth": 410,
+          "clientWidth": 410
+        }
+      }
+    },
+    {
+      "viewport": "768x1024",
+      "menu": {
+        "x": 444.90625,
+        "right": 704.90625,
+        "w": 260
+      },
+      "sobresale": 0,
+      "documentoAntes": {
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      "documentoConMenu": {
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      "scrollX": 0,
+      "items": [
+        {
+          "texto": "Exportar seleccionadas",
+          "dentro": true,
+          "deshabilitado": true
+        },
+        {
+          "texto": "Exportar por filtros",
+          "dentro": true,
+          "deshabilitado": false
+        },
+        {
+          "texto": "Importar órdenes (Excel)",
+          "dentro": true,
+          "deshabilitado": false
+        }
+      ],
+      "foco": [
+        "Exportar por filtros",
+        "Importar órdenes (Excel)",
+        "Excel acciones"
+      ],
+      "trasReducirAncho": {
+        "x": 260.03125,
+        "right": 520.03125,
+        "doc": {
+          "scrollWidth": 738,
+          "clientWidth": 738
+        }
+      }
+    },
+    {
+      "viewport": "1024x768",
+      "menu": {
+        "x": 700.90625,
+        "right": 960.90625,
+        "w": 260
+      },
+      "sobresale": 0,
+      "documentoAntes": {
+        "scrollWidth": 1024,
+        "clientWidth": 1024
+      },
+      "documentoConMenu": {
+        "scrollWidth": 1024,
+        "clientWidth": 1024
+      },
+      "scrollX": 0,
+      "items": [
+        {
+          "texto": "Exportar seleccionadas",
+          "dentro": true,
+          "deshabilitado": true
+        },
+        {
+          "texto": "Exportar por filtros",
+          "dentro": true,
+          "deshabilitado": false
+        },
+        {
+          "texto": "Importar órdenes (Excel)",
+          "dentro": true,
+          "deshabilitado": false
+        }
+      ],
+      "foco": [
+        "Exportar por filtros",
+        "Importar órdenes (Excel)",
+        "Excel acciones"
+      ],
+      "trasReducirAncho": {
+        "x": 670.90625,
+        "right": 930.90625,
+        "doc": {
+          "scrollWidth": 994,
+          "clientWidth": 994
+        }
+      }
+    },
+    {
+      "viewport": "1440x900",
+      "menu": {
+        "x": 1116.90625,
+        "right": 1376.90625,
+        "w": 260
+      },
+      "sobresale": 0,
+      "documentoAntes": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      "documentoConMenu": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      "scrollX": 0,
+      "items": [
+        {
+          "texto": "Exportar seleccionadas",
+          "dentro": true,
+          "deshabilitado": true
+        },
+        {
+          "texto": "Exportar por filtros",
+          "dentro": true,
+          "deshabilitado": false
+        },
+        {
+          "texto": "Importar órdenes (Excel)",
+          "dentro": true,
+          "deshabilitado": false
+        }
+      ],
+      "foco": [
+        "Exportar por filtros",
+        "Importar órdenes (Excel)",
+        "Excel acciones"
+      ],
+      "trasReducirAncho": {
+        "x": 1086.90625,
+        "right": 1346.90625,
+        "doc": {
+          "scrollWidth": 1410,
+          "clientWidth": 1410
+        }
+      }
+    }
+  ]
+}

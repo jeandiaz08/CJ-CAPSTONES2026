@@ -1,0 +1,10 @@
+== VAL_30 2026-12-03 00:26:20: orders (imagen prod) con WMS_SIMULATE_DOWN=true
+ Container nexuswst-orders-1 Starting 
+ Container nexuswst-orders-1 Started 
+nexuswst-orders:final-85ada2d ADMINER_PORT=8089
+WMS_SIMULATE_DOWN=true
+== 2026-12-03 00:29:12: restaurar orders
+ Container nexuswst-orders-1 Starting 
+ Container nexuswst-orders-1 Started 
+nexuswst-orders:final-85ada2d ADMINER_PORT=8089
+WMS_SIMULATE_DOWN=false

@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-02T02:35:54.553Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/activity?module=users&q=QA%20Jefe%202612020235&limit=20"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "items": [
+        {
+          "id": "ua-664",
+          "occurredAt": "2026-12-01T23:35:53.535259-03:00",
+          "actor": {
+            "id": 1,
+            "name": "Admin Demo",
+            "role": "admin",
+            "kind": "human"
+          },
+          "module": "users",
+          "action": "created",
+          "actionLabel": "Usuario creado",
+          "entity": {
+            "type": "user",
+            "id": "932",
+            "label": "QA Jefe 2612020235"
+          },
+          "details": {
+            "allCompanies": true,
+            "companies": [],
+            "permissions": [
+              "despacho"
+            ],
+            "role": "jefe_operaciones",
+            "targetRole": "jefe_operaciones"
+          },
+          "detailLines": [
+            "Todas las empresas: Sí",
+            "Empresas: —",
+            "Permisos: despacho",
+            "Perfil: Jefe de Operaciones"
+          ]
+        }
+      ],
+      "limit": 20,
+      "offset": 0,
+      "total": 1
+    }
+  }
+}

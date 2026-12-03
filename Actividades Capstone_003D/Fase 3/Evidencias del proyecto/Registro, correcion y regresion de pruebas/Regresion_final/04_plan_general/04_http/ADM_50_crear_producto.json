@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-03T03:25:52.323Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/products",
+    "body": {
+      "companyId": 900029,
+      "sku": "QA-ART-2612030324",
+      "description": "Artículo QA",
+      "type": "simple",
+      "waveCode": null
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "id": 231,
+      "companyId": 900029,
+      "companyName": "QA Empresa 2612030324",
+      "sku": "QA-ART-2612030324",
+      "description": "Artículo QA",
+      "type": "simple",
+      "active": true,
+      "waveCode": null,
+      "createdAt": "2026-12-03T00:25:52.318306-03:00",
+      "updatedAt": "2026-12-03T00:25:52.318306-03:00",
+      "updatedBy": "Admin Demo"
+    }
+  }
+}

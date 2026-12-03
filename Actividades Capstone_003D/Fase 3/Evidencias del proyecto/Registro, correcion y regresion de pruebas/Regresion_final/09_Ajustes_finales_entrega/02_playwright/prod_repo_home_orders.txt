@@ -1,0 +1,21 @@
+[e2e] Seed de demostración recargado.
+
+Running 15 tests using 1 worker
+
+  ok  1 e2e\home.spec.ts:26:7 › Home por perfil › Administrador: tarjetas con datos reales, accesos y enlace filtrado (1.7s)
+  ok  2 e2e\home.spec.ts:40:7 › Home por perfil › Administrador sin «Gestionar perfiles»: Incidencias abiertas en vez de Solicitudes (1.2s)
+  ok  3 e2e\home.spec.ts:45:7 › Home por perfil › Jefe de Operaciones: sus tarjetas y accesos, sin Integraciones (1.4s)
+  ok  4 e2e\home.spec.ts:56:7 › Home por perfil › Empaque (con Despacho): Por empacar y Listas para retiro; no ve Integraciones ni órdenes (1.3s)
+  ok  5 e2e\home.spec.ts:66:7 › Home por perfil › Cliente: solo números de su empresa (1.4s)
+  ok  6 e2e\home.spec.ts:81:7 › Home por perfil › Recordatorios: crear con contador, marcar hecha y borrar; otro usuario no la ve (3.2s)
+  ok  7 e2e\home.spec.ts:125:7 › Home por perfil › Teléfono (390 px): las tarjetas van una debajo de otra, sin scroll horizontal (1.2s)
+  ok  8 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/listado a 360 px (741ms)
+  ok  9 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/listado a 390 px (227ms)
+  ok 10 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/listado a 768 px (236ms)
+  ok 11 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/listado a 1024 px (227ms)
+  ok 12 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/asignacion a 360 px (484ms)
+  ok 13 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/asignacion a 390 px (434ms)
+  ok 14 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/asignacion a 768 px (457ms)
+  ok 15 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/asignacion a 1024 px (438ms)
+
+  15 passed (21.3s)

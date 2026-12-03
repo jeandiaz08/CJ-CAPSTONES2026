@@ -1,0 +1,254 @@
+{
+  "config": {
+    "configFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\playwright.qa.config.ts",
+    "rootDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02c_ordenes\\html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02c_ordenes\\resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/evidencias/plan_pruebas_2026-12-01/03_playwright/qa_02c_ordenes/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "02-ordenes.spec.ts",
+      "file": "02-ordenes.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Ingreso, consulta y edición de órdenes",
+          "file": "02-ordenes.spec.ts",
+          "line": 25,
+          "column": 15,
+          "specs": [
+            {
+              "title": "ORD_30 detalle e historial (#48257769227)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3787,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:32:28.080Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02c_ordenes\\test-results\\02-ordenes-Ingreso-consult-e99e4-le-e-historial-48257769227-\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-e4ee30ca702b6ddb8db8",
+              "file": "02-ordenes.spec.ts",
+              "line": 207,
+              "column": 7
+            },
+            {
+              "title": "ORD_40 exportar listado filtrado por courier",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3113,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:32:35.947Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02c_ordenes\\test-results\\02-ordenes-Ingreso-consult-b91b8-istado-filtrado-por-courier\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-0c3ba039ad071a70f9b8",
+              "file": "02-ordenes.spec.ts",
+              "line": 222,
+              "column": 7
+            },
+            {
+              "title": "EDI_10 editar orden editable",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6099,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:32:39.083Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02c_ordenes\\test-results\\02-ordenes-Ingreso-consult-6b50e-DI-10-editar-orden-editable\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-21e73daaf306aeb45296",
+              "file": "02-ordenes.spec.ts",
+              "line": 235,
+              "column": 7
+            },
+            {
+              "title": "EDI_20 editar orden ya enviada a preparación",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3755,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:32:45.208Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02c_ordenes\\test-results\\02-ordenes-Ingreso-consult-48ec1-en-ya-enviada-a-preparación\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-828f404928afc66c2453",
+              "file": "02-ordenes.spec.ts",
+              "line": 255,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T02:32:26.757Z",
+    "duration": 22869.986999999997,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,17 @@
+
+Running 12 tests using 1 worker
+
+  ok  1 ..\test\qa\specs-final\02-ordenes.spec.ts:40:7 › Ingreso, consulta y edición de órdenes › ING_10 crear orden manual (3.0s)
+  ok  2 ..\test\qa\specs-final\02-ordenes.spec.ts:74:7 › Ingreso, consulta y edición de órdenes › ING_20 validaciones del formulario de orden (1.6s)
+  ok  3 ..\test\qa\specs-final\02-ordenes.spec.ts:118:7 › Ingreso, consulta y edición de órdenes › ING_30 carga masiva con filas inválidas (1.2s)
+  ok  4 ..\test\qa\specs-final\02-ordenes.spec.ts:134:7 › Ingreso, consulta y edición de órdenes › ING_40 descarga de plantilla de importación (UI) (1.0s)
+  ok  5 ..\test\qa\specs-final\02-ordenes.spec.ts:147:7 › Ingreso, consulta y edición de órdenes › ING_50 adjuntar documentos (2.0s)
+  ok  6 ..\test\qa\specs-final\02-ordenes.spec.ts:207:7 › Ingreso, consulta y edición de órdenes › ORD_30 detalle e historial (#48257769227) (1.1s)
+  ok  7 ..\test\qa\specs-final\02-ordenes.spec.ts:222:7 › Ingreso, consulta y edición de órdenes › ORD_40 exportar listado filtrado por courier (976ms)
+  ok  8 ..\test\qa\specs-final\02-ordenes.spec.ts:235:7 › Ingreso, consulta y edición de órdenes › EDI_10 editar orden editable (3.1s)
+  ok  9 ..\test\qa\specs-final\02-ordenes.spec.ts:255:7 › Ingreso, consulta y edición de órdenes › EDI_20 editar orden ya enviada a preparación (897ms)
+  ok 10 ..\test\qa\specs-final\02-ordenes.spec.ts:272:7 › Perfil Cliente › ORD_20 aislamiento por empresa (Cliente) (4.3s)
+  ok 11 ..\test\qa\specs-final\02-ordenes.spec.ts:294:7 › Perfil Cliente › ORD_40 exportar como Cliente (solo su empresa) (1.5s)
+  ok 12 ..\test\qa\specs-final\02-ordenes.spec.ts:308:7 › Perfil Cliente › EDI_40 Cliente no cancela una orden que ya pasó la preparación (53ms)
+
+  12 passed (24.2s)

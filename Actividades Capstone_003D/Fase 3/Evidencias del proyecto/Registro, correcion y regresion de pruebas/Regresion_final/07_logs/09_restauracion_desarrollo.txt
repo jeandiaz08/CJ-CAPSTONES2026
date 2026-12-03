@@ -1,0 +1,21 @@
+2026-12-03 00:41:26
+ Container nexuswst-migrate-orders-1 Exited 
+ Container nexuswst-orders-1 Starting 
+ Container nexuswst-orders-1 Started 
+ Container nexuswst-seed-dev-1 Exited 
+ Container nexuswst-core-1 Starting 
+ Container nexuswst-core-1 Started 
+adminer adminer:latest Up 2 hours
+core nexuswst-core Up 11 seconds (healthy)
+frontend nexuswst-frontend Up 13 seconds
+keycloak quay.io/keycloak/keycloak:26.8.1 Up 2 hours (healthy)
+mailpit axllent/mailpit:v1.32.0 Up 2 hours (healthy)
+orders nexuswst-orders Up 11 seconds (healthy)
+postgres postgres:17-alpine Up 2 hours (healthy)
+redis redis:7.4-alpine Up 2 hours (healthy)
+traefik traefik:v3.6 Up 2 hours
+/ 307
+/login 200
+/auth/realms/nexuswst/.well-known/openid-configuration 200
+/api/core/health 200
+/api/orders/health 200

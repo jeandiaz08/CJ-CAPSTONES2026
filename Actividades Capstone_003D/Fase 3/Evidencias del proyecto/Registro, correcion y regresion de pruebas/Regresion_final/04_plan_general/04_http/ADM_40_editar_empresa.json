@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-03T03:25:52.314Z",
+  "request": {
+    "method": "PATCH",
+    "path": "/v1/companies/900029",
+    "body": {
+      "name": "QA Empresa 2612030324 editada",
+      "waveCode": "AM"
+    }
+  },
+  "response": {
+    "status": 422,
+    "body": {
+      "error": "validation_error",
+      "fields": [
+        {
+          "field": "taxId",
+          "message": "El RUT es obligatorio."
+        }
+      ],
+      "message": "Revisa los datos marcados"
+    }
+  }
+}

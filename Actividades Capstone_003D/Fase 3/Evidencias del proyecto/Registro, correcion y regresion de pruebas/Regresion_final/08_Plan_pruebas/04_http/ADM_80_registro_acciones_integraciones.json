@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-02T02:54:33.371Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/activity?q=secreto&limit=50"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "items": [],
+      "limit": 50,
+      "offset": 0,
+      "total": 0
+    }
+  }
+}

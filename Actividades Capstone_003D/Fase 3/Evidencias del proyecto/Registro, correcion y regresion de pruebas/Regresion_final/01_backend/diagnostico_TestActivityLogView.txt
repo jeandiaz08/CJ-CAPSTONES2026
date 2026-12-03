@@ -1,0 +1,10 @@
+# 02-12-2026 23:42:50 Diagnóstico de TestActivityLogView (sin modificar la prueba ni el producto)
+La prueba filtra sus filas comparando solo Entity.ID (sin el tipo de entidad). Con la base recién creada las secuencias son bajas y el id del usuario o manifiesto temporal coincide con el id de una orden del seed: entran filas ajenas al conteo.
+ users_seq | manifests_seq | min_orden | max_orden 
+-----------+---------------+-----------+-----------
+        26 |             4 |         1 |        61
+(1 row)
+
+Control: se adelantan users_id_seq (900000) y manifests_id_seq (910000) SOLO en la copia nexuswst_qa y se repite toda la suite de Orders.
+900000|910000
+Resultado del control: PASS=110 FAIL=0 SKIP=0

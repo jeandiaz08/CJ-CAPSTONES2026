@@ -1,0 +1,24 @@
+# 02-12-2026 23:44:48 · 85ada2d · orders-service · go test -race sin PostgreSQL (equivalente al CI)
+?   	github.com/nexuswst/orders-service/cmd/api	[no test files]
+ok  	github.com/nexuswst/orders-service/internal/adapters/inbound/http	1.088s
+ok  	github.com/nexuswst/orders-service/internal/adapters/inbound/webhooks	1.106s
+ok  	github.com/nexuswst/orders-service/internal/adapters/outbound/channels	1.138s
+ok  	github.com/nexuswst/orders-service/internal/adapters/outbound/courier	1.048s
+?   	github.com/nexuswst/orders-service/internal/adapters/outbound/mailer	[no test files]
+ok  	github.com/nexuswst/orders-service/internal/adapters/outbound/postgres	1.032s
+?   	github.com/nexuswst/orders-service/internal/adapters/outbound/redisbus	[no test files]
+?   	github.com/nexuswst/orders-service/internal/adapters/outbound/storage	[no test files]
+ok  	github.com/nexuswst/orders-service/internal/adapters/outbound/wms	1.045s
+ok  	github.com/nexuswst/orders-service/internal/application	1.124s
+ok  	github.com/nexuswst/orders-service/internal/domain	1.033s
+ok  	github.com/nexuswst/orders-service/internal/platform/auth	1.253s
+?   	github.com/nexuswst/orders-service/internal/platform/cache	[no test files]
+?   	github.com/nexuswst/orders-service/internal/platform/config	[no test files]
+?   	github.com/nexuswst/orders-service/internal/platform/database	[no test files]
+?   	github.com/nexuswst/orders-service/internal/platform/httpserver	[no test files]
+ok  	github.com/nexuswst/orders-service/internal/platform/xlsx	1.039s
+?   	github.com/nexuswst/orders-service/internal/ports	[no test files]
+?   	github.com/nexuswst/orders-service/internal/shared/httpx	[no test files]
+?   	github.com/nexuswst/orders-service/internal/shared/tenant	[no test files]
+ok  	github.com/nexuswst/orders-service/internal/workers	1.029s
+exit 0

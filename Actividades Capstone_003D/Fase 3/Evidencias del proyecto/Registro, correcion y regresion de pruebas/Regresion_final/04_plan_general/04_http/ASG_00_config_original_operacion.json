@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-03T03:29:55.051Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/ops-settings/operation"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": {
+        "assignmentDeadline": "12:00",
+        "operationStart": "06:30",
+        "operationDays": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "priorityOverridesDeadline": false,
+        "operationDay": true,
+        "beforeStart": true,
+        "afterDeadline": false,
+        "nextRelease": "2026-12-03T06:30:00-03:00"
+      }
+    }
+  }
+}

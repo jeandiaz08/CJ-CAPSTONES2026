@@ -1,0 +1,62 @@
+{
+  "at": "2026-12-03T03:36:27.197Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/orders/615/packing/confirm",
+    "body": {
+      "items": [
+        {
+          "sku": "AO-1004",
+          "quantity": 1
+        }
+      ],
+      "version": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "discrepancies": [],
+      "order": {
+        "packagesCount": 1,
+        "label": {
+          "strategy": "office",
+          "status": "office"
+        },
+        "courierMaxPackages": 1,
+        "assignmentSituation": null,
+        "id": 615,
+        "companyId": 900001,
+        "externalRef": "48257769215",
+        "channel": "manual",
+        "source": "manual",
+        "courier": "recibelo",
+        "recipientName": "Benjamín Silva",
+        "recipientPhone": "+56912349215",
+        "recipientEmail": "benjamín@correo.cl",
+        "addressLine": "Av. Vitacura 3600",
+        "commune": "Vitacura",
+        "regionCode": "RM",
+        "dispatchType": "express",
+        "warehouse": "lo espejo",
+        "status": "ready_pickup",
+        "statusLabel": "Lista para retiro",
+        "priority": false,
+        "waveId": "OLA-AM-215",
+        "wmsRef": "INV-769215",
+        "validationAttempts": 0,
+        "editable": false,
+        "itemsEditable": false,
+        "version": 4,
+        "items": [
+          {
+            "sku": "AO-1004",
+            "quantity": 1
+          }
+        ],
+        "createdAt": "2026-12-02T19:49:32.105942-03:00",
+        "updatedAt": "2026-12-03T00:36:27.190666-03:00"
+      }
+    }
+  }
+}

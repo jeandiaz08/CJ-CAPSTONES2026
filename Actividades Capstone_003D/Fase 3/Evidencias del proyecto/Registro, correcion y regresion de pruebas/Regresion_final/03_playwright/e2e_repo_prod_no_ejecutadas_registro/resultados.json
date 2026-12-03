@@ -1,0 +1,229 @@
+{
+  "config": {
+    "configFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\playwright.final.config.ts",
+    "rootDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/frontend-web/e2e",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\global-setup.ts",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\regresion_final_2026-12-03\\03_playwright\\e2e_repo_prod_no_ejecutadas_registro\\resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/evidencias/regresion_final_2026-12-03/03_playwright/e2e_repo_prod_no_ejecutadas_registro/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/frontend-web/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "registro.spec.ts",
+      "file": "registro.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Registro histórico",
+          "file": "registro.spec.ts",
+          "line": 13,
+          "column": 15,
+          "specs": [
+            {
+              "title": "N° de orden: abre el detalle de Todas las órdenes; /ordenes/[id] redirige (o al registro)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1019,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T03:04:08.052Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1fb91032e76bac5ccf42-0b234503f748f60b5080",
+              "file": "registro.spec.ts",
+              "line": 203,
+              "column": 7
+            },
+            {
+              "title": "Teléfono: los chips del registro de acciones se desplazan en una fila, sin scroll de la página",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 145,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T03:04:10.652Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1fb91032e76bac5ccf42-194ffbde75eb2fcbf59e",
+              "file": "registro.spec.ts",
+              "line": 217,
+              "column": 7
+            },
+            {
+              "title": "Cliente: solo «Registro órdenes»; Empaque no tiene el submenú y vuelve al Home",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6129,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.registry-list thead th').nth(3)\nExpected string: \u001b[32m\"Cerrada por\"\u001b[39m\nReceived: <element(s) not found>\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.registry-list thead th').nth(3)\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.registry-list thead th').nth(3)\nExpected string: \u001b[32m\"Cerrada por\"\u001b[39m\nReceived: <element(s) not found>\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.registry-list thead th').nth(3)\u001b[22m\n\n    at E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\registro.spec.ts:233:69",
+                        "location": {
+                          "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\registro.spec.ts",
+                          "column": 69,
+                          "line": 233
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 231 |\u001b[39m     \u001b[36mawait\u001b[39m cliente\u001b[33m.\u001b[39mgoto(\u001b[32m\"/ordenes/registro?tab=acciones\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 232 |\u001b[39m     \u001b[36mawait\u001b[39m expect(cliente\u001b[33m.\u001b[39mlocator(\u001b[32m\".view-tabs a\"\u001b[39m))\u001b[33m.\u001b[39mtoHaveText([\u001b[32m\"Registro órdenes\"\u001b[39m])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 233 |\u001b[39m     \u001b[36mawait\u001b[39m expect(cliente\u001b[33m.\u001b[39mlocator(\u001b[32m\".registry-list thead th\"\u001b[39m)\u001b[33m.\u001b[39mnth(\u001b[35m3\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m\"Cerrada por\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 234 |\u001b[39m     \u001b[36mawait\u001b[39m cliente\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m\n \u001b[90m 235 |\u001b[39m\n \u001b[90m 236 |\u001b[39m     \u001b[36mconst\u001b[39m empaque \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m browser\u001b[33m.\u001b[39mnewPage()\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\registro.spec.ts",
+                            "column": 69,
+                            "line": 233
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.registry-list thead th').nth(3)\nExpected string: \u001b[32m\"Cerrada por\"\u001b[39m\nReceived: <element(s) not found>\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.registry-list thead th').nth(3)\u001b[22m\n\n\n  231 |     await cliente.goto(\"/ordenes/registro?tab=acciones\");\n  232 |     await expect(cliente.locator(\".view-tabs a\")).toHaveText([\"Registro órdenes\"]);\n> 233 |     await expect(cliente.locator(\".registry-list thead th\").nth(3)).toHaveText(\"Cerrada por\");\n      |                                                                     ^\n  234 |     await cliente.close();\n  235 |\n  236 |     const empaque = await browser.newPage();\n    at E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\registro.spec.ts:233:69"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T03:04:10.817Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\regresion_final_2026-12-03\\03_playwright\\e2e_repo_prod_no_ejecutadas_registro\\test-results\\registro-Registro-históric-a4332-el-submenú-y-vuelve-al-Home\\test-failed-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\regresion_final_2026-12-03\\03_playwright\\e2e_repo_prod_no_ejecutadas_registro\\test-results\\registro-Registro-históric-a4332-el-submenú-y-vuelve-al-Home\\test-failed-2.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\regresion_final_2026-12-03\\03_playwright\\e2e_repo_prod_no_ejecutadas_registro\\test-results\\registro-Registro-históric-a4332-el-submenú-y-vuelve-al-Home\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\registro.spec.ts",
+                        "column": 69,
+                        "line": 233
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "1fb91032e76bac5ccf42-e76e1d69f80b677db0ba",
+              "file": "registro.spec.ts",
+              "line": 228,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T03:04:04.639Z",
+    "duration": 12618.757,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

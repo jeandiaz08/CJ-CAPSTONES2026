@@ -1,0 +1,30 @@
+## Planilla básica plan de pruebas v1.2 hojas iguales: True
+   Plan de pruebas | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 3 3 | filtro A1:T78 A1:T78 | inmovilizado True | combinadas 0 0
+   Resumen | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado True | combinadas 0 0
+   Defectos | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado True | combinadas 0 0
+   Exploratorias y observaciones | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado True | combinadas 0 0
+   Datos | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado True | combinadas 0 0
+   Regresión funcional | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado True | combinadas 0 0
+   Pruebas de regresión | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado True | combinadas 0 0
+   Historial de cambios | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado True | combinadas 0 0
+   fórmulas 193 | errores [] | rutas inválidas [] | listas 8 8
+     ['Total', None, 77, 76, 1, 0, 0, 0.987012987012987]
+     ['Casos totales', 77]
+     ['Aprobados vigentes', 76]
+     ['Fallidos vigentes', 1]
+     ['Casos reejecutados en la Fase 4', 6]
+     ['Casos que conservan el resultado inicial', 71]
+     ['Aprobados en la ejecución inicial', 72]
+     ['Fallidos en la ejecución inicial', 5]
+     ['Defectos abiertos en la ejecución inicial', 10]
+     ['Defectos cerrados en la Fase 4', 5]
+     ['Defectos descartados vigentes (DEF-PLN-050 y 070)', 2]
+     ['Defectos abiertos vigentes', 1]
+     ['Regresión final (03-12-2026, rama test, commit 85ada2d, imagen prod)', None]
+     ['Casos reejecutados', 77]
+     ['Aprobados', 76]
+     ['Fallidos', 1]
+     ['Bloqueados', 0]
+     ['No verificados (En espera)', 0]
+     ['Casos con resultado distinto al vigente', 0]
+     ['Evidencias de la regresión final', 'test/evidencias/regresion_final_2026-12-03/']

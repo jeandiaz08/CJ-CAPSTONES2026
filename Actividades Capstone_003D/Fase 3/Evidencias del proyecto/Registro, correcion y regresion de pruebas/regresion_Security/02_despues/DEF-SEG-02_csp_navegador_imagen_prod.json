@@ -1,0 +1,14 @@
+{
+  "fecha": "2026-12-02T05:40:46.867Z",
+  "entorno": "imagen prod en localhost:3999, red nexuswst_edge",
+  "botonIngresarVisible": true,
+  "peticionesTrasClic": [
+    "GET http://localhost:3999/api/auth/providers",
+    "GET http://localhost:3999/api/auth/csrf",
+    "POST http://localhost:3999/api/auth/signin/keycloak",
+    "GET http://localhost/auth/realms/nexuswst/protocol/openid-connect/auth"
+  ],
+  "urlFinal": "http://localhost/auth/realms/nexuswst/protocol/openid-connect/auth?[omitido]",
+  "violacionesCSP": [],
+  "erroresPagina": []
+}

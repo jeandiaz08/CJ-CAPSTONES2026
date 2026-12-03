@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-03T03:18:54.421Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/dispatch/manifests/1/close",
+    "body": {
+      "pickerName": "QA sin permiso"
+    }
+  },
+  "response": {
+    "status": 403,
+    "body": {
+      "error": "forbidden",
+      "message": "Necesitas el permiso Despacho."
+    }
+  }
+}

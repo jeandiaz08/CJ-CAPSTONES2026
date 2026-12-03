@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-03T03:18:44.658Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/orders/509/label"
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "document": {
+        "id": 119,
+        "orderId": 509,
+        "kind": "etiqueta",
+        "filename": "etiqueta-blueexpress-509.pdf",
+        "contentType": "application/pdf",
+        "sizeBytes": 916,
+        "sha256": "9d4227b985e089efbd2ce44a198218e7ed309cb4f23e00609b6f6ab63aed2bea",
+        "uploadedBy": "system:courier",
+        "uploadedAt": "2026-12-03T00:18:16.175102-03:00"
+      },
+      "downloadPath": "/v1/orders/509/documents/119/download",
+      "label": {
+        "strategy": "api",
+        "status": "ready",
+        "trackingCode": "SIMBLU000509",
+        "documentId": 119,
+        "downloadPath": "/v1/orders/509/documents/119/download"
+      }
+    }
+  }
+}

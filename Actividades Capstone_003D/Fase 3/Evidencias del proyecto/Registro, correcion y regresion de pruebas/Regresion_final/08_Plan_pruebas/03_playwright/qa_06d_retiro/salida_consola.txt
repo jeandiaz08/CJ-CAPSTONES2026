@@ -1,0 +1,14 @@
+
+Running 2 tests using 1 worker
+
+Internal error: step id not found: fixture@42
+  ok 1 ..\test\qa\specs\06-retiro.spec.ts:167:7 › Retiro y entrega › RET_30 Recíbelo (Buscar en oficina) se puede seleccionar sin etiqueta (3.8s)
+  ok 2 ..\test\qa\specs\06-retiro.spec.ts:187:7 › Retiro y entrega › RET_80 informar problema de cobertura (4.9s)
+
+  2 passed (15.9s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_06d_retiro\html-report[39m
+[36m[39m
+EXIT=0

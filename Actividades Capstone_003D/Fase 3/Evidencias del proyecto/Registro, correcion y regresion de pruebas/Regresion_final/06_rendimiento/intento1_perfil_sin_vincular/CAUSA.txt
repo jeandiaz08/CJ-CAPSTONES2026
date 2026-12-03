@@ -1,0 +1,6 @@
+Intento 1 (02-12-2026 23:45-23:51). Estrés: 7.273/7.273 respuestas HTTP 403. Caché: 571/572 en 200, 1 en 503.
+Causa: precondición del entorno. La base se reinició minutos antes y el perfil jefe@nexus.local aún no estaba vinculado a Keycloak
+(Core lo vincula en el primer ingreso por la aplicación: "perfil vinculado a Keycloak en su primer ingreso", 23:50:34). El script de estrés
+llama directo al servicio de Órdenes, que responde 403 profile_missing ("ingresa primero por la aplicación"): comportamiento esperado.
+El 503 de caché ocurrió en el mismo milisegundo de esa vinculación, con 10 usuarios virtuales entrando a la vez con la misma cuenta por primera vez.
+Los tiempos de este intento (p95 66 ms) NO se usan como resultado: miden respuestas 403. Se repite con el perfil vinculado.

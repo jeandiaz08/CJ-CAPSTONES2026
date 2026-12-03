@@ -1,0 +1,12 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs\15-asg-ventana.spec.ts:22:5 › ASG_20 y ASG_40 con ventana de operación temporal (38.2s)
+
+  1 passed (40.4s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_18b_asg_ventana\html-report[39m
+[36m[39m
+EXIT=0

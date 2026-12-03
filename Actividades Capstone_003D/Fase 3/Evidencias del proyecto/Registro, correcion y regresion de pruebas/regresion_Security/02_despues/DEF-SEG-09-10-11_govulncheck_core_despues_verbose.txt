@@ -1,0 +1,55 @@
+Fetching vulnerabilities from the database...
+
+Checking the code against the vulnerabilities...
+
+The package pattern matched the following 37 root packages:
+  github.com/nexuswst/backend-core/internal/modules/auth_roles/domain
+  github.com/nexuswst/backend-core/internal/modules/auth_roles/ports
+  github.com/nexuswst/backend-core/internal/platform/auth
+  github.com/nexuswst/backend-core/internal/platform/events
+  github.com/nexuswst/backend-core/internal/platform/xlsx
+  github.com/nexuswst/backend-core/internal/shared/httpx
+  github.com/nexuswst/backend-core/internal/shared/tenant
+  github.com/nexuswst/backend-core/internal/modules/auth_roles/application
+  github.com/nexuswst/backend-core/internal/modules/auth_roles/adapters/inbound/http
+  github.com/nexuswst/backend-core/internal/modules/auth_roles/adapters/outbound/keycloak
+  github.com/nexuswst/backend-core/internal/modules/auth_roles/adapters/outbound/postgres
+  github.com/nexuswst/backend-core/internal/modules/catalogs/domain
+  github.com/nexuswst/backend-core/internal/modules/catalogs/ports
+  github.com/nexuswst/backend-core/internal/modules/catalogs/application
+  github.com/nexuswst/backend-core/internal/modules/catalogs/adapters/inbound/http
+  github.com/nexuswst/backend-core/internal/modules/catalogs/adapters/outbound/postgres
+  github.com/nexuswst/backend-core/internal/modules/catalogs/adapters/outbound/rediscache
+  github.com/nexuswst/backend-core/internal/shared/wave
+  github.com/nexuswst/backend-core/internal/modules/clients/domain
+  github.com/nexuswst/backend-core/internal/modules/clients/ports
+  github.com/nexuswst/backend-core/internal/modules/clients/application
+  github.com/nexuswst/backend-core/internal/modules/clients/adapters/inbound/http
+  github.com/nexuswst/backend-core/internal/modules/clients/adapters/outbound/postgres
+  github.com/nexuswst/backend-core/internal/modules/products/domain
+  github.com/nexuswst/backend-core/internal/modules/products/ports
+  github.com/nexuswst/backend-core/internal/modules/products/application
+  github.com/nexuswst/backend-core/internal/modules/products/adapters/inbound/http
+  github.com/nexuswst/backend-core/internal/modules/products/adapters/outbound/postgres
+  github.com/nexuswst/backend-core/internal/platform/cache
+  github.com/nexuswst/backend-core/internal/platform/config
+  github.com/nexuswst/backend-core/internal/platform/database
+  github.com/nexuswst/backend-core/internal/platform/httpserver
+  github.com/nexuswst/backend-core/internal/platform/mailer
+  github.com/nexuswst/backend-core/cmd/api
+  github.com/nexuswst/backend-core/internal/modules/billing
+  github.com/nexuswst/backend-core/internal/modules/inventory
+  github.com/nexuswst/backend-core/internal/modules/reception
+Govulncheck scanned the following 10 modules and the go1.26.11 standard library:
+  github.com/nexuswst/backend-core
+  github.com/cespare/xxhash/v2@v2.3.0
+  github.com/dgryski/go-rendezvous@v0.0.0-20200823014737-9f7001d12a5f
+  github.com/jackc/pgpassfile@v1.0.0
+  github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761
+  github.com/jackc/pgx/v5@v5.9.2
+  github.com/jackc/puddle/v2@v2.2.2
+  github.com/redis/go-redis/v9@v9.11.0
+  golang.org/x/sync@v0.22.0
+  golang.org/x/text@v0.41.0
+
+No vulnerabilities found.

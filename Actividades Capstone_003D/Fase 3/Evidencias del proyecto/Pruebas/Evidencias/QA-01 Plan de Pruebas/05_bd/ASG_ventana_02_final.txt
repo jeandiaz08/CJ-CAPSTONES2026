@@ -1,0 +1,48 @@
+-- ASG: estado final tras ambas aperturas (00:47:56-00:48:34 y 00:49:27-00:50:04) y restauración (solo lectura) 2026-12-02T00:51:26-03:00
+             key             |        value        |           updated_by            |     updated_at      
+-----------------------------+---------------------+---------------------------------+---------------------
+ assignment_deadline         | 12:00               | user:2 Jefe de Operaciones Demo | 2026-12-02 00:49:54
+ operation_days              | mon,tue,wed,thu,fri | user:2 Jefe de Operaciones Demo | 2026-12-02 00:50:04
+ operation_start             | 06:30               | user:2 Jefe de Operaciones Demo | 2026-12-02 00:50:04
+ priority_overrides_deadline | false               | user:2 Jefe de Operaciones Demo | 2026-12-02 00:50:04
+(4 rows)
+
+ id  |        name         | cutoff_time | active 
+-----+---------------------+-------------+--------
+ 298 | QA ASG_40           | 00:20:00    | f
+ 294 |                     | 08:00:00    | t
+ 297 | QA corte 2612020255 | 09:30:00    | f
+ 295 |                     | 10:00:00    | t
+ 296 |                     | 11:00:00    | t
+(5 rows)
+
+    status    | count | revisadas | con_ola 
+--------------+-------+-----------+---------
+ cancelled    |     4 |         0 |       0
+ handed_over  |    10 |         0 |       8
+ incident     |    14 |         0 |       9
+ packing      |     6 |         0 |       6
+ pending      |     6 |         0 |       0
+ picked       |   104 |         1 |     104
+ ready_pickup |     6 |         0 |       6
+ validated    |  1415 |      1114 |       2
+ validating   |     4 |         0 |       0
+ voided       |   105 |         0 |       0
+(10 rows)
+
+   event_type   |      event       |              actor              | count 
+----------------+------------------+---------------------------------+-------
+ status_change  | pick_confirmed   | system:invas                    |   101
+ status_change  | wave_confirmed   | system:invas                    |   101
+ wave_requested | assign_wave      | system:reglas                   |   100
+ status_change  | start_validation | system:validador                |     2
+ created        | create           | user:2 Jefe de Operaciones Demo |     2
+ status_change  | validate         | system:validador                |     2
+ wave_requested | assign_wave      | user:2 Jefe de Operaciones Demo |     1
+(7 rows)
+
+ ordenes_asignadas_por_motor_en_la_ventana 
+-------------------------------------------
+                                       100
+(1 row)
+

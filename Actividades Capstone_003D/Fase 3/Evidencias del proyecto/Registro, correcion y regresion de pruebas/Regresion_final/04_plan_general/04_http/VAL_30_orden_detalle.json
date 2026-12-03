@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-03T03:29:12.255Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders/597"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "documents": [],
+      "events": [
+        {
+          "id": 3163,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Ingreso manual",
+          "occurredAt": "2026-12-03T00:26:30.960589-03:00"
+        },
+        {
+          "id": 3164,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:26:31.630321-03:00"
+        },
+        {
+          "id": 3165,
+          "type": "status_change",
+          "event": "incident",
+          "fromStatus": "validating",
+          "toStatus": "incident",
+          "actor": "system:validador",
+          "reason": "Invas no respondió tras 5 intentos: [SIMULADO] Invas no responde",
+          "occurredAt": "2026-12-03T00:29:09.685976-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 0,
+        "label": {
+          "strategy": "api",
+          "status": "none"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": null,
+        "id": 597,
+        "companyId": 1,
+        "externalRef": "NX-261203-EB010F8C",
+        "channel": "manual",
+        "source": "manual",
+        "courier": "starken",
+        "recipientName": "QA VAL_30 Invas caido",
+        "addressLine": "Av. Matta 100",
+        "commune": "Santiago",
+        "dispatchType": "domicilio",
+        "warehouse": "principal",
+        "status": "incident",
+        "statusLabel": "Incidencia",
+        "prevStatus": "validating",
+        "incidentKind": "invas",
+        "incidentLabel": "Invas no responde",
+        "priority": false,
+        "note": "Invas no respondió tras 5 intentos: [SIMULADO] Invas no responde",
+        "validationAttempts": 4,
+        "editable": true,
+        "itemsEditable": true,
+        "version": 3,
+        "items": [
+          {
+            "sku": "SKU-002",
+            "quantity": 1
+          }
+        ],
+        "createdAt": "2026-12-03T00:26:30.960589-03:00",
+        "updatedAt": "2026-12-03T00:29:09.685976-03:00"
+      },
+      "packages": [],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

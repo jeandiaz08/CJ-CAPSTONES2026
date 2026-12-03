@@ -1,0 +1,681 @@
+{
+  "at": "2026-12-03T03:17:29.947Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/packing/queue"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "packagesCount": 1,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 515,
+          "companyId": 900001,
+          "externalRef": "48257769224",
+          "channel": "mercadolibre",
+          "source": "webhook",
+          "courier": "mercadoenvios",
+          "recipientName": "Fernanda Díaz",
+          "recipientPhone": "+56912349224",
+          "recipientEmail": "fernanda@correo.cl",
+          "addressLine": "Av. Los Militares 5225",
+          "commune": "Las Condes",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "packing",
+          "statusLabel": "En empaque",
+          "priority": false,
+          "waveId": "OLA-ML-224",
+          "wmsRef": "INV-769224",
+          "validationAttempts": 0,
+          "claimedBy": 3,
+          "claimedByName": "Empaque Demo",
+          "claimedAt": "2026-12-02T17:37:16.048094-03:00",
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "AO-1001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-02T17:27:16.048094-03:00",
+          "updatedAt": "2026-12-02T17:27:16.048094-03:00"
+        },
+        {
+          "packagesCount": 1,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 514,
+          "companyId": 900027,
+          "externalRef": "48257769223",
+          "channel": "mercadolibre",
+          "source": "webhook",
+          "courier": "mercadoenvios",
+          "recipientName": "Matías González",
+          "recipientPhone": "+56912349223",
+          "recipientEmail": "matías@correo.cl",
+          "addressLine": "Av. Vitacura 3600",
+          "commune": "Vitacura",
+          "regionCode": "RM",
+          "dispatchType": "express",
+          "warehouse": "principal",
+          "status": "packing",
+          "statusLabel": "En empaque",
+          "priority": false,
+          "waveId": "OLA-ML-223",
+          "wmsRef": "INV-769223",
+          "validationAttempts": 0,
+          "claimedBy": 3,
+          "claimedByName": "Empaque Demo",
+          "claimedAt": "2026-12-02T17:40:16.048094-03:00",
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "TP-3002",
+              "quantity": 2
+            },
+            {
+              "sku": "TP-3001",
+              "quantity": 1
+            },
+            {
+              "sku": "TP-3006",
+              "quantity": 3
+            }
+          ],
+          "createdAt": "2026-12-02T17:30:16.048094-03:00",
+          "updatedAt": "2026-12-02T17:30:16.048094-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "office",
+            "status": "office"
+          },
+          "courierMaxPackages": 1,
+          "assignmentSituation": null,
+          "id": 513,
+          "companyId": 900026,
+          "externalRef": "48257769222",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "recibelo",
+          "recipientName": "Valentina Rojas",
+          "recipientPhone": "+56912349222",
+          "recipientEmail": "valentina@correo.cl",
+          "addressLine": "Concha y Toro 1520",
+          "commune": "Puente Alto",
+          "regionCode": "RM",
+          "dispatchType": "retiro_oficina",
+          "warehouse": "principal",
+          "status": "packing",
+          "statusLabel": "En empaque",
+          "priority": false,
+          "waveId": "OLA-AM-222",
+          "wmsRef": "INV-769222",
+          "validationAttempts": 0,
+          "claimedBy": 3,
+          "claimedByName": "Empaque Demo",
+          "claimedAt": "2026-12-02T17:43:16.048094-03:00",
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "CB-2006",
+              "quantity": 3
+            },
+            {
+              "sku": "CB-2005",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-12-02T17:33:16.048094-03:00",
+          "updatedAt": "2026-12-02T17:33:16.048094-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "office",
+            "status": "office"
+          },
+          "courierMaxPackages": 1,
+          "assignmentSituation": null,
+          "id": 512,
+          "companyId": 900001,
+          "externalRef": "48257769221",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "recibelo",
+          "recipientName": "Diego Muñoz",
+          "recipientPhone": "+56912349221",
+          "recipientEmail": "diego@correo.cl",
+          "addressLine": "San Diego 845",
+          "commune": "Santiago",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "packing",
+          "statusLabel": "En empaque",
+          "priority": false,
+          "waveId": "OLA-AM-221",
+          "wmsRef": "INV-769221",
+          "validationAttempts": 0,
+          "claimedBy": 3,
+          "claimedByName": "Empaque Demo",
+          "claimedAt": "2026-12-02T17:46:16.048094-03:00",
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "AO-1004",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-02T17:36:16.048094-03:00",
+          "updatedAt": "2026-12-02T17:36:16.048094-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 511,
+          "companyId": 900027,
+          "externalRef": "48257769220",
+          "channel": "mercadolibre",
+          "source": "webhook",
+          "courier": "mercadoenvios",
+          "recipientName": "Camila Soto",
+          "recipientPhone": "+56912349220",
+          "recipientEmail": "camila@correo.cl",
+          "addressLine": "Vicuña Mackenna 7110",
+          "commune": "La Florida",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "lo espejo",
+          "status": "picked",
+          "statusLabel": "Preparada",
+          "priority": false,
+          "waveId": "OLA-ML-220",
+          "wmsRef": "INV-769220",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "TP-3005",
+              "quantity": 2
+            },
+            {
+              "sku": "TP-3004",
+              "quantity": 1
+            },
+            {
+              "sku": "TP-3003",
+              "quantity": 3
+            }
+          ],
+          "createdAt": "2026-12-02T18:09:16.048094-03:00",
+          "updatedAt": "2026-12-02T18:09:16.048094-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 510,
+          "companyId": 900026,
+          "externalRef": "48257769219",
+          "channel": "mercadolibre",
+          "source": "webhook",
+          "courier": "mercadoenvios",
+          "recipientName": "Joaquín Herrera",
+          "recipientPhone": "+56912349219",
+          "recipientEmail": "joaquín@correo.cl",
+          "addressLine": "Av. Pajaritos 2010",
+          "commune": "Maipú",
+          "regionCode": "RM",
+          "dispatchType": "express",
+          "warehouse": "principal",
+          "status": "picked",
+          "statusLabel": "Preparada",
+          "priority": false,
+          "waveId": "OLA-ML-219",
+          "wmsRef": "INV-769219",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "CB-2003",
+              "quantity": 3
+            },
+            {
+              "sku": "CB-2002",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-12-02T18:12:16.048094-03:00",
+          "updatedAt": "2026-12-02T18:12:16.048094-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 509,
+          "companyId": 900001,
+          "externalRef": "48257769218",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Javiera Morales",
+          "recipientPhone": "+56912349218",
+          "recipientEmail": "javiera@correo.cl",
+          "addressLine": "Irarrázaval 3450",
+          "commune": "Ñuñoa",
+          "regionCode": "RM",
+          "dispatchType": "retiro_oficina",
+          "warehouse": "principal",
+          "status": "picked",
+          "statusLabel": "Preparada",
+          "priority": false,
+          "waveId": "OLA-ML-218",
+          "wmsRef": "INV-769218",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "AO-1001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-02T18:15:16.048094-03:00",
+          "updatedAt": "2026-12-02T18:15:16.048094-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 508,
+          "companyId": 900027,
+          "externalRef": "48257769217",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Tomás Contreras",
+          "recipientPhone": "+56912349217",
+          "recipientEmail": "tomás@correo.cl",
+          "addressLine": "Av. Providencia 1208",
+          "commune": "Providencia",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "picked",
+          "statusLabel": "Preparada",
+          "priority": false,
+          "waveId": "OLA-ML-217",
+          "wmsRef": "INV-769217",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "TP-3002",
+              "quantity": 2
+            },
+            {
+              "sku": "TP-3001",
+              "quantity": 1
+            },
+            {
+              "sku": "TP-3006",
+              "quantity": 3
+            }
+          ],
+          "createdAt": "2026-12-02T18:18:16.048094-03:00",
+          "updatedAt": "2026-12-02T18:18:16.048094-03:00"
+        },
+        {
+          "packagesCount": 1,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 543,
+          "companyId": 900001,
+          "externalRef": "20007",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "Renato Fuentes",
+          "recipientPhone": "+56912340007",
+          "recipientEmail": "renato.fuentes@correo.cl",
+          "addressLine": "Av. Pajaritos 3030",
+          "commune": "Maipú",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "packing",
+          "statusLabel": "En empaque",
+          "priority": false,
+          "waveId": "OLA-AO-07",
+          "wmsRef": "INV-20007",
+          "validationAttempts": 0,
+          "claimedBy": 3,
+          "claimedByName": "Empaque Demo",
+          "claimedAt": "2026-12-02T19:19:16.048094-03:00",
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "AO-1004",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-12-02T19:09:16.048094-03:00",
+          "updatedAt": "2026-12-02T23:23:01.048094-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "office",
+            "status": "office"
+          },
+          "courierMaxPackages": 1,
+          "assignmentSituation": null,
+          "id": 507,
+          "companyId": 900026,
+          "externalRef": "48257769216",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "recibelo",
+          "recipientName": "Antonia Pérez",
+          "recipientPhone": "+56912349216",
+          "recipientEmail": "antonia@correo.cl",
+          "addressLine": "Av. Los Militares 5225",
+          "commune": "Las Condes",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "picked",
+          "statusLabel": "Preparada",
+          "priority": false,
+          "waveId": "OLA-AM-216",
+          "wmsRef": "INV-769216",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 2,
+          "items": [
+            {
+              "sku": "CB-2006",
+              "quantity": 3
+            },
+            {
+              "sku": "CB-2005",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-12-02T19:21:16.048094-03:00",
+          "updatedAt": "2026-12-03T00:09:25.765532-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "office",
+            "status": "office"
+          },
+          "courierMaxPackages": 1,
+          "assignmentSituation": null,
+          "id": 506,
+          "companyId": 900001,
+          "externalRef": "48257769215",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "recibelo",
+          "recipientName": "Benjamín Silva",
+          "recipientPhone": "+56912349215",
+          "recipientEmail": "benjamín@correo.cl",
+          "addressLine": "Av. Vitacura 3600",
+          "commune": "Vitacura",
+          "regionCode": "RM",
+          "dispatchType": "express",
+          "warehouse": "lo espejo",
+          "status": "picked",
+          "statusLabel": "Preparada",
+          "priority": false,
+          "waveId": "OLA-AM-215",
+          "wmsRef": "INV-769215",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 2,
+          "items": [
+            {
+              "sku": "AO-1004",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-02T19:24:16.048094-03:00",
+          "updatedAt": "2026-12-03T00:09:25.773566-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 505,
+          "companyId": 900027,
+          "externalRef": "48257769214",
+          "channel": "mercadolibre",
+          "source": "webhook",
+          "courier": "mercadoenvios",
+          "recipientName": "Fernanda Díaz",
+          "recipientPhone": "+56912349214",
+          "recipientEmail": "fernanda@correo.cl",
+          "addressLine": "Concha y Toro 1520",
+          "commune": "Puente Alto",
+          "regionCode": "RM",
+          "dispatchType": "retiro_oficina",
+          "warehouse": "principal",
+          "status": "picked",
+          "statusLabel": "Preparada",
+          "priority": false,
+          "waveId": "OLA-ML-214",
+          "wmsRef": "INV-769214",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 2,
+          "items": [
+            {
+              "sku": "TP-3005",
+              "quantity": 2
+            },
+            {
+              "sku": "TP-3004",
+              "quantity": 1
+            },
+            {
+              "sku": "TP-3003",
+              "quantity": 3
+            }
+          ],
+          "createdAt": "2026-12-02T19:27:16.048094-03:00",
+          "updatedAt": "2026-12-03T00:09:25.780288-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 504,
+          "companyId": 900026,
+          "externalRef": "48257769213",
+          "channel": "mercadolibre",
+          "source": "webhook",
+          "courier": "mercadoenvios",
+          "recipientName": "Matías González",
+          "recipientPhone": "+56912349213",
+          "recipientEmail": "matías@correo.cl",
+          "addressLine": "San Diego 845",
+          "commune": "Santiago",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "picked",
+          "statusLabel": "Preparada",
+          "priority": false,
+          "waveId": "OLA-ML-213",
+          "wmsRef": "INV-769213",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 2,
+          "items": [
+            {
+              "sku": "CB-2003",
+              "quantity": 3
+            },
+            {
+              "sku": "CB-2002",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-12-02T19:30:16.048094-03:00",
+          "updatedAt": "2026-12-03T00:09:25.785248-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 542,
+          "companyId": 900001,
+          "externalRef": "20006",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "Josefa Vargas",
+          "recipientPhone": "+56912340006",
+          "recipientEmail": "josefa.vargas@correo.cl",
+          "addressLine": "Av. La Florida 9100",
+          "commune": "La Florida",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "picked",
+          "statusLabel": "Preparada",
+          "priority": false,
+          "waveId": "OLA-AO-06",
+          "wmsRef": "INV-20006",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "AO-1005",
+              "quantity": 1
+            },
+            {
+              "sku": "AO-1003",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-02T19:54:16.048094-03:00",
+          "updatedAt": "2026-12-02T23:18:26.048094-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 541,
+          "companyId": 900001,
+          "externalRef": "20005",
+          "channel": "mercadolibre",
+          "source": "webhook",
+          "courier": "blueexpress",
+          "recipientName": "Ignacio Torres",
+          "recipientPhone": "+56912340005",
+          "recipientEmail": "ignacio.torres@correo.cl",
+          "addressLine": "Gran Avenida 4820",
+          "commune": "San Miguel",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "picked",
+          "statusLabel": "Preparada",
+          "priority": false,
+          "waveId": "OLA-AO-05",
+          "wmsRef": "INV-20005",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "AO-1001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-02T20:09:16.048094-03:00",
+          "updatedAt": "2026-12-02T23:20:56.048094-03:00"
+        }
+      ]
+    }
+  }
+}

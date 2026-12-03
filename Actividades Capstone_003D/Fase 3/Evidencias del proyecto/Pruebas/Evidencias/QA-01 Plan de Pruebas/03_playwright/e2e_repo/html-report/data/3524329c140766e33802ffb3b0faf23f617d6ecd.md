@@ -1,0 +1,185 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8] [cursor=pointer]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary "Menú principal" [ref=e13]:
+      - generic [ref=e14]:
+        - img "NexusWST" [ref=e16]
+        - generic [ref=e17]:
+          - strong [ref=e18]: WeStorage
+          - generic [ref=e19]: NexusWST
+        - button "Colapsar menú" [ref=e20] [cursor=pointer]:
+          - img [ref=e21] [cursor=pointer]
+      - navigation [ref=e23]:
+        - link "Home" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img [ref=e26] [cursor=pointer]
+          - generic [ref=e29] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e31]:
+          - img [ref=e32]
+          - generic [ref=e35]: Dashboard
+        - button "Órdenes" [ref=e37]:
+          - img [ref=e38]
+          - generic [ref=e41]: Órdenes
+          - img [ref=e42]
+        - button "Inventario" [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e56]: Inventario
+          - img [ref=e57]
+        - link "Recepciones" [disabled] [ref=e60]:
+          - img [ref=e61]
+          - generic [ref=e65]: Recepciones
+        - link "Productos" [ref=e67] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e68] [cursor=pointer]
+          - generic [ref=e73] [cursor=pointer]: Productos
+        - link "Facturación" [disabled] [ref=e75]:
+          - img [ref=e76]
+          - generic [ref=e78]: Facturación
+        - link "Logística" [disabled] [ref=e80]:
+          - img [ref=e81]
+          - generic [ref=e86]: Logística
+        - button "Clientes" [ref=e88]:
+          - img [ref=e89]
+          - generic [ref=e94]: Clientes
+          - img [ref=e95]
+        - link "Integraciones" [ref=e98] [cursor=pointer]:
+          - /url: /integraciones
+          - img [ref=e99] [cursor=pointer]
+          - generic [ref=e102] [cursor=pointer]: Integraciones
+        - link "Ayuda" [disabled] [ref=e104]:
+          - img [ref=e105]
+          - generic [ref=e108]: Ayuda
+        - button "Configuración" [ref=e110]:
+          - img [ref=e111]
+          - generic [ref=e114]: Configuración
+          - img [ref=e115]
+      - button "Menú de usuario" [ref=e118] [cursor=pointer]:
+        - img [ref=e120] [cursor=pointer]
+        - generic [ref=e123] [cursor=pointer]:
+          - strong [ref=e124] [cursor=pointer]: Admin Demo
+          - generic [ref=e125] [cursor=pointer]: Administrador
+        - img [ref=e126] [cursor=pointer]
+    - generic [ref=e130]:
+      - generic [ref=e131]:
+        - heading "Home" [level=1] [ref=e133]
+        - generic [ref=e134]:
+          - status [ref=e135]: ● En vivo
+          - button "Notificaciones" [ref=e137] [cursor=pointer]:
+            - img [ref=e138] [cursor=pointer]
+      - generic [ref=e141]:
+        - paragraph [ref=e142]: Bienvenido a NexusWST
+        - heading "Hola, Admin" [level=2] [ref=e143]:
+          - text: Hola, Admin
+          - generic [ref=e144]: 👋
+        - paragraph [ref=e145]: Aquí tienes un resumen de tu operación de hoy
+      - region "Resumen" [ref=e146]:
+        - generic [ref=e147]:
+          - link "Órdenes pendientes 6 En estado Pendiente Ver órdenes" [ref=e148] [cursor=pointer]:
+            - /url: /ordenes/todas/listado?status=pending
+            - generic [ref=e149] [cursor=pointer]:
+              - img [ref=e150] [cursor=pointer]
+              - text: Órdenes pendientes
+            - generic [ref=e153] [cursor=pointer]:
+              - strong [ref=e154] [cursor=pointer]: "6"
+              - generic [ref=e155] [cursor=pointer]: En estado Pendiente
+            - generic [ref=e156] [cursor=pointer]:
+              - text: Ver órdenes
+              - img [ref=e157] [cursor=pointer]
+          - link "Integraciones activas 11/15 Conexiones activas Ver integraciones" [ref=e159] [cursor=pointer]:
+            - /url: /integraciones
+            - generic [ref=e160] [cursor=pointer]:
+              - img [ref=e161] [cursor=pointer]
+              - text: Integraciones activas
+            - generic [ref=e164] [cursor=pointer]:
+              - strong [ref=e165] [cursor=pointer]: 11/15
+              - generic [ref=e166] [cursor=pointer]: Conexiones activas
+            - generic [ref=e167] [cursor=pointer]:
+              - text: Ver integraciones
+              - img [ref=e168] [cursor=pointer]
+          - link "Solicitudes de perfiles pendientes 5 Solicitudes por responder Ver solicitudes" [ref=e170] [cursor=pointer]:
+            - /url: /clientes/administracion?tab=solicitudes
+            - generic [ref=e171] [cursor=pointer]:
+              - img [ref=e172] [cursor=pointer]
+              - text: Solicitudes de perfiles pendientes
+            - generic [ref=e175] [cursor=pointer]:
+              - strong [ref=e176] [cursor=pointer]: "5"
+              - generic [ref=e177] [cursor=pointer]: Solicitudes por responder
+            - generic [ref=e178] [cursor=pointer]:
+              - text: Ver solicitudes
+              - img [ref=e179] [cursor=pointer]
+      - region "Acceso rápido" [ref=e181]:
+        - heading "Acceso rápido" [level=2] [ref=e182]
+        - paragraph [ref=e183]: Llega más rápido donde lo necesites
+        - navigation "Acceso rápido" [ref=e184]:
+          - link "Todas las órdenes" [ref=e185] [cursor=pointer]:
+            - /url: /ordenes/todas/listado
+            - img [ref=e186] [cursor=pointer]
+            - text: Todas las órdenes
+          - link "Órdenes manuales" [ref=e189] [cursor=pointer]:
+            - /url: /ordenes/todas/listado?origin=manual
+            - img [ref=e190] [cursor=pointer]
+            - text: Órdenes manuales
+          - link "Solicitudes" [ref=e192] [cursor=pointer]:
+            - /url: /clientes/administracion?tab=solicitudes
+            - img [ref=e193] [cursor=pointer]
+            - text: Solicitudes
+          - link "Registro de acciones" [ref=e196] [cursor=pointer]:
+            - /url: /ordenes/registro?tab=acciones
+            - img [ref=e197] [cursor=pointer]
+            - text: Registro de acciones
+          - link "Integraciones" [ref=e200] [cursor=pointer]:
+            - /url: /integraciones
+            - img [ref=e201] [cursor=pointer]
+            - text: Integraciones
+      - region "Recordatorios" [ref=e204]:
+        - generic [ref=e205]:
+          - heading "Recordatorios" [level=2] [ref=e206]
+          - paragraph [ref=e207]: Agrega notas y no olvides las tareas pendientes
+        - generic [ref=e208]:
+          - generic [ref=e209]:
+            - img [ref=e210]
+            - button "Nueva nota" [ref=e213] [cursor=pointer]:
+              - img [ref=e214] [cursor=pointer]
+              - text: Nueva nota
+          - list [ref=e216]:
+            - listitem [ref=e217]:
+              - generic [ref=e218] [cursor=pointer]:
+                - checkbox "Revisar órdenes con stock pendiente" [ref=e219]
+                - generic [ref=e220] [cursor=pointer]: Revisar órdenes con stock pendiente
+              - generic [ref=e221]: Hace 14 días
+              - 'button "Borrar nota: Revisar órdenes con stock pendiente" [ref=e222] [cursor=pointer]':
+                - img [ref=e223] [cursor=pointer]
+            - listitem [ref=e226]:
+              - generic [ref=e227] [cursor=pointer]:
+                - checkbox "Confirmar recepción en Bodega San Bernardo" [ref=e228]
+                - generic [ref=e229] [cursor=pointer]: Confirmar recepción en Bodega San Bernardo
+              - generic [ref=e230]: Hace 13 días
+              - 'button "Borrar nota: Confirmar recepción en Bodega San Bernardo" [ref=e231] [cursor=pointer]':
+                - img [ref=e232] [cursor=pointer]
+            - listitem [ref=e235]:
+              - generic [ref=e236] [cursor=pointer]:
+                - checkbox "Hablar con equipo de análisis por sugerencia en plataforma" [ref=e237]
+                - generic [ref=e238] [cursor=pointer]: Hablar con equipo de análisis por sugerencia en plataforma
+              - generic [ref=e239]: Hace 11 días
+              - 'button "Borrar nota: Hablar con equipo de análisis por sugerencia en plataforma" [ref=e240] [cursor=pointer]':
+                - img [ref=e241] [cursor=pointer]
+            - listitem [ref=e244]:
+              - generic [ref=e245] [cursor=pointer]:
+                - checkbox "Nota e2e 1796177104845" [ref=e246]
+                - generic [ref=e247] [cursor=pointer]: Nota e2e 1796177104845
+              - generic [ref=e248]: Mañana
+              - 'button "Borrar nota: Nota e2e 1796177104845" [ref=e249] [cursor=pointer]':
+                - img [ref=e250] [cursor=pointer]
+            - listitem [ref=e253]:
+              - generic [ref=e254] [cursor=pointer]:
+                - checkbox "Revisar integración WooCommerce" [checked] [ref=e255]
+                - generic [ref=e256] [cursor=pointer]: Revisar integración WooCommerce
+              - generic [ref=e257]: Hace 15 días
+              - 'button "Borrar nota: Revisar integración WooCommerce" [ref=e258] [cursor=pointer]':
+                - img [ref=e259] [cursor=pointer]
+```

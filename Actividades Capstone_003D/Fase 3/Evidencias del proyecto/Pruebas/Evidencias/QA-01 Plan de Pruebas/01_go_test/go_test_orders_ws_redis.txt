@@ -1,0 +1,12 @@
+TEST_REDIS_URL -> Redis base 15 (aislada de la base 0 operativa)
+=== RUN   TestWSTicketIsSingleUseAndExpires
+--- PASS: TestWSTicketIsSingleUseAndExpires (0.01s)
+=== RUN   TestWSHandshakeRejectsAccessToken
+--- PASS: TestWSHandshakeRejectsAccessToken (0.00s)
+=== RUN   TestWSTicketChecksProfileAgain
+--- PASS: TestWSTicketChecksProfileAgain (0.00s)
+=== RUN   TestWSTicketRedisDown
+--- PASS: TestWSTicketRedisDown (0.00s)
+PASS
+ok  	github.com/nexuswst/orders-service/internal/adapters/inbound/http	0.023s
+EXIT=0

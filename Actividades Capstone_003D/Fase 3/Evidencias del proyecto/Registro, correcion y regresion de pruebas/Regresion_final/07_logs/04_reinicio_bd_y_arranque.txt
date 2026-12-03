@@ -1,0 +1,83 @@
+# 02-12-2026 23:40:42 -0300 reinicio de la BD local (autorizado). El esquema keycloak no se toca.
+ Container nexuswst-frontend-1 Stopping 
+ Container nexuswst-core-1 Stopping 
+ Container nexuswst-orders-1 Stopping 
+ Container nexuswst-frontend-1 Stopped 
+ Container nexuswst-orders-1 Stopped 
+ Container nexuswst-core-1 Stopped 
+-- redis: FLUSHDB base 0
+OK
+-- DROP/CREATE schema public
+NOTICE:  drop cascades to 47 other objects
+DETAIL:  drop cascades to extension pgcrypto
+drop cascades to extension citext
+drop cascades to table schema_migrations_core
+drop cascades to table companies
+drop cascades to table users
+drop cascades to table user_companies
+drop cascades to table products
+drop cascades to table regions
+drop cascades to table couriers
+drop cascades to table role_modules
+drop cascades to table user_audit
+drop cascades to table communes
+drop cascades to table schema_migrations_orders
+drop cascades to table orders
+drop cascades to table order_items
+drop cascades to table order_events
+drop cascades to table stock_committed
+drop cascades to table job_outbox
+drop cascades to table webhook_inbox
+drop cascades to table order_packages
+drop cascades to table order_documents
+drop cascades to table order_imports
+drop cascades to table wave_rules
+drop cascades to table courier_settings
+drop cascades to table courier_coverage
+drop cascades to table manifests
+drop cascades to table manifest_lines
+drop cascades to table manifest_scans
+drop cascades to table tracking_events
+drop cascades to table integrations
+drop cascades to table notifications
+drop cascades to table notification_reads
+drop cascades to view v_order_history
+drop cascades to table user_notes
+drop cascades to table ops_settings
+drop cascades to table cutoffs
+drop cascades to table cutoff_couriers
+drop cascades to table order_labels
+drop cascades to table kit_components
+drop cascades to view v_product_waves
+drop cascades to view v_company_waves
+drop cascades to table order_stock_lines
+drop cascades to table profile_requests
+drop cascades to view activity_log
+drop cascades to function order_status_changed_at(bigint,text,timestamp with time zone,timestamp with time zone)
+drop cascades to function orders_status_changed_at_trg()
+drop cascades to function order_events_status_changed_at_trg()
+DROP SCHEMA
+CREATE SCHEMA
+CREATE EXTENSION
+CREATE EXTENSION
+REVOKE
+-- up (migraciones desde cero, seed-dev, imágenes prod)
+ Container nexuswst-postgres-1 Running 
+ Container nexuswst-redis-1 Running 
+ Container nexuswst-orders-1 Recreate 
+ Container nexuswst-core-1 Recreate 
+ Container nexuswst-frontend-1 Recreate 
+ Container nexuswst-frontend-1 Recreated 
+ Container nexuswst-core-1 Recreated 
+ Container nexuswst-orders-1 Recreated 
+ Container nexuswst-postgres-1 Healthy 
+ Container nexuswst-redis-1 Healthy 
+ Container nexuswst-frontend-1 Started 
+ Container nexuswst-migrate-core-1 Started 
+ Container nexuswst-migrate-core-1 Exited 
+ Container nexuswst-migrate-orders-1 Started 
+ Container nexuswst-seed-dev-1 Started 
+ Container nexuswst-seed-dev-1 Exited 
+ Container nexuswst-migrate-orders-1 Exited 
+ Container nexuswst-core-1 Started 
+ Container nexuswst-orders-1 Started 

@@ -1,0 +1,13 @@
+== VAL_30 2026-12-01T23:47:32-03:00: recrear orders con WMS_SIMULATE_DOWN=true (override test/qa/compose.val30-invas-caido.yml)
+ Container nexuswst-migrate-orders-1 Exited 
+ Container nexuswst-orders-1 Starting 
+ Container nexuswst-orders-1 Started 
+orders: healthy
+WMS_SIMULATE_DOWN=true
+== 2026-12-01T23:50:46-03:00: restaurar orders con la configuración normal (docker compose up -d orders)
+ Container nexuswst-migrate-orders-1 Exited 
+ Container nexuswst-orders-1 Starting 
+ Container nexuswst-orders-1 Started 
+orders: healthy
+WMS_SIMULATE_DOWN=false
+2026-12-02T00:11:36-03:00 DROP DATABASE nexuswst_qa (copia aislada usada solo por go test)

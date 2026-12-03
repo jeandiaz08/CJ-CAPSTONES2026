@@ -1,0 +1,19 @@
+# Verificación de imágenes de producción (target prod), 2026-12-02T02:39:23-03:00
+--- binario core (imagen nexuswst-core:seg-prod-2026-12-02)
+--- binario orders (imagen nexuswst-orders:seg-prod-2026-12-02)
+== /b/core-api
+/b/core-api: go1.26.11
+	dep	github.com/jackc/pgx/v5	v5.9.2	h1:3ZhOzMWnR4yJ+RW1XImIPsD1aNSz4T4fyP7zlQb56hw=
+	dep	golang.org/x/sync	v0.22.0	h1:SZjpbeLmrCk4xhRSZFNZW5gFUeCeFgjekvI/+gfScek=
+	dep	golang.org/x/text	v0.41.0	h1:vz/seA0lnX87Othu2f/0L24RcgrXD9/YFTSuGjj3rH8=
+== /b/orders-api
+/b/orders-api: go1.26.11
+	dep	github.com/jackc/pgx/v5	v5.9.2	h1:3ZhOzMWnR4yJ+RW1XImIPsD1aNSz4T4fyP7zlQb56hw=
+	dep	golang.org/x/sync	v0.22.0	h1:SZjpbeLmrCk4xhRSZFNZW5gFUeCeFgjekvI/+gfScek=
+	dep	golang.org/x/text	v0.41.0	h1:vz/seA0lnX87Othu2f/0L24RcgrXD9/YFTSuGjj3rH8=
+(lectura con go version -m desde golang:1.26.11-alpine; binarios extraídos de /app/api de cada imagen prod)
+--- frontend standalone
+v22.23.5
+next 16.4.6
+paquetes playwright/vitest/happy-dom en la imagen:
+(ninguno)

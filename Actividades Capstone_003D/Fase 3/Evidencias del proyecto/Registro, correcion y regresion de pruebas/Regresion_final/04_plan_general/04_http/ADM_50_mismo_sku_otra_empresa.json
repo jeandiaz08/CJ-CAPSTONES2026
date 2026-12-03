@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-03T03:25:52.336Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/products",
+    "body": {
+      "companyId": 1,
+      "sku": "QA-ART-2612030324",
+      "description": "Mismo SKU en otra empresa",
+      "type": "simple",
+      "waveCode": null
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "id": 233,
+      "companyId": 1,
+      "companyName": "Empresa Demo Uno SpA",
+      "sku": "QA-ART-2612030324",
+      "description": "Mismo SKU en otra empresa",
+      "type": "simple",
+      "active": true,
+      "waveCode": null,
+      "createdAt": "2026-12-03T00:25:52.332273-03:00",
+      "updatedAt": "2026-12-03T00:25:52.332273-03:00",
+      "updatedBy": "Admin Demo"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-02T02:54:33.198Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/products/2258/components"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "components": [
+        {
+          "productId": 2240,
+          "sku": "AO-1001",
+          "description": "Mochila Wilson 18 verde, estética deportiva",
+          "quantity": 1
+        },
+        {
+          "productId": 2241,
+          "sku": "AO-1002",
+          "description": "Botella térmica 750 ml",
+          "quantity": 1
+        }
+      ],
+      "kit": {
+        "id": 2258,
+        "companyId": 900001,
+        "sku": "AO-KIT-01",
+        "description": "Kit trekking: mochila y botella térmica",
+        "type": "kit",
+        "active": true,
+        "waveCode": null,
+        "createdAt": "2026-11-17T17:16:51.266824-03:00"
+      }
+    }
+  }
+}

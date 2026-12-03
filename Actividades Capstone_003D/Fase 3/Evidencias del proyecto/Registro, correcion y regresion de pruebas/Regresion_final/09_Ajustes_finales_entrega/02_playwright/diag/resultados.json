@@ -1,0 +1,116 @@
+{
+  "config": {
+    "configFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\playwright.ajustes.config.ts",
+    "rootDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs-ajustes",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\ajustes_finales_entrega\\02_playwright\\diag\\resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/evidencias/ajustes_finales_entrega/02_playwright/diag/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs-ajustes",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "zz.spec.ts",
+      "file": "zz.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "diag",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7519,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "DIV#devtools-indicator id,data-nextjs-toast,class,style 0x0 block op1\nDIV# style 0x0 block op1\nDIV# data-next-badge-root,style 0x0 none op1\nDIV# data-next-badge,data-error,data-insights-only,data-error-expanded,data-status,data-animate,style 0x0 flex op1\nDIV#  0x0 flex op1\nDIV# data-issues,data-toast-pill 0x0 flex op1\nBUTTON# data-issues-open,aria-label 0x0 flex op1\nDIV# data-disabled-icon 0x0 flex op1\nsvg# width,height,viewBox,fill,xmlns 0x0 block op1\npath# fill-rule,clip-rule,d,fill 0x0 inline op1\nDIV# data-issues-count-animation,data-animate 0x0 grid op1\nDIV# aria-hidden,data-issues-count-exit 0x0 block op0\nDIV# data-issues-count,data-issues-count-enter 0x0 block op1\nDIV#  0x0 block op1\nBUTTON# data-issues-collapse,aria-label 0x0 flex op1\nsvg# width,height,viewBox,fill,xmlns,data-cross 0x0 block op1\npath# fill-rule,clip-rule,d,fill 0x0 inline op1\nDIV# aria-hidden,data-dot 0x0 block op1\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T04:56:47.894Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e879ef10a081cecf0f2f-9ac10f77fc3ad25d5e45",
+          "file": "zz.spec.ts",
+          "line": 3,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T04:56:46.535Z",
+    "duration": 9383.914,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

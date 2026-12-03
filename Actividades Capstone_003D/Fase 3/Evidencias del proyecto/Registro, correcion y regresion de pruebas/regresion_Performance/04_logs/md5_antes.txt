@@ -1,0 +1,4 @@
+cf075b22ddd1f636cfaf7024755e6ff5 *docs/Pruebas estres y volumen NexusWSTv1.0.xlsx
+7fd4995ee2cdf73772143175c63ad21b *docs/Registro defectos NexusWST v1.0 (1).xlsx
+7fd4995ee2cdf73772143175c63ad21b *docs/sep/Registro defectos NexusWST v1.0 (1) - respaldo antes Fase 3 rendimiento.xlsx
+2b060d799ddb55b8ae81f7b0842caf19 *docs/sep/Registro defectos NexusWST v1.0 (1) - respaldo antes Fase 3 rendimiento.xlsx  (respaldo actualizado tras cierre de Excel: solo cambió el orden de hojas)

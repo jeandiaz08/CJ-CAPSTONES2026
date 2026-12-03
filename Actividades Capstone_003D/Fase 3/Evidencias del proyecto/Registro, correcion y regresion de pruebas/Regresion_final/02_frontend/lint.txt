@@ -1,0 +1,12 @@
+# 02-12-2026 23:39:35 -0300 · commit 85ada2d · contenedor frontend dev (node v22.23.5)
+
+> nexuswst-frontend@0.1.0 lint
+> eslint .
+
+
+/app/src/components/Sidebar.tsx
+  19:286  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+✖ 1 problem (0 errors, 1 warning)
+
+exit 0

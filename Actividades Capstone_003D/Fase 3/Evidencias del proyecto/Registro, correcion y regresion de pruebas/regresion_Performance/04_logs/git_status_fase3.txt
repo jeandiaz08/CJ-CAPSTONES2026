@@ -1,0 +1,11 @@
+ M frontend-web/src/features/home/components/HomeView.tsx
+ M frontend-web/src/features/packing/hooks/usePackingQueue.ts
+ M frontend-web/src/features/registry/hooks/useActivity.ts
+ M frontend-web/src/features/registry/hooks/useRegistry.ts
+ M frontend-web/src/hooks/useOrders.ts
+ M frontend-web/src/hooks/useOrdersSocket.ts
+ M frontend-web/src/hooks/usePreparedCount.ts
+ M frontend-web/tests/home.test.jsx
+?? frontend-web/tests/orders-socket.test.jsx
+jean_dev
+b0dee36 fix(security): patch vulnerable dependencies and harden security headers

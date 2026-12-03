@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-02T02:40:22.479Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/orders/4723/label"
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "document": {
+        "id": 952,
+        "orderId": 4723,
+        "kind": "etiqueta",
+        "filename": "etiqueta-blueexpress-4723.pdf",
+        "contentType": "application/pdf",
+        "sizeBytes": 918,
+        "sha256": "d44ab77e2e252d7c10a21ed2b9a9aa34e20cbeec7ba4e9afffa9170cb3471cdc",
+        "uploadedBy": "system:courier",
+        "uploadedAt": "2026-12-01T23:39:56.050923-03:00"
+      },
+      "downloadPath": "/v1/orders/4723/documents/952/download",
+      "label": {
+        "strategy": "api",
+        "status": "ready",
+        "trackingCode": "SIMBLU004723",
+        "documentId": 952,
+        "downloadPath": "/v1/orders/4723/documents/952/download"
+      }
+    }
+  }
+}

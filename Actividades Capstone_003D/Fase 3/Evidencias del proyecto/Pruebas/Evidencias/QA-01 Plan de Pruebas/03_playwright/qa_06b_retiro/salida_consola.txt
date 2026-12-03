@@ -1,0 +1,41 @@
+
+Running 3 tests using 1 worker
+
+  x  1 ..\test\qa\specs\06-retiro.spec.ts:12:7 › Retiro y entrega › RET_70 (comprobación) las entregadas no quedan en la lista (1ms)
+  -  2 ..\test\qa\specs\06-retiro.spec.ts:167:7 › Retiro y entrega › RET_30 Recíbelo (Buscar en oficina) se puede seleccionar sin etiqueta
+  -  3 ..\test\qa\specs\06-retiro.spec.ts:178:7 › Retiro y entrega › RET_80 informar problema de cobertura
+
+
+  1) ..\test\qa\specs\06-retiro.spec.ts:12:7 › Retiro y entrega › RET_70 (comprobación) las entregadas no quedan en la lista 
+
+    TypeError: Cannot read properties of undefined (reading 'id')
+
+      36 |     a = list.find((o) => o.externalRef === A)!;
+      37 |     b = list.find((o) => o.externalRef === B)!;
+    > 38 |     codesA = (det((await api("GET", `/v1/orders/${a.id}`)).body).packages as { code: string }[]).map((p) => p.code);
+         |                                                     ^
+      39 |     codesB = (det((await api("GET", `/v1/orders/${b.id}`)).body).packages as { code: string }[]).map((p) => p.code);
+      40 |     page = await (await browser.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+      41 |     await login(page, "jefe@nexus.local");
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\06-retiro.spec.ts:38:53
+
+    TypeError: Cannot read properties of undefined (reading 'context')
+
+      41 |     await login(page, "jefe@nexus.local");
+      42 |   });
+    > 43 |   test.afterAll(async () => page.context().close());
+         |                                  ^
+      44 |
+      45 |   test("RET_10 couriers y conteo", async () => {
+      46 |     await page.goto("/ordenes/retiro");
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\06-retiro.spec.ts:43:34
+
+  1 failed
+    ..\test\qa\specs\06-retiro.spec.ts:12:7 › Retiro y entrega › RET_70 (comprobación) las entregadas no quedan en la lista 
+  2 did not run
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_06b_retiro\html-report[39m
+[36m[39m
+EXIT=1

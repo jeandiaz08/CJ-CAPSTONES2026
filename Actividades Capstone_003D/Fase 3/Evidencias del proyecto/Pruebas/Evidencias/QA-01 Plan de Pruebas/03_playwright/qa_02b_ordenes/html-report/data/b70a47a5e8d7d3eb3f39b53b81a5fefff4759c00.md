@@ -1,0 +1,376 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8] [cursor=pointer]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary "Menú principal" [ref=e13]:
+      - generic [ref=e14]:
+        - img "NexusWST" [ref=e16]
+        - generic [ref=e17]:
+          - strong [ref=e18]: WeStorage
+          - generic [ref=e19]: NexusWST
+        - button "Colapsar menú" [ref=e20] [cursor=pointer]:
+          - img [ref=e21] [cursor=pointer]
+      - navigation [ref=e23]:
+        - link "Home" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img [ref=e26] [cursor=pointer]
+          - generic [ref=e29] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e31]:
+          - img [ref=e32]
+          - generic [ref=e35]: Dashboard
+        - button "Órdenes" [ref=e37]:
+          - img [ref=e38]
+          - generic [ref=e41]: Órdenes
+          - img [ref=e42]
+        - button "Inventario" [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e56]: Inventario
+          - img [ref=e57]
+        - link "Recepciones" [disabled] [ref=e60]:
+          - img [ref=e61]
+          - generic [ref=e65]: Recepciones
+        - link "Productos" [ref=e67] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e68] [cursor=pointer]
+          - generic [ref=e73] [cursor=pointer]: Productos
+        - link "Logística" [disabled] [ref=e75]:
+          - img [ref=e76]
+          - generic [ref=e81]: Logística
+        - link "Ayuda" [disabled] [ref=e83]:
+          - img [ref=e84]
+          - generic [ref=e87]: Ayuda
+      - button "Menú de usuario" [ref=e89] [cursor=pointer]:
+        - img [ref=e91] [cursor=pointer]
+        - generic [ref=e94] [cursor=pointer]:
+          - strong [ref=e95] [cursor=pointer]: Jefe de Operaciones Demo
+          - generic [ref=e96] [cursor=pointer]: Jefe de Operaciones
+        - img [ref=e97] [cursor=pointer]
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - heading "Órdenes" [level=1] [ref=e104]
+        - generic [ref=e105]:
+          - status [ref=e106]: ● En vivo
+          - button "Notificaciones" [ref=e108] [cursor=pointer]:
+            - img [ref=e109] [cursor=pointer]
+      - navigation "Vistas de órdenes" [ref=e112]:
+        - link "Listado" [ref=e113] [cursor=pointer]:
+          - /url: /ordenes/todas/listado
+        - link "Asignación de órdenes" [ref=e114] [cursor=pointer]:
+          - /url: /ordenes/todas/asignacion
+      - generic [ref=e115]:
+        - button "Pendiente 6" [ref=e116] [cursor=pointer]:
+          - generic [ref=e117] [cursor=pointer]: Pendiente
+          - generic [ref=e118] [cursor=pointer]:
+            - strong [ref=e119] [cursor=pointer]: "6"
+            - img [ref=e120] [cursor=pointer]
+        - button "En preparación 0" [ref=e124] [cursor=pointer]:
+          - generic [ref=e125] [cursor=pointer]: En preparación
+          - generic [ref=e126] [cursor=pointer]:
+            - strong [ref=e127] [cursor=pointer]: "0"
+            - img [ref=e128] [cursor=pointer]
+        - button "En empaque 5" [ref=e132] [cursor=pointer]:
+          - generic [ref=e133] [cursor=pointer]: En empaque
+          - generic [ref=e134] [cursor=pointer]:
+            - strong [ref=e135] [cursor=pointer]: "5"
+            - img [ref=e136] [cursor=pointer]
+        - button "Lista para retiro 6" [ref=e140] [cursor=pointer]:
+          - generic [ref=e141] [cursor=pointer]: Lista para retiro
+          - generic [ref=e142] [cursor=pointer]:
+            - strong [ref=e143] [cursor=pointer]: "6"
+            - img [ref=e144] [cursor=pointer]
+        - button "Incidencias 10" [active] [ref=e147] [cursor=pointer]:
+          - generic [ref=e148] [cursor=pointer]: Incidencias
+          - generic [ref=e149] [cursor=pointer]:
+            - strong [ref=e150] [cursor=pointer]: "10"
+            - img [ref=e151] [cursor=pointer]
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - generic [ref=e155]: Buscar n° de orden
+          - textbox "Buscar n° de orden" [ref=e156]
+        - button "Filtros" [ref=e157] [cursor=pointer]:
+          - img [ref=e158] [cursor=pointer]
+          - text: Filtros
+        - button "Limpiar filtros" [ref=e160] [cursor=pointer]:
+          - img [ref=e161] [cursor=pointer]
+          - text: Limpiar filtros
+        - button "Excel acciones" [ref=e166] [cursor=pointer]:
+          - img [ref=e167] [cursor=pointer]
+          - text: Excel acciones
+        - button "Nueva orden" [ref=e170] [cursor=pointer]:
+          - img [ref=e171] [cursor=pointer]
+          - text: Nueva orden
+        - button "Acciones" [disabled] [ref=e174]:
+          - img [ref=e175]
+          - text: Acciones
+      - generic [ref=e179]:
+        - region "Listado de órdenes" [ref=e180]:
+          - table [ref=e182]:
+            - rowgroup [ref=e183]:
+              - row "Seleccionar todas las órdenes de la página N° orden Cliente Origen Courier Bultos Estado Fecha" [ref=e184]:
+                - cell "Seleccionar todas las órdenes de la página" [ref=e185]:
+                  - checkbox "Seleccionar todas las órdenes de la página" [ref=e186] [cursor=pointer]
+                - cell "N° orden" [ref=e187]
+                - cell "Cliente" [ref=e188]
+                - cell "Origen" [ref=e189]
+                - cell "Courier" [ref=e190]
+                - cell "Bultos" [ref=e191]
+                - cell "Estado" [ref=e192]
+                - cell "Fecha" [ref=e193]
+            - rowgroup [ref=e194]:
+              - row "Seleccionar orden 6350 Ver detalle de orden 6350 TecnoPlus SpA (demo) Carga masiva Starken 0 Validada 30/11/2026 23:50 hrs" [ref=e195] [cursor=pointer]:
+                - cell "Seleccionar orden 6350" [ref=e196] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6350" [ref=e197] [cursor=pointer]
+                - cell "Ver detalle de orden 6350" [ref=e198] [cursor=pointer]:
+                  - button "Ver detalle de orden 6350" [ref=e201] [cursor=pointer]: QA-VOL-01485
+                - cell "TecnoPlus SpA (demo)" [ref=e202] [cursor=pointer]
+                - cell "Carga masiva" [ref=e204] [cursor=pointer]
+                - cell "Starken" [ref=e205] [cursor=pointer]
+                - cell "0" [ref=e206] [cursor=pointer]
+                - cell "Validada" [ref=e207] [cursor=pointer]:
+                  - generic [ref=e208] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e209] [cursor=pointer]
+              - row "Seleccionar orden 6349 Ver detalle de orden 6349 TecnoPlus SpA (demo) Carga masiva BlueExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e210] [cursor=pointer]:
+                - cell "Seleccionar orden 6349" [ref=e211] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6349" [ref=e212] [cursor=pointer]
+                - cell "Ver detalle de orden 6349" [ref=e213] [cursor=pointer]:
+                  - button "Ver detalle de orden 6349" [ref=e216] [cursor=pointer]: QA-VOL-01484
+                - cell "TecnoPlus SpA (demo)" [ref=e217] [cursor=pointer]
+                - cell "Carga masiva" [ref=e219] [cursor=pointer]
+                - cell "BlueExpress" [ref=e220] [cursor=pointer]
+                - cell "0" [ref=e221] [cursor=pointer]
+                - cell "Validada" [ref=e222] [cursor=pointer]:
+                  - generic [ref=e223] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e224] [cursor=pointer]
+              - row "Seleccionar orden 6348 Ver detalle de orden 6348 TecnoPlus SpA (demo) Carga masiva ChileExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e225] [cursor=pointer]:
+                - cell "Seleccionar orden 6348" [ref=e226] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6348" [ref=e227] [cursor=pointer]
+                - cell "Ver detalle de orden 6348" [ref=e228] [cursor=pointer]:
+                  - button "Ver detalle de orden 6348" [ref=e231] [cursor=pointer]: QA-VOL-01483
+                - cell "TecnoPlus SpA (demo)" [ref=e232] [cursor=pointer]
+                - cell "Carga masiva" [ref=e234] [cursor=pointer]
+                - cell "ChileExpress" [ref=e235] [cursor=pointer]
+                - cell "0" [ref=e236] [cursor=pointer]
+                - cell "Validada" [ref=e237] [cursor=pointer]:
+                  - generic [ref=e238] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e239] [cursor=pointer]
+              - row "Seleccionar orden 6347 Ver detalle de orden 6347 TecnoPlus SpA (demo) Carga masiva Starken 0 Validada 30/11/2026 23:50 hrs" [ref=e240] [cursor=pointer]:
+                - cell "Seleccionar orden 6347" [ref=e241] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6347" [ref=e242] [cursor=pointer]
+                - cell "Ver detalle de orden 6347" [ref=e243] [cursor=pointer]:
+                  - button "Ver detalle de orden 6347" [ref=e246] [cursor=pointer]: QA-VOL-01482
+                - cell "TecnoPlus SpA (demo)" [ref=e247] [cursor=pointer]
+                - cell "Carga masiva" [ref=e249] [cursor=pointer]
+                - cell "Starken" [ref=e250] [cursor=pointer]
+                - cell "0" [ref=e251] [cursor=pointer]
+                - cell "Validada" [ref=e252] [cursor=pointer]:
+                  - generic [ref=e253] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e254] [cursor=pointer]
+              - row "Seleccionar orden 6346 Ver detalle de orden 6346 TecnoPlus SpA (demo) Carga masiva BlueExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e255] [cursor=pointer]:
+                - cell "Seleccionar orden 6346" [ref=e256] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6346" [ref=e257] [cursor=pointer]
+                - cell "Ver detalle de orden 6346" [ref=e258] [cursor=pointer]:
+                  - button "Ver detalle de orden 6346" [ref=e261] [cursor=pointer]: QA-VOL-01481
+                - cell "TecnoPlus SpA (demo)" [ref=e262] [cursor=pointer]
+                - cell "Carga masiva" [ref=e264] [cursor=pointer]
+                - cell "BlueExpress" [ref=e265] [cursor=pointer]
+                - cell "0" [ref=e266] [cursor=pointer]
+                - cell "Validada" [ref=e267] [cursor=pointer]:
+                  - generic [ref=e268] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e269] [cursor=pointer]
+              - row "Seleccionar orden 6345 Ver detalle de orden 6345 TecnoPlus SpA (demo) Carga masiva ChileExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e270] [cursor=pointer]:
+                - cell "Seleccionar orden 6345" [ref=e271] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6345" [ref=e272] [cursor=pointer]
+                - cell "Ver detalle de orden 6345" [ref=e273] [cursor=pointer]:
+                  - button "Ver detalle de orden 6345" [ref=e276] [cursor=pointer]: QA-VOL-01480
+                - cell "TecnoPlus SpA (demo)" [ref=e277] [cursor=pointer]
+                - cell "Carga masiva" [ref=e279] [cursor=pointer]
+                - cell "ChileExpress" [ref=e280] [cursor=pointer]
+                - cell "0" [ref=e281] [cursor=pointer]
+                - cell "Validada" [ref=e282] [cursor=pointer]:
+                  - generic [ref=e283] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e284] [cursor=pointer]
+              - row "Seleccionar orden 6344 Ver detalle de orden 6344 TecnoPlus SpA (demo) Carga masiva Starken 0 Validada 30/11/2026 23:50 hrs" [ref=e285] [cursor=pointer]:
+                - cell "Seleccionar orden 6344" [ref=e286] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6344" [ref=e287] [cursor=pointer]
+                - cell "Ver detalle de orden 6344" [ref=e288] [cursor=pointer]:
+                  - button "Ver detalle de orden 6344" [ref=e291] [cursor=pointer]: QA-VOL-01479
+                - cell "TecnoPlus SpA (demo)" [ref=e292] [cursor=pointer]
+                - cell "Carga masiva" [ref=e294] [cursor=pointer]
+                - cell "Starken" [ref=e295] [cursor=pointer]
+                - cell "0" [ref=e296] [cursor=pointer]
+                - cell "Validada" [ref=e297] [cursor=pointer]:
+                  - generic [ref=e298] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e299] [cursor=pointer]
+              - row "Seleccionar orden 6343 Ver detalle de orden 6343 TecnoPlus SpA (demo) Carga masiva BlueExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e300] [cursor=pointer]:
+                - cell "Seleccionar orden 6343" [ref=e301] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6343" [ref=e302] [cursor=pointer]
+                - cell "Ver detalle de orden 6343" [ref=e303] [cursor=pointer]:
+                  - button "Ver detalle de orden 6343" [ref=e306] [cursor=pointer]: QA-VOL-01478
+                - cell "TecnoPlus SpA (demo)" [ref=e307] [cursor=pointer]
+                - cell "Carga masiva" [ref=e309] [cursor=pointer]
+                - cell "BlueExpress" [ref=e310] [cursor=pointer]
+                - cell "0" [ref=e311] [cursor=pointer]
+                - cell "Validada" [ref=e312] [cursor=pointer]:
+                  - generic [ref=e313] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e314] [cursor=pointer]
+              - row "Seleccionar orden 6342 Ver detalle de orden 6342 TecnoPlus SpA (demo) Carga masiva ChileExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e315] [cursor=pointer]:
+                - cell "Seleccionar orden 6342" [ref=e316] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6342" [ref=e317] [cursor=pointer]
+                - cell "Ver detalle de orden 6342" [ref=e318] [cursor=pointer]:
+                  - button "Ver detalle de orden 6342" [ref=e321] [cursor=pointer]: QA-VOL-01477
+                - cell "TecnoPlus SpA (demo)" [ref=e322] [cursor=pointer]
+                - cell "Carga masiva" [ref=e324] [cursor=pointer]
+                - cell "ChileExpress" [ref=e325] [cursor=pointer]
+                - cell "0" [ref=e326] [cursor=pointer]
+                - cell "Validada" [ref=e327] [cursor=pointer]:
+                  - generic [ref=e328] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e329] [cursor=pointer]
+              - row "Seleccionar orden 6341 Ver detalle de orden 6341 TecnoPlus SpA (demo) Carga masiva Starken 0 Validada 30/11/2026 23:50 hrs" [ref=e330] [cursor=pointer]:
+                - cell "Seleccionar orden 6341" [ref=e331] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6341" [ref=e332] [cursor=pointer]
+                - cell "Ver detalle de orden 6341" [ref=e333] [cursor=pointer]:
+                  - button "Ver detalle de orden 6341" [ref=e336] [cursor=pointer]: QA-VOL-01476
+                - cell "TecnoPlus SpA (demo)" [ref=e337] [cursor=pointer]
+                - cell "Carga masiva" [ref=e339] [cursor=pointer]
+                - cell "Starken" [ref=e340] [cursor=pointer]
+                - cell "0" [ref=e341] [cursor=pointer]
+                - cell "Validada" [ref=e342] [cursor=pointer]:
+                  - generic [ref=e343] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e344] [cursor=pointer]
+              - row "Seleccionar orden 6340 Ver detalle de orden 6340 TecnoPlus SpA (demo) Carga masiva BlueExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e345] [cursor=pointer]:
+                - cell "Seleccionar orden 6340" [ref=e346] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6340" [ref=e347] [cursor=pointer]
+                - cell "Ver detalle de orden 6340" [ref=e348] [cursor=pointer]:
+                  - button "Ver detalle de orden 6340" [ref=e351] [cursor=pointer]: QA-VOL-01475
+                - cell "TecnoPlus SpA (demo)" [ref=e352] [cursor=pointer]
+                - cell "Carga masiva" [ref=e354] [cursor=pointer]
+                - cell "BlueExpress" [ref=e355] [cursor=pointer]
+                - cell "0" [ref=e356] [cursor=pointer]
+                - cell "Validada" [ref=e357] [cursor=pointer]:
+                  - generic [ref=e358] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e359] [cursor=pointer]
+              - row "Seleccionar orden 6339 Ver detalle de orden 6339 TecnoPlus SpA (demo) Carga masiva ChileExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e360] [cursor=pointer]:
+                - cell "Seleccionar orden 6339" [ref=e361] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6339" [ref=e362] [cursor=pointer]
+                - cell "Ver detalle de orden 6339" [ref=e363] [cursor=pointer]:
+                  - button "Ver detalle de orden 6339" [ref=e366] [cursor=pointer]: QA-VOL-01474
+                - cell "TecnoPlus SpA (demo)" [ref=e367] [cursor=pointer]
+                - cell "Carga masiva" [ref=e369] [cursor=pointer]
+                - cell "ChileExpress" [ref=e370] [cursor=pointer]
+                - cell "0" [ref=e371] [cursor=pointer]
+                - cell "Validada" [ref=e372] [cursor=pointer]:
+                  - generic [ref=e373] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e374] [cursor=pointer]
+              - row "Seleccionar orden 6338 Ver detalle de orden 6338 TecnoPlus SpA (demo) Carga masiva Starken 0 Validada 30/11/2026 23:50 hrs" [ref=e375] [cursor=pointer]:
+                - cell "Seleccionar orden 6338" [ref=e376] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6338" [ref=e377] [cursor=pointer]
+                - cell "Ver detalle de orden 6338" [ref=e378] [cursor=pointer]:
+                  - button "Ver detalle de orden 6338" [ref=e381] [cursor=pointer]: QA-VOL-01473
+                - cell "TecnoPlus SpA (demo)" [ref=e382] [cursor=pointer]
+                - cell "Carga masiva" [ref=e384] [cursor=pointer]
+                - cell "Starken" [ref=e385] [cursor=pointer]
+                - cell "0" [ref=e386] [cursor=pointer]
+                - cell "Validada" [ref=e387] [cursor=pointer]:
+                  - generic [ref=e388] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e389] [cursor=pointer]
+              - row "Seleccionar orden 6337 Ver detalle de orden 6337 TecnoPlus SpA (demo) Carga masiva BlueExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e390] [cursor=pointer]:
+                - cell "Seleccionar orden 6337" [ref=e391] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6337" [ref=e392] [cursor=pointer]
+                - cell "Ver detalle de orden 6337" [ref=e393] [cursor=pointer]:
+                  - button "Ver detalle de orden 6337" [ref=e396] [cursor=pointer]: QA-VOL-01472
+                - cell "TecnoPlus SpA (demo)" [ref=e397] [cursor=pointer]
+                - cell "Carga masiva" [ref=e399] [cursor=pointer]
+                - cell "BlueExpress" [ref=e400] [cursor=pointer]
+                - cell "0" [ref=e401] [cursor=pointer]
+                - cell "Validada" [ref=e402] [cursor=pointer]:
+                  - generic [ref=e403] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e404] [cursor=pointer]
+              - row "Seleccionar orden 6336 Ver detalle de orden 6336 TecnoPlus SpA (demo) Carga masiva ChileExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e405] [cursor=pointer]:
+                - cell "Seleccionar orden 6336" [ref=e406] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6336" [ref=e407] [cursor=pointer]
+                - cell "Ver detalle de orden 6336" [ref=e408] [cursor=pointer]:
+                  - button "Ver detalle de orden 6336" [ref=e411] [cursor=pointer]: QA-VOL-01471
+                - cell "TecnoPlus SpA (demo)" [ref=e412] [cursor=pointer]
+                - cell "Carga masiva" [ref=e414] [cursor=pointer]
+                - cell "ChileExpress" [ref=e415] [cursor=pointer]
+                - cell "0" [ref=e416] [cursor=pointer]
+                - cell "Validada" [ref=e417] [cursor=pointer]:
+                  - generic [ref=e418] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e419] [cursor=pointer]
+              - row "Seleccionar orden 6335 Ver detalle de orden 6335 TecnoPlus SpA (demo) Carga masiva Starken 0 Validada 30/11/2026 23:50 hrs" [ref=e420] [cursor=pointer]:
+                - cell "Seleccionar orden 6335" [ref=e421] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6335" [ref=e422] [cursor=pointer]
+                - cell "Ver detalle de orden 6335" [ref=e423] [cursor=pointer]:
+                  - button "Ver detalle de orden 6335" [ref=e426] [cursor=pointer]: QA-VOL-01470
+                - cell "TecnoPlus SpA (demo)" [ref=e427] [cursor=pointer]
+                - cell "Carga masiva" [ref=e429] [cursor=pointer]
+                - cell "Starken" [ref=e430] [cursor=pointer]
+                - cell "0" [ref=e431] [cursor=pointer]
+                - cell "Validada" [ref=e432] [cursor=pointer]:
+                  - generic [ref=e433] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e434] [cursor=pointer]
+              - row "Seleccionar orden 6334 Ver detalle de orden 6334 TecnoPlus SpA (demo) Carga masiva BlueExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e435] [cursor=pointer]:
+                - cell "Seleccionar orden 6334" [ref=e436] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6334" [ref=e437] [cursor=pointer]
+                - cell "Ver detalle de orden 6334" [ref=e438] [cursor=pointer]:
+                  - button "Ver detalle de orden 6334" [ref=e441] [cursor=pointer]: QA-VOL-01469
+                - cell "TecnoPlus SpA (demo)" [ref=e442] [cursor=pointer]
+                - cell "Carga masiva" [ref=e444] [cursor=pointer]
+                - cell "BlueExpress" [ref=e445] [cursor=pointer]
+                - cell "0" [ref=e446] [cursor=pointer]
+                - cell "Validada" [ref=e447] [cursor=pointer]:
+                  - generic [ref=e448] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e449] [cursor=pointer]
+              - row "Seleccionar orden 6333 Ver detalle de orden 6333 TecnoPlus SpA (demo) Carga masiva ChileExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e450] [cursor=pointer]:
+                - cell "Seleccionar orden 6333" [ref=e451] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6333" [ref=e452] [cursor=pointer]
+                - cell "Ver detalle de orden 6333" [ref=e453] [cursor=pointer]:
+                  - button "Ver detalle de orden 6333" [ref=e456] [cursor=pointer]: QA-VOL-01468
+                - cell "TecnoPlus SpA (demo)" [ref=e457] [cursor=pointer]
+                - cell "Carga masiva" [ref=e459] [cursor=pointer]
+                - cell "ChileExpress" [ref=e460] [cursor=pointer]
+                - cell "0" [ref=e461] [cursor=pointer]
+                - cell "Validada" [ref=e462] [cursor=pointer]:
+                  - generic [ref=e463] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e464] [cursor=pointer]
+              - row "Seleccionar orden 6332 Ver detalle de orden 6332 TecnoPlus SpA (demo) Carga masiva Starken 0 Validada 30/11/2026 23:50 hrs" [ref=e465] [cursor=pointer]:
+                - cell "Seleccionar orden 6332" [ref=e466] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6332" [ref=e467] [cursor=pointer]
+                - cell "Ver detalle de orden 6332" [ref=e468] [cursor=pointer]:
+                  - button "Ver detalle de orden 6332" [ref=e471] [cursor=pointer]: QA-VOL-01467
+                - cell "TecnoPlus SpA (demo)" [ref=e472] [cursor=pointer]
+                - cell "Carga masiva" [ref=e474] [cursor=pointer]
+                - cell "Starken" [ref=e475] [cursor=pointer]
+                - cell "0" [ref=e476] [cursor=pointer]
+                - cell "Validada" [ref=e477] [cursor=pointer]:
+                  - generic [ref=e478] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e479] [cursor=pointer]
+              - row "Seleccionar orden 6331 Ver detalle de orden 6331 TecnoPlus SpA (demo) Carga masiva BlueExpress 0 Validada 30/11/2026 23:50 hrs" [ref=e480] [cursor=pointer]:
+                - cell "Seleccionar orden 6331" [ref=e481] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6331" [ref=e482] [cursor=pointer]
+                - cell "Ver detalle de orden 6331" [ref=e483] [cursor=pointer]:
+                  - button "Ver detalle de orden 6331" [ref=e486] [cursor=pointer]: QA-VOL-01466
+                - cell "TecnoPlus SpA (demo)" [ref=e487] [cursor=pointer]
+                - cell "Carga masiva" [ref=e489] [cursor=pointer]
+                - cell "BlueExpress" [ref=e490] [cursor=pointer]
+                - cell "0" [ref=e491] [cursor=pointer]
+                - cell "Validada" [ref=e492] [cursor=pointer]:
+                  - generic [ref=e493] [cursor=pointer]: Validada
+                - cell "30/11/2026 23:50 hrs" [ref=e494] [cursor=pointer]
+          - generic [ref=e495]:
+            - generic [ref=e496]: 1661 órdenes · 0 seleccionadas
+            - generic [ref=e497]:
+              - text: Por página
+              - combobox "Por página" [ref=e498]:
+                - option "20" [selected]
+                - option "50"
+                - option "100"
+            - button "Anterior" [ref=e499] [cursor=pointer]
+            - button "Siguiente" [ref=e500] [cursor=pointer]
+        - complementary [ref=e501]:
+          - paragraph [ref=e502]: Selecciona una orden para ver su detalle
+```

@@ -1,0 +1,140 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.72kB 0.0s done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 1.2s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/node:22-alpine
+#4 DONE 0.9s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 86B done
+#5 DONE 0.0s
+
+#6 [deps 1/5] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+#6 resolve docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 188.11kB 0.1s done
+#7 DONE 0.1s
+
+#8 [deps 3/5] RUN apk add --no-cache libc6-compat
+#8 CACHED
+
+#9 [deps 4/5] COPY package.json package-lock.json ./
+#9 CACHED
+
+#10 [deps 2/5] WORKDIR /app
+#10 CACHED
+
+#11 [deps 5/5] RUN --mount=type=cache,target=/root/.npm npm ci
+#11 CACHED
+
+#12 [build 1/2] COPY . .
+#12 DONE 0.2s
+
+#13 [build 2/2] RUN npm run build
+#13 1.143 
+#13 1.143 > nexuswst-frontend@0.1.0 build
+#13 1.143 > next build
+#13 1.143 
+#13 1.853 ▲ Next.js 16.4.6 (Turbopack)
+#13 2.324 ✓ Running next.config.ts took 470ms
+#13 2.342 
+#13 2.398   Creating an optimized production build ...
+#13 7.347 ✓ Compiled successfully in 4.9s
+#13 7.352   Running TypeScript ...
+#13 18.03   Finished TypeScript in 10.7s ...
+#13 18.04   Collecting page data using 11 workers ...
+#13 19.43   Generating static pages using 11 workers (0/36) ...
+#13 20.01   Generating static pages using 11 workers (9/36) 
+#13 20.21   Generating static pages using 11 workers (18/36) 
+#13 20.27   Generating static pages using 11 workers (27/36) 
+#13 20.34 ✓ Generating static pages using 11 workers (36/36) in 907ms
+#13 20.35   Finalizing page optimization ...
+#13 21.01 
+#13 21.01 Route (app)
+#13 21.01 ┌ ○ /
+#13 21.01 ├ ○ /_not-found
+#13 21.01 ├ ƒ /api/auth/[...nextauth]
+#13 21.01 ├ ○ /apple-icon.png
+#13 21.01 ├ ○ /ayuda
+#13 21.01 ├ ƒ /bff/[service]/[...path]
+#13 21.01 ├ ƒ /bff/logout
+#13 21.01 ├ ○ /clientes
+#13 21.01 ├ ○ /clientes/administracion
+#13 21.01 ├ ○ /clientes/perfiles-empresa
+#13 21.01 ├ ○ /configuracion
+#13 21.01 ├ ○ /configuracion/usuarios
+#13 21.01 ├ ○ /dashboard
+#13 21.01 ├ ○ /empaque
+#13 21.01 ├ ○ /facturacion
+#13 21.01 ├ ○ /icon.png
+#13 21.01 ├ ○ /incidencias
+#13 21.01 ├ ○ /integraciones
+#13 21.01 ├ ○ /inventario
+#13 21.01 ├ ○ /inventario/diferencias
+#13 21.01 ├ ○ /inventario/lpn
+#13 21.01 ├ ○ /inventario/stock
+#13 21.01 ├ ○ /login
+#13 21.01 ├ ○ /logistica
+#13 21.01 ├ ○ /olas
+#13 21.01 ├ ○ /ordenes
+#13 21.01 ├ ƒ /ordenes/[id]
+#13 21.01 ├ ○ /ordenes/empaque
+#13 21.01 ├ ƒ /ordenes/empaque/[id]
+#13 21.01 ├ ○ /ordenes/historial
+#13 21.01 ├ ○ /ordenes/registro
+#13 21.01 ├ ○ /ordenes/retiro
+#13 21.01 ├ ○ /ordenes/todas
+#13 21.01 ├ ○ /ordenes/todas/asignacion
+#13 21.01 ├ ○ /ordenes/todas/listado
+#13 21.01 ├ ○ /productos
+#13 21.01 ├ ○ /recepciones
+#13 21.01 ├ ○ /reglas-olas
+#13 21.01 └ ○ /usuarios
+#13 21.01 
+#13 21.01 
+#13 21.01 ƒ Proxy (Middleware)
+#13 21.01 
+#13 21.02 ○  (Static)   prerendered as static content
+#13 21.02 ƒ  (Dynamic)  server-rendered on demand
+#13 21.02 
+#13 21.08 npm notice
+#13 21.08 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#13 21.08 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#13 21.08 npm notice To update run: npm install -g npm@12.2.3
+#13 21.08 npm notice
+#13 DONE 21.2s
+
+#14 [prod 3/6] RUN addgroup -S nodejs -g 1001 && adduser -S nextjs -u 1001 -G nodejs
+#14 CACHED
+
+#15 [prod 4/6] COPY --from=build --chown=nextjs:nodejs /app/.next/standalone ./
+#15 DONE 0.9s
+
+#16 [prod 5/6] COPY --from=build --chown=nextjs:nodejs /app/.next/static ./.next/static
+#16 DONE 0.1s
+
+#17 [prod 6/6] COPY --from=build --chown=nextjs:nodejs /app/public ./public
+#17 DONE 0.1s
+
+#18 exporting to image
+#18 exporting layers
+#18 exporting layers 2.5s done
+#18 exporting manifest sha256:07f456b8704f8685806e32ab4bf872b0ef9404288817a5c6564c53b2d347e6fa 0.0s done
+#18 exporting config sha256:d0e849094787bcdda2ea01ba4e4f6d49a8fc72099d8964130b431743c9934b8c 0.0s done
+#18 exporting attestation manifest sha256:e965754eeeb65948475ecf124c0c8d7f7db82209a2fe4dc8082a318f51387e6e 0.0s done
+#18 exporting manifest list sha256:e3a9ad14a3fa3d0e48a671211de4597d4ead1f0df8513d27416cef9ad9a182e8 0.0s done
+#18 naming to docker.io/library/nexuswst-frontend:perf-prod-2026-12-02 done
+#18 unpacking to docker.io/library/nexuswst-frontend:perf-prod-2026-12-02
+#18 unpacking to docker.io/library/nexuswst-frontend:perf-prod-2026-12-02 1.4s done
+#18 DONE 4.0s

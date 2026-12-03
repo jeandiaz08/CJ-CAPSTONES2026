@@ -1,0 +1,49 @@
+
+Running 7 tests using 1 worker
+
+Internal error: step id not found: fixture@41
+  ok 1 e2e\registro.spec.ts:217:7 › Registro histórico › Teléfono: los chips del registro de acciones se desplazan en una fila, sin scroll de la página (1.8s)
+Internal error: step id not found: fixture@51Internal error: step id not found: fixture@51
+  ok 2 e2e\registro.spec.ts:228:7 › Registro histórico › Cliente: solo «Registro órdenes»; Empaque no tiene el submenú y vuelve al Home (12.9s)
+Internal error: step id not found: fixture@36
+  x  3 e2e\retiro.spec.ts:69:7 › Retiro y entrega › Fase 2: detalle de la orden e «Informar problema» (3.0m)
+  -  4 e2e\retiro.spec.ts:91:7 › Retiro y entrega › Fase 1: generar manifiesto reenvía lo leído, limpia lo guardado y abre el modal
+  -  5 e2e\retiro.spec.ts:111:7 › Retiro y entrega › Fase 3: «Despachar igual» entrega con bultos faltantes; la observación queda en las notas
+  -  6 e2e\retiro.spec.ts:184:7 › Retiro y entrega › Fase 3: manifiesto abierto del seed; la orden sin etiqueta queda fuera; se entrega
+  -  7 e2e\retiro.spec.ts:201:7 › Retiro y entrega › Administrador: solo lectura
+
+
+  1) e2e\retiro.spec.ts:69:7 › Retiro y entrega › Fase 2: detalle de la orden e «Informar problema» 
+
+    [31mTest timeout of 180000ms exceeded.[39m
+
+    Error: locator.click: Target page, context or browser has been closed
+    Call log:
+    [2m  - waiting for getByRole('button', { name: 'Ver orden 48257769227' })[22m
+
+
+      68 |
+      69 |   test("Fase 2: detalle de la orden e «Informar problema»", async () => {
+    > 70 |     await page.getByRole("button", { name: `Ver orden ${READY}` }).click();
+         |                                                                    ^
+      71 |     const detail = page.getByRole("dialog");
+      72 |     await expect(detail).toContainText(`#${READY}`);
+      73 |     for (const label of ["Cliente", "Destinatario", "Teléfono", "Dirección", "Comuna", "Origen", "Courier", "Observaciones"]) await expect(detail).toContainText(label);
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\frontend-web\e2e\retiro.spec.ts:70:68
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo_reejecucion_2\test-results\retiro-Retiro-y-entrega-Fa-2e3f8-orden-e-«Informar-problema»\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo_reejecucion_2\test-results\retiro-Retiro-y-entrega-Fa-2e3f8-orden-e-«Informar-problema»\error-context.md
+
+  1 failed
+    e2e\retiro.spec.ts:69:7 › Retiro y entrega › Fase 2: detalle de la orden e «Informar problema» ─
+  4 did not run
+  2 passed (3.4m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo_reejecucion_2\html-report[39m
+[36m[39m
+EXIT=1

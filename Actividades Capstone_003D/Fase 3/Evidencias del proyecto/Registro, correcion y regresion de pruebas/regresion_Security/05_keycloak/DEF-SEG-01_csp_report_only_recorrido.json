@@ -1,0 +1,98 @@
+{
+  "fecha": "2026-12-02T06:10:35.350Z",
+  "pasos": [
+    {
+      "paso": "formulario Keycloak",
+      "ok": true,
+      "tema": false,
+      "microsoft": false
+    },
+    {
+      "paso": "credenciales inválidas",
+      "ok": false
+    },
+    {
+      "paso": "enlace recuperar contraseña",
+      "ok": false
+    },
+    {
+      "paso": "pantalla de error del tema",
+      "ok": true,
+      "texto": "NexusWST WeStorage · Plataforma logística Órdenes, empaque y despacho en un solo lugar. Enfócate en"
+    },
+    {
+      "paso": "login Jefe → app",
+      "ok": true,
+      "url": "http://localhost/"
+    },
+    {
+      "paso": "consola de cuenta de Keycloak",
+      "ok": true,
+      "url": "http://localhost/auth/realms/nexuswst/account",
+      "titulo": "Account Management"
+    },
+    {
+      "paso": "pantalla confirmar cierre (Keycloak)",
+      "ok": true,
+      "url": "http://localhost/auth/realms/nexuswst/protocol/openid-connect/logout"
+    },
+    {
+      "paso": "cierre confirmado en Keycloak",
+      "ok": true,
+      "url": "http://localhost/auth/realms/nexuswst/protocol/openid-connect/logout/logout-confirm",
+      "texto": "NexusWST WeStorage · Plataforma logística Órdenes, empaque y despacho en un solo"
+    },
+    {
+      "paso": "login Cliente1 → app",
+      "ok": true
+    },
+    {
+      "paso": "logout desde la app vuelve a /login",
+      "ok": true,
+      "url": "http://localhost/login"
+    },
+    {
+      "paso": "tras logout, Keycloak pide credenciales (sin SSO residual)",
+      "ok": false
+    }
+  ],
+  "violaciones": [
+    {
+      "url": "http://localhost/auth/realms/nexuswst/protocol/openid-connect/auth",
+      "msg": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-JQ0qx8nYDnx2+NQsQ13U22W9nHWhNkeP4gL3fxpwLsI='), or a nonce ('nonce-...') is required to enable inline executi"
+    },
+    {
+      "url": "http://localhost/auth/realms/nexuswst/login-actions/authenticate",
+      "msg": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-JQ0qx8nYDnx2+NQsQ13U22W9nHWhNkeP4gL3fxpwLsI='), or a nonce ('nonce-...') is required to enable inline executi"
+    },
+    {
+      "url": "http://localhost/auth/realms/nexuswst/protocol/openid-connect/auth",
+      "msg": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-JQ0qx8nYDnx2+NQsQ13U22W9nHWhNkeP4gL3fxpwLsI='), or a nonce ('nonce-...') is required to enable inline executi"
+    },
+    {
+      "url": "http://localhost/auth/realms/nexuswst/protocol/openid-connect/auth",
+      "msg": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-JQ0qx8nYDnx2+NQsQ13U22W9nHWhNkeP4gL3fxpwLsI='), or a nonce ('nonce-...') is required to enable inline executi"
+    },
+    {
+      "url": "http://localhost/auth/realms/nexuswst/account",
+      "msg": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-PGMAOrELToRgXoxUNgrU/VyMLhFyQlHixntwaLDa5JM='), or a nonce ('nonce-...') is required to enable inline executi"
+    },
+    {
+      "url": "http://localhost/auth/realms/nexuswst/account",
+      "msg": "Refused to display 'http://localhost/' in a frame because it set 'X-Frame-Options' to 'deny'."
+    },
+    {
+      "url": "http://localhost/auth/realms/nexuswst/protocol/openid-connect/logout",
+      "msg": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-JQ0qx8nYDnx2+NQsQ13U22W9nHWhNkeP4gL3fxpwLsI='), or a nonce ('nonce-...') is required to enable inline executi"
+    },
+    {
+      "url": "http://localhost/auth/realms/nexuswst/protocol/openid-connect/logout/logout-confirm",
+      "msg": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-JQ0qx8nYDnx2+NQsQ13U22W9nHWhNkeP4gL3fxpwLsI='), or a nonce ('nonce-...') is required to enable inline executi"
+    },
+    {
+      "url": "http://localhost/auth/realms/nexuswst/protocol/openid-connect/auth",
+      "msg": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-JQ0qx8nYDnx2+NQsQ13U22W9nHWhNkeP4gL3fxpwLsI='), or a nonce ('nonce-...') is required to enable inline executi"
+    }
+  ],
+  "erroresPagina": []
+}

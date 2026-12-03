@@ -1,0 +1,16 @@
+{
+  "realm": "nexuswst",
+  "browserSecurityHeaders": {
+    "contentSecurityPolicyReportOnly": "",
+    "xContentTypeOptions": "nosniff",
+    "referrerPolicy": "no-referrer",
+    "xRobotsTag": "none",
+    "xFrameOptions": "SAMEORIGIN",
+    "contentSecurityPolicy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'self'; frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self' http://localhost;",
+    "strictTransportSecurity": "max-age=31536000; includeSubDomains"
+  },
+  "sslRequired": "external",
+  "loginTheme": "nexuswst",
+  "rememberMe": true,
+  "_nota": "Realm en vivo después de DEF-SEG-01 (02-12-2026). Sin secretos."
+}

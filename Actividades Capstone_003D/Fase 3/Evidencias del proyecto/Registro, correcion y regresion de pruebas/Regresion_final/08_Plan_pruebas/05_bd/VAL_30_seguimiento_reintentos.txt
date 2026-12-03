@@ -1,0 +1,15 @@
+-- VAL_30 seguimiento de la orden 6374 (solo lectura): hora|estado|intentos|proximo_reintento|ultimo_error|tipo_incidencia
+23:48:02|validating|1|23:48:03|[SIMULADO] Invas no responde|
+23:48:17|validating|2|23:48:25|[SIMULADO] Invas no responde|
+23:48:33|validating|3|23:49:07|[SIMULADO] Invas no responde|
+23:48:49|validating|3|23:49:07|[SIMULADO] Invas no responde|
+23:49:05|validating|3|23:49:07|[SIMULADO] Invas no responde|
+23:49:21|validating|4|23:50:29|[SIMULADO] Invas no responde|
+23:49:37|validating|4|23:50:29|[SIMULADO] Invas no responde|
+23:49:52|validating|4|23:50:29|[SIMULADO] Invas no responde|
+23:50:08|validating|4|23:50:29|[SIMULADO] Invas no responde|
+23:50:24|validating|4|23:50:29|[SIMULADO] Invas no responde|
+23:50:40|incident|4|||invas
+create||pending|user:2 Jefe de Operaciones Demo|Ingreso manual|23:47:52
+start_validation|pending|validating|system:validador||23:47:53
+incident|validating|incident|system:validador|Invas no respondió tras 5 intentos: [SIMULADO] Invas no responde|23:50:31

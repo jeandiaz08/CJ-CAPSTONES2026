@@ -1,0 +1,43 @@
+Go: go1.26.11
+Scanner: govulncheck@v1.10.0
+DB: https://vuln.go.dev
+DB updated: 2026-11-24 15:56:00 +0000 UTC
+
+
+=== Symbol Results ===
+
+Vulnerability #1: GO-2026-6629
+    Panic parsing crafted input in x/text/secure/precis in golang.org/x/text
+  More info: https://pkg.go.dev/vuln/GO-2026-6629
+  Module: golang.org/x/text
+    Found in: golang.org/x/text@v0.24.0
+    Fixed in: golang.org/x/text@v0.41.0
+    Example traces found:
+      #1: internal/platform/database/postgres.go:21:36: database.Connect calls pgxpool.NewWithConfig, which eventually calls precis.Profile.Bytes
+
+Vulnerability #2: GO-2026-5970
+    Infinite loop on invalid input in golang.org/x/text
+  More info: https://pkg.go.dev/vuln/GO-2026-5970
+  Module: golang.org/x/text
+    Found in: golang.org/x/text@v0.24.0
+    Fixed in: golang.org/x/text@v0.39.0
+    Example traces found:
+      #1: internal/platform/database/postgres.go:21:36: database.Connect calls pgxpool.NewWithConfig, which eventually calls norm.Form.Properties
+      #2: internal/platform/database/postgres.go:21:36: database.Connect calls pgxpool.NewWithConfig, which eventually calls norm.Form.Span
+      #3: internal/platform/database/postgres.go:21:36: database.Connect calls pgxpool.NewWithConfig, which eventually calls norm.Form.Transform
+
+Vulnerability #3: GO-2026-5004
+    SQL Injection via placeholder confusion with dollar quoted string literals
+    in github.com/jackc/pgx
+  More info: https://pkg.go.dev/vuln/GO-2026-5004
+  Module: github.com/jackc/pgx/v5
+    Found in: github.com/jackc/pgx/v5@v5.7.5
+    Fixed in: github.com/jackc/pgx/v5@v5.9.2
+    Example traces found:
+      #1: internal/adapters/outbound/postgres/repository.go:794:25: postgres.Repository.RuleCandidates calls pgxpool.Pool.Query, which eventually calls sanitize.SanitizeSQL
+
+Your code is affected by 3 vulnerabilities from 2 modules.
+This scan also found 2 vulnerabilities in packages you import and 19
+vulnerabilities in modules you require, but your code doesn't appear to call
+these vulnerabilities.
+Use '-show verbose' for more details.

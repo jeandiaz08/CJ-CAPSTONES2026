@@ -1,0 +1,4 @@
+expired_keys:8
+evicted_keys:0
+keyspace_hits:14333
+keyspace_misses:8

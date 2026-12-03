@@ -1,0 +1,45 @@
+[e2e] Seed de demostración recargado.
+
+Running 3 tests using 1 worker
+
+  ok 1 e2e\registro.spec.ts:203:7 › Registro histórico › N° de orden: abre el detalle de Todas las órdenes; /ordenes/[id] redirige (o al registro) (1.0s)
+  ok 2 e2e\registro.spec.ts:217:7 › Registro histórico › Teléfono: los chips del registro de acciones se desplazan en una fila, sin scroll de la página (145ms)
+  x  3 e2e\registro.spec.ts:228:7 › Registro histórico › Cliente: solo «Registro órdenes»; Empaque no tiene el submenú y vuelve al Home (6.1s)
+
+
+  1) e2e\registro.spec.ts:228:7 › Registro histórico › Cliente: solo «Registro órdenes»; Empaque no tiene el submenú y vuelve al Home 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoHaveText[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: locator('.registry-list thead th').nth(3)
+    Expected string: [32m"Cerrada por"[39m
+    Received: <element(s) not found>
+    Timeout: 5000ms
+
+    Call log:
+    [2m  - Expect "toHaveText" with timeout 5000ms[22m
+    [2m  - waiting for locator('.registry-list thead th').nth(3)[22m
+
+
+      231 |     await cliente.goto("/ordenes/registro?tab=acciones");
+      232 |     await expect(cliente.locator(".view-tabs a")).toHaveText(["Registro órdenes"]);
+    > 233 |     await expect(cliente.locator(".registry-list thead th").nth(3)).toHaveText("Cerrada por");
+          |                                                                     ^
+      234 |     await cliente.close();
+      235 |
+      236 |     const empaque = await browser.newPage();
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\frontend-web\e2e\registro.spec.ts:233:69
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\regresion_final_2026-12-03\03_playwright\e2e_repo_prod_no_ejecutadas_registro\test-results\registro-Registro-históric-a4332-el-submenú-y-vuelve-al-Home\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\regresion_final_2026-12-03\03_playwright\e2e_repo_prod_no_ejecutadas_registro\test-results\registro-Registro-históric-a4332-el-submenú-y-vuelve-al-Home\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\regresion_final_2026-12-03\03_playwright\e2e_repo_prod_no_ejecutadas_registro\test-results\registro-Registro-históric-a4332-el-submenú-y-vuelve-al-Home\error-context.md
+
+  1 failed
+    e2e\registro.spec.ts:228:7 › Registro histórico › Cliente: solo «Registro órdenes»; Empaque no tiene el submenú y vuelve al Home 
+  2 passed (12.6s)

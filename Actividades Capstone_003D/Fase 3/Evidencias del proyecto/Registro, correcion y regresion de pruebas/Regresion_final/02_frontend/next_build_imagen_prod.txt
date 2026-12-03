@@ -1,0 +1,57 @@
+#33 9.910 ✓ Compiled successfully in 5.9s
+#33 9.920   Running TypeScript ...
+#33 23.66   Finished TypeScript in 13.7s ...
+#33 23.67   Collecting page data using 11 workers ...
+#33 25.38   Generating static pages using 11 workers (0/36) ...
+#33 26.12   Generating static pages using 11 workers (9/36) 
+#33 26.34   Generating static pages using 11 workers (18/36) 
+#33 26.41   Generating static pages using 11 workers (27/36) 
+#33 26.56 ✓ Generating static pages using 11 workers (36/36) in 1174ms
+#33 26.58   Finalizing page optimization ...
+#33 28.38 
+#33 28.38 Route (app)
+#33 28.38 ┌ ○ /
+#33 28.38 ├ ○ /_not-found
+#33 28.38 ├ ƒ /api/auth/[...nextauth]
+#33 28.38 ├ ○ /apple-icon.png
+#33 28.38 ├ ○ /ayuda
+#33 28.38 ├ ƒ /bff/[service]/[...path]
+#33 28.38 ├ ƒ /bff/logout
+#33 28.38 ├ ○ /clientes
+#33 28.38 ├ ○ /clientes/administracion
+#33 28.38 ├ ○ /clientes/perfiles-empresa
+#33 28.38 ├ ○ /configuracion
+#33 28.38 ├ ○ /configuracion/usuarios
+#33 28.38 ├ ○ /dashboard
+#33 28.38 ├ ○ /empaque
+#33 28.38 ├ ○ /facturacion
+#33 28.38 ├ ○ /icon.png
+#33 28.38 ├ ○ /incidencias
+#33 28.38 ├ ○ /integraciones
+#33 28.38 ├ ○ /inventario
+#33 28.38 ├ ○ /inventario/diferencias
+#33 28.38 ├ ○ /inventario/lpn
+#33 28.38 ├ ○ /inventario/stock
+#33 28.38 ├ ○ /login
+#33 28.38 ├ ○ /logistica
+#33 28.38 ├ ○ /olas
+#33 28.38 ├ ○ /ordenes
+#33 28.38 ├ ƒ /ordenes/[id]
+#33 28.38 ├ ○ /ordenes/empaque
+#33 28.38 ├ ƒ /ordenes/empaque/[id]
+#33 28.38 ├ ○ /ordenes/historial
+#33 28.38 ├ ○ /ordenes/registro
+#33 28.38 ├ ○ /ordenes/retiro
+#33 28.38 ├ ○ /ordenes/todas
+#33 28.38 ├ ○ /ordenes/todas/asignacion
+#33 28.38 ├ ○ /ordenes/todas/listado
+#33 28.38 ├ ○ /productos
+#33 28.38 ├ ○ /recepciones
+#33 28.38 ├ ○ /reglas-olas
+#33 28.38 └ ○ /usuarios
+#33 28.38 
+#33 28.38 
+#33 28.38 ƒ Proxy (Middleware)
+#33 28.38 
+#33 28.38 ○  (Static)   prerendered as static content
+#33 28.38 ƒ  (Dynamic)  server-rendered on demand

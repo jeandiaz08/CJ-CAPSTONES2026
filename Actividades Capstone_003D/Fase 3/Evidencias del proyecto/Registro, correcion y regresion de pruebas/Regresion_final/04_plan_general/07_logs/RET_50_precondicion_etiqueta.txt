@@ -1,0 +1,7 @@
+Precondicion RET_50 2026-12-03 00:34:56: el seed deja la etiqueta de 48257769228 pendiente con reintento en 12 h; se adelanta el reintento del Worker (solo dato de prueba local).
+UPDATE 1
+ status | attempts |      next_attempt_at       | document_id 
+--------+----------+----------------------------+-------------
+ ready  |        2 | 2026-12-03 00:37:05.474-03 |         134
+(1 row)
+

@@ -1,0 +1,38 @@
+{
+  "requests": {
+    "carga /bff/core/v1/auth/me": 2,
+    "carga /bff/orders/v1/orders/summary": 6,
+    "carga /bff/orders/v1/ws-ticket": 1,
+    "carga /bff/orders/v1/integrations": 3,
+    "carga /bff/core/v1/profile-requests": 3,
+    "carga /bff/core/v1/me/notes": 2,
+    "rafaga /bff/orders/v1/orders/summary": 3180,
+    "rafaga /bff/orders/v1/integrations": 180,
+    "rafaga /bff/core/v1/profile-requests": 180
+  },
+  "failed": {
+    "rafaga /bff/orders/v1/orders/summary net::ERR_INSUFFICIENT_RESOURCES": 830,
+    "rafaga /bff/orders/v1/integrations net::ERR_INSUFFICIENT_RESOURCES": 43,
+    "rafaga /bff/core/v1/profile-requests net::ERR_INSUFFICIENT_RESOURCES": 46
+  },
+  "ws": {
+    "carga": 1,
+    "rafaga": 0
+  },
+  "documents": 1,
+  "console": [
+    "rafaga error: Failed to load resource: net::ERR_INSUFFICIENT_RESOURCES",
+    "... (919 total)"
+  ],
+  "pageErrors": [],
+  "urlAfterLoad": "http://localhost/",
+  "homeVisible": 1,
+  "burstSeconds": 31.327,
+  "totalSeconds": 68.703,
+  "consoleCount": 2,
+  "totals": {
+    "cargaRequests": 17,
+    "rafagaRequests": 3540,
+    "rafagaFailed": 919
+  }
+}

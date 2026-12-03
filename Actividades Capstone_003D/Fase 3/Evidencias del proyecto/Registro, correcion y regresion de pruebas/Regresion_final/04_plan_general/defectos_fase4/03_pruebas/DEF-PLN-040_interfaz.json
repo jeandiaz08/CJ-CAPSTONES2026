@@ -1,0 +1,22 @@
+[
+  {
+    "n": 40,
+    "escrito": 40,
+    "error": null
+  },
+  {
+    "n": 200,
+    "escrito": 200,
+    "error": null
+  },
+  {
+    "n": 201,
+    "escrito": 201,
+    "error": "Máximo 200 caracteres."
+  },
+  {
+    "n": 1005,
+    "escrito": 1005,
+    "error": "Máximo 200 caracteres."
+  }
+]

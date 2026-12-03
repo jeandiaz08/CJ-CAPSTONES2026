@@ -1,0 +1,4 @@
+02-12-2026 23:39:12 -0300
+-rw-r--r-- 1 Jean Carlos Diaz 197121 423437 Dec  2 23:39 backups/nexuswst_20261202-233911_antes_regresion_final.dump
+b0f38207fab0eec68ca6ebe35af4d832 *backups/nexuswst_20261202-233911_antes_regresion_final.dump
+pg_restore --list: legible

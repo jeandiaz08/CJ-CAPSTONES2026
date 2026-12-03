@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-02T02:27:02.790Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/packing/queue"
+  },
+  "response": {
+    "status": 403,
+    "body": {
+      "error": "forbidden",
+      "message": "tu rol o permisos no permiten esta acción"
+    }
+  }
+}

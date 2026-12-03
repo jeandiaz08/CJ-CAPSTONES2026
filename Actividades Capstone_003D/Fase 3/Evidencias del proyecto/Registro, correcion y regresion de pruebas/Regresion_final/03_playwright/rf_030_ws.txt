@@ -1,0 +1,9 @@
+
+Running 2 tests using 1 worker
+
+03_pruebas/DEF-PLN-030_reconexion_intento1.json {"defecto":"DEF-PLN-030","caso":"ORD_60","intento":"1","esperaAntesDeIniciarMs":0,"orden":"NX-261203-4D9BD786","msDeteccionReconectando":6,"msHastaHealthy":5542,"tomaPorApi":{"status":200,"msTrasIniciar":5657},"msHastaEnVivoSinRecargar":13777,"msHastaOrdenActualizada":13900,"websocket":["1.4 s abre /api/orders/ws?ticket=***","6.4 s cierra","9.1 s abre /api/orders/ws?ticket=***","19.2 s error WebSocket is closed before the connection is established.","19.2 s cierra","22.2 s abre /api/orders/ws?ticket=***"],"tickets":["1.4 s ws-ticket 200","9.1 s ws-ticket 200","22.2 s ws-ticket 200"]}
+  ok 1 ..\test\qa\specs-final-rf\rf-030-ws-reconexion.spec.ts:17:5 › ORD_60 · reconexión tras reiniciar Órdenes (intento 1, espera 0 ms) (22.7s)
+03_pruebas/DEF-PLN-030_handshake_retenido.json {"msHastaEnVivoSinRecargar":16197,"ticketsPedidos":2,"eventos":["3.0 s proxy retiene el handshake","16.1 s proxy deja pasar el WebSocket"]}
+  ok 2 ..\test\qa\specs-final-rf\rf-030b-handshake-colgado.spec.ts:9:5 › ORD_60 · handshake retenido (36.4s)
+
+  2 passed (1.0m)

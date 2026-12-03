@@ -1,0 +1,231 @@
+{
+  "at": "2026-12-03T03:36:07.742Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/627"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [
+        {
+          "id": 124,
+          "orderId": 627,
+          "kind": "etiqueta",
+          "filename": "EQT-627.pdf",
+          "contentType": "application/pdf",
+          "sizeBytes": 48213,
+          "sha256": "797638ff25d92efba9dc4c66fed020b5a83b80dd6fa57416397ae888bdd85093",
+          "uploadedBy": "seed",
+          "uploadedAt": "2026-12-03T00:34:32.105942-03:00"
+        }
+      ],
+      "events": [
+        {
+          "id": 3303,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-12-02T16:13:32.105942-03:00"
+        },
+        {
+          "id": 3304,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-12-02T17:03:32.105942-03:00"
+        },
+        {
+          "id": 3305,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "Sistema",
+          "reason": "Stock disponible en Invas",
+          "occurredAt": "2026-12-02T17:53:32.105942-03:00"
+        },
+        {
+          "id": 3306,
+          "type": "wave_requested",
+          "event": "assign_wave",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Marco Rojas Pérez",
+          "reason": "",
+          "occurredAt": "2026-12-02T18:43:32.105942-03:00"
+        },
+        {
+          "id": 3307,
+          "type": "status_change",
+          "event": "wave_confirmed",
+          "fromStatus": "validated",
+          "toStatus": "picking",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-12-02T19:33:32.105942-03:00"
+        },
+        {
+          "id": 3308,
+          "type": "status_change",
+          "event": "pick_confirmed",
+          "fromStatus": "picking",
+          "toStatus": "picked",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-12-02T20:23:32.105942-03:00"
+        },
+        {
+          "id": 3309,
+          "type": "status_change",
+          "event": "start_packing",
+          "fromStatus": "picked",
+          "toStatus": "packing",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-12-02T21:13:32.105942-03:00"
+        },
+        {
+          "id": 3310,
+          "type": "packages",
+          "event": "register",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-12-02T22:03:32.105942-03:00"
+        },
+        {
+          "id": 3311,
+          "type": "print",
+          "event": "label",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-12-02T22:53:32.105942-03:00"
+        },
+        {
+          "id": 3312,
+          "type": "status_change",
+          "event": "packed",
+          "fromStatus": "packing",
+          "toStatus": "ready_pickup",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-12-02T23:43:32.105942-03:00"
+        },
+        {
+          "id": 3510,
+          "type": "manifest",
+          "event": "add",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Agregada al manifiesto #35",
+          "occurredAt": "2026-12-03T00:36:05.63901-03:00"
+        },
+        {
+          "id": 3511,
+          "type": "status_change",
+          "event": "hand_over",
+          "fromStatus": "ready_pickup",
+          "toStatus": "handed_over",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Manifiesto #35 · retira Pedro Conductor QA (12.345.678-5) · patente QA12CD · despachada con 1 de 2 bulto(s); faltan NX-627-1 · autoriza Jefe de Operaciones Demo · motivo: Bulto 2 dañado en bodega (QA)",
+          "occurredAt": "2026-12-03T00:36:07.594456-03:00",
+          "details": {
+            "kind": "despacho_incompleto",
+            "reason": "Bulto 2 dañado en bodega (QA)",
+            "waveId": "OLA-ML-227",
+            "courier": "blueexpress",
+            "manifestId": 35,
+            "authorizedBy": "user:2 Jefe de Operaciones Demo",
+            "packagesTotal": 2,
+            "missingPackages": [
+              "NX-627-1"
+            ],
+            "scannedPackages": [
+              "NX-627-2"
+            ]
+          }
+        }
+      ],
+      "order": {
+        "packagesCount": 2,
+        "label": {
+          "strategy": "api",
+          "status": "ready",
+          "trackingCode": "OW257769227",
+          "documentId": 124,
+          "downloadPath": "/v1/orders/627/documents/124/download"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": null,
+        "id": 627,
+        "companyId": 900001,
+        "externalRef": "48257769227",
+        "channel": "manual",
+        "source": "bulk",
+        "courier": "blueexpress",
+        "courierCode": "OW257769227",
+        "recipientName": "Tomás Contreras",
+        "recipientPhone": "+56912349227",
+        "recipientEmail": "tomás@correo.cl",
+        "addressLine": "Av. Pajaritos 2010",
+        "commune": "Maipú",
+        "regionCode": "RM",
+        "dispatchType": "express",
+        "warehouse": "principal",
+        "status": "handed_over",
+        "statusLabel": "Entregada al courier",
+        "priority": false,
+        "waveId": "OLA-ML-227",
+        "wmsRef": "INV-769227",
+        "validationAttempts": 0,
+        "editable": false,
+        "itemsEditable": false,
+        "version": 2,
+        "items": [
+          {
+            "sku": "AO-1004",
+            "quantity": 1
+          }
+        ],
+        "createdAt": "2026-12-02T16:13:32.105942-03:00",
+        "updatedAt": "2026-12-03T00:36:07.594456-03:00",
+        "handedOverAt": "2026-12-03T00:36:07.594456-03:00"
+      },
+      "packages": [
+        {
+          "manifestId": 35,
+          "id": 199,
+          "code": "NX-627-2",
+          "weightKg": 3,
+          "lengthCm": 40,
+          "widthCm": 30,
+          "heightCm": 20
+        },
+        {
+          "manifestId": 35,
+          "id": 200,
+          "code": "NX-627-1",
+          "weightKg": 1.5,
+          "lengthCm": 40,
+          "widthCm": 30,
+          "heightCm": 20
+        }
+      ],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

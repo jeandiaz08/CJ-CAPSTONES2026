@@ -1,0 +1,764 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - alert [ref=e2]
+  - generic [ref=e3]:
+    - complementary "Menú principal" [ref=e4]:
+      - generic [ref=e5]:
+        - img "NexusWST" [ref=e7]
+        - generic [ref=e8]:
+          - strong [ref=e9]: WeStorage
+          - generic [ref=e10]: NexusWST
+        - button "Colapsar menú" [ref=e11] [cursor=pointer]:
+          - img [ref=e12] [cursor=pointer]
+      - navigation [ref=e14]:
+        - link "Home" [ref=e16] [cursor=pointer]:
+          - /url: /
+          - img [ref=e17] [cursor=pointer]
+          - generic [ref=e20] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e22]:
+          - img [ref=e23]
+          - generic [ref=e26]: Dashboard
+        - button "Órdenes" [ref=e28]:
+          - img [ref=e29]
+          - generic [ref=e32]: Órdenes
+          - img [ref=e33]
+        - button "Inventario" [ref=e36]:
+          - img [ref=e37]
+          - generic [ref=e47]: Inventario
+          - img [ref=e48]
+        - link "Recepciones" [disabled] [ref=e51]:
+          - img [ref=e52]
+          - generic [ref=e56]: Recepciones
+        - link "Productos" [ref=e58] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e59] [cursor=pointer]
+          - generic [ref=e64] [cursor=pointer]: Productos
+        - link "Logística" [disabled] [ref=e66]:
+          - img [ref=e67]
+          - generic [ref=e72]: Logística
+        - link "Ayuda" [disabled] [ref=e74]:
+          - img [ref=e75]
+          - generic [ref=e78]: Ayuda
+      - button "Menú de usuario" [ref=e80] [cursor=pointer]:
+        - img [ref=e82] [cursor=pointer]
+        - generic [ref=e85] [cursor=pointer]:
+          - strong [ref=e86] [cursor=pointer]: Jefe de Operaciones Demo
+          - generic [ref=e87] [cursor=pointer]: Jefe de Operaciones
+        - img [ref=e88] [cursor=pointer]
+    - generic [ref=e92]:
+      - generic [ref=e93]:
+        - heading "Registro histórico" [level=1] [ref=e95]
+        - generic [ref=e96]:
+          - status [ref=e97]: ● En vivo
+          - button "Notificaciones" [ref=e99] [cursor=pointer]:
+            - img [ref=e100] [cursor=pointer]
+      - navigation "Vistas de órdenes" [ref=e103]:
+        - link "Registro órdenes" [ref=e104] [cursor=pointer]:
+          - /url: /ordenes/registro
+        - link "Registro de acciones" [ref=e105] [cursor=pointer]:
+          - /url: /ordenes/registro?tab=acciones
+      - group "Apartado del registro de acciones" [ref=e106]:
+        - button "Órdenes" [pressed] [ref=e107] [cursor=pointer]:
+          - img [ref=e108] [cursor=pointer]
+          - text: Órdenes
+        - button "Empaque" [ref=e110] [cursor=pointer]
+        - button "Retiro y entrega" [ref=e111] [cursor=pointer]
+        - button "Usuarios" [ref=e112] [cursor=pointer]
+        - button "Productos" [ref=e113] [cursor=pointer]
+      - heading "Órdenes · 213 acciones" [level=2] [ref=e114]
+      - generic [ref=e115]:
+        - generic [ref=e116]:
+          - generic [ref=e117]: Buscar
+          - textbox "Buscar" [ref=e118]
+        - button "Filtros (1)" [active] [ref=e119] [cursor=pointer]:
+          - img [ref=e120] [cursor=pointer]
+          - text: Filtros (1)
+        - button "Limpiar filtros" [ref=e122] [cursor=pointer]:
+          - img [ref=e123] [cursor=pointer]
+          - text: Limpiar filtros
+        - button "Exportar registro" [ref=e127] [cursor=pointer]:
+          - img [ref=e128] [cursor=pointer]
+          - text: Exportar registro
+      - region "Registro de acciones · Órdenes" [ref=e131]:
+        - table [ref=e133]:
+          - rowgroup [ref=e145]:
+            - row "Fecha y hora Actor Perfil Humano/Sistema Acción N° orden Cliente Estado anterior → nuevo Motivo u observación Detalle" [ref=e146]:
+              - cell "Fecha y hora" [ref=e147]
+              - cell "Actor" [ref=e148]
+              - cell "Perfil" [ref=e149]
+              - cell "Humano/Sistema" [ref=e150]
+              - cell "Acción" [ref=e151]
+              - cell "N° orden" [ref=e152]
+              - cell "Cliente" [ref=e153]
+              - cell "Estado anterior → nuevo" [ref=e154]
+              - cell "Motivo u observación" [ref=e155]
+              - cell "Detalle" [ref=e156]
+          - rowgroup [ref=e157]:
+            - row "03/12/2026 11:27 hrs Sistema — Sistema Validada 48257769209 Andes Outdoor SpA En validación → Validada Stock disponible en Invas —" [ref=e158] [cursor=pointer]:
+              - cell "03/12/2026 11:27 hrs" [ref=e159] [cursor=pointer]
+              - cell "Sistema" [ref=e160] [cursor=pointer]
+              - cell "—" [ref=e161] [cursor=pointer]
+              - cell "Sistema" [ref=e162] [cursor=pointer]
+              - cell "Validada" [ref=e163] [cursor=pointer]
+              - cell "48257769209" [ref=e164] [cursor=pointer]:
+                - link "48257769209" [ref=e165] [cursor=pointer]:
+                  - /url: /ordenes/132
+              - cell "Andes Outdoor SpA" [ref=e166] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e167] [cursor=pointer]
+              - cell "Stock disponible en Invas" [ref=e168] [cursor=pointer]
+              - cell "—" [ref=e169] [cursor=pointer]
+            - row "03/12/2026 11:26 hrs Sistema — Sistema Validación iniciada 48257769209 Andes Outdoor SpA Pendiente → En validación — —" [ref=e170] [cursor=pointer]:
+              - cell "03/12/2026 11:26 hrs" [ref=e171] [cursor=pointer]
+              - cell "Sistema" [ref=e172] [cursor=pointer]
+              - cell "—" [ref=e173] [cursor=pointer]
+              - cell "Sistema" [ref=e174] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e175] [cursor=pointer]
+              - cell "48257769209" [ref=e176] [cursor=pointer]:
+                - link "48257769209" [ref=e177] [cursor=pointer]:
+                  - /url: /ordenes/132
+              - cell "Andes Outdoor SpA" [ref=e178] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e179] [cursor=pointer]
+              - cell "—" [ref=e180] [cursor=pointer]
+              - cell "—" [ref=e181] [cursor=pointer]
+            - row "03/12/2026 11:25 hrs Sistema — Sistema Orden creada 48257769209 Andes Outdoor SpA Pendiente — —" [ref=e182] [cursor=pointer]:
+              - cell "03/12/2026 11:25 hrs" [ref=e183] [cursor=pointer]
+              - cell "Sistema" [ref=e184] [cursor=pointer]
+              - cell "—" [ref=e185] [cursor=pointer]
+              - cell "Sistema" [ref=e186] [cursor=pointer]
+              - cell "Orden creada" [ref=e187] [cursor=pointer]
+              - cell "48257769209" [ref=e188] [cursor=pointer]:
+                - link "48257769209" [ref=e189] [cursor=pointer]:
+                  - /url: /ordenes/132
+              - cell "Andes Outdoor SpA" [ref=e190] [cursor=pointer]
+              - cell "Pendiente" [ref=e191] [cursor=pointer]
+              - cell "—" [ref=e192] [cursor=pointer]
+              - cell "—" [ref=e193] [cursor=pointer]
+            - row "03/12/2026 10:27 hrs Sistema — Sistema Validada 48257769210 Casa Bella Ltda (demo) En validación → Validada Stock disponible en Invas —" [ref=e194] [cursor=pointer]:
+              - cell "03/12/2026 10:27 hrs" [ref=e195] [cursor=pointer]
+              - cell "Sistema" [ref=e196] [cursor=pointer]
+              - cell "—" [ref=e197] [cursor=pointer]
+              - cell "Sistema" [ref=e198] [cursor=pointer]
+              - cell "Validada" [ref=e199] [cursor=pointer]
+              - cell "48257769210" [ref=e200] [cursor=pointer]:
+                - link "48257769210" [ref=e201] [cursor=pointer]:
+                  - /url: /ordenes/133
+              - cell "Casa Bella Ltda (demo)" [ref=e202] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e203] [cursor=pointer]
+              - cell "Stock disponible en Invas" [ref=e204] [cursor=pointer]
+              - cell "—" [ref=e205] [cursor=pointer]
+            - row "03/12/2026 10:26 hrs Sistema — Sistema Validación iniciada 48257769210 Casa Bella Ltda (demo) Pendiente → En validación — —" [ref=e206] [cursor=pointer]:
+              - cell "03/12/2026 10:26 hrs" [ref=e207] [cursor=pointer]
+              - cell "Sistema" [ref=e208] [cursor=pointer]
+              - cell "—" [ref=e209] [cursor=pointer]
+              - cell "Sistema" [ref=e210] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e211] [cursor=pointer]
+              - cell "48257769210" [ref=e212] [cursor=pointer]:
+                - link "48257769210" [ref=e213] [cursor=pointer]:
+                  - /url: /ordenes/133
+              - cell "Casa Bella Ltda (demo)" [ref=e214] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e215] [cursor=pointer]
+              - cell "—" [ref=e216] [cursor=pointer]
+              - cell "—" [ref=e217] [cursor=pointer]
+            - row "03/12/2026 10:25 hrs Sistema — Sistema Orden creada 48257769210 Casa Bella Ltda (demo) Pendiente — —" [ref=e218] [cursor=pointer]:
+              - cell "03/12/2026 10:25 hrs" [ref=e219] [cursor=pointer]
+              - cell "Sistema" [ref=e220] [cursor=pointer]
+              - cell "—" [ref=e221] [cursor=pointer]
+              - cell "Sistema" [ref=e222] [cursor=pointer]
+              - cell "Orden creada" [ref=e223] [cursor=pointer]
+              - cell "48257769210" [ref=e224] [cursor=pointer]:
+                - link "48257769210" [ref=e225] [cursor=pointer]:
+                  - /url: /ordenes/133
+              - cell "Casa Bella Ltda (demo)" [ref=e226] [cursor=pointer]
+              - cell "Pendiente" [ref=e227] [cursor=pointer]
+              - cell "—" [ref=e228] [cursor=pointer]
+              - cell "—" [ref=e229] [cursor=pointer]
+            - row "03/12/2026 08:06 hrs Sistema — Sistema Validada 48257769212 Andes Outdoor SpA En validación → Validada Stock disponible en Invas —" [ref=e230] [cursor=pointer]:
+              - cell "03/12/2026 08:06 hrs" [ref=e231] [cursor=pointer]
+              - cell "Sistema" [ref=e232] [cursor=pointer]
+              - cell "—" [ref=e233] [cursor=pointer]
+              - cell "Sistema" [ref=e234] [cursor=pointer]
+              - cell "Validada" [ref=e235] [cursor=pointer]
+              - cell "48257769212" [ref=e236] [cursor=pointer]:
+                - link "48257769212" [ref=e237] [cursor=pointer]:
+                  - /url: /ordenes/135
+              - cell "Andes Outdoor SpA" [ref=e238] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e239] [cursor=pointer]
+              - cell "Stock disponible en Invas" [ref=e240] [cursor=pointer]
+              - cell "—" [ref=e241] [cursor=pointer]
+            - row "03/12/2026 08:03 hrs Sistema — Sistema Validada 48257769211 TecnoPlus SpA (demo) En validación → Validada Stock disponible en Invas —" [ref=e242] [cursor=pointer]:
+              - cell "03/12/2026 08:03 hrs" [ref=e243] [cursor=pointer]
+              - cell "Sistema" [ref=e244] [cursor=pointer]
+              - cell "—" [ref=e245] [cursor=pointer]
+              - cell "Sistema" [ref=e246] [cursor=pointer]
+              - cell "Validada" [ref=e247] [cursor=pointer]
+              - cell "48257769211" [ref=e248] [cursor=pointer]:
+                - link "48257769211" [ref=e249] [cursor=pointer]:
+                  - /url: /ordenes/134
+              - cell "TecnoPlus SpA (demo)" [ref=e250] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e251] [cursor=pointer]
+              - cell "Stock disponible en Invas" [ref=e252] [cursor=pointer]
+              - cell "—" [ref=e253] [cursor=pointer]
+            - row "03/12/2026 08:03 hrs Sistema — Sistema Regla sin ola disponible 48257769208 TecnoPlus SpA (demo) — Ninguna regla de ola coincide —" [ref=e254] [cursor=pointer]:
+              - cell "03/12/2026 08:03 hrs" [ref=e255] [cursor=pointer]
+              - cell "Sistema" [ref=e256] [cursor=pointer]
+              - cell "—" [ref=e257] [cursor=pointer]
+              - cell "Sistema" [ref=e258] [cursor=pointer]
+              - cell "Regla sin ola disponible" [ref=e259] [cursor=pointer]
+              - cell "48257769208" [ref=e260] [cursor=pointer]:
+                - link "48257769208" [ref=e261] [cursor=pointer]:
+                  - /url: /ordenes/131
+              - cell "TecnoPlus SpA (demo)" [ref=e262] [cursor=pointer]
+              - cell "—" [ref=e263] [cursor=pointer]
+              - cell "Ninguna regla de ola coincide" [ref=e264] [cursor=pointer]
+              - cell "—" [ref=e265] [cursor=pointer]
+            - row "03/12/2026 08:00 hrs Sistema — Sistema Regla sin ola disponible 48257769207 Casa Bella Ltda (demo) — Ninguna regla de ola coincide —" [ref=e266] [cursor=pointer]:
+              - cell "03/12/2026 08:00 hrs" [ref=e267] [cursor=pointer]
+              - cell "Sistema" [ref=e268] [cursor=pointer]
+              - cell "—" [ref=e269] [cursor=pointer]
+              - cell "Sistema" [ref=e270] [cursor=pointer]
+              - cell "Regla sin ola disponible" [ref=e271] [cursor=pointer]
+              - cell "48257769207" [ref=e272] [cursor=pointer]:
+                - link "48257769207" [ref=e273] [cursor=pointer]:
+                  - /url: /ordenes/130
+              - cell "Casa Bella Ltda (demo)" [ref=e274] [cursor=pointer]
+              - cell "—" [ref=e275] [cursor=pointer]
+              - cell "Ninguna regla de ola coincide" [ref=e276] [cursor=pointer]
+              - cell "—" [ref=e277] [cursor=pointer]
+            - row "03/12/2026 07:35 hrs Sistema — Sistema Validada 48257769208 TecnoPlus SpA (demo) En validación → Validada Stock disponible en Invas —" [ref=e278] [cursor=pointer]:
+              - cell "03/12/2026 07:35 hrs" [ref=e279] [cursor=pointer]
+              - cell "Sistema" [ref=e280] [cursor=pointer]
+              - cell "—" [ref=e281] [cursor=pointer]
+              - cell "Sistema" [ref=e282] [cursor=pointer]
+              - cell "Validada" [ref=e283] [cursor=pointer]
+              - cell "48257769208" [ref=e284] [cursor=pointer]:
+                - link "48257769208" [ref=e285] [cursor=pointer]:
+                  - /url: /ordenes/131
+              - cell "TecnoPlus SpA (demo)" [ref=e286] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e287] [cursor=pointer]
+              - cell "Stock disponible en Invas" [ref=e288] [cursor=pointer]
+              - cell "—" [ref=e289] [cursor=pointer]
+            - row "03/12/2026 07:32 hrs Sistema — Sistema Validada 48257769207 Casa Bella Ltda (demo) En validación → Validada Stock disponible en Invas —" [ref=e290] [cursor=pointer]:
+              - cell "03/12/2026 07:32 hrs" [ref=e291] [cursor=pointer]
+              - cell "Sistema" [ref=e292] [cursor=pointer]
+              - cell "—" [ref=e293] [cursor=pointer]
+              - cell "Sistema" [ref=e294] [cursor=pointer]
+              - cell "Validada" [ref=e295] [cursor=pointer]
+              - cell "48257769207" [ref=e296] [cursor=pointer]:
+                - link "48257769207" [ref=e297] [cursor=pointer]:
+                  - /url: /ordenes/130
+              - cell "Casa Bella Ltda (demo)" [ref=e298] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e299] [cursor=pointer]
+              - cell "Stock disponible en Invas" [ref=e300] [cursor=pointer]
+              - cell "—" [ref=e301] [cursor=pointer]
+            - row "03/12/2026 07:24 hrs Sistema — Sistema Validación iniciada 48257769212 Andes Outdoor SpA Pendiente → En validación — —" [ref=e302] [cursor=pointer]:
+              - cell "03/12/2026 07:24 hrs" [ref=e303] [cursor=pointer]
+              - cell "Sistema" [ref=e304] [cursor=pointer]
+              - cell "—" [ref=e305] [cursor=pointer]
+              - cell "Sistema" [ref=e306] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e307] [cursor=pointer]
+              - cell "48257769212" [ref=e308] [cursor=pointer]:
+                - link "48257769212" [ref=e309] [cursor=pointer]:
+                  - /url: /ordenes/135
+              - cell "Andes Outdoor SpA" [ref=e310] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e311] [cursor=pointer]
+              - cell "—" [ref=e312] [cursor=pointer]
+              - cell "—" [ref=e313] [cursor=pointer]
+            - row "03/12/2026 07:22 hrs Sistema — Sistema Validación iniciada 48257769211 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e314] [cursor=pointer]:
+              - cell "03/12/2026 07:22 hrs" [ref=e315] [cursor=pointer]
+              - cell "Sistema" [ref=e316] [cursor=pointer]
+              - cell "—" [ref=e317] [cursor=pointer]
+              - cell "Sistema" [ref=e318] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e319] [cursor=pointer]
+              - cell "48257769211" [ref=e320] [cursor=pointer]:
+                - link "48257769211" [ref=e321] [cursor=pointer]:
+                  - /url: /ordenes/134
+              - cell "TecnoPlus SpA (demo)" [ref=e322] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e323] [cursor=pointer]
+              - cell "—" [ref=e324] [cursor=pointer]
+              - cell "—" [ref=e325] [cursor=pointer]
+            - row "03/12/2026 07:06 hrs Sistema — Sistema Validación iniciada 48257769208 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e326] [cursor=pointer]:
+              - cell "03/12/2026 07:06 hrs" [ref=e327] [cursor=pointer]
+              - cell "Sistema" [ref=e328] [cursor=pointer]
+              - cell "—" [ref=e329] [cursor=pointer]
+              - cell "Sistema" [ref=e330] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e331] [cursor=pointer]
+              - cell "48257769208" [ref=e332] [cursor=pointer]:
+                - link "48257769208" [ref=e333] [cursor=pointer]:
+                  - /url: /ordenes/131
+              - cell "TecnoPlus SpA (demo)" [ref=e334] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e335] [cursor=pointer]
+              - cell "—" [ref=e336] [cursor=pointer]
+              - cell "—" [ref=e337] [cursor=pointer]
+            - row "03/12/2026 07:04 hrs Sistema — Sistema Validación iniciada 48257769207 Casa Bella Ltda (demo) Pendiente → En validación — —" [ref=e338] [cursor=pointer]:
+              - cell "03/12/2026 07:04 hrs" [ref=e339] [cursor=pointer]
+              - cell "Sistema" [ref=e340] [cursor=pointer]
+              - cell "—" [ref=e341] [cursor=pointer]
+              - cell "Sistema" [ref=e342] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e343] [cursor=pointer]
+              - cell "48257769207" [ref=e344] [cursor=pointer]:
+                - link "48257769207" [ref=e345] [cursor=pointer]:
+                  - /url: /ordenes/130
+              - cell "Casa Bella Ltda (demo)" [ref=e346] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e347] [cursor=pointer]
+              - cell "—" [ref=e348] [cursor=pointer]
+              - cell "—" [ref=e349] [cursor=pointer]
+            - row "03/12/2026 06:42 hrs Sistema — Sistema Orden creada 48257769212 Andes Outdoor SpA Pendiente — —" [ref=e350] [cursor=pointer]:
+              - cell "03/12/2026 06:42 hrs" [ref=e351] [cursor=pointer]
+              - cell "Sistema" [ref=e352] [cursor=pointer]
+              - cell "—" [ref=e353] [cursor=pointer]
+              - cell "Sistema" [ref=e354] [cursor=pointer]
+              - cell "Orden creada" [ref=e355] [cursor=pointer]
+              - cell "48257769212" [ref=e356] [cursor=pointer]:
+                - link "48257769212" [ref=e357] [cursor=pointer]:
+                  - /url: /ordenes/135
+              - cell "Andes Outdoor SpA" [ref=e358] [cursor=pointer]
+              - cell "Pendiente" [ref=e359] [cursor=pointer]
+              - cell "—" [ref=e360] [cursor=pointer]
+              - cell "—" [ref=e361] [cursor=pointer]
+            - row "03/12/2026 06:41 hrs Sistema — Sistema Orden creada 48257769211 TecnoPlus SpA (demo) Pendiente — —" [ref=e362] [cursor=pointer]:
+              - cell "03/12/2026 06:41 hrs" [ref=e363] [cursor=pointer]
+              - cell "Sistema" [ref=e364] [cursor=pointer]
+              - cell "—" [ref=e365] [cursor=pointer]
+              - cell "Sistema" [ref=e366] [cursor=pointer]
+              - cell "Orden creada" [ref=e367] [cursor=pointer]
+              - cell "48257769211" [ref=e368] [cursor=pointer]:
+                - link "48257769211" [ref=e369] [cursor=pointer]:
+                  - /url: /ordenes/134
+              - cell "TecnoPlus SpA (demo)" [ref=e370] [cursor=pointer]
+              - cell "Pendiente" [ref=e371] [cursor=pointer]
+              - cell "—" [ref=e372] [cursor=pointer]
+              - cell "—" [ref=e373] [cursor=pointer]
+            - row "03/12/2026 06:38 hrs Sistema — Sistema Orden creada 48257769208 TecnoPlus SpA (demo) Pendiente — —" [ref=e374] [cursor=pointer]:
+              - cell "03/12/2026 06:38 hrs" [ref=e375] [cursor=pointer]
+              - cell "Sistema" [ref=e376] [cursor=pointer]
+              - cell "—" [ref=e377] [cursor=pointer]
+              - cell "Sistema" [ref=e378] [cursor=pointer]
+              - cell "Orden creada" [ref=e379] [cursor=pointer]
+              - cell "48257769208" [ref=e380] [cursor=pointer]:
+                - link "48257769208" [ref=e381] [cursor=pointer]:
+                  - /url: /ordenes/131
+              - cell "TecnoPlus SpA (demo)" [ref=e382] [cursor=pointer]
+              - cell "Pendiente" [ref=e383] [cursor=pointer]
+              - cell "—" [ref=e384] [cursor=pointer]
+              - cell "—" [ref=e385] [cursor=pointer]
+            - row "03/12/2026 06:37 hrs Sistema — Sistema Orden creada 48257769207 Casa Bella Ltda (demo) Pendiente — —" [ref=e386] [cursor=pointer]:
+              - cell "03/12/2026 06:37 hrs" [ref=e387] [cursor=pointer]
+              - cell "Sistema" [ref=e388] [cursor=pointer]
+              - cell "—" [ref=e389] [cursor=pointer]
+              - cell "Sistema" [ref=e390] [cursor=pointer]
+              - cell "Orden creada" [ref=e391] [cursor=pointer]
+              - cell "48257769207" [ref=e392] [cursor=pointer]:
+                - link "48257769207" [ref=e393] [cursor=pointer]:
+                  - /url: /ordenes/130
+              - cell "Casa Bella Ltda (demo)" [ref=e394] [cursor=pointer]
+              - cell "Pendiente" [ref=e395] [cursor=pointer]
+              - cell "—" [ref=e396] [cursor=pointer]
+              - cell "—" [ref=e397] [cursor=pointer]
+            - row "03/12/2026 00:02 hrs Sistema — Sistema Preparación confirmada 48257769213 Casa Bella Ltda (demo) En preparación → Preparada Invas confirmó la preparación —" [ref=e398] [cursor=pointer]:
+              - cell "03/12/2026 00:02 hrs" [ref=e399] [cursor=pointer]
+              - cell "Sistema" [ref=e400] [cursor=pointer]
+              - cell "—" [ref=e401] [cursor=pointer]
+              - cell "Sistema" [ref=e402] [cursor=pointer]
+              - cell "Preparación confirmada" [ref=e403] [cursor=pointer]
+              - cell "48257769213" [ref=e404] [cursor=pointer]:
+                - link "48257769213" [ref=e405] [cursor=pointer]:
+                  - /url: /ordenes/136
+              - cell "Casa Bella Ltda (demo)" [ref=e406] [cursor=pointer]
+              - cell "En preparación → Preparada" [ref=e407] [cursor=pointer]
+              - cell "Invas confirmó la preparación" [ref=e408] [cursor=pointer]
+              - cell "—" [ref=e409] [cursor=pointer]
+            - row "03/12/2026 00:02 hrs Sistema — Sistema Preparación confirmada 48257769214 TecnoPlus SpA (demo) En preparación → Preparada Invas confirmó la preparación —" [ref=e410] [cursor=pointer]:
+              - cell "03/12/2026 00:02 hrs" [ref=e411] [cursor=pointer]
+              - cell "Sistema" [ref=e412] [cursor=pointer]
+              - cell "—" [ref=e413] [cursor=pointer]
+              - cell "Sistema" [ref=e414] [cursor=pointer]
+              - cell "Preparación confirmada" [ref=e415] [cursor=pointer]
+              - cell "48257769214" [ref=e416] [cursor=pointer]:
+                - link "48257769214" [ref=e417] [cursor=pointer]:
+                  - /url: /ordenes/137
+              - cell "TecnoPlus SpA (demo)" [ref=e418] [cursor=pointer]
+              - cell "En preparación → Preparada" [ref=e419] [cursor=pointer]
+              - cell "Invas confirmó la preparación" [ref=e420] [cursor=pointer]
+              - cell "—" [ref=e421] [cursor=pointer]
+            - row "03/12/2026 00:02 hrs Sistema — Sistema Preparación confirmada 48257769215 Andes Outdoor SpA En preparación → Preparada Invas confirmó la preparación —" [ref=e422] [cursor=pointer]:
+              - cell "03/12/2026 00:02 hrs" [ref=e423] [cursor=pointer]
+              - cell "Sistema" [ref=e424] [cursor=pointer]
+              - cell "—" [ref=e425] [cursor=pointer]
+              - cell "Sistema" [ref=e426] [cursor=pointer]
+              - cell "Preparación confirmada" [ref=e427] [cursor=pointer]
+              - cell "48257769215" [ref=e428] [cursor=pointer]:
+                - link "48257769215" [ref=e429] [cursor=pointer]:
+                  - /url: /ordenes/138
+              - cell "Andes Outdoor SpA" [ref=e430] [cursor=pointer]
+              - cell "En preparación → Preparada" [ref=e431] [cursor=pointer]
+              - cell "Invas confirmó la preparación" [ref=e432] [cursor=pointer]
+              - cell "—" [ref=e433] [cursor=pointer]
+            - row "03/12/2026 00:02 hrs Sistema — Sistema Preparación confirmada 48257769216 Casa Bella Ltda (demo) En preparación → Preparada Invas confirmó la preparación —" [ref=e434] [cursor=pointer]:
+              - cell "03/12/2026 00:02 hrs" [ref=e435] [cursor=pointer]
+              - cell "Sistema" [ref=e436] [cursor=pointer]
+              - cell "—" [ref=e437] [cursor=pointer]
+              - cell "Sistema" [ref=e438] [cursor=pointer]
+              - cell "Preparación confirmada" [ref=e439] [cursor=pointer]
+              - cell "48257769216" [ref=e440] [cursor=pointer]:
+                - link "48257769216" [ref=e441] [cursor=pointer]:
+                  - /url: /ordenes/139
+              - cell "Casa Bella Ltda (demo)" [ref=e442] [cursor=pointer]
+              - cell "En preparación → Preparada" [ref=e443] [cursor=pointer]
+              - cell "Invas confirmó la preparación" [ref=e444] [cursor=pointer]
+              - cell "—" [ref=e445] [cursor=pointer]
+            - row "02/12/2026 23:42 hrs Sistema — Sistema Orden creada 20001 Andes Outdoor SpA Pendiente — —" [ref=e446] [cursor=pointer]:
+              - cell "02/12/2026 23:42 hrs" [ref=e447] [cursor=pointer]
+              - cell "Sistema" [ref=e448] [cursor=pointer]
+              - cell "—" [ref=e449] [cursor=pointer]
+              - cell "Sistema" [ref=e450] [cursor=pointer]
+              - cell "Orden creada" [ref=e451] [cursor=pointer]
+              - cell "20001" [ref=e452] [cursor=pointer]:
+                - link "20001" [ref=e453] [cursor=pointer]:
+                  - /url: /ordenes/183
+              - cell "Andes Outdoor SpA" [ref=e454] [cursor=pointer]
+              - cell "Pendiente" [ref=e455] [cursor=pointer]
+              - cell "—" [ref=e456] [cursor=pointer]
+              - cell "—" [ref=e457] [cursor=pointer]
+            - row "02/12/2026 23:42 hrs Sistema — Sistema Validación iniciada 48257769203 Andes Outdoor SpA Pendiente → En validación — —" [ref=e458] [cursor=pointer]:
+              - cell "02/12/2026 23:42 hrs" [ref=e459] [cursor=pointer]
+              - cell "Sistema" [ref=e460] [cursor=pointer]
+              - cell "—" [ref=e461] [cursor=pointer]
+              - cell "Sistema" [ref=e462] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e463] [cursor=pointer]
+              - cell "48257769203" [ref=e464] [cursor=pointer]:
+                - link "48257769203" [ref=e465] [cursor=pointer]:
+                  - /url: /ordenes/126
+              - cell "Andes Outdoor SpA" [ref=e466] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e467] [cursor=pointer]
+              - cell "—" [ref=e468] [cursor=pointer]
+              - cell "—" [ref=e469] [cursor=pointer]
+            - row "02/12/2026 23:41 hrs Sistema — Sistema Validación iniciada 48257769204 Casa Bella Ltda (demo) Pendiente → En validación — —" [ref=e470] [cursor=pointer]:
+              - cell "02/12/2026 23:41 hrs" [ref=e471] [cursor=pointer]
+              - cell "Sistema" [ref=e472] [cursor=pointer]
+              - cell "—" [ref=e473] [cursor=pointer]
+              - cell "Sistema" [ref=e474] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e475] [cursor=pointer]
+              - cell "48257769204" [ref=e476] [cursor=pointer]:
+                - link "48257769204" [ref=e477] [cursor=pointer]:
+                  - /url: /ordenes/127
+              - cell "Casa Bella Ltda (demo)" [ref=e478] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e479] [cursor=pointer]
+              - cell "—" [ref=e480] [cursor=pointer]
+              - cell "—" [ref=e481] [cursor=pointer]
+            - row "02/12/2026 23:37 hrs Sistema — Sistema Orden creada 48257769200 Andes Outdoor SpA Pendiente — —" [ref=e482] [cursor=pointer]:
+              - cell "02/12/2026 23:37 hrs" [ref=e483] [cursor=pointer]
+              - cell "Sistema" [ref=e484] [cursor=pointer]
+              - cell "—" [ref=e485] [cursor=pointer]
+              - cell "Sistema" [ref=e486] [cursor=pointer]
+              - cell "Orden creada" [ref=e487] [cursor=pointer]
+              - cell "48257769200" [ref=e488] [cursor=pointer]:
+                - link "48257769200" [ref=e489] [cursor=pointer]:
+                  - /url: /ordenes/123
+              - cell "Andes Outdoor SpA" [ref=e490] [cursor=pointer]
+              - cell "Pendiente" [ref=e491] [cursor=pointer]
+              - cell "—" [ref=e492] [cursor=pointer]
+              - cell "—" [ref=e493] [cursor=pointer]
+            - row "02/12/2026 23:34 hrs Sistema — Sistema Validación iniciada 30002 Empresa Demo Uno SpA Pendiente → En validación — —" [ref=e494] [cursor=pointer]:
+              - cell "02/12/2026 23:34 hrs" [ref=e495] [cursor=pointer]
+              - cell "Sistema" [ref=e496] [cursor=pointer]
+              - cell "—" [ref=e497] [cursor=pointer]
+              - cell "Sistema" [ref=e498] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e499] [cursor=pointer]
+              - cell "30002" [ref=e500] [cursor=pointer]:
+                - link "30002" [ref=e501] [cursor=pointer]:
+                  - /url: /ordenes/170
+              - cell "Empresa Demo Uno SpA" [ref=e502] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e503] [cursor=pointer]
+              - cell "—" [ref=e504] [cursor=pointer]
+              - cell "—" [ref=e505] [cursor=pointer]
+            - row "02/12/2026 23:34 hrs Sistema — Sistema Orden creada 48257769201 Casa Bella Ltda (demo) Pendiente — —" [ref=e506] [cursor=pointer]:
+              - cell "02/12/2026 23:34 hrs" [ref=e507] [cursor=pointer]
+              - cell "Sistema" [ref=e508] [cursor=pointer]
+              - cell "—" [ref=e509] [cursor=pointer]
+              - cell "Sistema" [ref=e510] [cursor=pointer]
+              - cell "Orden creada" [ref=e511] [cursor=pointer]
+              - cell "48257769201" [ref=e512] [cursor=pointer]:
+                - link "48257769201" [ref=e513] [cursor=pointer]:
+                  - /url: /ordenes/124
+              - cell "Casa Bella Ltda (demo)" [ref=e514] [cursor=pointer]
+              - cell "Pendiente" [ref=e515] [cursor=pointer]
+              - cell "—" [ref=e516] [cursor=pointer]
+              - cell "—" [ref=e517] [cursor=pointer]
+            - row "02/12/2026 23:32 hrs Sistema — Sistema Validación iniciada 20003 Andes Outdoor SpA Pendiente → En validación — —" [ref=e518] [cursor=pointer]:
+              - cell "02/12/2026 23:32 hrs" [ref=e519] [cursor=pointer]
+              - cell "Sistema" [ref=e520] [cursor=pointer]
+              - cell "—" [ref=e521] [cursor=pointer]
+              - cell "Sistema" [ref=e522] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e523] [cursor=pointer]
+              - cell "20003" [ref=e524] [cursor=pointer]:
+                - link "20003" [ref=e525] [cursor=pointer]:
+                  - /url: /ordenes/181
+              - cell "Andes Outdoor SpA" [ref=e526] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e527] [cursor=pointer]
+              - cell "—" [ref=e528] [cursor=pointer]
+              - cell "—" [ref=e529] [cursor=pointer]
+            - row "02/12/2026 23:32 hrs Sistema — Sistema Orden creada 30001 Empresa Demo Uno SpA Pendiente — —" [ref=e530] [cursor=pointer]:
+              - cell "02/12/2026 23:32 hrs" [ref=e531] [cursor=pointer]
+              - cell "Sistema" [ref=e532] [cursor=pointer]
+              - cell "—" [ref=e533] [cursor=pointer]
+              - cell "Sistema" [ref=e534] [cursor=pointer]
+              - cell "Orden creada" [ref=e535] [cursor=pointer]
+              - cell "30001" [ref=e536] [cursor=pointer]:
+                - link "30001" [ref=e537] [cursor=pointer]:
+                  - /url: /ordenes/171
+              - cell "Empresa Demo Uno SpA" [ref=e538] [cursor=pointer]
+              - cell "Pendiente" [ref=e539] [cursor=pointer]
+              - cell "—" [ref=e540] [cursor=pointer]
+              - cell "—" [ref=e541] [cursor=pointer]
+            - row "02/12/2026 23:31 hrs Sistema — Sistema Orden creada 48257769202 TecnoPlus SpA (demo) Pendiente — —" [ref=e542] [cursor=pointer]:
+              - cell "02/12/2026 23:31 hrs" [ref=e543] [cursor=pointer]
+              - cell "Sistema" [ref=e544] [cursor=pointer]
+              - cell "—" [ref=e545] [cursor=pointer]
+              - cell "Sistema" [ref=e546] [cursor=pointer]
+              - cell "Orden creada" [ref=e547] [cursor=pointer]
+              - cell "48257769202" [ref=e548] [cursor=pointer]:
+                - link "48257769202" [ref=e549] [cursor=pointer]:
+                  - /url: /ordenes/125
+              - cell "TecnoPlus SpA (demo)" [ref=e550] [cursor=pointer]
+              - cell "Pendiente" [ref=e551] [cursor=pointer]
+              - cell "—" [ref=e552] [cursor=pointer]
+              - cell "—" [ref=e553] [cursor=pointer]
+            - row "02/12/2026 23:27 hrs Sistema — Sistema Orden creada 20002 Andes Outdoor SpA Pendiente — —" [ref=e554] [cursor=pointer]:
+              - cell "02/12/2026 23:27 hrs" [ref=e555] [cursor=pointer]
+              - cell "Sistema" [ref=e556] [cursor=pointer]
+              - cell "—" [ref=e557] [cursor=pointer]
+              - cell "Sistema" [ref=e558] [cursor=pointer]
+              - cell "Orden creada" [ref=e559] [cursor=pointer]
+              - cell "20002" [ref=e560] [cursor=pointer]:
+                - link "20002" [ref=e561] [cursor=pointer]:
+                  - /url: /ordenes/182
+              - cell "Andes Outdoor SpA" [ref=e562] [cursor=pointer]
+              - cell "Pendiente" [ref=e563] [cursor=pointer]
+              - cell "—" [ref=e564] [cursor=pointer]
+              - cell "—" [ref=e565] [cursor=pointer]
+            - row "02/12/2026 23:23 hrs Sistema — Sistema Orden creada 48257769203 Andes Outdoor SpA Pendiente — —" [ref=e566] [cursor=pointer]:
+              - cell "02/12/2026 23:23 hrs" [ref=e567] [cursor=pointer]
+              - cell "Sistema" [ref=e568] [cursor=pointer]
+              - cell "—" [ref=e569] [cursor=pointer]
+              - cell "Sistema" [ref=e570] [cursor=pointer]
+              - cell "Orden creada" [ref=e571] [cursor=pointer]
+              - cell "48257769203" [ref=e572] [cursor=pointer]:
+                - link "48257769203" [ref=e573] [cursor=pointer]:
+                  - /url: /ordenes/126
+              - cell "Andes Outdoor SpA" [ref=e574] [cursor=pointer]
+              - cell "Pendiente" [ref=e575] [cursor=pointer]
+              - cell "—" [ref=e576] [cursor=pointer]
+              - cell "—" [ref=e577] [cursor=pointer]
+            - row "02/12/2026 23:20 hrs Sistema — Sistema Orden creada 48257769204 Casa Bella Ltda (demo) Pendiente — —" [ref=e578] [cursor=pointer]:
+              - cell "02/12/2026 23:20 hrs" [ref=e579] [cursor=pointer]
+              - cell "Sistema" [ref=e580] [cursor=pointer]
+              - cell "—" [ref=e581] [cursor=pointer]
+              - cell "Sistema" [ref=e582] [cursor=pointer]
+              - cell "Orden creada" [ref=e583] [cursor=pointer]
+              - cell "48257769204" [ref=e584] [cursor=pointer]:
+                - link "48257769204" [ref=e585] [cursor=pointer]:
+                  - /url: /ordenes/127
+              - cell "Casa Bella Ltda (demo)" [ref=e586] [cursor=pointer]
+              - cell "Pendiente" [ref=e587] [cursor=pointer]
+              - cell "—" [ref=e588] [cursor=pointer]
+              - cell "—" [ref=e589] [cursor=pointer]
+            - row "02/12/2026 23:17 hrs Sistema — Sistema Orden creada 30002 Empresa Demo Uno SpA Pendiente — —" [ref=e590] [cursor=pointer]:
+              - cell "02/12/2026 23:17 hrs" [ref=e591] [cursor=pointer]
+              - cell "Sistema" [ref=e592] [cursor=pointer]
+              - cell "—" [ref=e593] [cursor=pointer]
+              - cell "Sistema" [ref=e594] [cursor=pointer]
+              - cell "Orden creada" [ref=e595] [cursor=pointer]
+              - cell "30002" [ref=e596] [cursor=pointer]:
+                - link "30002" [ref=e597] [cursor=pointer]:
+                  - /url: /ordenes/170
+              - cell "Empresa Demo Uno SpA" [ref=e598] [cursor=pointer]
+              - cell "Pendiente" [ref=e599] [cursor=pointer]
+              - cell "—" [ref=e600] [cursor=pointer]
+              - cell "—" [ref=e601] [cursor=pointer]
+            - row "02/12/2026 23:15 hrs Sistema — Sistema Validada 20004 Andes Outdoor SpA En validación → Validada Stock disponible en Invas —" [ref=e602] [cursor=pointer]:
+              - cell "02/12/2026 23:15 hrs" [ref=e603] [cursor=pointer]
+              - cell "Sistema" [ref=e604] [cursor=pointer]
+              - cell "—" [ref=e605] [cursor=pointer]
+              - cell "Sistema" [ref=e606] [cursor=pointer]
+              - cell "Validada" [ref=e607] [cursor=pointer]
+              - cell "20004" [ref=e608] [cursor=pointer]:
+                - link "20004" [ref=e609] [cursor=pointer]:
+                  - /url: /ordenes/180
+              - cell "Andes Outdoor SpA" [ref=e610] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e611] [cursor=pointer]
+              - cell "Stock disponible en Invas" [ref=e612] [cursor=pointer]
+              - cell "—" [ref=e613] [cursor=pointer]
+            - row "02/12/2026 23:13 hrs Sistema — Sistema Preparación confirmada 20005 Andes Outdoor SpA En preparación → Preparada — —" [ref=e614] [cursor=pointer]:
+              - cell "02/12/2026 23:13 hrs" [ref=e615] [cursor=pointer]
+              - cell "Sistema" [ref=e616] [cursor=pointer]
+              - cell "—" [ref=e617] [cursor=pointer]
+              - cell "Sistema" [ref=e618] [cursor=pointer]
+              - cell "Preparación confirmada" [ref=e619] [cursor=pointer]
+              - cell "20005" [ref=e620] [cursor=pointer]:
+                - link "20005" [ref=e621] [cursor=pointer]:
+                  - /url: /ordenes/179
+              - cell "Andes Outdoor SpA" [ref=e622] [cursor=pointer]
+              - cell "En preparación → Preparada" [ref=e623] [cursor=pointer]
+              - cell "—" [ref=e624] [cursor=pointer]
+              - cell "—" [ref=e625] [cursor=pointer]
+            - row "02/12/2026 23:12 hrs Sistema — Sistema Orden creada 20003 Andes Outdoor SpA Pendiente — —" [ref=e626] [cursor=pointer]:
+              - cell "02/12/2026 23:12 hrs" [ref=e627] [cursor=pointer]
+              - cell "Sistema" [ref=e628] [cursor=pointer]
+              - cell "—" [ref=e629] [cursor=pointer]
+              - cell "Sistema" [ref=e630] [cursor=pointer]
+              - cell "Orden creada" [ref=e631] [cursor=pointer]
+              - cell "20003" [ref=e632] [cursor=pointer]:
+                - link "20003" [ref=e633] [cursor=pointer]:
+                  - /url: /ordenes/181
+              - cell "Andes Outdoor SpA" [ref=e634] [cursor=pointer]
+              - cell "Pendiente" [ref=e635] [cursor=pointer]
+              - cell "—" [ref=e636] [cursor=pointer]
+              - cell "—" [ref=e637] [cursor=pointer]
+            - row "02/12/2026 23:11 hrs Sistema — Sistema Preparación confirmada 20006 Andes Outdoor SpA En preparación → Preparada — —" [ref=e638] [cursor=pointer]:
+              - cell "02/12/2026 23:11 hrs" [ref=e639] [cursor=pointer]
+              - cell "Sistema" [ref=e640] [cursor=pointer]
+              - cell "—" [ref=e641] [cursor=pointer]
+              - cell "Sistema" [ref=e642] [cursor=pointer]
+              - cell "Preparación confirmada" [ref=e643] [cursor=pointer]
+              - cell "20006" [ref=e644] [cursor=pointer]:
+                - link "20006" [ref=e645] [cursor=pointer]:
+                  - /url: /ordenes/178
+              - cell "Andes Outdoor SpA" [ref=e646] [cursor=pointer]
+              - cell "En preparación → Preparada" [ref=e647] [cursor=pointer]
+              - cell "—" [ref=e648] [cursor=pointer]
+              - cell "—" [ref=e649] [cursor=pointer]
+            - row "02/12/2026 23:09 hrs Sistema — Sistema Validada 48257769205 TecnoPlus SpA (demo) En validación → Validada Stock disponible en Invas —" [ref=e650] [cursor=pointer]:
+              - cell "02/12/2026 23:09 hrs" [ref=e651] [cursor=pointer]
+              - cell "Sistema" [ref=e652] [cursor=pointer]
+              - cell "—" [ref=e653] [cursor=pointer]
+              - cell "Sistema" [ref=e654] [cursor=pointer]
+              - cell "Validada" [ref=e655] [cursor=pointer]
+              - cell "48257769205" [ref=e656] [cursor=pointer]:
+                - link "48257769205" [ref=e657] [cursor=pointer]:
+                  - /url: /ordenes/128
+              - cell "TecnoPlus SpA (demo)" [ref=e658] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e659] [cursor=pointer]
+              - cell "Stock disponible en Invas" [ref=e660] [cursor=pointer]
+              - cell "—" [ref=e661] [cursor=pointer]
+            - row "02/12/2026 23:08 hrs Sistema — Sistema Validada 48257769206 Andes Outdoor SpA En validación → Validada Stock disponible en Invas —" [ref=e662] [cursor=pointer]:
+              - cell "02/12/2026 23:08 hrs" [ref=e663] [cursor=pointer]
+              - cell "Sistema" [ref=e664] [cursor=pointer]
+              - cell "—" [ref=e665] [cursor=pointer]
+              - cell "Sistema" [ref=e666] [cursor=pointer]
+              - cell "Validada" [ref=e667] [cursor=pointer]
+              - cell "48257769206" [ref=e668] [cursor=pointer]:
+                - link "48257769206" [ref=e669] [cursor=pointer]:
+                  - /url: /ordenes/129
+              - cell "Andes Outdoor SpA" [ref=e670] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e671] [cursor=pointer]
+              - cell "Stock disponible en Invas" [ref=e672] [cursor=pointer]
+              - cell "—" [ref=e673] [cursor=pointer]
+            - row "02/12/2026 23:06 hrs Sistema — Sistema Ola confirmada por Invas 48257769213 Casa Bella Ltda (demo) Validada → En preparación — —" [ref=e674] [cursor=pointer]:
+              - cell "02/12/2026 23:06 hrs" [ref=e675] [cursor=pointer]
+              - cell "Sistema" [ref=e676] [cursor=pointer]
+              - cell "—" [ref=e677] [cursor=pointer]
+              - cell "Sistema" [ref=e678] [cursor=pointer]
+              - cell "Ola confirmada por Invas" [ref=e679] [cursor=pointer]
+              - cell "48257769213" [ref=e680] [cursor=pointer]:
+                - link "48257769213" [ref=e681] [cursor=pointer]:
+                  - /url: /ordenes/136
+              - cell "Casa Bella Ltda (demo)" [ref=e682] [cursor=pointer]
+              - cell "Validada → En preparación" [ref=e683] [cursor=pointer]
+              - cell "—" [ref=e684] [cursor=pointer]
+              - cell "—" [ref=e685] [cursor=pointer]
+            - row "02/12/2026 23:05 hrs Sistema — Sistema Ola confirmada por Invas 48257769215 Andes Outdoor SpA Validada → En preparación — —" [ref=e686] [cursor=pointer]:
+              - cell "02/12/2026 23:05 hrs" [ref=e687] [cursor=pointer]
+              - cell "Sistema" [ref=e688] [cursor=pointer]
+              - cell "—" [ref=e689] [cursor=pointer]
+              - cell "Sistema" [ref=e690] [cursor=pointer]
+              - cell "Ola confirmada por Invas" [ref=e691] [cursor=pointer]
+              - cell "48257769215" [ref=e692] [cursor=pointer]:
+                - link "48257769215" [ref=e693] [cursor=pointer]:
+                  - /url: /ordenes/138
+              - cell "Andes Outdoor SpA" [ref=e694] [cursor=pointer]
+              - cell "Validada → En preparación" [ref=e695] [cursor=pointer]
+              - cell "—" [ref=e696] [cursor=pointer]
+              - cell "—" [ref=e697] [cursor=pointer]
+            - row "02/12/2026 23:05 hrs Sistema — Sistema Ola confirmada por Invas 48257769214 TecnoPlus SpA (demo) Validada → En preparación — —" [ref=e698] [cursor=pointer]:
+              - cell "02/12/2026 23:05 hrs" [ref=e699] [cursor=pointer]
+              - cell "Sistema" [ref=e700] [cursor=pointer]
+              - cell "—" [ref=e701] [cursor=pointer]
+              - cell "Sistema" [ref=e702] [cursor=pointer]
+              - cell "Ola confirmada por Invas" [ref=e703] [cursor=pointer]
+              - cell "48257769214" [ref=e704] [cursor=pointer]:
+                - link "48257769214" [ref=e705] [cursor=pointer]:
+                  - /url: /ordenes/137
+              - cell "TecnoPlus SpA (demo)" [ref=e706] [cursor=pointer]
+              - cell "Validada → En preparación" [ref=e707] [cursor=pointer]
+              - cell "—" [ref=e708] [cursor=pointer]
+              - cell "—" [ref=e709] [cursor=pointer]
+            - row "02/12/2026 23:04 hrs Sistema — Sistema Ola confirmada por Invas 48257769216 Casa Bella Ltda (demo) Validada → En preparación — —" [ref=e710] [cursor=pointer]:
+              - cell "02/12/2026 23:04 hrs" [ref=e711] [cursor=pointer]
+              - cell "Sistema" [ref=e712] [cursor=pointer]
+              - cell "—" [ref=e713] [cursor=pointer]
+              - cell "Sistema" [ref=e714] [cursor=pointer]
+              - cell "Ola confirmada por Invas" [ref=e715] [cursor=pointer]
+              - cell "48257769216" [ref=e716] [cursor=pointer]:
+                - link "48257769216" [ref=e717] [cursor=pointer]:
+                  - /url: /ordenes/139
+              - cell "Casa Bella Ltda (demo)" [ref=e718] [cursor=pointer]
+              - cell "Validada → En preparación" [ref=e719] [cursor=pointer]
+              - cell "—" [ref=e720] [cursor=pointer]
+              - cell "—" [ref=e721] [cursor=pointer]
+            - row "02/12/2026 23:03 hrs Sistema — Sistema Preparación confirmada 48257769218 Andes Outdoor SpA En preparación → Preparada — —" [ref=e722] [cursor=pointer]:
+              - cell "02/12/2026 23:03 hrs" [ref=e723] [cursor=pointer]
+              - cell "Sistema" [ref=e724] [cursor=pointer]
+              - cell "—" [ref=e725] [cursor=pointer]
+              - cell "Sistema" [ref=e726] [cursor=pointer]
+              - cell "Preparación confirmada" [ref=e727] [cursor=pointer]
+              - cell "48257769218" [ref=e728] [cursor=pointer]:
+                - link "48257769218" [ref=e729] [cursor=pointer]:
+                  - /url: /ordenes/141
+              - cell "Andes Outdoor SpA" [ref=e730] [cursor=pointer]
+              - cell "En preparación → Preparada" [ref=e731] [cursor=pointer]
+              - cell "—" [ref=e732] [cursor=pointer]
+              - cell "—" [ref=e733] [cursor=pointer]
+            - row "02/12/2026 23:03 hrs Sistema — Sistema Preparación confirmada 48257769217 TecnoPlus SpA (demo) En preparación → Preparada — —" [ref=e734] [cursor=pointer]:
+              - cell "02/12/2026 23:03 hrs" [ref=e735] [cursor=pointer]
+              - cell "Sistema" [ref=e736] [cursor=pointer]
+              - cell "—" [ref=e737] [cursor=pointer]
+              - cell "Sistema" [ref=e738] [cursor=pointer]
+              - cell "Preparación confirmada" [ref=e739] [cursor=pointer]
+              - cell "48257769217" [ref=e740] [cursor=pointer]:
+                - link "48257769217" [ref=e741] [cursor=pointer]:
+                  - /url: /ordenes/140
+              - cell "TecnoPlus SpA (demo)" [ref=e742] [cursor=pointer]
+              - cell "En preparación → Preparada" [ref=e743] [cursor=pointer]
+              - cell "—" [ref=e744] [cursor=pointer]
+              - cell "—" [ref=e745] [cursor=pointer]
+            - row "02/12/2026 23:02 hrs Sistema — Sistema Preparación confirmada 48257769220 TecnoPlus SpA (demo) En preparación → Preparada — —" [ref=e746] [cursor=pointer]:
+              - cell "02/12/2026 23:02 hrs" [ref=e747] [cursor=pointer]
+              - cell "Sistema" [ref=e748] [cursor=pointer]
+              - cell "—" [ref=e749] [cursor=pointer]
+              - cell "Sistema" [ref=e750] [cursor=pointer]
+              - cell "Preparación confirmada" [ref=e751] [cursor=pointer]
+              - cell "48257769220" [ref=e752] [cursor=pointer]:
+                - link "48257769220" [ref=e753] [cursor=pointer]:
+                  - /url: /ordenes/143
+              - cell "TecnoPlus SpA (demo)" [ref=e754] [cursor=pointer]
+              - cell "En preparación → Preparada" [ref=e755] [cursor=pointer]
+              - cell "—" [ref=e756] [cursor=pointer]
+              - cell "—" [ref=e757] [cursor=pointer]
+        - generic [ref=e758]:
+          - generic [ref=e759]: 213 acciones
+          - generic [ref=e760]:
+            - text: Por página
+            - combobox "Por página" [ref=e761]:
+              - option "20"
+              - option "50" [selected]
+              - option "100"
+          - button "Anterior" [disabled] [ref=e762]
+          - button "Siguiente" [ref=e763] [cursor=pointer]
+    - generic [ref=e766]:
+      - img [ref=e767]
+      - generic [ref=e770]: Exportación descargada.
+      - button "Cerrar aviso" [ref=e771] [cursor=pointer]:
+        - img [ref=e772] [cursor=pointer]
+```

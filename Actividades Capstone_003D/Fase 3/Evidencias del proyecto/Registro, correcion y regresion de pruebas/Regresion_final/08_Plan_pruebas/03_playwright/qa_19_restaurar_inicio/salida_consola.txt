@@ -1,0 +1,12 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs\16-asg-restaurar-inicio.spec.ts:18:5 › Restaurar «Inicio de operación» desde la UI (misma secuencia que el intento 1) (19.1s)
+
+  1 passed (21.0s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_19_restaurar_inicio\html-report[39m
+[36m[39m
+EXIT=0

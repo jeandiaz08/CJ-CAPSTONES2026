@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs-final\07-ord10-reproduccion.spec.ts:5:5 › ORD_10 reproducción: filtros en URL, recarga, KPI y paginación (9.0s)
+
+  1 passed (10.7s)

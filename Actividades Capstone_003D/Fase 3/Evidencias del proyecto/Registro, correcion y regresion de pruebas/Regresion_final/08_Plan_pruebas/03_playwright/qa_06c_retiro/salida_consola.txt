@@ -1,0 +1,43 @@
+
+Running 3 tests using 1 worker
+
+Internal error: step id not found: fixture@42Internal error: step id not found: fixture@111
+  ok 1 ..\test\qa\specs\06-retiro.spec.ts:12:7 › Retiro y entrega › RET_70 (comprobación) las entregadas no quedan en la lista (7.5s)
+  x  2 ..\test\qa\specs\06-retiro.spec.ts:167:7 › Retiro y entrega › RET_30 Recíbelo (Buscar en oficina) se puede seleccionar sin etiqueta (3.0m)
+  -  3 ..\test\qa\specs\06-retiro.spec.ts:178:7 › Retiro y entrega › RET_80 informar problema de cobertura
+
+
+  1) ..\test\qa\specs\06-retiro.spec.ts:167:7 › Retiro y entrega › RET_30 Recíbelo (Buscar en oficina) se puede seleccionar sin etiqueta 
+
+    [31mTest timeout of 180000ms exceeded.[39m
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+       at qa-common.ts:21
+
+      19 | export async function shot(page: Page, caseId: string, name: string, fullPage = false) {
+      20 |   const file = path.join(SHOTS, `${caseId}_${name}.png`);
+    > 21 |   await page.screenshot({ path: file, fullPage });
+         |              ^
+      22 |   return path.relative(EVID, file);
+      23 | }
+      24 |
+        at shot (E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\qa-common.ts:21:14)
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\06-retiro.spec.ts:173:15
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_06c_retiro\test-results\06-retiro-Retiro-y-entrega-f0388-de-seleccionar-sin-etiqueta\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_06c_retiro\test-results\06-retiro-Retiro-y-entrega-f0388-de-seleccionar-sin-etiqueta\error-context.md
+
+  1 failed
+    ..\test\qa\specs\06-retiro.spec.ts:167:7 › Retiro y entrega › RET_30 Recíbelo (Buscar en oficina) se puede seleccionar sin etiqueta 
+  1 did not run
+  1 passed (3.2m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_06c_retiro\html-report[39m
+[36m[39m
+EXIT=1

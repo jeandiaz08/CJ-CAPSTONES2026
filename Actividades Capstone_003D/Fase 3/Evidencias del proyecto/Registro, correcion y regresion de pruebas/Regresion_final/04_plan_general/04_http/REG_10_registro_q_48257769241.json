@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-03T03:39:45.520Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders/registry?q=48257769241&limit=5"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "id": 641,
+          "externalRef": "48257769241",
+          "companyId": 900031,
+          "companyName": "TecnoPlus SpA (demo)",
+          "courier": "mercadoenvios",
+          "courierName": "Mercado Envíos",
+          "status": "cancelled",
+          "statusLabel": "Cancelada",
+          "previousStatus": "pending",
+          "previousStatusLabel": "Pendiente",
+          "closedAt": "2026-12-02T16:02:32.105942-03:00",
+          "closedBy": {
+            "name": "Marco Rojas Pérez",
+            "kind": "human"
+          },
+          "reason": "Venta anulada en Mercado Libre",
+          "motive": "Venta anulada en Mercado Libre",
+          "stale": false
+        }
+      ],
+      "limit": 5,
+      "offset": 0,
+      "total": 1
+    }
+  }
+}

@@ -1,0 +1,39 @@
+
+Running 1 test using 1 worker
+
+  x  1 ..\test\qa\specs\15-asg-ventana.spec.ts:22:5 › ASG_20 y ASG_40 con ventana de operación temporal (28.5s)
+
+
+  1) ..\test\qa\specs\15-asg-ventana.spec.ts:22:5 › ASG_20 y ASG_40 con ventana de operación temporal 
+
+    Error: locator.selectOption: Error: Element is not a <select> element
+    Call log:
+    [2m  - waiting for locator('.form-modal').filter({ hasText: 'Nuevo corte' }).getByLabel('Courier').nth(1)[22m
+    [2m    - locator resolved to <button type="button" class="toast-close" aria-label="Quitar courier">…</button>[22m
+    [2m  - attempting select option action[22m
+    [2m    - waiting for element to be visible and enabled[22m
+
+
+      53 |     await form.getByLabel("Hora de llegada").nth(0).fill("00:30");
+      54 |     await form.getByRole("button", { name: "Agregar courier" }).click();
+    > 55 |     await form.getByLabel("Courier").nth(1).selectOption("starken");
+         |                                             ^
+      56 |     await form.getByLabel("Hora de llegada").nth(1).fill("00:35");
+      57 |     await shot(page, "ASG_40", "01_nuevo_corte_dos_couriers");
+      58 |     await form.getByRole("button", { name: "Crear corte" }).click();
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\15-asg-ventana.spec.ts:55:45
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_18_asg_ventana\test-results\15-asg-ventana-ASG-20-y-AS-c5c76-ntana-de-operación-temporal\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_18_asg_ventana\test-results\15-asg-ventana-ASG-20-y-AS-c5c76-ntana-de-operación-temporal\error-context.md
+
+  1 failed
+    ..\test\qa\specs\15-asg-ventana.spec.ts:22:5 › ASG_20 y ASG_40 con ventana de operación temporal 
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_18_asg_ventana\html-report[39m
+[36m[39m
+EXIT=1

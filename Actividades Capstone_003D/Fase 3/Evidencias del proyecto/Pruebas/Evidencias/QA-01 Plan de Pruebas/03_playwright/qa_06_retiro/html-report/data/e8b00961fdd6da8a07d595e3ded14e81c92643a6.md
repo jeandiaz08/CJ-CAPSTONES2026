@@ -1,0 +1,179 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8] [cursor=pointer]
+  - alert [ref=e11]: Retiro y entrega
+  - generic [ref=e12]:
+    - complementary "Menú principal" [ref=e13]:
+      - generic [ref=e14]:
+        - img "NexusWST" [ref=e16]
+        - generic [ref=e17]:
+          - strong [ref=e18]: WeStorage
+          - generic [ref=e19]: NexusWST
+        - button "Colapsar menú" [ref=e20] [cursor=pointer]:
+          - img [ref=e21] [cursor=pointer]
+      - navigation [ref=e23]:
+        - link "Home" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img [ref=e26] [cursor=pointer]
+          - generic [ref=e29] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e31]:
+          - img [ref=e32]
+          - generic [ref=e35]: Dashboard
+        - button "Órdenes" [ref=e37]:
+          - img [ref=e38]
+          - generic [ref=e41]: Órdenes
+          - img [ref=e42]
+        - button "Inventario" [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e56]: Inventario
+          - img [ref=e57]
+        - link "Recepciones" [disabled] [ref=e60]:
+          - img [ref=e61]
+          - generic [ref=e65]: Recepciones
+        - link "Productos" [ref=e67] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e68] [cursor=pointer]
+          - generic [ref=e73] [cursor=pointer]: Productos
+        - link "Logística" [disabled] [ref=e75]:
+          - img [ref=e76]
+          - generic [ref=e81]: Logística
+        - link "Ayuda" [disabled] [ref=e83]:
+          - img [ref=e84]
+          - generic [ref=e87]: Ayuda
+      - button "Menú de usuario" [ref=e89] [cursor=pointer]:
+        - img [ref=e91] [cursor=pointer]
+        - generic [ref=e94] [cursor=pointer]:
+          - strong [ref=e95] [cursor=pointer]: Jefe de Operaciones Demo
+          - generic [ref=e96] [cursor=pointer]: Jefe de Operaciones
+        - img [ref=e97] [cursor=pointer]
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - heading "Retiro y entrega" [level=1] [ref=e104]
+        - generic [ref=e105]:
+          - status [ref=e106]: ● En vivo
+          - button "Notificaciones, 1 sin leer" [ref=e108] [cursor=pointer]:
+            - img [ref=e109] [cursor=pointer]
+            - generic [ref=e112] [cursor=pointer]: "1"
+      - navigation "Vistas de órdenes" [ref=e113]:
+        - link "Entrega de órdenes" [ref=e114] [cursor=pointer]:
+          - /url: /ordenes/retiro?courier=blueexpress
+      - generic [ref=e115]:
+        - article [ref=e117]:
+          - generic [ref=e118]: Lista para el retiro
+          - generic [ref=e119]:
+            - strong [ref=e120]: "8"
+            - img [ref=e121]
+        - group "Couriers:" [ref=e124]:
+          - heading "Couriers:" [level=2] [ref=e125]
+          - generic [ref=e126]:
+            - button "BlueExpress BlueExpress 3 órdenes listas" [pressed] [ref=e127] [cursor=pointer]:
+              - img "BlueExpress" [ref=e128] [cursor=pointer]
+              - generic [ref=e129] [cursor=pointer]: BlueExpress
+              - strong [ref=e130] [cursor=pointer]: "3"
+            - button "Mercado Envíos Mercado Envíos 3 órdenes listas" [ref=e131] [cursor=pointer]:
+              - img "Mercado Envíos" [ref=e132] [cursor=pointer]
+              - generic [ref=e133] [cursor=pointer]: Mercado Envíos
+              - strong [ref=e134] [cursor=pointer]: "3"
+            - button "Starken Starken 2 órdenes listas" [ref=e135] [cursor=pointer]:
+              - img "Starken" [ref=e136] [cursor=pointer]
+              - generic [ref=e137] [cursor=pointer]: Starken
+              - strong [ref=e138] [cursor=pointer]: "2"
+      - paragraph [ref=e139]: "El manifiesto #293 de BlueExpress está abierto: sus órdenes se leen directo en él."
+      - generic [ref=e140]:
+        - region "Lista de retiro BlueExpress" [ref=e141]:
+          - generic [ref=e142]:
+            - heading "Lista de retiro BlueExpress" [level=2] [ref=e143]:
+              - text: Lista de retiro
+              - generic [ref=e144]: •
+              - text: BlueExpress
+            - generic [ref=e145]: 3 órdenes – 5 bultos esperados
+          - generic [ref=e146]:
+            - img [ref=e147]
+            - generic [ref=e152]: Código de la etiqueta
+            - textbox "Código de la etiqueta" [ref=e153]
+            - generic [ref=e154]: Cada lectura marca el bulto
+          - status [ref=e155]: "Bulto NX-4733-1 · orden #48257769228 (2/2)."
+          - table [ref=e157]:
+            - rowgroup [ref=e158]:
+              - row "Seleccionar Código N° orden Cliente Destinatario Comuna Bultos Detalle" [ref=e159]:
+                - columnheader "Seleccionar" [ref=e160]:
+                  - generic [ref=e161]: Seleccionar
+                - columnheader "Código" [ref=e162]
+                - columnheader "N° orden" [ref=e163]
+                - columnheader "Cliente" [ref=e164]
+                - columnheader "Destinatario" [ref=e165]
+                - columnheader "Comuna" [ref=e166]
+                - columnheader "Bultos" [ref=e167]
+                - columnheader "Detalle" [ref=e168]:
+                  - generic [ref=e169]: Detalle
+            - rowgroup [ref=e170]:
+              - 'row "Seleccionar orden 48257769228 OW257769228 #48257769228 En manifiesto #293 Casa Bella Ltda (demo) Javiera Morales La Florida 2 de 2 bultos marcados Ver orden 48257769228" [ref=e171]':
+                - cell "Seleccionar orden 48257769228" [ref=e172]:
+                  - checkbox "Seleccionar orden 48257769228" [checked] [disabled] [ref=e173]
+                - cell "OW257769228" [ref=e174]
+                - 'cell "#48257769228 En manifiesto #293" [ref=e175]':
+                  - strong [ref=e176]: "#48257769228"
+                  - generic [ref=e177]: "En manifiesto #293"
+                - cell "Casa Bella Ltda (demo)" [ref=e178]
+                - cell "Javiera Morales" [ref=e179]
+                - cell "La Florida" [ref=e180]
+                - cell "2 de 2 bultos marcados" [ref=e181]:
+                  - generic "2 de 2 bultos marcados" [ref=e182]: 2/2
+                - cell "Ver orden 48257769228" [ref=e183]:
+                  - button "Ver orden 48257769228" [ref=e184] [cursor=pointer]: VER
+              - 'row "Seleccionar orden 48257769227 OW257769227 #48257769227 En manifiesto #293 Andes Outdoor SpA Tomás Contreras Maipú 1 de 2 bultos marcados Ver orden 48257769227" [ref=e185]':
+                - cell "Seleccionar orden 48257769227" [ref=e186]:
+                  - checkbox "Seleccionar orden 48257769227" [checked] [disabled] [ref=e187]
+                - cell "OW257769227" [ref=e188]
+                - 'cell "#48257769227 En manifiesto #293" [ref=e189]':
+                  - strong [ref=e190]: "#48257769227"
+                  - generic [ref=e191]: "En manifiesto #293"
+                - cell "Andes Outdoor SpA" [ref=e192]
+                - cell "Tomás Contreras" [ref=e193]
+                - cell "Maipú" [ref=e194]
+                - cell "1 de 2 bultos marcados" [ref=e195]:
+                  - generic "1 de 2 bultos marcados" [ref=e196]: 1/2
+                - cell "Ver orden 48257769227" [ref=e197]:
+                  - button "Ver orden 48257769227" [ref=e198] [cursor=pointer]: VER
+              - 'row "Seleccionar orden 48257769218 SIMBLU004723 #48257769218 Andes Outdoor SpA Javiera Morales Ñuñoa 0 de 1 bultos marcados Ver orden 48257769218" [ref=e199]':
+                - cell "Seleccionar orden 48257769218" [ref=e200]:
+                  - checkbox "Seleccionar orden 48257769218" [disabled] [ref=e201]
+                - cell "SIMBLU004723" [ref=e202]
+                - cell "#48257769218" [ref=e203]:
+                  - strong [ref=e204]: "#48257769218"
+                - cell "Andes Outdoor SpA" [ref=e205]
+                - cell "Javiera Morales" [ref=e206]
+                - cell "Ñuñoa" [ref=e207]
+                - cell "0 de 1 bultos marcados" [ref=e208]:
+                  - generic "0 de 1 bultos marcados" [ref=e209]: 0/1
+                - cell "Ver orden 48257769218" [ref=e210]:
+                  - button "Ver orden 48257769218" [ref=e211] [cursor=pointer]: VER
+        - complementary "Conteo al retirar" [ref=e212]:
+          - heading "Conteo al retirar" [level=2] [ref=e213]
+          - generic [ref=e214]:
+            - generic [ref=e215]:
+              - generic [ref=e216]: Esperados
+              - strong [ref=e217]: "5"
+            - generic [ref=e218]:
+              - generic [ref=e219]: Marcados
+              - strong [ref=e220]: "3"
+          - generic [ref=e221]:
+            - paragraph [ref=e222]: Órdenes seleccionadas 0 de 3
+            - button "Generar manifiesto" [disabled] [ref=e223]
+            - 'button "Ver manifiesto abierto #293" [ref=e224] [cursor=pointer]'
+            - paragraph [ref=e225]: Confirma la entrega de ese manifiesto antes de generar otro.
+    - generic [ref=e227]:
+      - generic [ref=e228]:
+        - img [ref=e229]
+        - generic [ref=e232]: "Manifiesto #293 generado con 2 órdenes."
+        - button "Cerrar aviso" [ref=e233] [cursor=pointer]:
+          - img [ref=e234] [cursor=pointer]
+      - generic [ref=e237]:
+        - img [ref=e238]
+        - generic [ref=e240]: "Manifiesto #293: 2 órdenes entregadas (1 con bultos faltantes)."
+        - button "Cerrar aviso" [ref=e241] [cursor=pointer]:
+          - img [ref=e242] [cursor=pointer]
+```

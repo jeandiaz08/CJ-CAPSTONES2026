@@ -1,0 +1,52 @@
+
+Running 13 tests using 1 worker
+
+  ok  1 ..\test\qa\specs\01-login-nav.spec.ts:13:7 › Inicio de sesión › LOG_10 inicio de sesión con correo (Jefe de Operaciones) (5.2s)
+  ok  2 ..\test\qa\specs\01-login-nav.spec.ts:31:7 › Inicio de sesión › LOG_30 credenciales inválidas (4.7s)
+  ok  3 ..\test\qa\specs\01-login-nav.spec.ts:54:7 › Inicio de sesión › LOG_40 validaciones del formulario de inicio (5.0s)
+  ok  4 ..\test\qa\specs\01-login-nav.spec.ts:75:7 › Inicio de sesión › LOG_60 botón Continuar con Microsoft sin configuración (2.2s)
+Internal error: step id not found: fixture@38
+  ok  5 ..\test\qa\specs\01-login-nav.spec.ts:84:7 › Inicio de sesión › LOG_70 ruta protegida sin sesión (2.1s)
+  x   6 ..\test\qa\specs\01-login-nav.spec.ts:103:7 › Inicio de sesión › LOG_80 cerrar sesión (3.0m)
+  ok  7 ..\test\qa\specs\01-login-nav.spec.ts:150:9 › Navegación › NAV_10 menú por perfil: admin@nexus.local (5.5s)
+  ok  8 ..\test\qa\specs\01-login-nav.spec.ts:150:9 › Navegación › NAV_10 menú por perfil: admin.lectura@nexus.local (5.1s)
+  ok  9 ..\test\qa\specs\01-login-nav.spec.ts:150:9 › Navegación › NAV_10 menú por perfil: jefe@nexus.local (4.8s)
+  ok 10 ..\test\qa\specs\01-login-nav.spec.ts:150:9 › Navegación › NAV_10 menú por perfil: empaque@nexus.local (4.6s)
+  ok 11 ..\test\qa\specs\01-login-nav.spec.ts:150:9 › Navegación › NAV_10 menú por perfil: cliente1@nexus.local (4.8s)
+  ok 12 ..\test\qa\specs\01-login-nav.spec.ts:158:7 › Navegación › NAV_20 URL no autorizada (Cliente en /ordenes/empaque) (9.1s)
+  ok 13 ..\test\qa\specs\01-login-nav.spec.ts:176:7 › Navegación › NAV_30 menú colapsable e ítems deshabilitados (Jefe) (6.4s)
+
+
+  1) ..\test\qa\specs\01-login-nav.spec.ts:103:7 › Inicio de sesión › LOG_80 cerrar sesión ─────────
+
+    [31mTest timeout of 180000ms exceeded.[39m
+
+    Error: locator.click: Test timeout of 180000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('button', { name: 'Cerrar sesión' }).first()[22m
+
+
+      105 |     await page.goto("/ordenes/todas/listado");
+      106 |     await expect(page.locator(".sidebar")).toBeVisible();
+    > 107 |     await page.getByRole("button", { name: "Cerrar sesión" }).first().click();
+          |                                                                       ^
+      108 |     await page.waitForURL(/\/login/, { timeout: 60_000 });
+      109 |     await shot(page, "LOG_80", "01_tras_cerrar_sesion");
+      110 |     await page.goBack();
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\01-login-nav.spec.ts:107:71
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_01_login_nav\test-results\01-login-nav-Inicio-de-sesión-LOG-80-cerrar-sesión\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_01_login_nav\test-results\01-login-nav-Inicio-de-sesión-LOG-80-cerrar-sesión\error-context.md
+
+  1 failed
+    ..\test\qa\specs\01-login-nav.spec.ts:103:7 › Inicio de sesión › LOG_80 cerrar sesión ──────────
+  12 passed (4.1m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_01_login_nav\html-report[39m
+[36m[39m
+EXIT=1

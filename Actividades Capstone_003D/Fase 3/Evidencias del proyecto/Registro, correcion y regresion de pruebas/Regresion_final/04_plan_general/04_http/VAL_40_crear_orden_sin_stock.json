@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-03T03:17:08.812Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "POST",
+    "path": "/api/orders/v1/orders",
+    "body": {
+      "companyId": 1,
+      "courier": "starken",
+      "recipientName": "QA VAL_40 sin stock",
+      "addressLine": "Av. Matta 100",
+      "commune": "Santiago",
+      "items": [
+        {
+          "sku": "SKU-SINSTOCK",
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 201,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "packagesCount": 0,
+      "label": {
+        "strategy": "api",
+        "status": "none"
+      },
+      "courierMaxPackages": null,
+      "assignmentSituation": null,
+      "id": 578,
+      "companyId": 1,
+      "externalRef": "NX-261203-782597EE",
+      "channel": "manual",
+      "source": "manual",
+      "courier": "starken",
+      "recipientName": "QA VAL_40 sin stock",
+      "addressLine": "Av. Matta 100",
+      "commune": "Santiago",
+      "dispatchType": "domicilio",
+      "warehouse": "principal",
+      "status": "pending",
+      "statusLabel": "Pendiente",
+      "priority": false,
+      "validationAttempts": 0,
+      "editable": true,
+      "itemsEditable": true,
+      "version": 1,
+      "items": [
+        {
+          "sku": "SKU-SINSTOCK",
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2026-12-03T00:17:08.805104-03:00",
+      "updatedAt": "2026-12-03T00:17:08.805104-03:00"
+    }
+  }
+}

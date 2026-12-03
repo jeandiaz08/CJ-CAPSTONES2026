@@ -1,0 +1,39 @@
+[e2e] Seed de demostración recargado.
+
+Running 6 tests using 1 worker
+
+  ok 1 e2e\retiro.spec.ts:39:7 › Retiro y entrega › Fase 1: lista por courier, lector y bloqueo por etiqueta (799ms)
+  ok 2 e2e\retiro.spec.ts:69:7 › Retiro y entrega › Fase 2: detalle de la orden e «Informar problema» (281ms)
+  ok 3 e2e\retiro.spec.ts:91:7 › Retiro y entrega › Fase 1: generar manifiesto reenvía lo leído, limpia lo guardado y abre el modal (263ms)
+  x  4 e2e\retiro.spec.ts:111:7 › Retiro y entrega › Fase 3: «Despachar igual» entrega con bultos faltantes; la observación queda en las notas (518ms)
+  -  5 e2e\retiro.spec.ts:184:7 › Retiro y entrega › Fase 3: manifiesto abierto del seed; la orden sin etiqueta queda fuera; se entrega
+  -  6 e2e\retiro.spec.ts:201:7 › Retiro y entrega › Administrador: solo lectura
+
+
+  1) e2e\retiro.spec.ts:111:7 › Retiro y entrega › Fase 3: «Despachar igual» entrega con bultos faltantes; la observación queda en las notas 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+    [1mMatcher error[22m: [31mreceived[39m value must not be null nor undefined
+
+    Received has value: [31mundefined[39m
+
+      168 |     const closed = (await api<Manifest & { notes: string; status: string; vehiclePlate: string }>("GET", `/v1/dispatch/manifests/${manifestId}`)).body;
+      169 |     expect([closed.status, closed.vehiclePlate]).toEqual(["closed", "AB12CD"]);
+    > 170 |     expect(closed.notes).toContain("Empresa del transporte: Transportes Sur");
+          |                          ^
+      171 |     expect(closed.notes).not.toContain("Autorizado sin bulto");
+      172 |     expect(closed.notes).toContain(`Observación · #${READY} · Faltó un producto dentro del bulto 1 (prueba)`);
+      173 |     // La orden sale «Entregada al courier» y el historial guarda qué bultos faltaron.
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\frontend-web\e2e\retiro.spec.ts:170:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\regresion_final_2026-12-03\03_playwright\e2e_repo_prod_retiro_completo\test-results\retiro-Retiro-y-entrega-Fa-e2030-ervación-queda-en-las-notas\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\regresion_final_2026-12-03\03_playwright\e2e_repo_prod_retiro_completo\test-results\retiro-Retiro-y-entrega-Fa-e2030-ervación-queda-en-las-notas\error-context.md
+
+  1 failed
+    e2e\retiro.spec.ts:111:7 › Retiro y entrega › Fase 3: «Despachar igual» entrega con bultos faltantes; la observación queda en las notas 
+  2 did not run
+  3 passed (8.7s)

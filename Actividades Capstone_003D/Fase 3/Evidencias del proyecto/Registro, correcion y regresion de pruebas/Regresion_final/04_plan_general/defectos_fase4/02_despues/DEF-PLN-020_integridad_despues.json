@@ -1,0 +1,231 @@
+{
+  "defecto": "DEF-PLN-020",
+  "caso": "LOG_90",
+  "base": "http://localhost",
+  "usuario": "qa.rf020.2612030323",
+  "orden": "48257769213",
+  "pasos": [
+    {
+      "at": "2026-12-03T03:23:08.001Z",
+      "step": "alta usuario (Administrador)",
+      "data": {
+        "status": 201,
+        "id": 170,
+        "username": "qa.rf020.2612030323",
+        "role": "empaque",
+        "temporaryPassword": "(omitida)"
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:11.020Z",
+      "step": "login usuario desechable",
+      "data": {
+        "status": 200,
+        "ok": true
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:11.174Z",
+      "step": "toma la orden",
+      "data": {
+        "orden": "48257769213",
+        "id": 504,
+        "status": 200,
+        "estado": "packing",
+        "claimedBy": 170
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:11.181Z",
+      "step": "bandeja del usuario antes de deshabilitar",
+      "data": {
+        "status": 200,
+        "total": 7,
+        "incluyeOrden": true,
+        "estado": "packing",
+        "claimedBy": 170,
+        "claimedByName": "QA RF020 2612030323"
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:11.196Z",
+      "step": "registra 1 bulto",
+      "data": {
+        "status": 200
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:11.372Z",
+      "step": "deshabilitar (Administrador)",
+      "data": {
+        "status": 200,
+        "active": false
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:11.378Z",
+      "step": "siguiente petición del usuario deshabilitado",
+      "data": {
+        "status": 401
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:11.426Z",
+      "step": "reingreso del usuario deshabilitado",
+      "data": {
+        "status": 400,
+        "ok": false,
+        "error": "invalid_grant",
+        "error_description": "Account disabled"
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:11.446Z",
+      "step": "observación inmediata",
+      "data": {
+        "segundos": 0.1,
+        "bandejaOtroEmpaque": {
+          "status": 200,
+          "total": 11,
+          "incluyeOrden": false,
+          "claimedBy": null,
+          "claimedByName": null
+        },
+        "bandejaJefe": {
+          "status": 200,
+          "total": 7,
+          "incluyeOrden": true,
+          "estado": "packing",
+          "claimedBy": 170,
+          "claimedByName": null
+        },
+        "ordenEstado": "packing",
+        "claimedBy": 170
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:13.475Z",
+      "step": "observación",
+      "data": {
+        "segundos": 2.1,
+        "bandejaOtroEmpaque": {
+          "status": 200,
+          "total": 11,
+          "incluyeOrden": false,
+          "claimedBy": null,
+          "claimedByName": null
+        },
+        "bandejaJefe": {
+          "status": 200,
+          "total": 7,
+          "incluyeOrden": true,
+          "estado": "packing",
+          "claimedBy": 170,
+          "claimedByName": null
+        },
+        "ordenEstado": "packing",
+        "claimedBy": 170
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:15.498Z",
+      "step": "observación",
+      "data": {
+        "segundos": 4.2,
+        "bandejaOtroEmpaque": {
+          "status": 200,
+          "total": 11,
+          "incluyeOrden": false,
+          "claimedBy": null,
+          "claimedByName": null
+        },
+        "bandejaJefe": {
+          "status": 200,
+          "total": 7,
+          "incluyeOrden": true,
+          "estado": "packing",
+          "claimedBy": 170,
+          "claimedByName": null
+        },
+        "ordenEstado": "packing",
+        "claimedBy": 170
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:17.531Z",
+      "step": "observación",
+      "data": {
+        "segundos": 6.2,
+        "bandejaOtroEmpaque": {
+          "status": 200,
+          "total": 12,
+          "incluyeOrden": true,
+          "estado": "picked",
+          "claimedBy": null,
+          "claimedByName": null
+        },
+        "bandejaJefe": {
+          "status": 200,
+          "total": 7,
+          "incluyeOrden": true,
+          "estado": "picked",
+          "claimedBy": null,
+          "claimedByName": null
+        },
+        "ordenEstado": "picked",
+        "claimedBy": null
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:17.664Z",
+      "step": "eventos de la orden (BD)",
+      "data": [
+        "00:23:16|status_change|release_packing|packing|picked|system:worker|Vuelve a la bandeja: la tenía tomada el usuario #170, hoy deshabilitado",
+        "00:23:11|packages|register|||user:170 QA RF020 2612030323|1 bulto(s) registrados",
+        "00:23:11|status_change|start_packing|picked|packing|user:170 QA RF020 2612030323|",
+        "00:22:20|status_change|release_packing|packing|picked|user:2 Jefe de Operaciones Demo|DEF-PLN-020 limpieza de la prueba"
+      ]
+    },
+    {
+      "at": "2026-12-03T03:23:17.807Z",
+      "step": "tomas activas de usuarios inactivos (BD)",
+      "data": "0"
+    },
+    {
+      "at": "2026-12-03T03:23:23.860Z",
+      "step": "Cliente de otra empresa",
+      "data": {
+        "empresaOrden": "900026",
+        "detalle": 404,
+        "bandeja": 403
+      }
+    },
+    {
+      "at": "2026-12-03T03:23:23.992Z",
+      "step": "bultos conservados (BD)",
+      "data": "1"
+    },
+    {
+      "at": "2026-12-03T03:23:24.005Z",
+      "step": "toma simultánea (Empaque y Jefe)",
+      "data": [
+        {
+          "status": 200,
+          "claimedBy": 3
+        },
+        {
+          "status": 409,
+          "mensaje": "Otra persona tomó la orden recién."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T03:23:24.016Z",
+      "step": "se devuelve a la bandeja (limpieza)",
+      "data": {
+        "status": 200,
+        "estado": "picked"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+
+Running 4 tests using 1 worker
+
+  ok 1 ..\test\qa\specs\03-admin-usuarios.spec.ts:53:7 › Administración de usuarios › ADM_10 alta de usuario Jefe con correo (13.4s)
+  ok 2 ..\test\qa\specs\03-admin-usuarios.spec.ts:92:7 › Administración de usuarios › LOG_50 recuperar contraseña (enlace de un solo uso) (10.6s)
+Internal error: step id not found: fixture@85Internal error: step id not found: fixture@85Internal error: step id not found: fixture@85
+  ok 3 ..\test\qa\specs\03-admin-usuarios.spec.ts:124:7 › Administración de usuarios › ADM_20 + LOG_20 usuario de Empaque sin correo, ingreso por nombre de usuario y restablecimiento (18.8s)
+  ok 4 ..\test\qa\specs\03-admin-usuarios.spec.ts:183:7 › Administración de usuarios › ADM_30 cambio de perfil sin facultad (Jefe por API) (82ms)
+
+  4 passed (44.9s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_03b_admin_usuarios\html-report[39m
+[36m[39m
+EXIT=0

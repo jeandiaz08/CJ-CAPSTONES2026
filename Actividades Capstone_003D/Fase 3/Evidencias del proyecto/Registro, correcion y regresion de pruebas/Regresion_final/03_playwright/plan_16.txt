@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs-final\16-asg-restaurar-inicio.spec.ts:18:5 › Restaurar «Inicio de operación» desde la UI (misma secuencia que el intento 1) (7.2s)
+
+  1 passed (8.9s)

@@ -1,0 +1,12 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs\08-ing20-sku.spec.ts:5:5 › ING_20 SKU inexistente con datos válidos (8.2s)
+
+  1 passed (10.2s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_08_ing20\html-report[39m
+[36m[39m
+EXIT=0

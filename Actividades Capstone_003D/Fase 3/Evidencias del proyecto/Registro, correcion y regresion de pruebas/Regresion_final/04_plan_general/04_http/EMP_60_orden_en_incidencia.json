@@ -1,0 +1,153 @@
+{
+  "at": "2026-12-03T03:18:48.178Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/511"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [],
+      "events": [
+        {
+          "id": 2750,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-12-02T18:09:16.048094-03:00"
+        },
+        {
+          "id": 2751,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-12-02T19:09:16.048094-03:00"
+        },
+        {
+          "id": 2752,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "Sistema",
+          "reason": "Stock disponible en Invas",
+          "occurredAt": "2026-12-02T20:09:16.048094-03:00"
+        },
+        {
+          "id": 2753,
+          "type": "wave_requested",
+          "event": "assign_wave",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Marco Rojas Pérez",
+          "reason": "",
+          "occurredAt": "2026-12-02T21:09:16.048094-03:00"
+        },
+        {
+          "id": 2754,
+          "type": "status_change",
+          "event": "wave_confirmed",
+          "fromStatus": "validated",
+          "toStatus": "picking",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-12-02T22:09:16.048094-03:00"
+        },
+        {
+          "id": 2755,
+          "type": "status_change",
+          "event": "pick_confirmed",
+          "fromStatus": "picking",
+          "toStatus": "picked",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-12-02T23:09:16.048094-03:00"
+        },
+        {
+          "id": 3094,
+          "type": "status_change",
+          "event": "start_packing",
+          "fromStatus": "picked",
+          "toStatus": "packing",
+          "actor": "user:3 Empaque Demo",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:18:46.211795-03:00"
+        },
+        {
+          "id": 3095,
+          "type": "status_change",
+          "event": "incident",
+          "fromStatus": "packing",
+          "toStatus": "incident",
+          "actor": "user:3 Empaque Demo",
+          "reason": "Diferencia en preparación o empaque: QA EMP_60: falta 1 unidad en la ubicación",
+          "occurredAt": "2026-12-03T00:18:46.575883-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 0,
+        "label": {
+          "strategy": "api",
+          "status": "none"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": null,
+        "id": 511,
+        "companyId": 900027,
+        "externalRef": "48257769220",
+        "channel": "mercadolibre",
+        "source": "webhook",
+        "courier": "mercadoenvios",
+        "recipientName": "Camila Soto",
+        "recipientPhone": "+56912349220",
+        "recipientEmail": "camila@correo.cl",
+        "addressLine": "Vicuña Mackenna 7110",
+        "commune": "La Florida",
+        "regionCode": "RM",
+        "dispatchType": "domicilio",
+        "warehouse": "lo espejo",
+        "status": "incident",
+        "statusLabel": "Incidencia",
+        "prevStatus": "packing",
+        "incidentKind": "diferencia_empaque",
+        "incidentLabel": "Diferencia en preparación o empaque",
+        "priority": false,
+        "waveId": "OLA-ML-220",
+        "wmsRef": "INV-769220",
+        "note": "Diferencia en preparación o empaque: QA EMP_60: falta 1 unidad en la ubicación",
+        "validationAttempts": 0,
+        "claimedAt": "2026-12-03T00:18:46.211625-03:00",
+        "editable": false,
+        "itemsEditable": false,
+        "version": 3,
+        "items": [
+          {
+            "sku": "TP-3005",
+            "quantity": 2
+          },
+          {
+            "sku": "TP-3004",
+            "quantity": 1
+          },
+          {
+            "sku": "TP-3003",
+            "quantity": 3
+          }
+        ],
+        "createdAt": "2026-12-02T18:09:16.048094-03:00",
+        "updatedAt": "2026-12-03T00:18:46.575883-03:00"
+      },
+      "packages": [],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

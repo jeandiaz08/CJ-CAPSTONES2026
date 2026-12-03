@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-03T03:37:14.306Z",
+  "stage": "final",
+  "base": "http://localhost",
+  "data": [
+    {
+      "viewport": "440x956",
+      "inicioSesion": true,
+      "cierreSesion": true,
+      "rutaProtegidaTrasCerrar": "/login"
+    },
+    {
+      "viewport": "740x360",
+      "inicioSesion": true,
+      "cierreSesion": true,
+      "rutaProtegidaTrasCerrar": "/login"
+    },
+    {
+      "viewport": "1440x900",
+      "inicioSesion": true,
+      "cierreSesion": true,
+      "rutaProtegidaTrasCerrar": "/login"
+    }
+  ]
+}

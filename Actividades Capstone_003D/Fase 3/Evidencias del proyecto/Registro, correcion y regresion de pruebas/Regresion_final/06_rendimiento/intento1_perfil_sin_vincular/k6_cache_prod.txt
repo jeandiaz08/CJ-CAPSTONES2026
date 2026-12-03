@@ -1,0 +1,43 @@
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✗ 'rate==1' rate=99.91%
+
+    http_req_duration
+    ✓ 'p(95)<500' p(95)=62.32ms
+
+    http_req_failed
+    ✗ 'rate==0' rate=0.17%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 1144   18.739665/s
+    checks_succeeded...: 99.91% 1143 out of 1144
+    checks_failed......: 0.08%  1 out of 1144
+
+    ✗ HTTP 200
+      ↳  99% — ✓ 571 / ✗ 1
+    ✓ Respuesta JSON
+
+    HTTP
+    http_req_duration..............: avg=52.88ms min=15.16ms med=51.96ms max=74.71ms p(90)=59.46ms p(95)=62.32ms p(99)=71.13ms
+      { expected_response:true }...: avg=52.89ms min=15.16ms med=51.96ms max=74.71ms p(90)=59.46ms p(95)=62.34ms p(99)=71.13ms
+    http_req_failed................: 0.17%  1 out of 572
+    http_reqs......................: 572    9.369833/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.05s   min=1.01s   med=1.05s   max=1.07s   p(90)=1.06s   p(95)=1.06s   p(99)=1.07s  
+    iterations.....................: 572    9.369833/s
+    vus............................: 1      min=1        max=10
+    vus_max........................: 10     min=10       max=10
+
+    NETWORK
+    data_received..................: 3.4 MB 55 kB/s
+    data_sent......................: 2.8 MB 46 kB/s
+
+
+
+time="2026-12-02T23:51:35-03:00" level=error msg="thresholds on metrics 'checks, http_req_failed' have been crossed"

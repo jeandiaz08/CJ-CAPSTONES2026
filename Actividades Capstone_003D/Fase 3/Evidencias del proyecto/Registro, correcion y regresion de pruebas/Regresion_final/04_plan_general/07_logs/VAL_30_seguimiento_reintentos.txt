@@ -1,0 +1,12 @@
+-- VAL_30 seguimiento orden 597 (solo lectura): hora|estado|intentos|proximo|ultimo_error|tipo
+00:26:38|validating|1|00:26:41|[SIMULADO] Invas no responde|
+00:26:53|validating|2|00:27:03|[SIMULADO] Invas no responde|
+00:27:08|validating|3|00:27:45|[SIMULADO] Invas no responde|
+00:27:24|validating|3|00:27:45|[SIMULADO] Invas no responde|
+00:27:39|validating|3|00:27:45|[SIMULADO] Invas no responde|
+00:27:55|validating|4|00:29:07|[SIMULADO] Invas no responde|
+00:28:10|validating|4|00:29:07|[SIMULADO] Invas no responde|
+00:28:25|validating|4|00:29:07|[SIMULADO] Invas no responde|
+00:28:41|validating|4|00:29:07|[SIMULADO] Invas no responde|
+00:28:56|validating|4|00:29:07|[SIMULADO] Invas no responde|
+00:29:11|incident|4|||invas

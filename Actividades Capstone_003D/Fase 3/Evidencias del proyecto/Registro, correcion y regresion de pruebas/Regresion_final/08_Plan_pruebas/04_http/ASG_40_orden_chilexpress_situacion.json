@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-02T03:49:42.244Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/6379"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "packagesCount": 0,
+      "label": {
+        "strategy": "api",
+        "status": "none"
+      },
+      "courierMaxPackages": null,
+      "assignmentSituation": "fuera_corte",
+      "id": 6379,
+      "companyId": 1,
+      "externalRef": "NX-261202-8D5E55CA",
+      "channel": "manual",
+      "source": "manual",
+      "courier": "chilexpress",
+      "recipientName": "QA ASG_40 fuera de corte",
+      "addressLine": "Av. Matta 100",
+      "commune": "Santiago",
+      "dispatchType": "domicilio",
+      "warehouse": "principal",
+      "status": "validated",
+      "statusLabel": "Validada",
+      "priority": false,
+      "validationAttempts": 0,
+      "editable": true,
+      "itemsEditable": true,
+      "version": 3,
+      "items": [
+        {
+          "sku": "SKU-001",
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2026-12-02T00:49:30.117596-03:00",
+      "updatedAt": "2026-12-02T00:49:31.559419-03:00",
+      "packages": [],
+      "events": [
+        {
+          "id": 30740,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Ingreso manual",
+          "occurredAt": "2026-12-02T00:49:30.117596-03:00"
+        },
+        {
+          "id": 30743,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-02T00:49:31.54811-03:00"
+        },
+        {
+          "id": 30744,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-02T00:49:31.559419-03:00"
+        }
+      ]
+    }
+  }
+}

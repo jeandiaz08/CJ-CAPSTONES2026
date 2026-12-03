@@ -1,0 +1,12 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs\07-ord10-reproduccion.spec.ts:5:5 › ORD_10 reproducción: filtros en URL, recarga, KPI y paginación (22.6s)
+
+  1 passed (25.5s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_07_ord10\html-report[39m
+[36m[39m
+EXIT=0

@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-02T02:54:15.349Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders?view=asignacion&situation=en_cola&limit=1"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "office",
+            "status": "office"
+          },
+          "courierMaxPackages": 1,
+          "assignmentSituation": "en_cola",
+          "id": 4711,
+          "companyId": 900001,
+          "externalRef": "48257769206",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "recibelo",
+          "recipientName": "Antonia Pérez",
+          "recipientPhone": "+56912349206",
+          "recipientEmail": "antonia@correo.cl",
+          "addressLine": "Concha y Toro 1520",
+          "commune": "Puente Alto",
+          "regionCode": "RM",
+          "dispatchType": "retiro_oficina",
+          "warehouse": "principal",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "waveId": "OLA-AM",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "AO-1001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-11-17T15:28:51.266824-03:00",
+          "updatedAt": "2026-11-17T15:28:51.266824-03:00"
+        }
+      ],
+      "limit": 1,
+      "offset": 0,
+      "total": 2
+    }
+  }
+}

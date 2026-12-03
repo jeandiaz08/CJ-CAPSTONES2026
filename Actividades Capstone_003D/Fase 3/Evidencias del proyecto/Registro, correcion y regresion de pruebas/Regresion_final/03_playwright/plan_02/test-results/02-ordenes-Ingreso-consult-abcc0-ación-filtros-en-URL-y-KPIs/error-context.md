@@ -1,0 +1,206 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - alert [ref=e2]
+  - generic [ref=e3]:
+    - complementary "Menú principal" [ref=e4]:
+      - generic [ref=e5]:
+        - img "NexusWST" [ref=e7]
+        - generic [ref=e8]:
+          - strong [ref=e9]: WeStorage
+          - generic [ref=e10]: NexusWST
+        - button "Colapsar menú" [ref=e11] [cursor=pointer]:
+          - img [ref=e12] [cursor=pointer]
+      - navigation [ref=e14]:
+        - link "Home" [ref=e16] [cursor=pointer]:
+          - /url: /
+          - img [ref=e17] [cursor=pointer]
+          - generic [ref=e20] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e22]:
+          - img [ref=e23]
+          - generic [ref=e26]: Dashboard
+        - button "Órdenes" [ref=e28]:
+          - img [ref=e29]
+          - generic [ref=e32]: Órdenes
+          - img [ref=e33]
+        - button "Inventario" [ref=e36]:
+          - img [ref=e37]
+          - generic [ref=e47]: Inventario
+          - img [ref=e48]
+        - link "Recepciones" [disabled] [ref=e51]:
+          - img [ref=e52]
+          - generic [ref=e56]: Recepciones
+        - link "Productos" [ref=e58] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e59] [cursor=pointer]
+          - generic [ref=e64] [cursor=pointer]: Productos
+        - link "Logística" [disabled] [ref=e66]:
+          - img [ref=e67]
+          - generic [ref=e72]: Logística
+        - link "Ayuda" [disabled] [ref=e74]:
+          - img [ref=e75]
+          - generic [ref=e78]: Ayuda
+      - button "Menú de usuario" [ref=e80] [cursor=pointer]:
+        - img [ref=e82] [cursor=pointer]
+        - generic [ref=e85] [cursor=pointer]:
+          - strong [ref=e86] [cursor=pointer]: Jefe de Operaciones Demo
+          - generic [ref=e87] [cursor=pointer]: Jefe de Operaciones
+        - img [ref=e88] [cursor=pointer]
+    - generic [ref=e92]:
+      - generic [ref=e93]:
+        - heading "Órdenes" [level=1] [ref=e95]
+        - generic [ref=e96]:
+          - status [ref=e97]: ● En vivo
+          - button "Notificaciones" [ref=e99] [cursor=pointer]:
+            - img [ref=e100] [cursor=pointer]
+      - navigation "Vistas de órdenes" [ref=e103]:
+        - link "Listado" [ref=e104] [cursor=pointer]:
+          - /url: /ordenes/todas/listado
+        - link "Asignación de órdenes" [ref=e105] [cursor=pointer]:
+          - /url: /ordenes/todas/asignacion
+      - generic [ref=e106]:
+        - button "Pendiente 6" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108] [cursor=pointer]: Pendiente
+          - generic [ref=e109] [cursor=pointer]:
+            - strong [ref=e110] [cursor=pointer]: "6"
+            - img [ref=e111] [cursor=pointer]
+        - button "En preparación 0" [ref=e115] [cursor=pointer]:
+          - generic [ref=e116] [cursor=pointer]: En preparación
+          - generic [ref=e117] [cursor=pointer]:
+            - strong [ref=e118] [cursor=pointer]: "0"
+            - img [ref=e119] [cursor=pointer]
+        - button "En empaque 5" [ref=e123] [cursor=pointer]:
+          - generic [ref=e124] [cursor=pointer]: En empaque
+          - generic [ref=e125] [cursor=pointer]:
+            - strong [ref=e126] [cursor=pointer]: "5"
+            - img [ref=e127] [cursor=pointer]
+        - button "Lista para retiro 7" [ref=e131] [cursor=pointer]:
+          - generic [ref=e132] [cursor=pointer]: Lista para retiro
+          - generic [ref=e133] [cursor=pointer]:
+            - strong [ref=e134] [cursor=pointer]: "7"
+            - img [ref=e135] [cursor=pointer]
+        - button "Incidencias 6" [active] [pressed] [ref=e138] [cursor=pointer]:
+          - generic [ref=e139] [cursor=pointer]: Incidencias
+          - generic [ref=e140] [cursor=pointer]:
+            - strong [ref=e141] [cursor=pointer]: "6"
+            - img [ref=e142] [cursor=pointer]
+      - generic [ref=e144]:
+        - generic [ref=e145]:
+          - generic [ref=e146]: Buscar n° de orden
+          - textbox "Buscar n° de orden" [ref=e147]
+        - button "Filtros (1)" [ref=e148] [cursor=pointer]:
+          - img [ref=e149] [cursor=pointer]
+          - text: Filtros (1)
+        - button "Limpiar filtros" [ref=e151] [cursor=pointer]:
+          - img [ref=e152] [cursor=pointer]
+          - text: Limpiar filtros
+        - button "Excel acciones" [ref=e157] [cursor=pointer]:
+          - img [ref=e158] [cursor=pointer]
+          - text: Excel acciones
+        - button "Nueva orden" [ref=e161] [cursor=pointer]:
+          - img [ref=e162] [cursor=pointer]
+          - text: Nueva orden
+        - button "Acciones" [disabled] [ref=e165]:
+          - img [ref=e166]
+          - text: Acciones
+      - generic [ref=e170]:
+        - region "Listado de órdenes" [ref=e171]:
+          - table [ref=e173]:
+            - rowgroup [ref=e174]:
+              - row "Seleccionar todas las órdenes de la página N° orden Cliente Origen Courier Bultos Estado Fecha" [ref=e175]:
+                - cell "Seleccionar todas las órdenes de la página" [ref=e176]:
+                  - checkbox "Seleccionar todas las órdenes de la página" [ref=e177] [cursor=pointer]
+                - cell "N° orden" [ref=e178]
+                - cell "Cliente" [ref=e179]
+                - cell "Origen" [ref=e180]
+                - cell "Courier" [ref=e181]
+                - cell "Bultos" [ref=e182]
+                - cell "Estado" [ref=e183]
+                - cell "Fecha" [ref=e184]
+            - rowgroup [ref=e185]:
+              - row "Seleccionar orden 546 Ver detalle de orden 546 Andes Outdoor SpA Orden manual Starken 1 Incidencia 02/12/2026 21:09 hrs" [ref=e186] [cursor=pointer]:
+                - cell "Seleccionar orden 546" [ref=e187] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 546" [ref=e188] [cursor=pointer]
+                - cell "Ver detalle de orden 546" [ref=e189] [cursor=pointer]:
+                  - button "Ver detalle de orden 546" [ref=e192] [cursor=pointer]: "20010"
+                - cell "Andes Outdoor SpA" [ref=e193] [cursor=pointer]
+                - cell "Orden manual" [ref=e195] [cursor=pointer]
+                - cell "Starken" [ref=e196] [cursor=pointer]
+                - cell "1" [ref=e197] [cursor=pointer]
+                - cell "Incidencia" [ref=e198] [cursor=pointer]:
+                  - generic [ref=e199] [cursor=pointer]: Incidencia
+                - cell "02/12/2026 21:09 hrs" [ref=e200] [cursor=pointer]
+              - row "Seleccionar orden 527 Ver detalle de orden 527 Andes Outdoor SpA Shopify ChileExpress 0 Incidencia 02/12/2026 16:21 hrs" [ref=e201] [cursor=pointer]:
+                - cell "Seleccionar orden 527" [ref=e202] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 527" [ref=e203] [cursor=pointer]
+                - cell "Ver detalle de orden 527" [ref=e204] [cursor=pointer]:
+                  - button "Ver detalle de orden 527" [ref=e207] [cursor=pointer]: "48257769236"
+                - cell "Andes Outdoor SpA" [ref=e208] [cursor=pointer]
+                - cell "Shopify" [ref=e210] [cursor=pointer]
+                - cell "ChileExpress" [ref=e211] [cursor=pointer]
+                - cell "0" [ref=e212] [cursor=pointer]
+                - cell "Incidencia" [ref=e213] [cursor=pointer]:
+                  - generic [ref=e214] [cursor=pointer]: Incidencia
+                - cell "02/12/2026 16:21 hrs" [ref=e215] [cursor=pointer]
+              - row "Seleccionar orden 526 Ver detalle de orden 526 TecnoPlus SpA (demo) Orden manual Starken 0 Incidencia 02/12/2026 16:24 hrs" [ref=e216] [cursor=pointer]:
+                - cell "Seleccionar orden 526" [ref=e217] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 526" [ref=e218] [cursor=pointer]
+                - cell "Ver detalle de orden 526" [ref=e219] [cursor=pointer]:
+                  - button "Ver detalle de orden 526" [ref=e222] [cursor=pointer]: "48257769235"
+                - cell "TecnoPlus SpA (demo)" [ref=e223] [cursor=pointer]
+                - cell "Orden manual" [ref=e225] [cursor=pointer]
+                - cell "Starken" [ref=e226] [cursor=pointer]
+                - cell "0" [ref=e227] [cursor=pointer]
+                - cell "Incidencia" [ref=e228] [cursor=pointer]:
+                  - generic [ref=e229] [cursor=pointer]: Incidencia
+                - cell "02/12/2026 16:24 hrs" [ref=e230] [cursor=pointer]
+              - row "Seleccionar orden 525 Ver detalle de orden 525 Casa Bella Ltda (demo) Carga masiva BlueExpress 0 Incidencia 02/12/2026 16:27 hrs" [ref=e231] [cursor=pointer]:
+                - cell "Seleccionar orden 525" [ref=e232] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 525" [ref=e233] [cursor=pointer]
+                - cell "Ver detalle de orden 525" [ref=e234] [cursor=pointer]:
+                  - button "Ver detalle de orden 525" [ref=e237] [cursor=pointer]: "48257769234"
+                - cell "Casa Bella Ltda (demo)" [ref=e238] [cursor=pointer]
+                - cell "Carga masiva" [ref=e240] [cursor=pointer]
+                - cell "BlueExpress" [ref=e241] [cursor=pointer]
+                - cell "0" [ref=e242] [cursor=pointer]
+                - cell "Incidencia" [ref=e243] [cursor=pointer]:
+                  - generic [ref=e244] [cursor=pointer]: Incidencia
+                - cell "02/12/2026 16:27 hrs" [ref=e245] [cursor=pointer]
+              - row "Seleccionar orden 524 Ver detalle de orden 524 Andes Outdoor SpA Orden manual Recíbelo 1 Incidencia 02/12/2026 16:30 hrs" [ref=e246] [cursor=pointer]:
+                - cell "Seleccionar orden 524" [ref=e247] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 524" [ref=e248] [cursor=pointer]
+                - cell "Ver detalle de orden 524" [ref=e249] [cursor=pointer]:
+                  - button "Ver detalle de orden 524" [ref=e252] [cursor=pointer]: "48257769233"
+                - cell "Andes Outdoor SpA" [ref=e253] [cursor=pointer]
+                - cell "Orden manual" [ref=e255] [cursor=pointer]
+                - cell "Recíbelo" [ref=e256] [cursor=pointer]
+                - cell "1" [ref=e257] [cursor=pointer]
+                - cell "Incidencia" [ref=e258] [cursor=pointer]:
+                  - generic [ref=e259] [cursor=pointer]: Incidencia
+                - cell "02/12/2026 16:30 hrs" [ref=e260] [cursor=pointer]
+              - row "Seleccionar orden 523 Ver detalle de orden 523 TecnoPlus SpA (demo) Mercado Libre Mercado Envíos 1 Incidencia 02/12/2026 16:33 hrs" [ref=e261] [cursor=pointer]:
+                - cell "Seleccionar orden 523" [ref=e262] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 523" [ref=e263] [cursor=pointer]
+                - cell "Ver detalle de orden 523" [ref=e264] [cursor=pointer]:
+                  - button "Ver detalle de orden 523" [ref=e267] [cursor=pointer]: "48257769232"
+                - cell "TecnoPlus SpA (demo)" [ref=e268] [cursor=pointer]
+                - cell "Mercado Libre" [ref=e270] [cursor=pointer]
+                - cell "Mercado Envíos" [ref=e271] [cursor=pointer]
+                - cell "1" [ref=e272] [cursor=pointer]
+                - cell "Incidencia" [ref=e273] [cursor=pointer]:
+                  - generic [ref=e274] [cursor=pointer]: Incidencia
+                - cell "02/12/2026 16:33 hrs" [ref=e275] [cursor=pointer]
+          - generic [ref=e276]:
+            - generic [ref=e277]: 6 órdenes · 0 seleccionadas
+            - generic [ref=e278]:
+              - text: Por página
+              - combobox "Por página" [ref=e279]:
+                - option "20" [selected]
+                - option "50"
+                - option "100"
+            - button "Anterior" [disabled] [ref=e280]
+            - button "Siguiente" [disabled] [ref=e281]
+        - complementary [ref=e282]:
+          - paragraph [ref=e283]: Selecciona una orden para ver su detalle
+```

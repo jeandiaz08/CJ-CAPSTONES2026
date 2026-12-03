@@ -1,0 +1,8 @@
+{
+  "msHastaEnVivoSinRecargar": 16197,
+  "ticketsPedidos": 2,
+  "eventos": [
+    "3.0 s proxy retiene el handshake",
+    "16.1 s proxy deja pasar el WebSocket"
+  ]
+}

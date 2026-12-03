@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs-final\09-log50-verificacion.spec.ts:34:5 › LOG_50 verificación: nueva contraseña por enlace, ingreso con ella y enlace de un solo uso (40.2s)
+
+  1 passed (43.0s)

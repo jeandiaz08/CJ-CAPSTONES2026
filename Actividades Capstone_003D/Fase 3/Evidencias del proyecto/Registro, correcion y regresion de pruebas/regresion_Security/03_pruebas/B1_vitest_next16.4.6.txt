@@ -1,0 +1,108 @@
+
+ RUN  v2.1.8 E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/frontend-web
+
+ ✓ tests/home.test.jsx (12 tests) 2003ms
+   ✓ Home · pantalla > Administrador con «Gestionar perfiles»: saludo, números y enlaces filtrados 591ms
+   ✓ Home · pantalla > Recordatorios: lista con fecha y tachado; marcar hecha y borrar 342ms
+   ✓ Home · pantalla > Nueva nota: contador visible, tope de 140 y fecha opcional 695ms
+ ✓ tests/clients-company.test.jsx (4 tests) 3705ms
+   ✓ Clientes › Perfiles empresa > Mis perfiles: título con la empresa, columnas y «Solicitud pendiente» en la fila 1841ms
+   ✓ Clientes › Perfiles empresa > panel: el botón que corresponde, deshabilitado si ya hay una pendiente; pide motivo 942ms
+   ✓ Clientes › Perfiles empresa > Solicitar nuevo perfil: nombre, correo y motivo obligatorios 692ms
+ ✓ tests/registry.test.jsx (9 tests) 4282ms
+   ✓ Registro histórico: «Registro órdenes» > Jefe: dos pestañas, columnas del mockup y una fila por orden 1291ms
+   ✓ Registro histórico: «Registro órdenes» > Filtros de la URL van al servidor; clic en una fila deja la orden en la URL 344ms
+   ✓ Registro histórico: «Registro órdenes» > Una orden que no está en la página se pide por id; si no está en el registro, se avisa 445ms
+   ✓ Registro histórico: «Registro órdenes» > Excel acciones: las mismas que en Todas las órdenes sin importar, más «Exportar masivo» 1504ms
+ ✓ tests/clients-profiles.test.jsx (6 tests) 4720ms
+   ✓ Administración clientes › Perfiles > pestaña por defecto: «Todos los perfiles», columnas y alcance client 1844ms
+   ✓ Administración clientes › Perfiles > panel: rol Cliente sin permisos, último acceso si existe y solo el botón que corresponde 430ms
+   ✓ Administración clientes › Perfiles > sin «Gestionar perfiles»: sin Nuevo perfil, botones ni carga masiva 403ms
+   ✓ Administración clientes › Perfiles > Nuevo perfil: correo obligatorio, sin «Usuario sin correo» y rol Cliente fijo 800ms
+   ✓ Administración clientes › Perfiles > Restablecer contraseña: siempre por enlace al correo 536ms
+   ✓ Administración clientes › Perfiles > Importar perfiles: informa las filas inválidas con su fila y motivo 704ms
+ ✓ tests/products.test.jsx (7 tests) 5468ms
+   ✓ Productos > tabla: columnas, chip de tipo, ola «General» y filtros en la URL van al servidor 1953ms
+   ✓ Productos > Jefe y Cliente: solo lectura; el Cliente no filtra por cliente 530ms
+   ✓ Productos > Nuevo producto: obligatorios, kit con componentes del mismo cliente y ola General = null 831ms
+   ✓ Productos > Editar: cliente, SKU y tipo fijos 380ms
+   ✓ Productos > menú Excel: plantilla e importación solo para el Administrador; exportar seleccionados o con filtros 787ms
+   ✓ Productos > Importar productos: reutiliza el resultado de la carga masiva con fila y motivo 775ms
+ ✓ tests/clients-companies.test.jsx (10 tests) 5613ms
+   ✓ Administración clientes › Empresas > columnas, estado con texto y ola «General (según reglas)» 1762ms
+   ✓ Administración clientes › Empresas > panel: solo el botón que corresponde al estado; Ver integraciones con la empresa 419ms
+   ✓ Administración clientes › Empresas > Nueva empresa: obligatorios de la BD y ola; «General» se guarda como null y el RUT con formato 848ms
+   ✓ Administración clientes › Empresas > RUT repetido: el error del servidor queda en el campo 529ms
+   ✓ Administración clientes › Empresas > Desactivar pide motivo y avisa que sus usuarios dejan de operar 730ms
+   ✓ Administración clientes › Empresas > Excel: exportar las seleccionadas o por filtros, desde el Core 902ms
+ ✓ tests/activity.test.jsx (5 tests) 2444ms
+   ✓ Registro de acciones > Órdenes por defecto: chips, título con total, últimos 7 días y columnas del apartado 469ms
+   ✓ Registro de acciones > Clic en la fila: se despliega el antes y el después; otro clic la cierra 533ms
+   ✓ Registro de acciones > Apartado, búsqueda y filtros de la URL van al servidor; Retiro y entrega y Usuarios con sus columnas 567ms
+   ✓ Registro de acciones > Usuarios: usuario y perfil afectados; sin acciones, un texto claro 471ms
+   ✓ /ordenes/[id] > abre Todas las órdenes con el detalle; si está en el registro, abre su registro 401ms
+ ✓ tests/settings-users.test.jsx (9 tests) 5971ms
+   ✓ Usuarios WeStorage › Perfiles > «Perfiles WeStorage»: columnas, usuario sin correo, rol y permisos en chips; alcance internal 1492ms
+   ✓ Usuarios WeStorage › Perfiles > panel sin empresa; sin «Gestionar perfiles» queda en lectura 432ms
+   ✓ Usuarios WeStorage › Perfiles > Nuevo perfil: rol obligatorio, permisos según el rol y usuario sin correo con contraseña temporal 1293ms
+   ✓ Usuarios WeStorage › Perfiles > Editar el propio perfil: rol y permisos bloqueados 351ms
+   ✓ Usuarios WeStorage › Perfiles > Restablecer sin correo: contraseña temporal una sola vez 508ms
+   ✓ Usuarios WeStorage › Solicitudes (Fase 2) > sin el permiso: «Solicitar nuevo perfil» con rol, permisos y motivo 831ms
+   ✓ Usuarios WeStorage › Solicitudes (Fase 2) > sin el permiso: el panel ofrece solicitar desactivación, salvo del propio perfil 440ms
+   ✓ Usuarios WeStorage › Solicitudes (Fase 2) > pestaña Solicitudes: columnas internas y, con el permiso, aprobar muestra la contraseña temporal una vez 618ms
+ ✓ tests/modals.test.jsx (5 tests) 503ms
+ ✓ tests/clients-access.test.jsx (6 tests) 8ms
+ ✓ tests/menu-access.test.jsx (3 tests) 8ms
+ ✓ tests/clients-requests.test.jsx (5 tests) 2804ms
+   ✓ Administración clientes › Solicitudes > KPIs que filtran, columnas y búsqueda por empresa 796ms
+   ✓ Administración clientes › Solicitudes > pendiente de perfil nuevo: Aceptar, Editar y aceptar y Rechazar (con motivo obligatorio) 743ms
+   ✓ Administración clientes › Solicitudes > Editar y aceptar: formulario con los datos, empresa fija y aprueba con lo editado 578ms
+   ✓ Administración clientes › Solicitudes > activación o desactivación: sin «Editar y aceptar»; sin el permiso, sin acciones 436ms
+ ✓ tests/dispatch-detail.test.jsx (6 tests) 7904ms
+   ✓ Retiro Fase 2: detalle e «Informar problema» > VER abre el detalle con los datos del mockup y la columna Bulto en «—» 2600ms
+   ✓ Retiro Fase 2: detalle e «Informar problema» > Informar problema: tipos, bulto o producto, motivo obligatorio; sale de la lista 1535ms
+   ✓ Retiro Fase 2: detalle e «Informar problema» > Toda la orden: el motivo va sin prefijo y el kind por defecto es cobertura 1039ms
+   ✓ Retiro Fase 2: detalle e «Informar problema» > Error del servidor: se muestra en el diálogo y la orden sigue 1112ms
+   ✓ Retiro Fase 2: detalle e «Informar problema» > Sin permiso Despacho: el detalle se ve, pero sin «Informar problema» 607ms
+   ✓ Retiro Fase 2: detalle e «Informar problema» > Si otra persona saca la orden mientras se mira, el detalle se cierra 1010ms
+ ✓ tests/integrations.test.jsx (14 tests) 9875ms
+   ✓ Integraciones > tarjetas: secciones, un badge por estado y resumen por proveedor 1483ms
+   ✓ Integraciones > clientes: ?empresa= sin pestaña abre Clientes filtrada; ?proveedor=, tipo, estado y búsqueda 1068ms
+   ✓ Integraciones > clientes: aplicar filtros y limpiar escriben la URL 720ms
+   ✓ Integraciones > panel: datos, URL completa del webhook, secreto enmascarado y solo el botón que corresponde 711ms
+   ✓ Integraciones > desactivar y activar: con confirmación, llama al endpoint y recarga 1021ms
+   ✓ Integraciones > Conectar cliente: valida, solo proveedores del backend y muestra secreto y URL una sola vez 1310ms
+   ✓ Integraciones > Conectar cliente: toma empresa, tipo y proveedor de los filtros; el error del servidor queda en el formulario 490ms
+   ✓ Integraciones > Rotar secreto: con confirmación; el secreto nuevo se muestra una sola vez 748ms
+   ✓ Integraciones > Shopify por consulta: token al conectar, sin guardarlo en el navegador 865ms
+   ✓ Integraciones > panel de una conexión consultada: última consulta, sincronizar ahora, token y últimos eventos 729ms
+ ✓ tests/dispatch-list.test.jsx (11 tests) 10148ms
+   ✓ Retiro Fase 1 > KPI con el total, tarjetas por courier y la seleccionada resaltada 2318ms
+   ✓ Retiro Fase 1 > Lista: subtítulo, columnas y fila sin etiqueta bloqueada 305ms
+   ✓ Retiro Fase 1 > Lector: marca, selecciona la orden y pinta parcial/completo; ajeno rojo, repetido amarillo 1605ms
+   ✓ Retiro Fase 1 > Lo marcado sobrevive a una recarga, por courier 892ms
+   ✓ Retiro Fase 1 > Solo se selecciona con al menos un bulto escaneado 828ms
+   ✓ Retiro Fase 1 > Generar manifiesto: solo las seleccionadas con bultos, reenvía lo leído, limpia y abre el modal 1459ms
+   ✓ Retiro Fase 1 > Excluidas por cobertura: aviso 811ms
+   ✓ Retiro Fase 1 > En vivo: una orden que sale de la lista se va y deja de contar 961ms
+   ✓ Retiro Fase 1 > Recíbelo («Buscar en oficina») se puede entregar sin etiqueta 506ms
+ ✓ tests/dispatch-manifest.test.jsx (8 tests) 11299ms
+   ✓ Retiro: manifiesto en un modal y entrega > solo la pestaña «Entrega de órdenes»; el manifiesto abierto se abre desde el conteo y no se genera otro 2390ms
+   ✓ Retiro: manifiesto en un modal y entrega > modal: encabezado, «Órdenes» abierto con tabla compacta y «Bultos» cerrado 622ms
+   ✓ Retiro: manifiesto en un modal y entrega > «Despachar igual»: solo en incompletas; deshabilitado sin bultos escaneados; pide quién retira y por qué 1898ms
+   ✓ Retiro: manifiesto en un modal y entrega > «Agregar observación» por orden (opcional) y queda en las notas 1657ms
+   ✓ Retiro: manifiesto en un modal y entrega > Confirmar entrega: «Despachar igual» va en dispatchAnyway, sale entregada y el resumen muestra lo incompleto 1834ms
+   ✓ Retiro: manifiesto en un modal y entrega > Autorizada pero el servidor no la entrega: queda para el siguiente retiro con el motivo 1434ms
+   ✓ Retiro: manifiesto en un modal y entrega > Error al cerrar: se muestra en el formulario y el modal sigue abierto 955ms
+   ✓ Retiro: manifiesto en un modal y entrega > Sin el permiso Despacho: el manifiesto se ve, sin acciones 508ms
+ ✓ tests/notifications.test.jsx (6 tests) 5146ms
+   ✓ Campana: avisos del WebSocket en memoria > sin avisos: sin contador y con un texto que explica qué aparece 368ms
+   ✓ Campana: avisos del WebSocket en memoria > incidencia, etiqueta disponible, despacho incompleto y entrega; lo demás no entra 1018ms
+   ✓ Campana: avisos del WebSocket en memoria > no repite un aviso y guarda solo los últimos 20 3600ms
+
+ Test Files  17 passed (17)
+      Tests  126 passed (126)
+   Start at  02:18:54
+   Duration  15.08s (transform 5.79s, setup 0ms, collect 9.63s, tests 81.90s, environment 28.80s, prepare 5.43s)
+
+vitest exit=0

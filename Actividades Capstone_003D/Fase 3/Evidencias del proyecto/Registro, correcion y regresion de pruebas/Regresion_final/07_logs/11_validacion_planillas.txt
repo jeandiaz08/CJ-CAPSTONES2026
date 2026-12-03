@@ -1,0 +1,103 @@
+## Planilla básica plan de pruebas v1.2 hojas iguales: True
+   Plan de pruebas | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 2 3 | filtro A1:T78 A1:T78 | inmovilizado True | combinadas 0 0
+   Resumen | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado True | combinadas 0 0
+   Defectos | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado False | combinadas 0 0
+   Exploratorias y observaciones | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado False | combinadas 0 0
+   Datos | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado True | combinadas 0 0
+   Regresión funcional | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado False | combinadas 0 0
+   Pruebas de regresión | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado False | combinadas 0 0
+   Historial de cambios | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado True | combinadas 0 0
+   fórmulas 193 | errores [] | rutas inválidas [] | listas 8 8
+     lista cambiada: ([('', 'E2:E78 O2:O78 Q2:Q78 U2:U78')], ['Datos!$C$1:$C$4'])
+     ['Total', None, 77, 76, 1, 0, 0, 0.987012987012987]
+     ['Casos totales', 77]
+     ['Aprobados vigentes', 76]
+     ['Fallidos vigentes', 1]
+     ['Casos reejecutados en la Fase 4', 6]
+     ['Casos que conservan el resultado inicial', 71]
+     ['Aprobados en la ejecución inicial', 72]
+     ['Fallidos en la ejecución inicial', 5]
+     ['Defectos abiertos en la ejecución inicial', 10]
+     ['Defectos cerrados en la Fase 4', 5]
+     ['Defectos descartados vigentes (DEF-PLN-050 y 070)', 2]
+     ['Defectos abiertos vigentes', 1]
+     ['Regresión final (03-12-2026, rama test, commit 85ada2d, imagen prod)', None]
+     ['Casos reejecutados', 77]
+     ['Aprobados', 76]
+     ['Fallidos', 1]
+     ['Bloqueados', 0]
+     ['No verificados (En espera)', 0]
+     ['Casos con resultado distinto al vigente', 0]
+     ['Evidencias de la regresión final', 'test/evidencias/regresion_final_2026-12-03/']
+## Registro defectos NexusWST v1.5 hojas iguales: True
+   Registro de defectos | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 4 4 | filtro B3:T24 B3:T24 | inmovilizado False | combinadas 0 0
+   Corrección de defectos | perdidos ['C31', 'C32', 'C33', 'C34', 'C37', 'C38', 'C39', 'C40', 'C43', 'C44', 'C45', 'C46'] | vacíos ['B42', 'C42', 'B48'] | imágenes (0, 0) | coment 0 0 | cond 5 5 | filtro B3:T27 B3:T40 | inmovilizado False | combinadas 1 1
+   Observaciones QA-05 | perdidos [] | vacíos [] | imágenes (0, 0) | coment 3 3 | cond 0 0 | filtro None None | inmovilizado True | combinadas 2 2
+   Observaciones QA-06 | perdidos [] | vacíos [] | imágenes (0, 0) | coment 3 3 | cond 0 0 | filtro None None | inmovilizado True | combinadas 2 2
+   - Descargo de responsabilidad - | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 0 0 | filtro None None | inmovilizado True | combinadas 0 0
+   fórmulas 16 | errores [] | rutas inválidas [] | listas 6 6
+     lista cambiada: ([('', 'F4:F53')], ["'Registro de defectos'!$V$4:$V$7"])
+     lista cambiada: ([('', 'G4:G53')], ["'Registro de defectos'!$X$4:$X$7"])
+     lista cambiada: ([('', 'H4:H53 R4:R53')], ["'Registro de defectos'!$Z$4:$Z$6"])
+     26 DEF-PLN-100 | Íconos de importar y exportar | Cerrado
+     27 DEF-PLN-110 | Menú de perfil responsive | Cerrado
+     28 DEF-INS-01 | Trabajo perdido si la base falla al leer | Cerrado
+     29 DEF-INS-02 | Resultado del trabajo no guardado y mensaje confir | Cerrado
+     30 DEF-INS-03 | Webhook responde 401 ante un error transitorio | Cerrado
+     31 DEF-INS-04 | Aviso de canal descartado ante un error transitori | Cerrado
+     32 DEF-INS-05 | Webhook de más de 1 MB recortado | Cerrado
+     33 DEF-INS-06 | sameOrigin acepta cualquier origen sin APP_PUBLIC_ | Cerrado
+     34 DEF-INS-07 | El BFF altera cuerpos que no son UTF-8 | Cerrado
+     35 DEF-INS-08 | Comodines % y _ en las búsquedas | Parcialmente corregido
+     36 DEF-INS-09 | Errores de auditoría descartados en silencio | Cerrado
+     37 DEF-INS-10 | Motivo de «Despachar igual» sin tope | Cerrado
+     38 DEF-INS-11 | Pruebas que dependen del seed de demostración | Cerrado
+     39 DEF-INS-12 | Expresiones regulares de tiempo cuadrático | Cerrado
+     40 DEF-INS-13 | Orden sin comparador y promesas sin manejo de erro | Cerrado
+     41 None | None | 
+     42 None | None | 
+     43 RESUMEN DEF-SEG | CANTIDAD | 
+     44 Abrir | 1 | 
+     45 Resuelto | 0 | 
+     46 Cerrado | 10 | 
+     47 Total | 11 | 
+     48 None | None | 
+     49 RESUMEN DEF-PERF | CANTIDAD | 
+     50 Abrir | 0 | 
+     51 Resuelto | 2 | 
+     52 Cerrado | 1 | 
+     53 Total | 3 | 
+     54 None | None | 
+     55 RESUMEN DEF-PLN | CANTIDAD | 
+     56 Abrir | 1 | 
+     57 Resuelto | 1 | 
+     58 Cerrado | 8 | 
+     59 Total | 10 | 
+     60 None | None | 
+     61 RESUMEN DEF-INS | CANTIDAD | 
+     62 Parcialmente corregido | 1 | 
+     63 Resuelto | 0 | 
+     64 Cerrado | 12 | 
+     65 Total | 13 | 
+     66 None | None | 
+     67 Hoja central de seguimiento de la estabilización. Fase 2 (02 | None | 
+     68 None | None | 
+     69 None | None | 
+## Pruebas seguridad NexusWST v1.1 hojas iguales: True
+   Plan de seguridad | perdidos [] | vacíos [] | imágenes (0, 0) | coment 7 7 | cond 3 3 | filtro B10:L17 B10:L17 | inmovilizado True | combinadas 5 5
+   Hallazgos | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 1 1 | filtro B10:L28 B10:L28 | inmovilizado True | combinadas 4 4
+   Resultados detallados | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 2 2 | filtro B10:L42 B10:L42 | inmovilizado True | combinadas 4 4
+   Regresión v1.1 | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 3 4 | filtro None None | inmovilizado True | combinadas 3 3
+   Historial de cambios | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 1 1 | filtro None None | inmovilizado True | combinadas 2 2
+   fórmulas 15 | errores [] | rutas inválidas [] | listas 5 5
+     lista cambiada: ([('H11:H19 H46:H55 H23:H42 H69:H75', '')], ['"Pendiente,Aprobado,Fallido,Bloqueado,No aplica"'])
+     lista cambiada: ([('H11:H13', '')], ['"Pendiente,Aprobado,Fallido,Bloqueado,No aplica"'])
+[['Aprobado', 8, 20, 0], ['Pendiente', 1, 0, 5], ['Fallido', 0, 0, 1], ['No aplica', 0, 0, 4], ['Total', 9, 20, 10]] v1.1 (regresión final)
+## Pruebas estres y volumen NexusWST v1.1 hojas iguales: True
+   Estrés y carga | perdidos [] | vacíos [] | imágenes (0, 0) | coment 7 7 | cond 2 2 | filtro B10:L16 B10:L16 | inmovilizado True | combinadas 9 9
+   Volumen | perdidos [] | vacíos [] | imágenes (0, 0) | coment 4 4 | cond 1 1 | filtro B10:L14 B10:L14 | inmovilizado True | combinadas 10 10
+   Rendimiento v1.1 | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 5 6 | filtro None None | inmovilizado True | combinadas 9 9
+   Historial de cambios | perdidos [] | vacíos [] | imágenes (0, 0) | coment 0 0 | cond 1 1 | filtro None None | inmovilizado True | combinadas 2 2
+   fórmulas 34 | errores [] | rutas inválidas [] | listas 4 4
+     lista cambiada: ([('H12:H27 H62:H66 H50:H58 H42:H46 H32:H38 H72:H80', '')], ['"Pendiente,Aprobado,Fallido,Bloqueado,No aplica,Con observaciones"'])
+     lista cambiada: ([('H11:H13', '')], ['"Pendiente,Aprobado,Fallido,Bloqueado,No aplica,Con observaciones"'])

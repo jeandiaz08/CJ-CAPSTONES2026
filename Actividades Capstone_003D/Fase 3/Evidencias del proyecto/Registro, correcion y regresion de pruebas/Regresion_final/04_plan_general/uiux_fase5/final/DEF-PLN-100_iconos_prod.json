@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-03T03:36:49.161Z",
+  "stage": "final",
+  "base": "http://localhost",
+  "data": {
+    "listado": [
+      {
+        "texto": "Exportar seleccionadas (1)",
+        "icono": "lucide lucide-upload"
+      },
+      {
+        "texto": "Exportar por filtros",
+        "icono": "lucide lucide-arrow-up-from-line"
+      },
+      {
+        "texto": "Importar órdenes (Excel)",
+        "icono": "lucide lucide-download"
+      }
+    ],
+    "registro": [
+      {
+        "texto": "Exportar seleccionadas",
+        "icono": "lucide lucide-upload"
+      },
+      {
+        "texto": "Exportar por filtros",
+        "icono": "lucide lucide-arrow-up-from-line"
+      },
+      {
+        "texto": "Exportar masivo",
+        "icono": "lucide lucide-file-up"
+      }
+    ],
+    "acciones": {
+      "exportarSeleccionadas": "ordenes-20261203-0036.xlsx",
+      "exportarPorFiltros": "Exportar por filtros",
+      "importar": "Importar órdenes"
+    }
+  }
+}

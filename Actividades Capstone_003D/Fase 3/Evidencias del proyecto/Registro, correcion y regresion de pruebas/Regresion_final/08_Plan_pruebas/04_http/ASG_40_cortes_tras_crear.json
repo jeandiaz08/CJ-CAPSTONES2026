@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-02T02:55:44.234Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/cutoffs"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "id": 294,
+          "number": 1,
+          "name": null,
+          "cutoffTime": "08:00",
+          "couriers": [
+            {
+              "code": "recibelo",
+              "name": "Recíbelo",
+              "arrivalTime": "09:15"
+            }
+          ]
+        },
+        {
+          "id": 297,
+          "number": 2,
+          "name": "QA corte 2612020255",
+          "cutoffTime": "09:30",
+          "couriers": [
+            {
+              "code": "chilexpress",
+              "name": "ChileExpress",
+              "arrivalTime": "09:50"
+            },
+            {
+              "code": "starken",
+              "name": "Starken",
+              "arrivalTime": "09:45"
+            }
+          ]
+        },
+        {
+          "id": 295,
+          "number": 3,
+          "name": null,
+          "cutoffTime": "10:00",
+          "couriers": [
+            {
+              "code": "mercadoenvios",
+              "name": "Mercado Envíos",
+              "arrivalTime": "10:15"
+            },
+            {
+              "code": "recibelo",
+              "name": "Recíbelo",
+              "arrivalTime": "10:15"
+            }
+          ]
+        },
+        {
+          "id": 296,
+          "number": 4,
+          "name": null,
+          "cutoffTime": "11:00",
+          "couriers": [
+            {
+              "code": "blueexpress",
+              "name": "BlueExpress",
+              "arrivalTime": "11:15"
+            },
+            {
+              "code": "starken",
+              "name": "Starken",
+              "arrivalTime": "11:30"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

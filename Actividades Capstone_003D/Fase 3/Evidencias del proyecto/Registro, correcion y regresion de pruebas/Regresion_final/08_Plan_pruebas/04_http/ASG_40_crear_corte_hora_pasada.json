@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-02T02:55:44.227Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/cutoffs",
+    "body": {
+      "name": "QA corte 2612020255",
+      "cutoffTime": "09:30",
+      "couriers": [
+        {
+          "code": "starken",
+          "arrivalTime": "09:45"
+        },
+        {
+          "code": "chilexpress",
+          "arrivalTime": "09:50"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "id": 297,
+      "number": 2,
+      "name": "QA corte 2612020255",
+      "cutoffTime": "09:30",
+      "couriers": [
+        {
+          "code": "chilexpress",
+          "name": "ChileExpress",
+          "arrivalTime": "09:50"
+        },
+        {
+          "code": "starken",
+          "name": "Starken",
+          "arrivalTime": "09:45"
+        }
+      ]
+    }
+  }
+}

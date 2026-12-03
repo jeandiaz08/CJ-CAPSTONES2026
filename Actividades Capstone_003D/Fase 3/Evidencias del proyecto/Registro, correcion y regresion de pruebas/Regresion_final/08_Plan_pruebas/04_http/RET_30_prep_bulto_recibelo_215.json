@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-02T02:47:14.562Z",
+  "request": {
+    "method": "PUT",
+    "path": "/v1/orders/4720/packages",
+    "body": {
+      "packages": [
+        {}
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "manifestId": null,
+          "id": 1810,
+          "code": "NX-4720-1"
+        }
+      ]
+    }
+  }
+}

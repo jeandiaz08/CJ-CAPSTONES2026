@@ -1,5 +1,11 @@
 # NexusWST — Entorno dockerizado de desarrollo
 
+## Versión entregada
+
+- La versión final del producto corresponde al commit `c6d0147` (`main`), entregado a WeStorage el 04-12-2026 como `NexusWST_c6d0147.zip` con `INSTRUCCIONES.md`.
+- Los commits posteriores a `c6d0147` contienen solo documentación y material académico del Capstone (Duoc UC); no modifican el código, la configuración ni las pruebas del producto.
+- El acceso vigente es automático vía `/login` con Keycloak; si alguna instrucción más abajo indica otra cosa, prevalece esta.
+
 Base de código y contenedores para empezar a programar NexusWST (modernización de We Manager para WeStorage), alineada al **DAS v1.1**, **ERS v1.1** y **Casos de uso V1.5** (Keycloak como proveedor de identidad, PV-18):
 
 ```

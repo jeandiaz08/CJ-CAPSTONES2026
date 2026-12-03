@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs-final\06-retiro.spec.ts:12:7 › Retiro y entrega › RET_70 (comprobación) las entregadas no quedan en la lista (1.6s)
+
+  1 passed (4.6s)

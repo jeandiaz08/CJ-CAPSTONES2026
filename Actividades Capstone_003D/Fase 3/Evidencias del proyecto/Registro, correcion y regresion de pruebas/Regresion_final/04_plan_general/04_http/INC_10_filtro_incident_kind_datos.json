@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-03T03:24:15.158Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders?status=incident&incident_kind=datos&limit=50"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 577,
+          "companyId": 1,
+          "externalRef": "NX-261203-AFF7230E",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA VAL_20",
+          "addressLine": "Av. Matta 100",
+          "commune": "Comuna Inexistente QA",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validating",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "Comuna «Comuna Inexistente QA» no reconocida. Corrige la comuna del destino",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-03T00:17:08.544265-03:00",
+          "updatedAt": "2026-12-03T00:17:10.194003-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 525,
+          "companyId": 900026,
+          "externalRef": "48257769234",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Fernanda Díaz",
+          "recipientPhone": "+56912349234",
+          "recipientEmail": "fernanda@correo.cl",
+          "addressLine": "Irarrázaval 3450",
+          "commune": "Ñuñoa",
+          "regionCode": "RM",
+          "dispatchType": "retiro_oficina",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "pending",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "Dirección incompleta: falta número",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 1,
+          "items": [
+            {
+              "sku": "CB-2006",
+              "quantity": 3
+            },
+            {
+              "sku": "CB-2005",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-12-02T16:27:16.048094-03:00",
+          "updatedAt": "2026-12-02T16:27:16.048094-03:00"
+        }
+      ],
+      "limit": 50,
+      "offset": 0,
+      "total": 2
+    }
+  }
+}

@@ -1,0 +1,547 @@
+{
+  "config": {
+    "configFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\playwright.qa.config.ts",
+    "rootDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/evidencias/plan_pruebas_2026-12-01/03_playwright/qa_04b_empaque/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "04-empaque.spec.ts",
+      "file": "04-empaque.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Empaque",
+          "file": "04-empaque.spec.ts",
+          "line": 42,
+          "column": 15,
+          "specs": [
+            {
+              "title": "EMP_10 cola de empaque: solo Preparadas, prioridad y antigüedad, chips por courier",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8860,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:38:46.952Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-EMP-10--17326-ntigüedad-chips-por-courier\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9227b9d7d1c0a614ba5a-372fde120e97335c7616",
+              "file": "04-empaque.spec.ts",
+              "line": 51,
+              "column": 7
+            },
+            {
+              "title": "EMP_20 tomar orden en simultáneo",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 24366,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:38:56.214Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-EMP-20-tomar-orden-en-simultáneo\\test-finished-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-EMP-20-tomar-orden-en-simultáneo\\test-finished-2.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9227b9d7d1c0a614ba5a-721380f4811f05425746",
+              "file": "04-empaque.spec.ts",
+              "line": 77,
+              "column": 7
+            },
+            {
+              "title": "EMP_30 lector por SKU",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 385,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:39:20.602Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-EMP-30-lector-por-SKU\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9227b9d7d1c0a614ba5a-0bd47c5f24fd26cc16f0",
+              "file": "04-empaque.spec.ts",
+              "line": 103,
+              "column": 7
+            },
+            {
+              "title": "EMP_40 + EMP_50 finalizar empaque y etiqueta (BlueExpress)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7451,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:39:21.002Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-EMP-40--4d1f9-que-y-etiqueta-BlueExpress-\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9227b9d7d1c0a614ba5a-74444a901b74eea4d3f6",
+              "file": "04-empaque.spec.ts",
+              "line": 125,
+              "column": 7
+            },
+            {
+              "title": "RET_30 orden sin etiqueta bloqueada en Retiro (recién empacada, etiqueta pendiente)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12431,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:39:28.475Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-RET-30--f48c3-mpacada-etiqueta-pendiente-\\test-finished-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-RET-30--f48c3-mpacada-etiqueta-pendiente-\\test-finished-2.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9227b9d7d1c0a614ba5a-2a7e22cdb69946708b27",
+              "file": "04-empaque.spec.ts",
+              "line": 163,
+              "column": 7
+            },
+            {
+              "title": "EMP_50 etiqueta: aviso cuando llega (reintento del simulador) y Recíbelo «Buscar en oficina»",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 540000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 41727,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:39:40.932Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-EMP-50--153a7-ecíbelo-«Buscar-en-oficina»\\test-finished-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-EMP-50--153a7-ecíbelo-«Buscar-en-oficina»\\test-finished-2.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9227b9d7d1c0a614ba5a-248e8ca63fc757bd92cd",
+              "file": "04-empaque.spec.ts",
+              "line": 183,
+              "column": 7
+            },
+            {
+              "title": "EMP_60 reportar diferencia",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11352,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:40:22.688Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-EMP-60-reportar-diferencia\\test-finished-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-EMP-60-reportar-diferencia\\test-finished-2.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9227b9d7d1c0a614ba5a-6d0ca8ee43f13c64ba97",
+              "file": "04-empaque.spec.ts",
+              "line": 217,
+              "column": 7
+            },
+            {
+              "title": "EMP_70 Mi empaque en tablet (768 px)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10730,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:40:34.063Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-EMP-70-Mi-empaque-en-tablet-768-px-\\test-finished-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-EMP-70-Mi-empaque-en-tablet-768-px-\\test-finished-2.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9227b9d7d1c0a614ba5a-fcb98cd00c5c29948dc4",
+              "file": "04-empaque.spec.ts",
+              "line": 240,
+              "column": 7
+            },
+            {
+              "title": "RET_60 sin permiso Despacho: no ve Retiro y la API responde 403",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 9738,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m400\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n    at E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\04-empaque.spec.ts:280:24",
+                        "location": {
+                          "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\04-empaque.spec.ts",
+                          "column": 24,
+                          "line": 280
+                        },
+                        "snippet": "  278 |     note(\"RET_60\", \"sin permiso\", { menuRetiro, url, listaRetiroVisible: dispatchVisible, apiCouriers: couriers.status, apiGenerar: gen.status, apiCerrar: close.status });\n  279 |     expect(dispatchVisible).toBe(0);\n> 280 |     expect(gen.status).toBe(403);\n      |                        ^\n  281 |     expect(close.status).toBe(403);\n  282 |   });\n  283 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\04-empaque.spec.ts",
+                            "column": 24,
+                            "line": 280
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n\n  278 |     note(\"RET_60\", \"sin permiso\", { menuRetiro, url, listaRetiroVisible: dispatchVisible, apiCouriers: couriers.status, apiGenerar: gen.status, apiCerrar: close.status });\n  279 |     expect(dispatchVisible).toBe(0);\n> 280 |     expect(gen.status).toBe(403);\n      |                        ^\n  281 |     expect(close.status).toBe(403);\n  282 |   });\n  283 |\n    at E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\04-empaque.spec.ts:280:24"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:40:44.813Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-RET-60--d39e7-etiro-y-la-API-responde-403\\test-failed-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-RET-60--d39e7-etiro-y-la-API-responde-403\\test-failed-2.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_04b_empaque\\test-results\\04-empaque-Empaque-RET-60--d39e7-etiro-y-la-API-responde-403\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\04-empaque.spec.ts",
+                        "column": 24,
+                        "line": 280
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9227b9d7d1c0a614ba5a-396224012521d674c930",
+              "file": "04-empaque.spec.ts",
+              "line": 263,
+              "column": 7
+            },
+            {
+              "title": "LOG_90 usuario deshabilitado con sesión abierta y orden tomada",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:40:54.838Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "9227b9d7d1c0a614ba5a-0570723b7c0b7a66cf59",
+              "file": "04-empaque.spec.ts",
+              "line": 284,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T02:38:45.647Z",
+    "duration": 129210.185,
+    "expected": 8,
+    "skipped": 1,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

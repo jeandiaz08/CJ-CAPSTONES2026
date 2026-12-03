@@ -1,0 +1,202 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8] [cursor=pointer]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary "Menú principal" [ref=e13]:
+      - generic [ref=e14]:
+        - img "NexusWST" [ref=e16]
+        - generic [ref=e17]:
+          - strong [ref=e18]: WeStorage
+          - generic [ref=e19]: NexusWST
+        - button "Colapsar menú" [ref=e20] [cursor=pointer]:
+          - img [ref=e21] [cursor=pointer]
+      - navigation [ref=e23]:
+        - link "Home" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img [ref=e26] [cursor=pointer]
+          - generic [ref=e29] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e31]:
+          - img [ref=e32]
+          - generic [ref=e35]: Dashboard
+        - button "Órdenes" [ref=e37]:
+          - img [ref=e38]
+          - generic [ref=e41]: Órdenes
+          - img [ref=e42]
+        - button "Inventario" [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e56]: Inventario
+          - img [ref=e57]
+        - link "Recepciones" [disabled] [ref=e60]:
+          - img [ref=e61]
+          - generic [ref=e65]: Recepciones
+        - link "Productos" [ref=e67] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e68] [cursor=pointer]
+          - generic [ref=e73] [cursor=pointer]: Productos
+        - link "Facturación" [disabled] [ref=e75]:
+          - img [ref=e76]
+          - generic [ref=e78]: Facturación
+        - link "Logística" [disabled] [ref=e80]:
+          - img [ref=e81]
+          - generic [ref=e86]: Logística
+        - button "Clientes" [ref=e88]:
+          - img [ref=e89]
+          - generic [ref=e94]: Clientes
+          - img [ref=e95]
+        - link "Integraciones" [ref=e98] [cursor=pointer]:
+          - /url: /integraciones
+          - img [ref=e99] [cursor=pointer]
+          - generic [ref=e102] [cursor=pointer]: Integraciones
+        - link "Ayuda" [disabled] [ref=e104]:
+          - img [ref=e105]
+          - generic [ref=e108]: Ayuda
+        - button "Configuración" [ref=e110]:
+          - img [ref=e111]
+          - generic [ref=e114]: Configuración
+          - img [ref=e115]
+      - button "Menú de usuario" [ref=e118] [cursor=pointer]:
+        - img [ref=e120] [cursor=pointer]
+        - generic [ref=e123] [cursor=pointer]:
+          - strong [ref=e124] [cursor=pointer]: Admin Demo
+          - generic [ref=e125] [cursor=pointer]: Administrador
+        - img [ref=e126] [cursor=pointer]
+    - generic [ref=e130]:
+      - generic [ref=e131]:
+        - heading "Empaque" [level=1] [ref=e133]
+        - generic [ref=e134]:
+          - status [ref=e135]: ● En vivo
+          - button "Notificaciones" [ref=e137] [cursor=pointer]:
+            - img [ref=e138] [cursor=pointer]
+      - navigation "Vistas de órdenes" [ref=e141]:
+        - link "Por empacar" [ref=e142] [cursor=pointer]:
+          - /url: /ordenes/empaque
+        - link "Mi empaque" [ref=e143] [cursor=pointer]:
+          - /url: /ordenes/empaque?tab=mine
+      - generic [ref=e144]:
+        - article [ref=e145]:
+          - generic [ref=e146]: Preparadas
+          - generic [ref=e147]:
+            - strong [ref=e148]: "9"
+            - img [ref=e149]
+        - article [ref=e153]:
+          - generic [ref=e154]: En empaque
+          - generic [ref=e155]:
+            - strong [ref=e156]: "5"
+            - img [ref=e157]
+        - article [ref=e161]:
+          - generic [ref=e162]: Lista para retiro
+          - generic [ref=e163]:
+            - strong [ref=e164]: "7"
+            - img [ref=e165]
+      - group "Filtrar por courier" [ref=e168]:
+        - button "Todos" [pressed] [ref=e169] [cursor=pointer]:
+          - img [ref=e170] [cursor=pointer]
+          - text: Todos
+        - button "Mercado Envíos" [ref=e172] [cursor=pointer]
+        - button "BlueExpress" [ref=e173] [cursor=pointer]
+        - button "Recíbelo" [ref=e174] [cursor=pointer]
+      - generic [ref=e175]:
+        - button "Orden 48257769220" [ref=e176] [cursor=pointer]:
+          - strong [ref=e179] [cursor=pointer]: "#48257769220"
+          - img "Mercado Envíos" [ref=e181] [cursor=pointer]
+          - generic [ref=e182] [cursor=pointer]:
+            - generic [ref=e183] [cursor=pointer]:
+              - text: "Productos:"
+              - strong [ref=e184] [cursor=pointer]: "3"
+            - generic [ref=e185] [cursor=pointer]:
+              - text: "Unidades:"
+              - strong [ref=e186] [cursor=pointer]: "6"
+          - generic [ref=e187] [cursor=pointer]: Ingresó hace 14 días
+        - button "Orden 48257769219" [ref=e188] [cursor=pointer]:
+          - strong [ref=e191] [cursor=pointer]: "#48257769219"
+          - img "Mercado Envíos" [ref=e193] [cursor=pointer]
+          - generic [ref=e194] [cursor=pointer]:
+            - generic [ref=e195] [cursor=pointer]:
+              - text: "Productos:"
+              - strong [ref=e196] [cursor=pointer]: "2"
+            - generic [ref=e197] [cursor=pointer]:
+              - text: "Unidades:"
+              - strong [ref=e198] [cursor=pointer]: "5"
+          - generic [ref=e199] [cursor=pointer]: Ingresó hace 14 días
+        - button "Orden 48257769218" [ref=e200] [cursor=pointer]:
+          - strong [ref=e203] [cursor=pointer]: "#48257769218"
+          - img "BlueExpress" [ref=e205] [cursor=pointer]
+          - generic [ref=e206] [cursor=pointer]:
+            - generic [ref=e207] [cursor=pointer]:
+              - text: "Productos:"
+              - strong [ref=e208] [cursor=pointer]: "1"
+            - generic [ref=e209] [cursor=pointer]:
+              - text: "Unidades:"
+              - strong [ref=e210] [cursor=pointer]: "1"
+          - generic [ref=e211] [cursor=pointer]: Ingresó hace 14 días
+        - button "Orden 48257769217" [ref=e212] [cursor=pointer]:
+          - strong [ref=e215] [cursor=pointer]: "#48257769217"
+          - img "BlueExpress" [ref=e217] [cursor=pointer]
+          - generic [ref=e218] [cursor=pointer]:
+            - generic [ref=e219] [cursor=pointer]:
+              - text: "Productos:"
+              - strong [ref=e220] [cursor=pointer]: "3"
+            - generic [ref=e221] [cursor=pointer]:
+              - text: "Unidades:"
+              - strong [ref=e222] [cursor=pointer]: "6"
+          - generic [ref=e223] [cursor=pointer]: Ingresó hace 14 días
+        - button "Orden 48257769216" [ref=e224] [cursor=pointer]:
+          - strong [ref=e227] [cursor=pointer]: "#48257769216"
+          - img "Recíbelo" [ref=e229] [cursor=pointer]
+          - generic [ref=e230] [cursor=pointer]:
+            - generic [ref=e231] [cursor=pointer]:
+              - text: "Productos:"
+              - strong [ref=e232] [cursor=pointer]: "2"
+            - generic [ref=e233] [cursor=pointer]:
+              - text: "Unidades:"
+              - strong [ref=e234] [cursor=pointer]: "5"
+          - generic [ref=e235] [cursor=pointer]: Ingresó hace 14 días
+        - button "Orden 48257769215" [ref=e236] [cursor=pointer]:
+          - strong [ref=e239] [cursor=pointer]: "#48257769215"
+          - img "Recíbelo" [ref=e241] [cursor=pointer]
+          - generic [ref=e242] [cursor=pointer]:
+            - generic [ref=e243] [cursor=pointer]:
+              - text: "Productos:"
+              - strong [ref=e244] [cursor=pointer]: "1"
+            - generic [ref=e245] [cursor=pointer]:
+              - text: "Unidades:"
+              - strong [ref=e246] [cursor=pointer]: "1"
+          - generic [ref=e247] [cursor=pointer]: Ingresó hace 14 días
+        - button "Orden 48257769214" [ref=e248] [cursor=pointer]:
+          - strong [ref=e251] [cursor=pointer]: "#48257769214"
+          - img "Mercado Envíos" [ref=e253] [cursor=pointer]
+          - generic [ref=e254] [cursor=pointer]:
+            - generic [ref=e255] [cursor=pointer]:
+              - text: "Productos:"
+              - strong [ref=e256] [cursor=pointer]: "3"
+            - generic [ref=e257] [cursor=pointer]:
+              - text: "Unidades:"
+              - strong [ref=e258] [cursor=pointer]: "6"
+          - generic [ref=e259] [cursor=pointer]: Ingresó hace 14 días
+        - button "Orden 48257769213" [ref=e260] [cursor=pointer]:
+          - strong [ref=e263] [cursor=pointer]: "#48257769213"
+          - img "Mercado Envíos" [ref=e265] [cursor=pointer]
+          - generic [ref=e266] [cursor=pointer]:
+            - generic [ref=e267] [cursor=pointer]:
+              - text: "Productos:"
+              - strong [ref=e268] [cursor=pointer]: "2"
+            - generic [ref=e269] [cursor=pointer]:
+              - text: "Unidades:"
+              - strong [ref=e270] [cursor=pointer]: "5"
+          - generic [ref=e271] [cursor=pointer]: Ingresó hace 14 días
+        - button "Orden 20005" [ref=e272] [cursor=pointer]:
+          - strong [ref=e275] [cursor=pointer]: "#20005"
+          - img "BlueExpress" [ref=e277] [cursor=pointer]
+          - generic [ref=e278] [cursor=pointer]:
+            - generic [ref=e279] [cursor=pointer]:
+              - text: "Productos:"
+              - strong [ref=e280] [cursor=pointer]: "1"
+            - generic [ref=e281] [cursor=pointer]:
+              - text: "Unidades:"
+              - strong [ref=e282] [cursor=pointer]: "1"
+          - generic [ref=e283] [cursor=pointer]: Ingresó hace 14 días
+```

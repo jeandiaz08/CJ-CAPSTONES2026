@@ -1,0 +1,8 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:236:5 › N sesión de Keycloak revocada: al renovar vuelve a Keycloak sin bucle (9.3m)
+
+  Slow test file: ..\test\qa\specs-ajustes\02-ajustes.spec.ts (9.3m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  1 passed (9.3m)

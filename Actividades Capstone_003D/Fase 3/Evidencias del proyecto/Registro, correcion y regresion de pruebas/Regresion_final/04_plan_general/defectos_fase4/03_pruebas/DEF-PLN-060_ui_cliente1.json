@@ -1,0 +1,27 @@
+[
+  {
+    "label": "Pendiente",
+    "kpi": 1,
+    "listado": 1
+  },
+  {
+    "label": "En preparación",
+    "kpi": 0,
+    "listado": 0
+  },
+  {
+    "label": "En empaque",
+    "kpi": 0,
+    "listado": 0
+  },
+  {
+    "label": "Lista para retiro",
+    "kpi": 0,
+    "listado": 0
+  },
+  {
+    "label": "Incidencias",
+    "kpi": 1,
+    "listado": 1
+  }
+]

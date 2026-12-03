@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-02T02:23:26.121Z",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders?limit=5"
+  },
+  "response": {
+    "status": 401,
+    "body": "{\"error\":\"unauthorized\",\"message\":\"falta el token de acceso\"}\n"
+  }
+}

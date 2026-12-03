@@ -1,0 +1,16 @@
+
+Running 4 tests using 1 worker
+
+Internal error: step id not found: fixture@41
+  ok 1 ..\test\qa\specs\02-ordenes.spec.ts:207:7 › Ingreso, consulta y edición de órdenes › ORD_30 detalle e historial (#48257769227) (3.8s)
+  ok 2 ..\test\qa\specs\02-ordenes.spec.ts:222:7 › Ingreso, consulta y edición de órdenes › ORD_40 exportar listado filtrado por courier (3.1s)
+  ok 3 ..\test\qa\specs\02-ordenes.spec.ts:235:7 › Ingreso, consulta y edición de órdenes › EDI_10 editar orden editable (6.1s)
+  ok 4 ..\test\qa\specs\02-ordenes.spec.ts:255:7 › Ingreso, consulta y edición de órdenes › EDI_20 editar orden ya enviada a preparación (3.8s)
+
+  4 passed (22.9s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_02c_ordenes\html-report[39m
+[36m[39m
+EXIT=0

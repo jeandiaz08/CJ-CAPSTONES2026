@@ -1,0 +1,302 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - alert [ref=e2]
+  - generic [ref=e3]:
+    - complementary "Menú principal" [ref=e4]:
+      - generic [ref=e5]:
+        - img "NexusWST" [ref=e7]
+        - generic [ref=e8]:
+          - strong [ref=e9]: WeStorage
+          - generic [ref=e10]: NexusWST
+        - button "Colapsar menú" [ref=e11] [cursor=pointer]:
+          - img [ref=e12] [cursor=pointer]
+      - navigation [ref=e14]:
+        - link "Home" [ref=e16] [cursor=pointer]:
+          - /url: /
+          - img [ref=e17] [cursor=pointer]
+          - generic [ref=e20] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e22]:
+          - img [ref=e23]
+          - generic [ref=e26]: Dashboard
+        - button "Órdenes" [ref=e28]:
+          - img [ref=e29]
+          - generic [ref=e32]: Órdenes
+          - img [ref=e33]
+        - button "Inventario" [ref=e36]:
+          - img [ref=e37]
+          - generic [ref=e47]: Inventario
+          - img [ref=e48]
+        - link "Recepciones" [disabled] [ref=e51]:
+          - img [ref=e52]
+          - generic [ref=e56]: Recepciones
+        - link "Productos" [ref=e58] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e59] [cursor=pointer]
+          - generic [ref=e64] [cursor=pointer]: Productos
+        - link "Logística" [disabled] [ref=e66]:
+          - img [ref=e67]
+          - generic [ref=e72]: Logística
+        - link "Ayuda" [disabled] [ref=e74]:
+          - img [ref=e75]
+          - generic [ref=e78]: Ayuda
+      - button "Menú de usuario" [ref=e80] [cursor=pointer]:
+        - img [ref=e82] [cursor=pointer]
+        - generic [ref=e85] [cursor=pointer]:
+          - strong [ref=e86] [cursor=pointer]: Jefe de Operaciones Demo
+          - generic [ref=e87] [cursor=pointer]: Jefe de Operaciones
+        - img [ref=e88] [cursor=pointer]
+    - generic [ref=e92]:
+      - generic [ref=e93]:
+        - heading "Órdenes" [level=1] [ref=e95]
+        - generic [ref=e96]:
+          - status [ref=e97]: ● En vivo
+          - button "Notificaciones" [ref=e99] [cursor=pointer]:
+            - img [ref=e100] [cursor=pointer]
+      - navigation "Vistas de órdenes" [ref=e103]:
+        - link "Listado" [ref=e104] [cursor=pointer]:
+          - /url: /ordenes/todas/listado
+        - link "Asignación de órdenes" [ref=e105] [cursor=pointer]:
+          - /url: /ordenes/todas/asignacion
+      - generic [ref=e106]:
+        - button "Pendiente 6" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108] [cursor=pointer]: Pendiente
+          - generic [ref=e109] [cursor=pointer]:
+            - strong [ref=e110] [cursor=pointer]: "6"
+            - img [ref=e111] [cursor=pointer]
+        - button "En preparación 0" [ref=e115] [cursor=pointer]:
+          - generic [ref=e116] [cursor=pointer]: En preparación
+          - generic [ref=e117] [cursor=pointer]:
+            - strong [ref=e118] [cursor=pointer]: "0"
+            - img [ref=e119] [cursor=pointer]
+        - button "En empaque 5" [ref=e123] [cursor=pointer]:
+          - generic [ref=e124] [cursor=pointer]: En empaque
+          - generic [ref=e125] [cursor=pointer]:
+            - strong [ref=e126] [cursor=pointer]: "5"
+            - img [ref=e127] [cursor=pointer]
+        - button "Lista para retiro 7" [ref=e131] [cursor=pointer]:
+          - generic [ref=e132] [cursor=pointer]: Lista para retiro
+          - generic [ref=e133] [cursor=pointer]:
+            - strong [ref=e134] [cursor=pointer]: "7"
+            - img [ref=e135] [cursor=pointer]
+        - button "Incidencias 6" [ref=e138] [cursor=pointer]:
+          - generic [ref=e139] [cursor=pointer]: Incidencias
+          - generic [ref=e140] [cursor=pointer]:
+            - strong [ref=e141] [cursor=pointer]: "6"
+            - img [ref=e142] [cursor=pointer]
+      - generic [ref=e144]:
+        - generic [ref=e145]:
+          - generic [ref=e146]: Buscar n° de orden
+          - textbox "Buscar n° de orden" [ref=e147]
+        - button "Filtros (1)" [ref=e148] [cursor=pointer]:
+          - img [ref=e149] [cursor=pointer]
+          - text: Filtros (1)
+        - button "Limpiar filtros" [ref=e151] [cursor=pointer]:
+          - img [ref=e152] [cursor=pointer]
+          - text: Limpiar filtros
+        - button "Excel acciones" [ref=e157] [cursor=pointer]:
+          - img [ref=e158] [cursor=pointer]
+          - text: Excel acciones
+        - button "Nueva orden" [ref=e161] [cursor=pointer]:
+          - img [ref=e162] [cursor=pointer]
+          - text: Nueva orden
+        - button "Acciones" [disabled] [ref=e165]:
+          - img [ref=e166]
+          - text: Acciones
+      - generic [ref=e170]:
+        - region "Listado de órdenes" [ref=e171]:
+          - table [ref=e173]:
+            - rowgroup [ref=e174]:
+              - row "Seleccionar todas las órdenes de la página N° orden Cliente Origen Courier Bultos Estado Fecha" [ref=e175]:
+                - cell "Seleccionar todas las órdenes de la página" [ref=e176]:
+                  - checkbox "Seleccionar todas las órdenes de la página" [ref=e177] [cursor=pointer]
+                - cell "N° orden" [ref=e178]
+                - cell "Cliente" [ref=e179]
+                - cell "Origen" [ref=e180]
+                - cell "Courier" [ref=e181]
+                - cell "Bultos" [ref=e182]
+                - cell "Estado" [ref=e183]
+                - cell "Fecha" [ref=e184]
+            - rowgroup [ref=e185]:
+              - row "Seleccionar orden 553 Ver detalle de orden 553 Empresa Demo Uno SpA Carga masiva BlueExpress 0 Validada 03/12/2026 00:11 hrs" [ref=e186] [cursor=pointer]:
+                - cell "Seleccionar orden 553" [ref=e187] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 553" [ref=e188] [cursor=pointer]
+                - cell "Ver detalle de orden 553" [ref=e189] [cursor=pointer]:
+                  - button "Ver detalle de orden 553" [ref=e192] [cursor=pointer]: QA-ING30-12012305-1
+                - cell "Empresa Demo Uno SpA" [ref=e193] [cursor=pointer]
+                - cell "Carga masiva" [ref=e195] [cursor=pointer]
+                - cell "BlueExpress" [ref=e196] [cursor=pointer]
+                - cell "0" [ref=e197] [cursor=pointer]
+                - cell "Validada" [ref=e198] [cursor=pointer]:
+                  - generic [ref=e199] [cursor=pointer]: Validada
+                - cell "03/12/2026 00:11 hrs" [ref=e200] [cursor=pointer]
+              - row "Seleccionar orden 552 Ver detalle de orden 552 Empresa Demo Uno SpA Orden manual BlueExpress 0 Validada 03/12/2026 00:11 hrs" [ref=e201] [cursor=pointer]:
+                - cell "Seleccionar orden 552" [ref=e202] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 552" [ref=e203] [cursor=pointer]
+                - cell "Ver detalle de orden 552" [ref=e204] [cursor=pointer]:
+                  - button "Ver detalle de orden 552" [ref=e207] [cursor=pointer]: NX-261203-45FA245C
+                - cell "Empresa Demo Uno SpA" [ref=e208] [cursor=pointer]
+                - cell "Orden manual" [ref=e210] [cursor=pointer]
+                - cell "BlueExpress" [ref=e211] [cursor=pointer]
+                - cell "0" [ref=e212] [cursor=pointer]
+                - cell "Validada" [ref=e213] [cursor=pointer]:
+                  - generic [ref=e214] [cursor=pointer]: Validada
+                - cell "03/12/2026 00:11 hrs" [ref=e215] [cursor=pointer]
+              - row "Seleccionar orden 550 Ver detalle de orden 550 Empresa Demo Uno SpA Orden manual BlueExpress 0 En validación 02/12/2026 23:24 hrs" [ref=e216] [cursor=pointer]:
+                - cell "Seleccionar orden 550" [ref=e217] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 550" [ref=e218] [cursor=pointer]
+                - cell "Ver detalle de orden 550" [ref=e219] [cursor=pointer]:
+                  - button "Ver detalle de orden 550" [ref=e222] [cursor=pointer]: "30002"
+                - cell "Empresa Demo Uno SpA" [ref=e223] [cursor=pointer]
+                - cell "Orden manual" [ref=e225] [cursor=pointer]
+                - cell "BlueExpress" [ref=e226] [cursor=pointer]
+                - cell "0" [ref=e227] [cursor=pointer]
+                - cell "En validación" [ref=e228] [cursor=pointer]:
+                  - generic [ref=e229] [cursor=pointer]: En validación
+                - cell "02/12/2026 23:24 hrs" [ref=e230] [cursor=pointer]
+              - row "Seleccionar orden 541 Ver detalle de orden 541 Andes Outdoor SpA Mercado Libre BlueExpress 0 Preparada 02/12/2026 20:09 hrs" [ref=e231] [cursor=pointer]:
+                - cell "Seleccionar orden 541" [ref=e232] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 541" [ref=e233] [cursor=pointer]
+                - cell "Ver detalle de orden 541" [ref=e234] [cursor=pointer]:
+                  - button "Ver detalle de orden 541" [ref=e237] [cursor=pointer]: "20005"
+                - cell "Andes Outdoor SpA" [ref=e238] [cursor=pointer]
+                - cell "Mercado Libre" [ref=e240] [cursor=pointer]
+                - cell "BlueExpress" [ref=e241] [cursor=pointer]
+                - cell "0" [ref=e242] [cursor=pointer]
+                - cell "Preparada" [ref=e243] [cursor=pointer]:
+                  - generic [ref=e244] [cursor=pointer]: Preparada
+                - cell "02/12/2026 20:09 hrs" [ref=e245] [cursor=pointer]
+              - row "Seleccionar orden 539 Ver detalle de orden 539 Andes Outdoor SpA Carga masiva BlueExpress 0 En validación 02/12/2026 23:19 hrs" [ref=e246] [cursor=pointer]:
+                - cell "Seleccionar orden 539" [ref=e247] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 539" [ref=e248] [cursor=pointer]
+                - cell "Ver detalle de orden 539" [ref=e249] [cursor=pointer]:
+                  - button "Ver detalle de orden 539" [ref=e252] [cursor=pointer]: "20003"
+                - cell "Andes Outdoor SpA" [ref=e253] [cursor=pointer]
+                - cell "Carga masiva" [ref=e255] [cursor=pointer]
+                - cell "BlueExpress" [ref=e256] [cursor=pointer]
+                - cell "0" [ref=e257] [cursor=pointer]
+                - cell "En validación" [ref=e258] [cursor=pointer]:
+                  - generic [ref=e259] [cursor=pointer]: En validación
+                - cell "02/12/2026 23:19 hrs" [ref=e260] [cursor=pointer]
+              - row "Seleccionar orden 529 Ver detalle de orden 529 TecnoPlus SpA (demo) Carga masiva BlueExpress 0 Anulada 02/12/2026 18:55 hrs" [ref=e261] [cursor=pointer]:
+                - cell "Seleccionar orden 529" [ref=e262] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 529" [ref=e263] [cursor=pointer]
+                - cell "Ver detalle de orden 529" [ref=e264] [cursor=pointer]:
+                  - button "Ver detalle de orden 529" [ref=e267] [cursor=pointer]: "48257769238"
+                - cell "TecnoPlus SpA (demo)" [ref=e268] [cursor=pointer]
+                - cell "Carga masiva" [ref=e270] [cursor=pointer]
+                - cell "BlueExpress" [ref=e271] [cursor=pointer]
+                - cell "0" [ref=e272] [cursor=pointer]
+                - cell "Anulada" [ref=e273] [cursor=pointer]:
+                  - generic [ref=e274] [cursor=pointer]: Anulada
+                - cell "02/12/2026 18:55 hrs" [ref=e275] [cursor=pointer]
+              - row "Seleccionar orden 525 Ver detalle de orden 525 Casa Bella Ltda (demo) Carga masiva BlueExpress 0 Incidencia 02/12/2026 16:27 hrs" [ref=e276] [cursor=pointer]:
+                - cell "Seleccionar orden 525" [ref=e277] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 525" [ref=e278] [cursor=pointer]
+                - cell "Ver detalle de orden 525" [ref=e279] [cursor=pointer]:
+                  - button "Ver detalle de orden 525" [ref=e282] [cursor=pointer]: "48257769234"
+                - cell "Casa Bella Ltda (demo)" [ref=e283] [cursor=pointer]
+                - cell "Carga masiva" [ref=e285] [cursor=pointer]
+                - cell "BlueExpress" [ref=e286] [cursor=pointer]
+                - cell "0" [ref=e287] [cursor=pointer]
+                - cell "Incidencia" [ref=e288] [cursor=pointer]:
+                  - generic [ref=e289] [cursor=pointer]: Incidencia
+                - cell "02/12/2026 16:27 hrs" [ref=e290] [cursor=pointer]
+              - row "Seleccionar orden 519 Ver detalle de orden 519 Casa Bella Ltda (demo) Carga masiva BlueExpress 2 Lista para retiro 02/12/2026 15:45 hrs" [ref=e291] [cursor=pointer]:
+                - cell "Seleccionar orden 519" [ref=e292] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 519" [ref=e293] [cursor=pointer]
+                - cell "Ver detalle de orden 519" [ref=e294] [cursor=pointer]:
+                  - button "Ver detalle de orden 519" [ref=e297] [cursor=pointer]: "48257769228"
+                - cell "Casa Bella Ltda (demo)" [ref=e298] [cursor=pointer]
+                - cell "Carga masiva" [ref=e300] [cursor=pointer]
+                - cell "BlueExpress" [ref=e301] [cursor=pointer]
+                - cell "2" [ref=e302] [cursor=pointer]
+                - cell "Lista para retiro" [ref=e303] [cursor=pointer]:
+                  - generic [ref=e304] [cursor=pointer]: Lista para retiro
+                - cell "02/12/2026 15:45 hrs" [ref=e305] [cursor=pointer]
+              - row "Seleccionar orden 518 Ver detalle de orden 518 Andes Outdoor SpA Carga masiva BlueExpress 2 Lista para retiro 02/12/2026 15:48 hrs" [ref=e306] [cursor=pointer]:
+                - cell "Seleccionar orden 518" [ref=e307] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 518" [ref=e308] [cursor=pointer]
+                - cell "Ver detalle de orden 518" [ref=e309] [cursor=pointer]:
+                  - button "Ver detalle de orden 518" [ref=e312] [cursor=pointer]: "48257769227"
+                - cell "Andes Outdoor SpA" [ref=e313] [cursor=pointer]
+                - cell "Carga masiva" [ref=e315] [cursor=pointer]
+                - cell "BlueExpress" [ref=e316] [cursor=pointer]
+                - cell "2" [ref=e317] [cursor=pointer]
+                - cell "Lista para retiro" [ref=e318] [cursor=pointer]:
+                  - generic [ref=e319] [cursor=pointer]: Lista para retiro
+                - cell "02/12/2026 15:48 hrs" [ref=e320] [cursor=pointer]
+              - row "Seleccionar orden 509 Ver detalle de orden 509 Andes Outdoor SpA Carga masiva BlueExpress 0 Preparada 02/12/2026 18:15 hrs" [ref=e321] [cursor=pointer]:
+                - cell "Seleccionar orden 509" [ref=e322] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 509" [ref=e323] [cursor=pointer]
+                - cell "Ver detalle de orden 509" [ref=e324] [cursor=pointer]:
+                  - button "Ver detalle de orden 509" [ref=e327] [cursor=pointer]: "48257769218"
+                - cell "Andes Outdoor SpA" [ref=e328] [cursor=pointer]
+                - cell "Carga masiva" [ref=e330] [cursor=pointer]
+                - cell "BlueExpress" [ref=e331] [cursor=pointer]
+                - cell "0" [ref=e332] [cursor=pointer]
+                - cell "Preparada" [ref=e333] [cursor=pointer]:
+                  - generic [ref=e334] [cursor=pointer]: Preparada
+                - cell "02/12/2026 18:15 hrs" [ref=e335] [cursor=pointer]
+              - row "Seleccionar orden 508 Ver detalle de orden 508 TecnoPlus SpA (demo) Carga masiva BlueExpress 0 Preparada 02/12/2026 18:18 hrs" [ref=e336] [cursor=pointer]:
+                - cell "Seleccionar orden 508" [ref=e337] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 508" [ref=e338] [cursor=pointer]
+                - cell "Ver detalle de orden 508" [ref=e339] [cursor=pointer]:
+                  - button "Ver detalle de orden 508" [ref=e342] [cursor=pointer]: "48257769217"
+                - cell "TecnoPlus SpA (demo)" [ref=e343] [cursor=pointer]
+                - cell "Carga masiva" [ref=e345] [cursor=pointer]
+                - cell "BlueExpress" [ref=e346] [cursor=pointer]
+                - cell "0" [ref=e347] [cursor=pointer]
+                - cell "Preparada" [ref=e348] [cursor=pointer]:
+                  - generic [ref=e349] [cursor=pointer]: Preparada
+                - cell "02/12/2026 18:18 hrs" [ref=e350] [cursor=pointer]
+              - row "Seleccionar orden 500 Ver detalle de orden 500 Andes Outdoor SpA Mercado Libre BlueExpress 0 Validada 03/12/2026 11:25 hrs" [ref=e351] [cursor=pointer]:
+                - cell "Seleccionar orden 500" [ref=e352] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 500" [ref=e353] [cursor=pointer]
+                - cell "Ver detalle de orden 500" [ref=e354] [cursor=pointer]:
+                  - button "Ver detalle de orden 500" [ref=e357] [cursor=pointer]: "48257769209"
+                - cell "Andes Outdoor SpA" [ref=e358] [cursor=pointer]
+                - cell "Mercado Libre" [ref=e360] [cursor=pointer]
+                - cell "BlueExpress" [ref=e361] [cursor=pointer]
+                - cell "0" [ref=e362] [cursor=pointer]
+                - cell "Validada" [ref=e363] [cursor=pointer]:
+                  - generic [ref=e364] [cursor=pointer]: Validada
+                - cell "03/12/2026 11:25 hrs" [ref=e365] [cursor=pointer]
+              - row "Seleccionar orden 499 Ver detalle de orden 499 TecnoPlus SpA (demo) Shopify BlueExpress 0 Validada 03/12/2026 06:38 hrs" [ref=e366] [cursor=pointer]:
+                - cell "Seleccionar orden 499" [ref=e367] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 499" [ref=e368] [cursor=pointer]
+                - cell "Ver detalle de orden 499" [ref=e369] [cursor=pointer]:
+                  - button "Ver detalle de orden 499" [ref=e372] [cursor=pointer]: "48257769208"
+                - cell "TecnoPlus SpA (demo)" [ref=e373] [cursor=pointer]
+                - cell "Shopify" [ref=e375] [cursor=pointer]
+                - cell "BlueExpress" [ref=e376] [cursor=pointer]
+                - cell "0" [ref=e377] [cursor=pointer]
+                - cell "Validada" [ref=e378] [cursor=pointer]:
+                  - generic [ref=e379] [cursor=pointer]: Validada
+                - cell "03/12/2026 06:38 hrs" [ref=e380] [cursor=pointer]
+              - row "Seleccionar orden 493 Ver detalle de orden 493 TecnoPlus SpA (demo) Carga masiva BlueExpress 0 Pendiente 02/12/2026 23:38 hrs" [ref=e381] [cursor=pointer]:
+                - cell "Seleccionar orden 493" [ref=e382] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 493" [ref=e383] [cursor=pointer]
+                - cell "Ver detalle de orden 493" [ref=e384] [cursor=pointer]:
+                  - button "Ver detalle de orden 493" [ref=e387] [cursor=pointer]: "48257769202"
+                - cell "TecnoPlus SpA (demo)" [ref=e388] [cursor=pointer]
+                - cell "Carga masiva" [ref=e390] [cursor=pointer]
+                - cell "BlueExpress" [ref=e391] [cursor=pointer]
+                - cell "0" [ref=e392] [cursor=pointer]
+                - cell "Pendiente" [ref=e393] [cursor=pointer]:
+                  - generic [ref=e394] [cursor=pointer]: Pendiente
+                - cell "02/12/2026 23:38 hrs" [ref=e395] [cursor=pointer]
+          - generic [ref=e396]:
+            - generic [ref=e397]: 14 órdenes · 0 seleccionadas
+            - generic [ref=e398]:
+              - text: Por página
+              - combobox "Por página" [ref=e399]:
+                - option "20" [selected]
+                - option "50"
+                - option "100"
+            - button "Anterior" [disabled] [ref=e400]
+            - button "Siguiente" [disabled] [ref=e401]
+        - complementary [ref=e402]:
+          - paragraph [ref=e403]: Selecciona una orden para ver su detalle
+```

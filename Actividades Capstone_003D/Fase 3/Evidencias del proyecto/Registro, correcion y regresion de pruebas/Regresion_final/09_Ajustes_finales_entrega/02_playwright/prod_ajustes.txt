@@ -1,0 +1,30 @@
+
+Running 24 tests using 1 worker
+
+  ok  1 ..\test\qa\specs-ajustes\01-login.spec.ts:12:7 › Inicio de sesión › LOG_10 inicio de sesión con correo (Jefe de Operaciones) (2.1s)
+  ok  2 ..\test\qa\specs-ajustes\01-login.spec.ts:30:7 › Inicio de sesión › LOG_30 credenciales inválidas (2.5s)
+  ok  3 ..\test\qa\specs-ajustes\01-login.spec.ts:53:7 › Inicio de sesión › LOG_40 validaciones del formulario de inicio (1.8s)
+  ok  4 ..\test\qa\specs-ajustes\01-login.spec.ts:74:7 › Inicio de sesión › LOG_60 botón Continuar con Microsoft sin configuración (976ms)
+  ok  5 ..\test\qa\specs-ajustes\01-login.spec.ts:83:7 › Inicio de sesión › LOG_70 ruta protegida sin sesión (1.5s)
+  ok  6 ..\test\qa\specs-ajustes\01-login.spec.ts:102:7 › Inicio de sesión › LOG_80 cerrar sesión (3.7s)
+  ok  7 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:33:7 › A acceso directo a Keycloak desde / (4.7s)
+  ok  8 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:33:7 › A acceso directo a Keycloak desde /login (4.7s)
+  ok  9 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:33:7 › A acceso directo a Keycloak desde /ordenes/todas/listado (4.8s)
+  ok 10 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:49:5 › B credenciales incorrectas y luego correctas (4.5s)
+  ok 11 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:59:5 › C sesión existente: /login vuelve a la app; sin cookie de Nexus, SSO sin bucle (6.3s)
+  ok 12 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:73:5 › D cierre de sesión: vuelve a Keycloak y pide credenciales; «atrás» no muestra datos (9.5s)
+  ok 13 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:88:5 › E error de Auth.js: no redirige solo y permite reintentar (5.3s)
+  ok 14 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:100:5 › E2 Auth.js sin respuesta: muestra la recuperación y no insiste (5.5s)
+  ok 15 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:111:5 › F sesión perdida dentro de la app: vuelve a Keycloak y a la misma ruta (2.8s)
+  ok 16 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:127:7 › G profileError (deshabilitado, respuesta simulada): muestra el motivo, sin bucle, y cierra sesión (8.9s)
+  ok 17 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:127:7 › G profileError (sin_perfil, respuesta simulada): muestra el motivo, sin bucle, y cierra sesión (8.9s)
+  ok 18 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:127:7 › G profileError (core_caido, respuesta simulada): muestra el motivo, sin bucle, y cierra sesión (8.9s)
+  ok 19 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:144:5 › H la API rechaza el token una y otra vez (401): se detiene tras 3 intentos (11.0s)
+  ok 20 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:158:5 › I «atrás» desde Keycloak: sin bucle (17.5s)
+  ok 21 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:167:5 › K usuario deshabilitado real (Core y Keycloak) (19.8s)
+  ok 22 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:196:5 › L Core detenido de verdad: muestra el error, sin bucle, y se recupera (21.2s)
+  ok 23 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:211:5 › M indicador de Next.js ausente y navegación de Órdenes (20.0s)
+  -  24 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:236:5 › N sesión de Keycloak revocada: al renovar vuelve a Keycloak sin bucle
+
+  1 skipped
+  23 passed (3.0m)

@@ -1,0 +1,15 @@
+2026-12-03 00:40:58
+ nexuswst    | nexus | UTF8     | libc            | en_US.utf8 | en_US.utf8 |   
+             |       |          |                 |            |            |   
+             |       |          |                 |            |            |   
+ nexuswst_qa | nexus | UTF8     | libc            | en_US.utf8 | en_US.utf8 |   
+ postgres    | nexus | UTF8     | libc            | en_US.utf8 | en_US.utf8 |   
+ template0   | nexus | UTF8     | libc            | en_US.utf8 | en_US.utf8 |   
+             |       |          |                 |            |            |   
+ template1   | nexus | UTF8     | libc            | en_US.utf8 | en_US.utf8 |   
+             |       |          |                 |            |            |   
+DROP DATABASE
+postgres
+template1
+template0
+nexuswst

@@ -1,0 +1,40 @@
+
+Running 4 tests using 1 worker
+
+  x  1 ..\test\qa\specs\03-admin-usuarios.spec.ts:42:7 › Administración de usuarios › ADM_10 alta de usuario Jefe con correo (1.3m)
+  -  2 ..\test\qa\specs\03-admin-usuarios.spec.ts:86:7 › Administración de usuarios › LOG_50 recuperar contraseña (enlace de un solo uso)
+  -  3 ..\test\qa\specs\03-admin-usuarios.spec.ts:118:7 › Administración de usuarios › ADM_20 + LOG_20 usuario de Empaque sin correo, ingreso por nombre de usuario y restablecimiento
+  -  4 ..\test\qa\specs\03-admin-usuarios.spec.ts:177:7 › Administración de usuarios › ADM_30 cambio de perfil sin facultad (Jefe por API)
+
+
+  1) ..\test\qa\specs\03-admin-usuarios.spec.ts:42:7 › Administración de usuarios › ADM_10 alta de usuario Jefe con correo 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32mtrue[39m
+    Received: [31mfalse[39m
+
+      81 |     writeFileSync(SHARED, JSON.stringify({ jefeEmail: JEFE_EMAIL, bodegaUser: BODEGA_USER, stamp: S }, null, 2));
+      82 |     expect(mail).toBeTruthy();
+    > 83 |     expect(home).toBe(true);
+         |                  ^
+      84 |   });
+      85 |
+      86 |   test("LOG_50 recuperar contraseña (enlace de un solo uso)", async ({ page }) => {
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\03-admin-usuarios.spec.ts:83:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_03_admin_usuarios\test-results\03-admin-usuarios-Administ-1928e--de-usuario-Jefe-con-correo\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_03_admin_usuarios\test-results\03-admin-usuarios-Administ-1928e--de-usuario-Jefe-con-correo\error-context.md
+
+  1 failed
+    ..\test\qa\specs\03-admin-usuarios.spec.ts:42:7 › Administración de usuarios › ADM_10 alta de usuario Jefe con correo 
+  3 did not run
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_03_admin_usuarios\html-report[39m
+[36m[39m
+EXIT=1

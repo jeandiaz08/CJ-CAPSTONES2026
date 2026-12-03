@@ -1,0 +1,4 @@
+time=2026-12-03T00:11:11.814-03:00 level=ERROR msg="error no controlado" service=orders err="mkdir /data/attachments/1/552: permission denied" request_id=b16b176aad6a3454 path=/v1/orders/552/documents
+time=2026-12-03T00:15:24.349-03:00 level=ERROR msg="error no controlado" service=orders err="mkdir /data/attachments/1/570: permission denied" request_id=86867c04824d61ba path=/v1/orders/570/documents
+0:0 755 /d
+volumen nuevo creado por la imagen prod: 65532:65532 755 /d

@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-03T03:15:38.481Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/orders/551/cancel",
+    "body": {
+      "reason": "QA EDI_40"
+    }
+  },
+  "response": {
+    "status": 409,
+    "body": {
+      "error": "invalid_transition",
+      "message": "La orden ya fue entregada al courier: no se puede cancelar."
+    }
+  }
+}

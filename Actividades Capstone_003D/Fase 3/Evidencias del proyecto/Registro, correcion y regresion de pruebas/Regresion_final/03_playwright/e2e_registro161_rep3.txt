@@ -1,0 +1,7 @@
+[e2e] E2E_SKIP_SEED=1: no se recarga el seed de demostración.
+
+Running 1 test using 1 worker
+
+  ok 1 e2e\registro.spec.ts:161:7 › Registro histórico › Registro de acciones: chips, título con total, columnas por apartado, fila desplegable y Excel (1.2s)
+
+  1 passed (4.4s)

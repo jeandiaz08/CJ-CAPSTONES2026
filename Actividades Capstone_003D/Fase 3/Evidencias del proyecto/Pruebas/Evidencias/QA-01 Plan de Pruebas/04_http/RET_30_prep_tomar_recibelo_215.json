@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-02T02:47:14.506Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/orders/4720/packing/take"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "packagesCount": 0,
+      "label": {
+        "strategy": "office",
+        "status": "office"
+      },
+      "courierMaxPackages": 1,
+      "assignmentSituation": null,
+      "id": 4720,
+      "companyId": 900001,
+      "externalRef": "48257769215",
+      "channel": "manual",
+      "source": "manual",
+      "courier": "recibelo",
+      "recipientName": "Benjamín Silva",
+      "recipientPhone": "+56912349215",
+      "recipientEmail": "benjamín@correo.cl",
+      "addressLine": "Av. Vitacura 3600",
+      "commune": "Vitacura",
+      "regionCode": "RM",
+      "dispatchType": "express",
+      "warehouse": "lo espejo",
+      "status": "packing",
+      "statusLabel": "En empaque",
+      "priority": false,
+      "waveId": "OLA-AM-215",
+      "wmsRef": "INV-769215",
+      "validationAttempts": 0,
+      "claimedBy": 3,
+      "claimedByName": "Empaque Demo",
+      "claimedAt": "2026-12-01T23:47:14.492602-03:00",
+      "editable": false,
+      "itemsEditable": false,
+      "version": 3,
+      "items": [
+        {
+          "sku": "AO-1004",
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2026-11-17T12:31:51.266824-03:00",
+      "updatedAt": "2026-12-01T23:47:14.492741-03:00"
+    }
+  }
+}

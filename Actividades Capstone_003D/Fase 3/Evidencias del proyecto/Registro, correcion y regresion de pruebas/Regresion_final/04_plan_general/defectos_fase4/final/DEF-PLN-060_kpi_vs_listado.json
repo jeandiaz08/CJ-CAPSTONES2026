@@ -1,0 +1,276 @@
+{
+  "defecto": "DEF-PLN-060",
+  "caso": "ORD_10",
+  "at": "2026-12-03T03:22:55.410Z",
+  "perfiles": {
+    "jefe@nexus.local": {
+      "canceladasEnResumen": 0,
+      "filas": [
+        {
+          "estado": "pending",
+          "kpi": 6,
+          "listado": 6,
+          "coincide": true
+        },
+        {
+          "estado": "validating",
+          "kpi": 4,
+          "listado": 4,
+          "coincide": true
+        },
+        {
+          "estado": "validated",
+          "kpi": 36,
+          "listado": 36,
+          "coincide": true
+        },
+        {
+          "estado": "picking",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "picked",
+          "kpi": 7,
+          "listado": 7,
+          "coincide": true
+        },
+        {
+          "estado": "packing",
+          "kpi": 5,
+          "listado": 5,
+          "coincide": true
+        },
+        {
+          "estado": "ready_pickup",
+          "kpi": 9,
+          "listado": 9,
+          "coincide": true
+        },
+        {
+          "estado": "handed_over",
+          "kpi": 6,
+          "listado": 6,
+          "coincide": true
+        },
+        {
+          "estado": "incident",
+          "kpi": 8,
+          "listado": 8,
+          "coincide": true
+        },
+        {
+          "estado": "voided",
+          "kpi": 5,
+          "listado": 5,
+          "coincide": true
+        }
+      ],
+      "diferencias": []
+    },
+    "admin@nexus.local": {
+      "canceladasEnResumen": 0,
+      "filas": [
+        {
+          "estado": "pending",
+          "kpi": 6,
+          "listado": 6,
+          "coincide": true
+        },
+        {
+          "estado": "validating",
+          "kpi": 4,
+          "listado": 4,
+          "coincide": true
+        },
+        {
+          "estado": "validated",
+          "kpi": 36,
+          "listado": 36,
+          "coincide": true
+        },
+        {
+          "estado": "picking",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "picked",
+          "kpi": 7,
+          "listado": 7,
+          "coincide": true
+        },
+        {
+          "estado": "packing",
+          "kpi": 5,
+          "listado": 5,
+          "coincide": true
+        },
+        {
+          "estado": "ready_pickup",
+          "kpi": 9,
+          "listado": 9,
+          "coincide": true
+        },
+        {
+          "estado": "handed_over",
+          "kpi": 6,
+          "listado": 6,
+          "coincide": true
+        },
+        {
+          "estado": "incident",
+          "kpi": 8,
+          "listado": 8,
+          "coincide": true
+        },
+        {
+          "estado": "voided",
+          "kpi": 5,
+          "listado": 5,
+          "coincide": true
+        }
+      ],
+      "diferencias": []
+    },
+    "cliente1@nexus.local": {
+      "canceladasEnResumen": 0,
+      "filas": [
+        {
+          "estado": "pending",
+          "kpi": 1,
+          "listado": 1,
+          "coincide": true
+        },
+        {
+          "estado": "validating",
+          "kpi": 1,
+          "listado": 1,
+          "coincide": true
+        },
+        {
+          "estado": "validated",
+          "kpi": 27,
+          "listado": 27,
+          "coincide": true
+        },
+        {
+          "estado": "picking",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "picked",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "packing",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "ready_pickup",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "handed_over",
+          "kpi": 1,
+          "listado": 1,
+          "coincide": true
+        },
+        {
+          "estado": "incident",
+          "kpi": 1,
+          "listado": 1,
+          "coincide": true
+        },
+        {
+          "estado": "voided",
+          "kpi": 2,
+          "listado": 2,
+          "coincide": true
+        }
+      ],
+      "diferencias": []
+    },
+    "cliente2@nexus.local": {
+      "canceladasEnResumen": 0,
+      "filas": [
+        {
+          "estado": "pending",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "validating",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "validated",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "picking",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "picked",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "packing",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "ready_pickup",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "handed_over",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "incident",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        },
+        {
+          "estado": "voided",
+          "kpi": 0,
+          "listado": 0,
+          "coincide": true
+        }
+      ],
+      "diferencias": []
+    }
+  },
+  "registroEnBD": [
+    "48257769242 | handed_over | 2025-10-03",
+    "48257769243 | voided | 2025-11-03",
+    "48257769244 | incident | 2025-09-03"
+  ]
+}

@@ -1,0 +1,8 @@
+# Resumen generado desde playwright/resultados.json (2026-12-02T06:15:40.144Z); la consola no se capturó por un error de ruta del tee.
+SEGR-01 login Jefe, navegación, WebSocket y CSP sin violaciones (DEF-SEG-02/03/05/06) | passed | 32639ms
+SEGR-02 impresión de PDF en iframe blob: (printPdf) no bloqueada por la CSP | passed | 6345ms
+SEGR-03 anti-clickjacking: /login no se puede encuadrar desde otro origen (DEF-SEG-03) | passed | 4343ms
+SEGR-04 aislamiento multicliente y permisos vía BFF (cliente1) | passed | 5579ms
+SEGR-05 sesión sin tokens expuestos y cierre de sesión (Keycloak + Auth.js) | passed | 7904ms
+SEGR-06 Empaque y Administrador: módulos propios sin violaciones CSP | passed | 26330ms
+stats: {"startTime":"2026-12-02T06:15:40.144Z","duration":85409.076,"expected":6,"skipped":0,"unexpected":0,"flaky":0}

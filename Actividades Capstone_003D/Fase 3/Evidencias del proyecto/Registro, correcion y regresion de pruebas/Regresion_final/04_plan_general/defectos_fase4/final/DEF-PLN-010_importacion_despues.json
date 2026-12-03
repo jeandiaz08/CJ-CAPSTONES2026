@@ -1,0 +1,113 @@
+{
+  "defecto": "DEF-PLN-010",
+  "caso": "ING_30",
+  "at": "2026-12-03T03:22:39.969Z",
+  "usuario": "admin@nexus.local",
+  "empresa": 1,
+  "cargas": [
+    {
+      "archivo": "test/qa/data/QA_RF010A_mixta_7_filas.xlsx",
+      "request": {
+        "method": "POST",
+        "path": "/api/orders/v1/orders/import",
+        "body": "(multipart: companyId=1, file)"
+      },
+      "response": {
+        "status": 207,
+        "body": {
+          "importId": 3,
+          "totalRows": 7,
+          "ordersCreated": 3,
+          "orderIds": [
+            581,
+            582,
+            583
+          ],
+          "failedRows": 3,
+          "errors": [
+            {
+              "row": 5,
+              "ref": "RF010A-2612-4",
+              "message": "filas 5: commune: la comuna es obligatoria"
+            },
+            {
+              "row": 6,
+              "ref": "RF010A-2612-5",
+              "message": "el SKU NO-EXISTE-999 no existe o está inactivo en el catálogo de la empresa"
+            },
+            {
+              "row": 8,
+              "ref": "RF010A-2612-6",
+              "message": "el SKU NO-EXISTE-998 no existe o está inactivo en el catálogo de la empresa"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "archivo": "test/qa/data/QA_RF010A_validas_2_filas.xlsx",
+      "request": {
+        "method": "POST",
+        "path": "/api/orders/v1/orders/import",
+        "body": "(multipart: companyId=1, file)"
+      },
+      "response": {
+        "status": 201,
+        "body": {
+          "importId": 4,
+          "totalRows": 2,
+          "ordersCreated": 2,
+          "orderIds": [
+            584,
+            585
+          ],
+          "failedRows": 0,
+          "errors": []
+        }
+      }
+    }
+  ],
+  "reenvio": {
+    "status": 207,
+    "creadas": 0,
+    "errores": [
+      {
+        "row": 2,
+        "ref": "RF010A-2612-1",
+        "message": "ya existe una orden con esta referencia"
+      },
+      {
+        "row": 3,
+        "ref": "RF010A-2612-2",
+        "message": "ya existe una orden con esta referencia"
+      },
+      {
+        "row": 4,
+        "ref": "RF010A-2612-3",
+        "message": "ya existe una orden con esta referencia"
+      },
+      {
+        "row": 5,
+        "ref": "RF010A-2612-4",
+        "message": "filas 5: commune: la comuna es obligatoria"
+      },
+      {
+        "row": 6,
+        "ref": "RF010A-2612-5",
+        "message": "el SKU NO-EXISTE-999 no existe o está inactivo en el catálogo de la empresa"
+      },
+      {
+        "row": 8,
+        "ref": "RF010A-2612-6",
+        "message": "el SKU NO-EXISTE-998 no existe o está inactivo en el catálogo de la empresa"
+      }
+    ]
+  },
+  "ordenesEnBD": [
+    "RF010A-2612-1 | validated |  | ",
+    "RF010A-2612-2 | validated |  | ",
+    "RF010A-2612-3 | voided |  | Sin stock para SKU-SINSTOCK: disponible 0 (Invas 0 − comprometido 0) < pedido 1",
+    "RF010A-2612-V1 | validated |  | ",
+    "RF010A-2612-V2 | validated |  |"
+  ]
+}

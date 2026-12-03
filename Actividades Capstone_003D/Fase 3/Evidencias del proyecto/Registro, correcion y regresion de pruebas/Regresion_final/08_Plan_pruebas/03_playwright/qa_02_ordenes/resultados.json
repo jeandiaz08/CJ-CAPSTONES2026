@@ -1,0 +1,650 @@
+{
+  "config": {
+    "configFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\playwright.qa.config.ts",
+    "rootDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02_ordenes\\html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02_ordenes\\resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/evidencias/plan_pruebas_2026-12-01/03_playwright/qa_02_ordenes/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "02-ordenes.spec.ts",
+      "file": "02-ordenes.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Ingreso, consulta y edición de órdenes",
+          "file": "02-ordenes.spec.ts",
+          "line": 25,
+          "column": 15,
+          "specs": [
+            {
+              "title": "ING_10 crear orden manual",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5482,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:28:19.532Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02_ordenes\\test-results\\02-ordenes-Ingreso-consult-7dd5d-s-ING-10-crear-orden-manual\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-5d4fe5934374c1ebfe74",
+              "file": "02-ordenes.spec.ts",
+              "line": 35,
+              "column": 7
+            },
+            {
+              "title": "ING_20 validaciones del formulario de orden",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3999,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:28:29.267Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02_ordenes\\test-results\\02-ordenes-Ingreso-consult-95407-nes-del-formulario-de-orden\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-9fc8a4b594a555ece17a",
+              "file": "02-ordenes.spec.ts",
+              "line": 69,
+              "column": 7
+            },
+            {
+              "title": "ING_30 carga masiva con filas inválidas",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4211,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:28:33.286Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02_ordenes\\test-results\\02-ordenes-Ingreso-consult-ed8cb--masiva-con-filas-inválidas\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-d296f78e02ff0c3a1e36",
+              "file": "02-ordenes.spec.ts",
+              "line": 113,
+              "column": 7
+            },
+            {
+              "title": "ING_40 descarga de plantilla de importación (UI)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6034,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:28:37.517Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02_ordenes\\test-results\\02-ordenes-Ingreso-consult-15d67-lantilla-de-importación-UI-\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-07157d2d84e3c3601f40",
+              "file": "02-ordenes.spec.ts",
+              "line": 129,
+              "column": 7
+            },
+            {
+              "title": "ING_50 adjuntar documentos",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6805,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:28:43.574Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02_ordenes\\test-results\\02-ordenes-Ingreso-consult-d1455--ING-50-adjuntar-documentos\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-adb98cbab0836840d3ea",
+              "file": "02-ordenes.spec.ts",
+              "line": 142,
+              "column": 7
+            },
+            {
+              "title": "ORD_10 listado, paginación, filtros en URL y KPIs",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 3716,
+                      "error": {
+                        "message": "Error: locator.selectOption: Error: strict mode violation: getByLabel('Courier') resolved to 2 elements:\n    1) <select id=\"_r_2_-courier\">…</select> aka getByLabel('Courier', { exact: true })\n    2) <input type=\"checkbox\"/> aka getByRole('checkbox', { name: 'Entregada al courier' })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Courier')\u001b[22m\n",
+                        "stack": "Error: locator.selectOption: Error: strict mode violation: getByLabel('Courier') resolved to 2 elements:\n    1) <select id=\"_r_2_-courier\">…</select> aka getByLabel('Courier', { exact: true })\n    2) <input type=\"checkbox\"/> aka getByRole('checkbox', { name: 'Entregada al courier' })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Courier')\u001b[22m\n\n    at E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\02-ordenes.spec.ts:181:38",
+                        "location": {
+                          "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\02-ordenes.spec.ts",
+                          "column": 38,
+                          "line": 181
+                        },
+                        "snippet": "  179 |     await shot(page, \"ORD_10\", \"02_pagina_2\");\n  180 |     await page.getByRole(\"button\", { name: /^Filtros/ }).click();\n> 181 |     await page.getByLabel(\"Courier\").selectOption(\"blueexpress\");\n      |                                      ^\n  182 |     await page.getByRole(\"button\", { name: \"Aplicar\" }).click();\n  183 |     await page.waitForLoadState(\"networkidle\");\n  184 |     const urlFiltered = page.url();"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\02-ordenes.spec.ts",
+                            "column": 38,
+                            "line": 181
+                          },
+                          "message": "Error: locator.selectOption: Error: strict mode violation: getByLabel('Courier') resolved to 2 elements:\n    1) <select id=\"_r_2_-courier\">…</select> aka getByLabel('Courier', { exact: true })\n    2) <input type=\"checkbox\"/> aka getByRole('checkbox', { name: 'Entregada al courier' })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Courier')\u001b[22m\n\n\n  179 |     await shot(page, \"ORD_10\", \"02_pagina_2\");\n  180 |     await page.getByRole(\"button\", { name: /^Filtros/ }).click();\n> 181 |     await page.getByLabel(\"Courier\").selectOption(\"blueexpress\");\n      |                                      ^\n  182 |     await page.getByRole(\"button\", { name: \"Aplicar\" }).click();\n  183 |     await page.waitForLoadState(\"networkidle\");\n  184 |     const urlFiltered = page.url();\n    at E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\02-ordenes.spec.ts:181:38"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:28:50.395Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02_ordenes\\test-results\\02-ordenes-Ingreso-consult-abcc0-ación-filtros-en-URL-y-KPIs\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02_ordenes\\test-results\\02-ordenes-Ingreso-consult-abcc0-ación-filtros-en-URL-y-KPIs\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\02-ordenes.spec.ts",
+                        "column": 38,
+                        "line": 181
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-c0243cd5d52c966f9788",
+              "file": "02-ordenes.spec.ts",
+              "line": 172,
+              "column": 7
+            },
+            {
+              "title": "ORD_30 detalle e historial (#48257769227)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:28:54.419Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-e4ee30ca702b6ddb8db8",
+              "file": "02-ordenes.spec.ts",
+              "line": 202,
+              "column": 7
+            },
+            {
+              "title": "ORD_40 exportar listado filtrado por courier",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:28:54.419Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-0c3ba039ad071a70f9b8",
+              "file": "02-ordenes.spec.ts",
+              "line": 217,
+              "column": 7
+            },
+            {
+              "title": "EDI_10 editar orden editable",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:28:54.420Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-21e73daaf306aeb45296",
+              "file": "02-ordenes.spec.ts",
+              "line": 228,
+              "column": 7
+            },
+            {
+              "title": "EDI_20 editar orden ya enviada a preparación",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:28:54.420Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-828f404928afc66c2453",
+              "file": "02-ordenes.spec.ts",
+              "line": 248,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Perfil Cliente",
+          "file": "02-ordenes.spec.ts",
+          "line": 264,
+          "column": 6,
+          "specs": [
+            {
+              "title": "ORD_20 aislamiento por empresa (Cliente)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17279,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:28:55.774Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02_ordenes\\test-results\\02-ordenes-Perfil-Cliente--fdc36-miento-por-empresa-Cliente-\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-2591e71fea70b04e9c7c",
+              "file": "02-ordenes.spec.ts",
+              "line": 265,
+              "column": 7
+            },
+            {
+              "title": "ORD_40 exportar como Cliente (solo su empresa)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 67153,
+                      "error": {
+                        "message": "TimeoutError: page.waitForEvent: Timeout 60000ms exceeded while waiting for event \"download\"\n=========================== logs ===========================\nwaiting for event \"download\"\n============================================================",
+                        "stack": "TimeoutError: page.waitForEvent: Timeout 60000ms exceeded while waiting for event \"download\"\n=========================== logs ===========================\nwaiting for event \"download\"\n============================================================\n    at E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\02-ordenes.spec.ts:292:48",
+                        "location": {
+                          "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\02-ordenes.spec.ts",
+                          "column": 48,
+                          "line": 292
+                        },
+                        "snippet": "  290 |     await page.getByRole(\"button\", { name: \"Excel acciones\" }).click();\n  291 |     await page.getByText(\"Exportar por filtros\").click();\n> 292 |     const [download] = await Promise.all([page.waitForEvent(\"download\", { timeout: 60_000 }), page.locator(\".form-modal\").getByRole(\"button\", { name: \"Exportar\" }).click()]);\n      |                                                ^\n  293 |     const file = path.join(EVID, \"04_http\", `ORD_40_export_cliente1_${download.suggestedFilename()}`);\n  294 |     await download.saveAs(file);\n  295 |     await shot(page, \"ORD_40\", \"02_export_cliente1\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\02-ordenes.spec.ts",
+                            "column": 48,
+                            "line": 292
+                          },
+                          "message": "TimeoutError: page.waitForEvent: Timeout 60000ms exceeded while waiting for event \"download\"\n=========================== logs ===========================\nwaiting for event \"download\"\n============================================================\n\n  290 |     await page.getByRole(\"button\", { name: \"Excel acciones\" }).click();\n  291 |     await page.getByText(\"Exportar por filtros\").click();\n> 292 |     const [download] = await Promise.all([page.waitForEvent(\"download\", { timeout: 60_000 }), page.locator(\".form-modal\").getByRole(\"button\", { name: \"Exportar\" }).click()]);\n      |                                                ^\n  293 |     const file = path.join(EVID, \"04_http\", `ORD_40_export_cliente1_${download.suggestedFilename()}`);\n  294 |     await download.saveAs(file);\n  295 |     await shot(page, \"ORD_40\", \"02_export_cliente1\");\n    at E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\02-ordenes.spec.ts:292:48"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:29:13.779Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02_ordenes\\test-results\\02-ordenes-Perfil-Cliente--056b4-mo-Cliente-solo-su-empresa-\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_02_ordenes\\test-results\\02-ordenes-Perfil-Cliente--056b4-mo-Cliente-solo-su-empresa-\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\02-ordenes.spec.ts",
+                        "column": 48,
+                        "line": 292
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-6fac9b4eb466b33a4a64",
+              "file": "02-ordenes.spec.ts",
+              "line": 287,
+              "column": 7
+            },
+            {
+              "title": "EDI_40 Cliente no cancela una orden que ya pasó la preparación",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 137,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T02:30:22.583Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "159aa0e6674fc816ab06-5c42ad8ac3339a7319bd",
+              "file": "02-ordenes.spec.ts",
+              "line": 299,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T02:28:18.051Z",
+    "duration": 124793.111,
+    "expected": 7,
+    "skipped": 4,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

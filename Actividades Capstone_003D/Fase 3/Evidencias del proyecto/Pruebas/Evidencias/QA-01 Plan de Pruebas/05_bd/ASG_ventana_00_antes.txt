@@ -1,0 +1,28 @@
+-- ASG antes de abrir la ventana (solo lectura) 2026-12-02T00:47:41-03:00
+             key             |        value        
+-----------------------------+---------------------
+ assignment_deadline         | 12:00
+ operation_days              | mon,tue,wed,thu,fri
+ operation_start             | 06:30
+ priority_overrides_deadline | false
+(4 rows)
+
+    status    | count | revisadas | con_ola 
+--------------+-------+-----------+---------
+ cancelled    |     4 |         0 |       0
+ handed_over  |    10 |         0 |       8
+ incident     |    14 |         0 |       9
+ packing      |     6 |         0 |       6
+ pending      |     6 |         0 |       0
+ picked       |     3 |         0 |       3
+ ready_pickup |     6 |         0 |       6
+ validated    |  1514 |         2 |       2
+ validating   |     4 |         0 |       0
+ voided       |   105 |         0 |       0
+(10 rows)
+
+ max_order_event 
+-----------------
+           30540
+(1 row)
+

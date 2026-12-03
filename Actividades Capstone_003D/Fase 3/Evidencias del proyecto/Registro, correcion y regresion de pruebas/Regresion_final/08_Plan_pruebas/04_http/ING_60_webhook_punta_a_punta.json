@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-02T02:52:04.190Z",
+  "referencia": "QA-WEB-1796179911974",
+  "pasos": [
+    {
+      "paso": "crear integración (secreto visible una sola vez)",
+      "status": 201,
+      "secretoPresente": true,
+      "cuerpo": {
+        "id": 390,
+        "companyId": 1,
+        "provider": "generic",
+        "kind": "channel",
+        "channel": "generic",
+        "defaultCourier": "starken",
+        "active": true,
+        "createdBy": "user:1 Admin Demo",
+        "createdAt": "2026-12-01T23:51:51.968469-03:00",
+        "secret": "[REDACTADO]",
+        "webhookPath": "/webhooks/generic/390"
+      }
+    },
+    {
+      "paso": "webhook con firma válida",
+      "status": 200,
+      "body": "{\"received\":15}\n"
+    },
+    {
+      "paso": "mismo webhook repetido",
+      "status": 200,
+      "body": "{\"received\":16}\n"
+    },
+    {
+      "paso": "webhook sin firma",
+      "status": 401,
+      "body": "{\"error\":\"unauthorized\",\"message\":\"firma o secreto inválidos\"}\n"
+    },
+    {
+      "paso": "webhook con firma inválida",
+      "status": 401,
+      "body": "{\"error\":\"unauthorized\",\"message\":\"firma o secreto inválidos\"}\n"
+    },
+    {
+      "paso": "órdenes con esa referencia",
+      "total": 1,
+      "ordenes": [
+        {
+          "id": 6375,
+          "ref": "QA-WEB-1796179911974",
+          "estado": "validated",
+          "origen": "webhook",
+          "canal": "generic"
+        }
+      ]
+    },
+    {
+      "paso": "ADM_80: el secreto no aparece en el listado",
+      "listado": 200,
+      "secretoEnListado": false
+    },
+    {
+      "paso": "ADM_80: el secreto no aparece en el registro de acciones",
+      "registro": 200,
+      "secretoEnRegistro": false
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "at": "2026-12-02T02:55:20.113Z",
+  "user": "admin@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/activity?module=users&q=QA%20Empresa%202612020251&limit=20"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "items": [
+        {
+          "id": "ua-672",
+          "occurredAt": "2026-12-01T23:55:19.780326-03:00",
+          "actor": {
+            "id": 1,
+            "name": "Admin Demo",
+            "role": "admin",
+            "kind": "human"
+          },
+          "module": "users",
+          "action": "company_updated",
+          "actionLabel": "Empresa editada",
+          "entity": {
+            "type": "company",
+            "id": "900050",
+            "label": "QA Empresa 2612020251 editada"
+          },
+          "companyId": 900050,
+          "companyName": "QA Empresa 2612020251 editada",
+          "details": {
+            "name": {
+              "from": "QA Empresa 2612020251",
+              "to": "QA Empresa 2612020251 editada"
+            },
+            "waveCode": {
+              "from": "PM",
+              "to": "AM"
+            }
+          },
+          "detailLines": [
+            "Nombre: QA Empresa 2612020251 → QA Empresa 2612020251 editada",
+            "Ola: PM → AM"
+          ]
+        },
+        {
+          "id": "ua-671",
+          "occurredAt": "2026-12-01T23:54:07.250138-03:00",
+          "actor": {
+            "id": 1,
+            "name": "Admin Demo",
+            "role": "admin",
+            "kind": "human"
+          },
+          "module": "users",
+          "action": "company_disabled",
+          "actionLabel": "Empresa desactivada",
+          "entity": {
+            "type": "company",
+            "id": "900050",
+            "label": "QA Empresa 2612020251 editada"
+          },
+          "companyId": 900050,
+          "companyName": "QA Empresa 2612020251 editada",
+          "reason": "QA ADM_40: término de contrato de prueba",
+          "details": {
+            "active": {
+              "from": true,
+              "to": false
+            },
+            "reason": "QA ADM_40: término de contrato de prueba"
+          },
+          "detailLines": [
+            "Estado: Activa → Inactiva",
+            "Motivo: QA ADM_40: término de contrato de prueba"
+          ]
+        },
+        {
+          "id": "ua-668",
+          "occurredAt": "2026-12-01T23:54:07.094139-03:00",
+          "actor": {
+            "id": 1,
+            "name": "Admin Demo",
+            "role": "admin",
+            "kind": "human"
+          },
+          "module": "users",
+          "action": "company_created",
+          "actionLabel": "Empresa creada",
+          "entity": {
+            "type": "company",
+            "id": "900050",
+            "label": "QA Empresa 2612020251 editada"
+          },
+          "companyId": 900050,
+          "companyName": "QA Empresa 2612020251 editada",
+          "details": {
+            "email": "qa@empresa.cl",
+            "name": "QA Empresa 2612020251",
+            "phone": "+56 9 1234 5678",
+            "taxId": "77.343.291-0",
+            "waveCode": "PM",
+            "wmsCode": "QA0251"
+          },
+          "detailLines": [
+            "Correo: qa@empresa.cl",
+            "Nombre: QA Empresa 2612020251",
+            "Teléfono: +56 9 1234 5678",
+            "RUT: 77.343.291-0",
+            "Ola: PM",
+            "Código Invas: QA0251"
+          ]
+        }
+      ],
+      "limit": 20,
+      "offset": 0,
+      "total": 3
+    }
+  }
+}

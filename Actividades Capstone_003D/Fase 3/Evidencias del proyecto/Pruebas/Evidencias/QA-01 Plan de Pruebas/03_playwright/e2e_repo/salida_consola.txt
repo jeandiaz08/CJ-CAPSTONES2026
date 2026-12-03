@@ -1,0 +1,230 @@
+
+Running 78 tests using 1 worker
+
+  ok  1 e2e\clientes.spec.ts:14:7 › Clientes · Fase 1: permiso › API: escribir usuarios exige «Gestionar perfiles»; sin él, el Administrador solo consulta (400ms)
+  ok  2 e2e\clientes.spec.ts:38:7 › Clientes · Fase 1: menú y rutas › Administrador sin el permiso: Administración clientes en el menú e Integraciones con la empresa (19.9s)
+  ok  3 e2e\clientes.spec.ts:59:7 › Clientes · Fase 1: menú y rutas › Jefe de Operaciones: ya no ve Clientes ni entra por URL (6.7s)
+  ok  4 e2e\clientes.spec.ts:67:7 › Clientes · Fase 1: menú y rutas › Cliente: solo Perfiles empresa (7.6s)
+  ok  5 e2e\clientes.spec.ts:102:7 › Clientes · Fase 2: Empresas › API: crear, RUT repetido, permisos, desactivar con motivo y registro de acciones (337ms)
+  ok  6 e2e\clientes.spec.ts:139:7 › Clientes · Fase 2: Empresas › H-03 criterio 3: con la empresa desactivada, su Cliente deja de operar; el historial se conserva (188ms)
+Internal error: step id not found: fixture@67Internal error: step id not found: fixture@67
+  ok  7 e2e\clientes.spec.ts:153:7 › Clientes · Fase 2: Empresas › UI: el Administrador con el permiso crea y edita; el de lectura no ve los botones (14.7s)
+Internal error: step id not found: fixture@42
+  ok  8 e2e\clientes.spec.ts:187:7 › Clientes · Fase 2: Empresas › 390 px: el detalle se abre como modal, sin scroll horizontal de la página (7.5s)
+  ok  9 e2e\clientes.spec.ts:211:7 › Clientes · Fase 3: Perfiles › API: crear (siempre con correo), rol Cliente fijo, correo de Keycloak, editar, desactivar y registro (1.2s)
+  ok 10 e2e\clientes.spec.ts:253:7 › Clientes · Fase 3: Perfiles › API: importación masiva crea las filas válidas e informa las inválidas con fila y motivo (352ms)
+Internal error: step id not found: fixture@62Internal error: step id not found: fixture@62
+  ok 11 e2e\clientes.spec.ts:265:7 › Clientes · Fase 3: Perfiles › UI: panel del perfil del seed y lectura sin el permiso (15.1s)
+Internal error: step id not found: fixture@42
+  ok 12 e2e\clientes.spec.ts:287:7 › Clientes · Fase 3: Perfiles › 390 px: el detalle del perfil se abre como modal (7.7s)
+  ok 13 e2e\clientes.spec.ts:312:7 › Clientes · Fase 4: Solicitudes › API: el Cliente solicita; sin duplicadas pendientes; correo a quien gestiona perfiles; aislamiento (434ms)
+  ok 14 e2e\clientes.spec.ts:353:7 › Clientes · Fase 4: Solicitudes › API: aceptar crea el perfil y avisa al Cliente; rechazar exige motivo; todo queda en el registro (418ms)
+  x  15 e2e\clientes.spec.ts:378:7 › Clientes · Fase 4: Solicitudes › Campana: la solicitud nueva le llega en vivo al Administrador con el permiso, no al Jefe (3.0m)
+  -  16 e2e\clientes.spec.ts:404:7 › Clientes · Fase 4: Solicitudes › UI: KPIs que filtran, aceptar desde el panel y lectura sin el permiso
+  ok 17 e2e\clientes.spec.ts:432:7 › Clientes · Fase 5: Perfiles empresa › API: el Cliente consulta y exporta solo los perfiles de su empresa (266ms)
+Internal error: step id not found: fixture@58
+  ok 18 e2e\clientes.spec.ts:449:7 › Clientes · Fase 5: Perfiles empresa › UI: Mis perfiles, solicitar desactivación con motivo, «Solicitud pendiente» y Mis solicitudes (12.6s)
+Internal error: step id not found: fixture@49
+  ok 19 e2e\clientes.spec.ts:480:7 › Clientes · Fase 5: Perfiles empresa › UI: Solicitar nuevo perfil (correo obligatorio) y 390 px como modal (9.5s)
+  ok 20 e2e\configuracion.spec.ts:14:7 › Usuarios WeStorage · Fase 1: API › consulta solo el Administrador; cambios con el permiso; rol en Keycloak y Core, con registro (756ms)
+  ok 21 e2e\configuracion.spec.ts:61:7 › Usuarios WeStorage · Fase 1: pantalla › Administrador: menú, tabla del mockup y nuevo perfil sin correo con contraseña temporal (10.2s)
+Internal error: step id not found: fixture@53Internal error: step id not found: fixture@53
+  ok 22 e2e\configuracion.spec.ts:91:7 › Usuarios WeStorage · Fase 1: pantalla › Administrador sin el permiso: solo lectura · Jefe: sin Configuración (15.8s)
+Internal error: step id not found: fixture@57
+  ok 23 e2e\configuracion.spec.ts:111:7 › Usuarios WeStorage · Fase 2: solicitudes › API: el Administrador sin permiso solicita; con el permiso se aprueba; campana, correo y registro (8.1s)
+Internal error: step id not found: fixture@62Internal error: step id not found: fixture@62
+  ok 24 e2e\configuracion.spec.ts:155:7 › Usuarios WeStorage · Fase 2: solicitudes › UI: solicitar desactivación sin el permiso y rechazarla con el permiso (17.2s)
+Internal error: step id not found: fixture@35
+  ok 25 e2e\dispatch-responsive.spec.ts:19:9 › Retiro y entrega: responsive › 360 px (7.8s)
+  ok 26 e2e\dispatch-responsive.spec.ts:19:9 › Retiro y entrega: responsive › 390 px (5.7s)
+  ok 27 e2e\dispatch-responsive.spec.ts:19:9 › Retiro y entrega: responsive › 768 px (4.5s)
+  ok 28 e2e\dispatch-responsive.spec.ts:19:9 › Retiro y entrega: responsive › 1024 px (4.3s)
+  ok 29 e2e\home.spec.ts:26:7 › Home por perfil › Administrador: tarjetas con datos reales, accesos y enlace filtrado (8.0s)
+  ok 30 e2e\home.spec.ts:40:7 › Home por perfil › Administrador sin «Gestionar perfiles»: Incidencias abiertas en vez de Solicitudes (5.2s)
+  ok 31 e2e\home.spec.ts:45:7 › Home por perfil › Jefe de Operaciones: sus tarjetas y accesos, sin Integraciones (7.2s)
+  ok 32 e2e\home.spec.ts:56:7 › Home por perfil › Empaque (con Despacho): Por empacar y Listas para retiro; no ve Integraciones ni órdenes (5.9s)
+  ok 33 e2e\home.spec.ts:66:7 › Home por perfil › Cliente: solo números de su empresa (6.1s)
+  x  34 e2e\home.spec.ts:81:7 › Home por perfil › Recordatorios: crear con contador, marcar hecha y borrar; otro usuario no la ve (3.0m)
+  ok 35 e2e\home.spec.ts:125:7 › Home por perfil › Teléfono (390 px): las tarjetas van una debajo de otra, sin scroll horizontal (6.2s)
+  ok 36 e2e\integraciones.spec.ts:13:7 › Integraciones · Fase 1 › API: solo el Administrador; el webhook se publica en el mismo host (322ms)
+  ok 37 e2e\integraciones.spec.ts:29:7 › Integraciones · Fase 1 › Administrador: tarjetas, «Ver conexiones», panel y Desactivar / Activar (14.3s)
+  ok 38 e2e\integraciones.spec.ts:91:7 › Integraciones · Fase 1 › Jefe de Operaciones: sin Integraciones en el menú ni por URL (6.4s)
+  ok 39 e2e\integraciones.spec.ts:109:7 › Integraciones · Fase 2 › Conectar cliente y Rotar secreto: el secreto se muestra una sola vez y es el que vale (11.2s)
+  ok 40 e2e\integraciones.spec.ts:175:7 › Integraciones · Fase 2 › Conectar: el error del servidor queda en el formulario (6.9s)
+Internal error: step id not found: fixture@36
+  ok 41 e2e\ordenes-toques.spec.ts:49:9 › Órdenes: últimos toques › Filtros se abre centrado en Todas las órdenes; Escape y clic afuera devuelven el scroll (3.9s)
+  ok 42 e2e\ordenes-toques.spec.ts:49:9 › Órdenes: últimos toques › Filtros se abre centrado en Asignación; Escape y clic afuera devuelven el scroll (8.3s)
+  ok 43 e2e\ordenes-toques.spec.ts:49:9 › Órdenes: últimos toques › Filtros se abre centrado en Registro órdenes; Escape y clic afuera devuelven el scroll (9.5s)
+  ok 44 e2e\ordenes-toques.spec.ts:49:9 › Órdenes: últimos toques › Filtros se abre centrado en Registro de acciones; Escape y clic afuera devuelven el scroll (4.4s)
+  ok 45 e2e\ordenes-toques.spec.ts:73:7 › Órdenes: últimos toques › «Ver todo»: todos los eventos en horizontal, del primero (izquierda) al último (derecha) (3.6s)
+  ok 46 e2e\ordenes-toques.spec.ts:92:7 › Órdenes: últimos toques › «Ver todo» en teléfono: horizontal con scroll; cerrar los dos modales devuelve el scroll (3.9s)
+Internal error: step id not found: fixture@35
+  ok 47 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/listado a 360 px (3.2s)
+  ok 48 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/listado a 390 px (2.8s)
+  ok 49 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/listado a 768 px (2.9s)
+  ok 50 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/listado a 1024 px (3.0s)
+  ok 51 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/asignacion a 360 px (3.0s)
+  ok 52 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/asignacion a 390 px (2.8s)
+  ok 53 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/asignacion a 768 px (2.9s)
+  ok 54 e2e\orders-table.spec.ts:19:11 › Tabla de órdenes › /ordenes/todas/asignacion a 1024 px (2.9s)
+  ok 55 e2e\productos.spec.ts:20:7 › Productos · Fase 1: API › permisos: escribe solo el Administrador; el Cliente ve solo su empresa (217ms)
+  ok 56 e2e\productos.spec.ts:49:7 › Productos · Fase 1: API › CRUD: SKU único por empresa, kit como composición y sin borrado; todo en el registro (228ms)
+  ok 57 e2e\productos.spec.ts:90:7 › Productos · Fase 1: pantalla › Administrador: crea un kit desde el formulario y ve su composición; Registro › Productos (12.1s)
+Internal error: step id not found: fixture@57Internal error: step id not found: fixture@57
+  ok 58 e2e\productos.spec.ts:116:7 › Productos · Fase 1: pantalla › Jefe y Cliente: solo lectura; el formulario de órdenes sigue sugiriendo SKU (14.4s)
+  ok 59 e2e\productos.spec.ts:141:7 › Productos · Fase 2: Excel y seed › API: importa artículos válidos e informa las filas inválidas con fila y motivo (210ms)
+  ok 60 e2e\productos.spec.ts:162:7 › Productos · Fase 2: Excel y seed › seed: kits como composición, el inactivo y el Cliente exporta solo su empresa (5.2s)
+  ok 61 e2e\productos.spec.ts:178:7 › Productos · Fase 2: Excel y seed › UI: el Administrador importa desde el menú Excel y ve el resultado (6.1s)
+Internal error: step id not found: fixture@35
+  x  62 e2e\registro.spec.ts:24:7 › Registro histórico › API: la regla manda y la bandeja excluye lo mismo (64ms)
+  -  63 e2e\registro.spec.ts:40:7 › Registro histórico › API: Empaque recibe 403; el Cliente ve solo lo de su empresa
+  -  64 e2e\registro.spec.ts:62:7 › Registro histórico › API /v1/activity: solo Admin y Jefe, por apartado, sin secretos ni nada de más de 1 año
+  -  65 e2e\registro.spec.ts:84:7 › Registro histórico › Jefe: menú, pestañas, tabla, panel y filtros
+  -  66 e2e\registro.spec.ts:144:7 › Registro histórico › Teléfono: el registro abre en un modal de pantalla completa, sin scroll de la página
+  -  67 e2e\registro.spec.ts:161:7 › Registro histórico › Registro de acciones: chips, título con total, columnas por apartado, fila desplegable y Excel
+  -  68 e2e\registro.spec.ts:203:7 › Registro histórico › N° de orden: abre el detalle de Todas las órdenes; /ordenes/[id] redirige (o al registro)
+  -  69 e2e\registro.spec.ts:217:7 › Registro histórico › Teléfono: los chips del registro de acciones se desplazan en una fila, sin scroll de la página
+  -  70 e2e\registro.spec.ts:228:7 › Registro histórico › Cliente: solo «Registro órdenes»; Empaque no tiene el submenú y vuelve al Home
+Internal error: step id not found: fixture@42
+  x  71 e2e\retiro.spec.ts:39:7 › Retiro y entrega › Fase 1: lista por courier, lector y bloqueo por etiqueta (7.7s)
+  -  72 e2e\retiro.spec.ts:69:7 › Retiro y entrega › Fase 2: detalle de la orden e «Informar problema»
+  -  73 e2e\retiro.spec.ts:91:7 › Retiro y entrega › Fase 1: generar manifiesto reenvía lo leído, limpia lo guardado y abre el modal
+  -  74 e2e\retiro.spec.ts:111:7 › Retiro y entrega › Fase 3: «Despachar igual» entrega con bultos faltantes; la observación queda en las notas
+  -  75 e2e\retiro.spec.ts:184:7 › Retiro y entrega › Fase 3: manifiesto abierto del seed; la orden sin etiqueta queda fuera; se entrega
+  -  76 e2e\retiro.spec.ts:201:7 › Retiro y entrega › Administrador: solo lectura
+Internal error: step id not found: fixture@41
+  ok 77 e2e\seguimiento-avisos.spec.ts:25:7 › Seguimiento y campana › detalle: seguimiento del courier, o «Sin seguimiento disponible» (5.2s)
+  ok 78 e2e\seguimiento-avisos.spec.ts:37:7 › Seguimiento y campana › campana: incidencia y entrega llegan en vivo, con contador (5.0s)
+
+
+  1) e2e\clientes.spec.ts:378:7 › Clientes · Fase 4: Solicitudes › Campana: la solicitud nueva le llega en vivo al Administrador con el permiso, no al Jefe 
+
+    [31mTest timeout of 180000ms exceeded.[39m
+
+    Error: page.waitForURL: Test ended.
+    =========================== logs ===========================
+    waiting for navigation until "load"
+      navigated to "http://localhost/login"
+    ============================================================
+
+       at helpers.ts:19
+
+      17 |   await page.goto("/login");
+      18 |   await page.getByRole("button", { name: "Ingresar" }).click();
+    > 19 |   await page.waitForURL(/\/auth\/realms\//);
+         |              ^
+      20 |   await page.fill('input[name="username"]', email);
+      21 |   await page.fill('input[name="password"]', password(email));
+      22 |   await page.locator('#kc-form-login button[type="submit"]').first().click();
+        at login (E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\frontend-web\e2e\helpers.ts:19:14)
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\frontend-web\e2e\clientes.spec.ts:384:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo\test-results\clientes-Clientes-·-Fase-4-32c73-r-con-el-permiso-no-al-Jefe\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo\test-results\clientes-Clientes-·-Fase-4-32c73-r-con-el-permiso-no-al-Jefe\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo\test-results\clientes-Clientes-·-Fase-4-32c73-r-con-el-permiso-no-al-Jefe\error-context.md
+
+  2) e2e\home.spec.ts:81:7 › Home por perfil › Recordatorios: crear con contador, marcar hecha y borrar; otro usuario no la ve 
+
+    [31mTest timeout of 180000ms exceeded.[39m
+
+    Error: page.waitForURL: Test ended.
+    =========================== logs ===========================
+    waiting for navigation until "load"
+      navigated to "http://localhost/login"
+    ============================================================
+
+       at helpers.ts:19
+
+      17 |   await page.goto("/login");
+      18 |   await page.getByRole("button", { name: "Ingresar" }).click();
+    > 19 |   await page.waitForURL(/\/auth\/realms\//);
+         |              ^
+      20 |   await page.fill('input[name="username"]', email);
+      21 |   await page.fill('input[name="password"]', password(email));
+      22 |   await page.locator('#kc-form-login button[type="submit"]').first().click();
+        at login (E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\frontend-web\e2e\helpers.ts:19:14)
+        at openHome (E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\frontend-web\e2e\home.spec.ts:18:3)
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\frontend-web\e2e\home.spec.ts:113:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo\test-results\home-Home-por-perfil-Recor-5a7f5-orrar-otro-usuario-no-la-ve\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo\test-results\home-Home-por-perfil-Recor-5a7f5-orrar-otro-usuario-no-la-ve\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo\test-results\home-Home-por-perfil-Recor-5a7f5-orrar-otro-usuario-no-la-ve\error-context.md
+
+  3) e2e\registro.spec.ts:24:7 › Registro histórico › API: la regla manda y la bandeja excluye lo mismo 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+    Expected value: [32m"48257769245"[39m
+    Received array: [31m["QA-VOL-01500", "QA-VOL-01499", "QA-VOL-01498", "QA-VOL-01497", "QA-VOL-01496", "QA-VOL-01495", "QA-VOL-01494", "QA-VOL-01493", "QA-VOL-01492", "QA-VOL-01491", …][39m
+
+      35 |     const tray = (await jefe<{ data: Order[] }>("GET", "/v1/orders?limit=200")).body.data.map((o) => o.externalRef);
+      36 |     for (const ref of refs) expect(tray).not.toContain(ref);
+    > 37 |     expect(tray).toContain(CONTROL);
+         |                  ^
+      38 |   });
+      39 |
+      40 |   test("API: Empaque recibe 403; el Cliente ve solo lo de su empresa", async () => {
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\frontend-web\e2e\registro.spec.ts:37:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo\test-results\registro-Registro-históric-ac1e6-la-bandeja-excluye-lo-mismo\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo\test-results\registro-Registro-históric-ac1e6-la-bandeja-excluye-lo-mismo\error-context.md
+
+  4) e2e\retiro.spec.ts:39:7 › Retiro y entrega › Fase 1: lista por courier, lector y bloqueo por etiqueta 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoHaveClass[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: locator('.dispatch-table tbody tr').filter({ hasText: '#48257769228' })
+    Expected pattern: [32m/is-blocked/[39m
+    Received string:  [31m""[39m
+    Timeout: 5000ms
+
+    Call log:
+    [2m  - Expect "toHaveClass" with timeout 5000ms[22m
+    [2m  - waiting for locator('.dispatch-table tbody tr').filter({ hasText: '#48257769228' })[22m
+    [2m    6 × locator resolved to <tr class="">…</tr>[22m
+    [2m      - unexpected value ""[22m
+
+
+      45 |     await page.locator(".dispatch-courier", { hasText: "BlueExpress" }).click();
+      46 |     await expect(page).toHaveURL(/courier=blueexpress/);
+    > 47 |     await expect(row(PENDING)).toHaveClass(/is-blocked/);
+         |                                ^
+      48 |     await expect(row(PENDING)).toContainText("Etiqueta pendiente");
+      49 |     await expect(row(PENDING).locator("input")).toBeDisabled();
+      50 |     await expect(reader()).toBeFocused();
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\frontend-web\e2e\retiro.spec.ts:47:32
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo\test-results\retiro-Retiro-y-entrega-Fa-eb5a0-ctor-y-bloqueo-por-etiqueta\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo\test-results\retiro-Retiro-y-entrega-Fa-eb5a0-ctor-y-bloqueo-por-etiqueta\error-context.md
+
+  4 failed
+    e2e\clientes.spec.ts:378:7 › Clientes · Fase 4: Solicitudes › Campana: la solicitud nueva le llega en vivo al Administrador con el permiso, no al Jefe 
+    e2e\home.spec.ts:81:7 › Home por perfil › Recordatorios: crear con contador, marcar hecha y borrar; otro usuario no la ve 
+    e2e\registro.spec.ts:24:7 › Registro histórico › API: la regla manda y la bandeja excluye lo mismo 
+    e2e\retiro.spec.ts:39:7 › Retiro y entrega › Fase 1: lista por courier, lector y bloqueo por etiqueta 
+  14 did not run
+  60 passed (12.9m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo\html-report[39m
+[36m[39m
+EXIT=1

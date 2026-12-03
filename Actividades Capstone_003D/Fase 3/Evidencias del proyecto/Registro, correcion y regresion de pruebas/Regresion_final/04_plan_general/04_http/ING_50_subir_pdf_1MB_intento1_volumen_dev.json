@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-03T03:15:24.350Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/orders/570/documents",
+    "body": "(multipart)"
+  },
+  "response": {
+    "status": 500,
+    "body": {
+      "error": "internal_error",
+      "message": "Error interno. Informa esta referencia de diagnóstico: 86867c04824d61ba",
+      "ref": "86867c04824d61ba"
+    }
+  }
+}

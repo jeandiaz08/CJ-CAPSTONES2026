@@ -1,0 +1,44 @@
+
+Running 6 tests using 1 worker
+
+Internal error: step id not found: fixture@41
+  x  1 ..\test\qa\specs\02-ordenes.spec.ts:177:7 › Ingreso, consulta y edición de órdenes › ORD_10 listado, paginación, filtros en URL y KPIs (7.8s)
+  -  2 ..\test\qa\specs\02-ordenes.spec.ts:207:7 › Ingreso, consulta y edición de órdenes › ORD_30 detalle e historial (#48257769227)
+  -  3 ..\test\qa\specs\02-ordenes.spec.ts:222:7 › Ingreso, consulta y edición de órdenes › ORD_40 exportar listado filtrado por courier
+  -  4 ..\test\qa\specs\02-ordenes.spec.ts:235:7 › Ingreso, consulta y edición de órdenes › EDI_10 editar orden editable
+  -  5 ..\test\qa\specs\02-ordenes.spec.ts:255:7 › Ingreso, consulta y edición de órdenes › EDI_20 editar orden ya enviada a preparación
+  ok 6 ..\test\qa\specs\02-ordenes.spec.ts:294:7 › Perfil Cliente › ORD_40 exportar como Cliente (solo su empresa) (7.2s)
+
+
+  1) ..\test\qa\specs\02-ordenes.spec.ts:177:7 › Ingreso, consulta y edición de órdenes › ORD_10 listado, paginación, filtros en URL y KPIs 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+    Expected substring: [32m"courier=blueexpress"[39m
+    Received string:    [31m"http://localhost/ordenes/todas/listado?limit=20&page=1"[39m
+
+      201 |     await shot(page, "ORD_10", "04_kpi_incidencias");
+      202 |     note("ORD_10", "listado", { total, urlFiltered, filasFiltradasMuestra: rowsFiltered.slice(0, 5), todasBlueExpress: rowsFiltered.every((r) => r.includes("BlueExpress")), urlAfterReload, filterLabel, urlKpi, estadosTrasKpi: [...new Set(kpiStatuses)] });
+    > 203 |     expect(urlAfterReload).toContain("courier=blueexpress");
+          |                            ^
+      204 |     expect(urlKpi).toContain("status=incident");
+      205 |   });
+      206 |
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\02-ordenes.spec.ts:203:28
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_02b_ordenes\test-results\02-ordenes-Ingreso-consult-abcc0-ación-filtros-en-URL-y-KPIs\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_02b_ordenes\test-results\02-ordenes-Ingreso-consult-abcc0-ación-filtros-en-URL-y-KPIs\error-context.md
+
+  1 failed
+    ..\test\qa\specs\02-ordenes.spec.ts:177:7 › Ingreso, consulta y edición de órdenes › ORD_10 listado, paginación, filtros en URL y KPIs 
+  4 did not run
+  1 passed (26.1s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_02b_ordenes\html-report[39m
+[36m[39m
+EXIT=1

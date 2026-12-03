@@ -1,0 +1,89 @@
+{
+  "at": "2026-12-02T02:36:29.952Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/auth/me"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "id": 2,
+      "keycloakId": "66779378-200e-45ce-bff4-db7f9f14565d",
+      "email": "jefe@nexus.local",
+      "name": "Jefe de Operaciones Demo",
+      "role": "jefe_operaciones",
+      "permissions": [
+        "despacho"
+      ],
+      "companies": [],
+      "allCompanies": true,
+      "active": true,
+      "modules": [
+        {
+          "module": "clientes",
+          "actions": [
+            "view"
+          ]
+        },
+        {
+          "module": "dashboard",
+          "actions": [
+            "view"
+          ]
+        },
+        {
+          "module": "empaque",
+          "actions": [
+            "view",
+            "pack"
+          ]
+        },
+        {
+          "module": "olas",
+          "actions": [
+            "view",
+            "assign"
+          ]
+        },
+        {
+          "module": "ordenes",
+          "actions": [
+            "view",
+            "create",
+            "edit",
+            "cancel",
+            "export",
+            "resolve",
+            "prioritize"
+          ]
+        },
+        {
+          "module": "productos",
+          "actions": [
+            "view"
+          ]
+        },
+        {
+          "module": "registro",
+          "actions": [
+            "view"
+          ]
+        },
+        {
+          "module": "reglas_olas",
+          "actions": [
+            "view",
+            "edit"
+          ]
+        },
+        {
+          "module": "retiro",
+          "actions": [
+            "view",
+            "dispatch"
+          ]
+        }
+      ]
+    }
+  }
+}

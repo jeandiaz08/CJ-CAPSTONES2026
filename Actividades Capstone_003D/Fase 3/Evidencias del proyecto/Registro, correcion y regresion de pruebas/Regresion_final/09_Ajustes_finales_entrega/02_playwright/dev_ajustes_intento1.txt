@@ -1,0 +1,49 @@
+
+Running 18 tests using 1 worker
+
+  ok  1 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:33:7 › A acceso directo a Keycloak desde / (18.4s)
+  ok  2 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:33:7 › A acceso directo a Keycloak desde /login (8.1s)
+  ok  3 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:33:7 › A acceso directo a Keycloak desde /ordenes/todas/listado (11.4s)
+  ok  4 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:49:5 › B credenciales incorrectas y luego correctas (8.0s)
+  ok  5 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:59:5 › C sesión existente: /login vuelve a la app; sin cookie de Nexus, SSO sin bucle (14.0s)
+  ok  6 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:73:5 › D cierre de sesión: vuelve a Keycloak y pide credenciales; «atrás» no muestra datos (16.2s)
+  ok  7 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:88:5 › E error de Auth.js: no redirige solo y permite reintentar (6.4s)
+  ok  8 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:100:5 › E2 Auth.js sin respuesta: muestra la recuperación y no insiste (7.2s)
+  ok  9 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:111:5 › F sesión perdida dentro de la app: vuelve a Keycloak y a la misma ruta (10.4s)
+  ok 10 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:127:7 › G profileError (deshabilitado, respuesta simulada): muestra el motivo, sin bucle, y cierra sesión (16.9s)
+  ok 11 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:127:7 › G profileError (sin_perfil, respuesta simulada): muestra el motivo, sin bucle, y cierra sesión (17.0s)
+  ok 12 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:127:7 › G profileError (core_caido, respuesta simulada): muestra el motivo, sin bucle, y cierra sesión (17.0s)
+  ok 13 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:144:5 › H la API rechaza el token una y otra vez (401): se detiene tras 3 intentos (19.6s)
+  ok 14 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:158:5 › I «atrás» desde Keycloak: sin bucle (20.7s)
+  ok 15 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:167:5 › K usuario deshabilitado real (Core y Keycloak) (24.7s)
+  ok 16 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:196:5 › L Core detenido de verdad: muestra el error, sin bucle, y se recupera (30.4s)
+  x  17 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:211:5 › M indicador de Next.js ausente y navegación de Órdenes (8.5s)
+  -  18 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:236:5 › N sesión de Keycloak revocada: al renovar vuelve a Keycloak sin bucle
+
+
+  1) ..\test\qa\specs-ajustes\02-ajustes.spec.ts:211:5 › M indicador de Next.js ausente y navegación de Órdenes 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32mfalse[39m
+    Received: [31mtrue[39m
+
+      215 |   await login(page, J);
+      216 |   await page.waitForTimeout(4000);
+    > 217 |   expect(await indicator()).toBe(false);
+          |                             ^
+      218 |   await shot(page, "M", "home_sin_indicador");
+      219 |   const rows: Record<string, number> = {};
+      220 |   for (const p of ["/ordenes/todas/listado", "/ordenes/retiro", "/ordenes/empaque"]) {
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs-ajustes\02-ajustes.spec.ts:217:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\ajustes_finales_entrega\02_playwright\dev\test-results\02-ajustes-M-indicador-de--f4452-nte-y-navegación-de-Órdenes\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\ajustes_finales_entrega\02_playwright\dev\test-results\02-ajustes-M-indicador-de--f4452-nte-y-navegación-de-Órdenes\error-context.md
+
+  1 failed
+    ..\test\qa\specs-ajustes\02-ajustes.spec.ts:211:5 › M indicador de Next.js ausente y navegación de Órdenes 
+  1 skipped
+  16 passed (4.4m)

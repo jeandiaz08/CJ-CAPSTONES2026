@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-02T02:36:29.781Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/profiles?scope=internal&q=qa.bodega.2612020235"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "id": 933,
+          "email": "",
+          "username": "qa.bodega.2612020235",
+          "hasEmail": false,
+          "name": "QA Bodega 2612020235",
+          "role": "empaque",
+          "permissions": [],
+          "companies": [],
+          "allCompanies": true,
+          "active": true,
+          "linked": true,
+          "lastLoginAt": "2026-12-01T23:36:23.740349-03:00",
+          "phone": "",
+          "jobTitle": "",
+          "companyId": 0,
+          "companyName": "",
+          "createdAt": "2026-12-01T23:36:17-03:00"
+        }
+      ],
+      "limit": 20,
+      "offset": 0,
+      "total": 1
+    }
+  }
+}

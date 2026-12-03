@@ -1,0 +1,6 @@
+# 02-12-2026 23:39:35 -0300 · commit 85ada2d · contenedor frontend dev (node v22.23.5)
+
+> nexuswst-frontend@0.1.0 typecheck
+> tsc --noEmit
+
+exit 0

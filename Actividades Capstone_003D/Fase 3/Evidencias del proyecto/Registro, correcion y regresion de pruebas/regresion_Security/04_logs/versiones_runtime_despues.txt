@@ -1,0 +1,37 @@
+### 2026-12-02T02:28:08-03:00 Versiones en tiempo de ejecución (contenedores recreados)
+NAME                  IMAGE                              STATUS
+nexuswst-adminer-1    adminer:latest                     Up 48 minutes
+nexuswst-core-1       nexuswst-core                      Up 55 seconds (healthy)
+nexuswst-frontend-1   nexuswst-frontend                  Up 28 seconds
+nexuswst-keycloak-1   quay.io/keycloak/keycloak:26.8.1   Up 48 minutes (healthy)
+nexuswst-mailpit-1    axllent/mailpit:v1.32.0            Up 48 minutes (healthy)
+nexuswst-orders-1     nexuswst-orders                    Up 55 seconds (healthy)
+nexuswst-postgres-1   postgres:17-alpine                 Up 4 hours (healthy)
+nexuswst-redis-1      redis:7.4-alpine                   Up 4 hours (healthy)
+nexuswst-traefik-1    traefik:v3.6                       Up 48 minutes
+nexuswst-frontend:latest 1a178c7c5d47 2026-12-02 02:26:14 -0300 -03
+nexuswst-core:latest 21973b320f28 2026-12-02 01:37:31 -0300 -03
+nexuswst-orders:latest 2eac2fb47b82 2026-12-02 01:37:31 -0300 -03
+--- core
+go version go1.26.11 linux/amd64
+Dec 2 02:27 tmp/api
+tmp/api: go1.26.11
+	dep	github.com/jackc/pgx/v5	v5.9.2	h1:3ZhOzMWnR4yJ+RW1XImIPsD1aNSz4T4fyP7zlQb56hw=
+	dep	golang.org/x/sync	v0.22.0	h1:SZjpbeLmrCk4xhRSZFNZW5gFUeCeFgjekvI/+gfScek=
+	dep	golang.org/x/text	v0.41.0	h1:vz/seA0lnX87Othu2f/0L24RcgrXD9/YFTSuGjj3rH8=
+--- orders
+go version go1.26.11 linux/amd64
+Dec 2 02:27 tmp/api
+tmp/api: go1.26.11
+	dep	github.com/jackc/pgx/v5	v5.9.2	h1:3ZhOzMWnR4yJ+RW1XImIPsD1aNSz4T4fyP7zlQb56hw=
+	dep	golang.org/x/sync	v0.22.0	h1:SZjpbeLmrCk4xhRSZFNZW5gFUeCeFgjekvI/+gfScek=
+	dep	golang.org/x/text	v0.41.0	h1:vz/seA0lnX87Othu2f/0L24RcgrXD9/YFTSuGjj3rH8=
+--- frontend
+v22.23.5
+next 16.4.6
+react 19.2.8
+next-auth 5.0.0-beta.32
+vitest 4.1.12
+happy-dom 21.0.4
+@playwright/test 1.55.1
+vite 6.4.6

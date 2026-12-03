@@ -1,0 +1,27 @@
+{
+  "requests": {
+    "carga /bff/core/v1/auth/me": 2,
+    "carga /bff/orders/v1/orders/summary": 6,
+    "carga /bff/orders/v1/ws-ticket": 1,
+    "carga /bff/core/v1/me/notes": 2,
+    "rafaga /bff/orders/v1/orders/summary": 16
+  },
+  "failed": {},
+  "ws": {
+    "carga": 1,
+    "rafaga": 0
+  },
+  "documents": 1,
+  "console": [],
+  "pageErrors": [],
+  "urlAfterLoad": "http://localhost/",
+  "homeVisible": 1,
+  "burstSeconds": 14.677,
+  "totalSeconds": 62.617,
+  "consoleCount": 0,
+  "totals": {
+    "cargaRequests": 11,
+    "rafagaRequests": 16,
+    "rafagaFailed": 0
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-02T02:17:18.339Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/activity?module=orders&q=48257769201&limit=5"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "items": [
+        {
+          "id": "oe-25336",
+          "occurredAt": "2026-11-17T16:48:51.266824-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "4706",
+            "label": "48257769201"
+          },
+          "companyId": 900044,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        }
+      ],
+      "limit": 5,
+      "offset": 0,
+      "total": 1
+    }
+  }
+}

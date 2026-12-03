@@ -1,0 +1,104 @@
+{
+  "at": "2026-12-03T03:38:31.729Z",
+  "stage": "final",
+  "data": {
+    "productos": {
+      "url": "/productos",
+      "items": [
+        {
+          "texto": "Descargar plantilla",
+          "icono": "lucide lucide-file-down",
+          "deshabilitado": false
+        },
+        {
+          "texto": "Importar productos",
+          "icono": "lucide lucide-download",
+          "deshabilitado": false
+        },
+        {
+          "texto": "Exportar seleccionados",
+          "icono": "lucide lucide-upload",
+          "deshabilitado": true
+        },
+        {
+          "texto": "Exportar (filtros actuales)",
+          "icono": "lucide lucide-upload",
+          "deshabilitado": false
+        }
+      ],
+      "exportar": "productos-20261203-0038.xlsx",
+      "importar": "Importar productos"
+    },
+    "clientes_empresas": {
+      "url": "/clientes/administracion?tab=empresas",
+      "items": [
+        {
+          "texto": "Exportar seleccionadas",
+          "icono": "lucide lucide-upload",
+          "deshabilitado": true
+        },
+        {
+          "texto": "Exportar empresas (filtros actuales)",
+          "icono": "lucide lucide-upload",
+          "deshabilitado": false
+        }
+      ],
+      "exportar": "empresas-20261203-0038.xlsx",
+      "importar": null
+    },
+    "clientes_perfiles": {
+      "url": "/clientes/administracion?tab=perfiles",
+      "items": [
+        {
+          "texto": "Descargar plantilla",
+          "icono": "lucide lucide-file-down",
+          "deshabilitado": false
+        },
+        {
+          "texto": "Importar perfiles",
+          "icono": "lucide lucide-download",
+          "deshabilitado": false
+        },
+        {
+          "texto": "Exportar seleccionados",
+          "icono": "lucide lucide-upload",
+          "deshabilitado": true
+        },
+        {
+          "texto": "Exportar (filtros actuales)",
+          "icono": "lucide lucide-upload",
+          "deshabilitado": false
+        }
+      ],
+      "exportar": "perfiles-20261203-0038.xlsx",
+      "importar": "Importar perfiles"
+    },
+    "usuarios_westorage": {
+      "url": "/configuracion/usuarios",
+      "items": [
+        {
+          "texto": "Descargar plantilla",
+          "icono": "lucide lucide-file-down",
+          "deshabilitado": false
+        },
+        {
+          "texto": "Importar perfiles",
+          "icono": "lucide lucide-download",
+          "deshabilitado": false
+        },
+        {
+          "texto": "Exportar seleccionados",
+          "icono": "lucide lucide-upload",
+          "deshabilitado": true
+        },
+        {
+          "texto": "Exportar (filtros actuales)",
+          "icono": "lucide lucide-upload",
+          "deshabilitado": false
+        }
+      ],
+      "exportar": "perfiles-20261203-0038.xlsx",
+      "importar": "Importar perfiles"
+    }
+  }
+}

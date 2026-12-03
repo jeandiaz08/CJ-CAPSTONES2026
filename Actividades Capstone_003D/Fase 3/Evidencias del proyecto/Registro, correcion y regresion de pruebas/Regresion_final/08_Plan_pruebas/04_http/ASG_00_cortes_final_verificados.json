@@ -1,0 +1,65 @@
+{
+  "at": "2026-12-02T03:51:26.167Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/cutoffs"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "id": 294,
+          "number": 1,
+          "name": null,
+          "cutoffTime": "08:00",
+          "couriers": [
+            {
+              "code": "recibelo",
+              "name": "Recíbelo",
+              "arrivalTime": "09:15"
+            }
+          ]
+        },
+        {
+          "id": 295,
+          "number": 2,
+          "name": null,
+          "cutoffTime": "10:00",
+          "couriers": [
+            {
+              "code": "mercadoenvios",
+              "name": "Mercado Envíos",
+              "arrivalTime": "10:15"
+            },
+            {
+              "code": "recibelo",
+              "name": "Recíbelo",
+              "arrivalTime": "10:15"
+            }
+          ]
+        },
+        {
+          "id": 296,
+          "number": 3,
+          "name": null,
+          "cutoffTime": "11:00",
+          "couriers": [
+            {
+              "code": "blueexpress",
+              "name": "BlueExpress",
+              "arrivalTime": "11:15"
+            },
+            {
+              "code": "starken",
+              "name": "Starken",
+              "arrivalTime": "11:30"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

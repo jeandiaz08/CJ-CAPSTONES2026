@@ -1,0 +1,3 @@
+Logging into http://localhost:8080/auth as user kcadmin of realm master
+3/3 Cabeceras de seguridad del login (CSP; form-action hacia http://localhost)
+Listo.

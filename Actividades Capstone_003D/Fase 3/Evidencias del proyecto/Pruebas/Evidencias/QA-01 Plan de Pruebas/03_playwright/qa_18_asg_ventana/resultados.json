@@ -1,0 +1,154 @@
+{
+  "config": {
+    "configFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\playwright.qa.config.ts",
+    "rootDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_18_asg_ventana\\html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_18_asg_ventana\\resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/evidencias/plan_pruebas_2026-12-01/03_playwright/qa_18_asg_ventana/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "15-asg-ventana.spec.ts",
+      "file": "15-asg-ventana.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "ASG_20 y ASG_40 con ventana de operación temporal",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 600000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 28514,
+                  "error": {
+                    "message": "Error: locator.selectOption: Error: Element is not a <select> element\nCall log:\n\u001b[2m  - waiting for locator('.form-modal').filter({ hasText: 'Nuevo corte' }).getByLabel('Courier').nth(1)\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" class=\"toast-close\" aria-label=\"Quitar courier\">…</button>\u001b[22m\n\u001b[2m  - attempting select option action\u001b[22m\n\u001b[2m    - waiting for element to be visible and enabled\u001b[22m\n",
+                    "stack": "Error: locator.selectOption: Error: Element is not a <select> element\nCall log:\n\u001b[2m  - waiting for locator('.form-modal').filter({ hasText: 'Nuevo corte' }).getByLabel('Courier').nth(1)\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" class=\"toast-close\" aria-label=\"Quitar courier\">…</button>\u001b[22m\n\u001b[2m  - attempting select option action\u001b[22m\n\u001b[2m    - waiting for element to be visible and enabled\u001b[22m\n\n    at E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\15-asg-ventana.spec.ts:55:45",
+                    "location": {
+                      "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\15-asg-ventana.spec.ts",
+                      "column": 45,
+                      "line": 55
+                    },
+                    "snippet": "  53 |     await form.getByLabel(\"Hora de llegada\").nth(0).fill(\"00:30\");\n  54 |     await form.getByRole(\"button\", { name: \"Agregar courier\" }).click();\n> 55 |     await form.getByLabel(\"Courier\").nth(1).selectOption(\"starken\");\n     |                                             ^\n  56 |     await form.getByLabel(\"Hora de llegada\").nth(1).fill(\"00:35\");\n  57 |     await shot(page, \"ASG_40\", \"01_nuevo_corte_dos_couriers\");\n  58 |     await form.getByRole(\"button\", { name: \"Crear corte\" }).click();"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\15-asg-ventana.spec.ts",
+                        "column": 45,
+                        "line": 55
+                      },
+                      "message": "Error: locator.selectOption: Error: Element is not a <select> element\nCall log:\n\u001b[2m  - waiting for locator('.form-modal').filter({ hasText: 'Nuevo corte' }).getByLabel('Courier').nth(1)\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" class=\"toast-close\" aria-label=\"Quitar courier\">…</button>\u001b[22m\n\u001b[2m  - attempting select option action\u001b[22m\n\u001b[2m    - waiting for element to be visible and enabled\u001b[22m\n\n\n  53 |     await form.getByLabel(\"Hora de llegada\").nth(0).fill(\"00:30\");\n  54 |     await form.getByRole(\"button\", { name: \"Agregar courier\" }).click();\n> 55 |     await form.getByLabel(\"Courier\").nth(1).selectOption(\"starken\");\n     |                                             ^\n  56 |     await form.getByLabel(\"Hora de llegada\").nth(1).fill(\"00:35\");\n  57 |     await shot(page, \"ASG_40\", \"01_nuevo_corte_dos_couriers\");\n  58 |     await form.getByRole(\"button\", { name: \"Crear corte\" }).click();\n    at E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\15-asg-ventana.spec.ts:55:45"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T03:47:47.766Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_18_asg_ventana\\test-results\\15-asg-ventana-ASG-20-y-AS-c5c76-ntana-de-operación-temporal\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\plan_pruebas_2026-12-01\\03_playwright\\qa_18_asg_ventana\\test-results\\15-asg-ventana-ASG-20-y-AS-c5c76-ntana-de-operación-temporal\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\specs\\15-asg-ventana.spec.ts",
+                    "column": 45,
+                    "line": 55
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "dc7c47929b98e1b49697-249e76fc4f9a3d2783bf",
+          "file": "15-asg-ventana.spec.ts",
+          "line": 22,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T03:47:46.251Z",
+    "duration": 30544.631999999998,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

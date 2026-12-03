@@ -1,0 +1,761 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8] [cursor=pointer]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary "Menú principal" [ref=e13]:
+      - generic [ref=e14]:
+        - img "NexusWST" [ref=e16]
+        - generic [ref=e17]:
+          - strong [ref=e18]: WeStorage
+          - generic [ref=e19]: NexusWST
+        - button "Colapsar menú" [ref=e20] [cursor=pointer]:
+          - img [ref=e21] [cursor=pointer]
+      - navigation [ref=e23]:
+        - link "Home" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img [ref=e26] [cursor=pointer]
+          - generic [ref=e29] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e31]:
+          - img [ref=e32]
+          - generic [ref=e35]: Dashboard
+        - button "Órdenes" [ref=e37]:
+          - img [ref=e38]
+          - generic [ref=e41]: Órdenes
+          - img [ref=e42]
+        - button "Inventario" [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e56]: Inventario
+          - img [ref=e57]
+        - link "Recepciones" [disabled] [ref=e60]:
+          - img [ref=e61]
+          - generic [ref=e65]: Recepciones
+        - link "Productos" [ref=e67] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e68] [cursor=pointer]
+          - generic [ref=e73] [cursor=pointer]: Productos
+        - link "Logística" [disabled] [ref=e75]:
+          - img [ref=e76]
+          - generic [ref=e81]: Logística
+        - link "Ayuda" [disabled] [ref=e83]:
+          - img [ref=e84]
+          - generic [ref=e87]: Ayuda
+      - button "Menú de usuario" [ref=e89] [cursor=pointer]:
+        - img [ref=e91] [cursor=pointer]
+        - generic [ref=e94] [cursor=pointer]:
+          - strong [ref=e95] [cursor=pointer]: Jefe de Operaciones Demo
+          - generic [ref=e96] [cursor=pointer]: Jefe de Operaciones
+        - img [ref=e97] [cursor=pointer]
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - heading "Registro histórico" [level=1] [ref=e104]
+        - generic [ref=e105]:
+          - status [ref=e106]: ● En vivo
+          - button "Notificaciones" [ref=e108] [cursor=pointer]:
+            - img [ref=e109] [cursor=pointer]
+      - navigation "Vistas de órdenes" [ref=e112]:
+        - link "Registro órdenes" [ref=e113] [cursor=pointer]:
+          - /url: /ordenes/registro
+        - link "Registro de acciones" [ref=e114] [cursor=pointer]:
+          - /url: /ordenes/registro?tab=acciones
+      - group "Apartado del registro de acciones" [ref=e115]:
+        - button "Órdenes" [pressed] [ref=e116] [cursor=pointer]:
+          - img [ref=e117] [cursor=pointer]
+          - text: Órdenes
+        - button "Empaque" [ref=e119] [cursor=pointer]
+        - button "Retiro y entrega" [ref=e120] [cursor=pointer]
+        - button "Usuarios" [ref=e121] [cursor=pointer]
+        - button "Productos" [ref=e122] [cursor=pointer]
+      - heading "Órdenes · 4804 acciones" [level=2] [ref=e123]
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - generic [ref=e126]: Buscar
+          - textbox "Buscar" [ref=e127]
+        - button "Filtros" [ref=e128] [cursor=pointer]:
+          - img [ref=e129] [cursor=pointer]
+          - text: Filtros
+        - button "Limpiar filtros" [ref=e131] [cursor=pointer]:
+          - img [ref=e132] [cursor=pointer]
+          - text: Limpiar filtros
+        - button "Exportar registro" [ref=e136] [cursor=pointer]:
+          - img [ref=e137] [cursor=pointer]
+          - text: Exportar registro
+      - region "Registro de acciones · Órdenes" [ref=e140]:
+        - table [ref=e142]:
+          - rowgroup [ref=e154]:
+            - row "Fecha y hora Actor Perfil Humano/Sistema Acción N° orden Cliente Estado anterior → nuevo Motivo u observación Detalle" [ref=e155]:
+              - cell "Fecha y hora" [ref=e156]
+              - cell "Actor" [ref=e157]
+              - cell "Perfil" [ref=e158]
+              - cell "Humano/Sistema" [ref=e159]
+              - cell "Acción" [ref=e160]
+              - cell "N° orden" [ref=e161]
+              - cell "Cliente" [ref=e162]
+              - cell "Estado anterior → nuevo" [ref=e163]
+              - cell "Motivo u observación" [ref=e164]
+              - cell "Detalle" [ref=e165]
+          - rowgroup [ref=e166]:
+            - 'row "01/12/2026 23:13 hrs Cliente Demo Uno Cliente Humano Cancelada REG-E2E-1796177616898 Empresa Demo Uno SpA Pendiente → Cancelada Cancelada por Cliente Demo Uno (cliente): Prueba del registro (e2e) —" [ref=e167] [cursor=pointer]':
+              - cell "01/12/2026 23:13 hrs" [ref=e168] [cursor=pointer]
+              - cell "Cliente Demo Uno" [ref=e169] [cursor=pointer]
+              - cell "Cliente" [ref=e170] [cursor=pointer]
+              - cell "Humano" [ref=e171] [cursor=pointer]
+              - cell "Cancelada" [ref=e172] [cursor=pointer]
+              - cell "REG-E2E-1796177616898" [ref=e173] [cursor=pointer]:
+                - link "REG-E2E-1796177616898" [ref=e174] [cursor=pointer]:
+                  - /url: /ordenes/6366
+              - cell "Empresa Demo Uno SpA" [ref=e175] [cursor=pointer]
+              - cell "Pendiente → Cancelada" [ref=e176] [cursor=pointer]
+              - 'cell "Cancelada por Cliente Demo Uno (cliente): Prueba del registro (e2e)" [ref=e177] [cursor=pointer]'
+              - cell "—" [ref=e178] [cursor=pointer]
+            - row "01/12/2026 23:13 hrs Cliente Demo Uno Cliente Humano Orden creada REG-E2E-1796177616898 Empresa Demo Uno SpA Pendiente Ingreso manual —" [ref=e179] [cursor=pointer]:
+              - cell "01/12/2026 23:13 hrs" [ref=e180] [cursor=pointer]
+              - cell "Cliente Demo Uno" [ref=e181] [cursor=pointer]
+              - cell "Cliente" [ref=e182] [cursor=pointer]
+              - cell "Humano" [ref=e183] [cursor=pointer]
+              - cell "Orden creada" [ref=e184] [cursor=pointer]
+              - cell "REG-E2E-1796177616898" [ref=e185] [cursor=pointer]:
+                - link "REG-E2E-1796177616898" [ref=e186] [cursor=pointer]:
+                  - /url: /ordenes/6366
+              - cell "Empresa Demo Uno SpA" [ref=e187] [cursor=pointer]
+              - cell "Pendiente" [ref=e188] [cursor=pointer]
+              - cell "Ingreso manual" [ref=e189] [cursor=pointer]
+              - cell "—" [ref=e190] [cursor=pointer]
+            - 'row "01/12/2026 23:11 hrs Jefe de Operaciones Demo Jefe de Operaciones Humano Entregada al courier 48257769229 TecnoPlus SpA (demo) Lista para retiro → Entregada al courier Manifiesto #292 · retira Prueba campana · 1 bulto(s) —" [ref=e191] [cursor=pointer]':
+              - cell "01/12/2026 23:11 hrs" [ref=e192] [cursor=pointer]
+              - cell "Jefe de Operaciones Demo" [ref=e193] [cursor=pointer]
+              - cell "Jefe de Operaciones" [ref=e194] [cursor=pointer]
+              - cell "Humano" [ref=e195] [cursor=pointer]
+              - cell "Entregada al courier" [ref=e196] [cursor=pointer]
+              - cell "48257769229" [ref=e197] [cursor=pointer]:
+                - link "48257769229" [ref=e198] [cursor=pointer]:
+                  - /url: /ordenes/4734
+              - cell "TecnoPlus SpA (demo)" [ref=e199] [cursor=pointer]
+              - cell "Lista para retiro → Entregada al courier" [ref=e200] [cursor=pointer]
+              - 'cell "Manifiesto #292 · retira Prueba campana · 1 bulto(s)" [ref=e201] [cursor=pointer]'
+              - cell "—" [ref=e202] [cursor=pointer]
+            - 'row "01/12/2026 23:11 hrs Jefe de Operaciones Demo Jefe de Operaciones Humano Pasó a Incidencia 20005 Andes Outdoor SpA Preparada → Incidencia Otro: Prueba de campana —" [ref=e203] [cursor=pointer]':
+              - cell "01/12/2026 23:11 hrs" [ref=e204] [cursor=pointer]
+              - cell "Jefe de Operaciones Demo" [ref=e205] [cursor=pointer]
+              - cell "Jefe de Operaciones" [ref=e206] [cursor=pointer]
+              - cell "Humano" [ref=e207] [cursor=pointer]
+              - cell "Pasó a Incidencia" [ref=e208] [cursor=pointer]
+              - cell "20005" [ref=e209] [cursor=pointer]:
+                - link "20005" [ref=e210] [cursor=pointer]:
+                  - /url: /ordenes/4755
+              - cell "Andes Outdoor SpA" [ref=e211] [cursor=pointer]
+              - cell "Preparada → Incidencia" [ref=e212] [cursor=pointer]
+              - 'cell "Otro: Prueba de campana" [ref=e213] [cursor=pointer]'
+              - cell "—" [ref=e214] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01494 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e215] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e216] [cursor=pointer]
+              - cell "Sistema" [ref=e217] [cursor=pointer]
+              - cell "—" [ref=e218] [cursor=pointer]
+              - cell "Sistema" [ref=e219] [cursor=pointer]
+              - cell "Validada" [ref=e220] [cursor=pointer]
+              - cell "QA-VOL-01494" [ref=e221] [cursor=pointer]:
+                - link "QA-VOL-01494" [ref=e222] [cursor=pointer]:
+                  - /url: /ordenes/6359
+              - cell "TecnoPlus SpA (demo)" [ref=e223] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e224] [cursor=pointer]
+              - cell "—" [ref=e225] [cursor=pointer]
+              - cell "—" [ref=e226] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01494 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e227] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e228] [cursor=pointer]
+              - cell "Sistema" [ref=e229] [cursor=pointer]
+              - cell "—" [ref=e230] [cursor=pointer]
+              - cell "Sistema" [ref=e231] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e232] [cursor=pointer]
+              - cell "QA-VOL-01494" [ref=e233] [cursor=pointer]:
+                - link "QA-VOL-01494" [ref=e234] [cursor=pointer]:
+                  - /url: /ordenes/6359
+              - cell "TecnoPlus SpA (demo)" [ref=e235] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e236] [cursor=pointer]
+              - cell "—" [ref=e237] [cursor=pointer]
+              - cell "—" [ref=e238] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01493 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e239] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e240] [cursor=pointer]
+              - cell "Sistema" [ref=e241] [cursor=pointer]
+              - cell "—" [ref=e242] [cursor=pointer]
+              - cell "Sistema" [ref=e243] [cursor=pointer]
+              - cell "Validada" [ref=e244] [cursor=pointer]
+              - cell "QA-VOL-01493" [ref=e245] [cursor=pointer]:
+                - link "QA-VOL-01493" [ref=e246] [cursor=pointer]:
+                  - /url: /ordenes/6358
+              - cell "TecnoPlus SpA (demo)" [ref=e247] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e248] [cursor=pointer]
+              - cell "—" [ref=e249] [cursor=pointer]
+              - cell "—" [ref=e250] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01493 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e251] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e252] [cursor=pointer]
+              - cell "Sistema" [ref=e253] [cursor=pointer]
+              - cell "—" [ref=e254] [cursor=pointer]
+              - cell "Sistema" [ref=e255] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e256] [cursor=pointer]
+              - cell "QA-VOL-01493" [ref=e257] [cursor=pointer]:
+                - link "QA-VOL-01493" [ref=e258] [cursor=pointer]:
+                  - /url: /ordenes/6358
+              - cell "TecnoPlus SpA (demo)" [ref=e259] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e260] [cursor=pointer]
+              - cell "—" [ref=e261] [cursor=pointer]
+              - cell "—" [ref=e262] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01495 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e263] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e264] [cursor=pointer]
+              - cell "Sistema" [ref=e265] [cursor=pointer]
+              - cell "—" [ref=e266] [cursor=pointer]
+              - cell "Sistema" [ref=e267] [cursor=pointer]
+              - cell "Validada" [ref=e268] [cursor=pointer]
+              - cell "QA-VOL-01495" [ref=e269] [cursor=pointer]:
+                - link "QA-VOL-01495" [ref=e270] [cursor=pointer]:
+                  - /url: /ordenes/6360
+              - cell "TecnoPlus SpA (demo)" [ref=e271] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e272] [cursor=pointer]
+              - cell "—" [ref=e273] [cursor=pointer]
+              - cell "—" [ref=e274] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01495 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e275] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e276] [cursor=pointer]
+              - cell "Sistema" [ref=e277] [cursor=pointer]
+              - cell "—" [ref=e278] [cursor=pointer]
+              - cell "Sistema" [ref=e279] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e280] [cursor=pointer]
+              - cell "QA-VOL-01495" [ref=e281] [cursor=pointer]:
+                - link "QA-VOL-01495" [ref=e282] [cursor=pointer]:
+                  - /url: /ordenes/6360
+              - cell "TecnoPlus SpA (demo)" [ref=e283] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e284] [cursor=pointer]
+              - cell "—" [ref=e285] [cursor=pointer]
+              - cell "—" [ref=e286] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01499 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e287] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e288] [cursor=pointer]
+              - cell "Sistema" [ref=e289] [cursor=pointer]
+              - cell "—" [ref=e290] [cursor=pointer]
+              - cell "Sistema" [ref=e291] [cursor=pointer]
+              - cell "Validada" [ref=e292] [cursor=pointer]
+              - cell "QA-VOL-01499" [ref=e293] [cursor=pointer]:
+                - link "QA-VOL-01499" [ref=e294] [cursor=pointer]:
+                  - /url: /ordenes/6364
+              - cell "TecnoPlus SpA (demo)" [ref=e295] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e296] [cursor=pointer]
+              - cell "—" [ref=e297] [cursor=pointer]
+              - cell "—" [ref=e298] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01499 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e299] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e300] [cursor=pointer]
+              - cell "Sistema" [ref=e301] [cursor=pointer]
+              - cell "—" [ref=e302] [cursor=pointer]
+              - cell "Sistema" [ref=e303] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e304] [cursor=pointer]
+              - cell "QA-VOL-01499" [ref=e305] [cursor=pointer]:
+                - link "QA-VOL-01499" [ref=e306] [cursor=pointer]:
+                  - /url: /ordenes/6364
+              - cell "TecnoPlus SpA (demo)" [ref=e307] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e308] [cursor=pointer]
+              - cell "—" [ref=e309] [cursor=pointer]
+              - cell "—" [ref=e310] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01491 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e311] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e312] [cursor=pointer]
+              - cell "Sistema" [ref=e313] [cursor=pointer]
+              - cell "—" [ref=e314] [cursor=pointer]
+              - cell "Sistema" [ref=e315] [cursor=pointer]
+              - cell "Validada" [ref=e316] [cursor=pointer]
+              - cell "QA-VOL-01491" [ref=e317] [cursor=pointer]:
+                - link "QA-VOL-01491" [ref=e318] [cursor=pointer]:
+                  - /url: /ordenes/6356
+              - cell "TecnoPlus SpA (demo)" [ref=e319] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e320] [cursor=pointer]
+              - cell "—" [ref=e321] [cursor=pointer]
+              - cell "—" [ref=e322] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01491 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e323] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e324] [cursor=pointer]
+              - cell "Sistema" [ref=e325] [cursor=pointer]
+              - cell "—" [ref=e326] [cursor=pointer]
+              - cell "Sistema" [ref=e327] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e328] [cursor=pointer]
+              - cell "QA-VOL-01491" [ref=e329] [cursor=pointer]:
+                - link "QA-VOL-01491" [ref=e330] [cursor=pointer]:
+                  - /url: /ordenes/6356
+              - cell "TecnoPlus SpA (demo)" [ref=e331] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e332] [cursor=pointer]
+              - cell "—" [ref=e333] [cursor=pointer]
+              - cell "—" [ref=e334] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01492 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e335] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e336] [cursor=pointer]
+              - cell "Sistema" [ref=e337] [cursor=pointer]
+              - cell "—" [ref=e338] [cursor=pointer]
+              - cell "Sistema" [ref=e339] [cursor=pointer]
+              - cell "Validada" [ref=e340] [cursor=pointer]
+              - cell "QA-VOL-01492" [ref=e341] [cursor=pointer]:
+                - link "QA-VOL-01492" [ref=e342] [cursor=pointer]:
+                  - /url: /ordenes/6357
+              - cell "TecnoPlus SpA (demo)" [ref=e343] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e344] [cursor=pointer]
+              - cell "—" [ref=e345] [cursor=pointer]
+              - cell "—" [ref=e346] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01492 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e347] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e348] [cursor=pointer]
+              - cell "Sistema" [ref=e349] [cursor=pointer]
+              - cell "—" [ref=e350] [cursor=pointer]
+              - cell "Sistema" [ref=e351] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e352] [cursor=pointer]
+              - cell "QA-VOL-01492" [ref=e353] [cursor=pointer]:
+                - link "QA-VOL-01492" [ref=e354] [cursor=pointer]:
+                  - /url: /ordenes/6357
+              - cell "TecnoPlus SpA (demo)" [ref=e355] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e356] [cursor=pointer]
+              - cell "—" [ref=e357] [cursor=pointer]
+              - cell "—" [ref=e358] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01500 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e359] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e360] [cursor=pointer]
+              - cell "Sistema" [ref=e361] [cursor=pointer]
+              - cell "—" [ref=e362] [cursor=pointer]
+              - cell "Sistema" [ref=e363] [cursor=pointer]
+              - cell "Validada" [ref=e364] [cursor=pointer]
+              - cell "QA-VOL-01500" [ref=e365] [cursor=pointer]:
+                - link "QA-VOL-01500" [ref=e366] [cursor=pointer]:
+                  - /url: /ordenes/6365
+              - cell "TecnoPlus SpA (demo)" [ref=e367] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e368] [cursor=pointer]
+              - cell "—" [ref=e369] [cursor=pointer]
+              - cell "—" [ref=e370] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01500 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e371] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e372] [cursor=pointer]
+              - cell "Sistema" [ref=e373] [cursor=pointer]
+              - cell "—" [ref=e374] [cursor=pointer]
+              - cell "Sistema" [ref=e375] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e376] [cursor=pointer]
+              - cell "QA-VOL-01500" [ref=e377] [cursor=pointer]:
+                - link "QA-VOL-01500" [ref=e378] [cursor=pointer]:
+                  - /url: /ordenes/6365
+              - cell "TecnoPlus SpA (demo)" [ref=e379] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e380] [cursor=pointer]
+              - cell "—" [ref=e381] [cursor=pointer]
+              - cell "—" [ref=e382] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01496 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e383] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e384] [cursor=pointer]
+              - cell "Sistema" [ref=e385] [cursor=pointer]
+              - cell "—" [ref=e386] [cursor=pointer]
+              - cell "Sistema" [ref=e387] [cursor=pointer]
+              - cell "Validada" [ref=e388] [cursor=pointer]
+              - cell "QA-VOL-01496" [ref=e389] [cursor=pointer]:
+                - link "QA-VOL-01496" [ref=e390] [cursor=pointer]:
+                  - /url: /ordenes/6361
+              - cell "TecnoPlus SpA (demo)" [ref=e391] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e392] [cursor=pointer]
+              - cell "—" [ref=e393] [cursor=pointer]
+              - cell "—" [ref=e394] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01496 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e395] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e396] [cursor=pointer]
+              - cell "Sistema" [ref=e397] [cursor=pointer]
+              - cell "—" [ref=e398] [cursor=pointer]
+              - cell "Sistema" [ref=e399] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e400] [cursor=pointer]
+              - cell "QA-VOL-01496" [ref=e401] [cursor=pointer]:
+                - link "QA-VOL-01496" [ref=e402] [cursor=pointer]:
+                  - /url: /ordenes/6361
+              - cell "TecnoPlus SpA (demo)" [ref=e403] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e404] [cursor=pointer]
+              - cell "—" [ref=e405] [cursor=pointer]
+              - cell "—" [ref=e406] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01498 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e407] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e408] [cursor=pointer]
+              - cell "Sistema" [ref=e409] [cursor=pointer]
+              - cell "—" [ref=e410] [cursor=pointer]
+              - cell "Sistema" [ref=e411] [cursor=pointer]
+              - cell "Validada" [ref=e412] [cursor=pointer]
+              - cell "QA-VOL-01498" [ref=e413] [cursor=pointer]:
+                - link "QA-VOL-01498" [ref=e414] [cursor=pointer]:
+                  - /url: /ordenes/6363
+              - cell "TecnoPlus SpA (demo)" [ref=e415] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e416] [cursor=pointer]
+              - cell "—" [ref=e417] [cursor=pointer]
+              - cell "—" [ref=e418] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01498 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e419] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e420] [cursor=pointer]
+              - cell "Sistema" [ref=e421] [cursor=pointer]
+              - cell "—" [ref=e422] [cursor=pointer]
+              - cell "Sistema" [ref=e423] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e424] [cursor=pointer]
+              - cell "QA-VOL-01498" [ref=e425] [cursor=pointer]:
+                - link "QA-VOL-01498" [ref=e426] [cursor=pointer]:
+                  - /url: /ordenes/6363
+              - cell "TecnoPlus SpA (demo)" [ref=e427] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e428] [cursor=pointer]
+              - cell "—" [ref=e429] [cursor=pointer]
+              - cell "—" [ref=e430] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01497 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e431] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e432] [cursor=pointer]
+              - cell "Sistema" [ref=e433] [cursor=pointer]
+              - cell "—" [ref=e434] [cursor=pointer]
+              - cell "Sistema" [ref=e435] [cursor=pointer]
+              - cell "Validada" [ref=e436] [cursor=pointer]
+              - cell "QA-VOL-01497" [ref=e437] [cursor=pointer]:
+                - link "QA-VOL-01497" [ref=e438] [cursor=pointer]:
+                  - /url: /ordenes/6362
+              - cell "TecnoPlus SpA (demo)" [ref=e439] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e440] [cursor=pointer]
+              - cell "—" [ref=e441] [cursor=pointer]
+              - cell "—" [ref=e442] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01497 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e443] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e444] [cursor=pointer]
+              - cell "Sistema" [ref=e445] [cursor=pointer]
+              - cell "—" [ref=e446] [cursor=pointer]
+              - cell "Sistema" [ref=e447] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e448] [cursor=pointer]
+              - cell "QA-VOL-01497" [ref=e449] [cursor=pointer]:
+                - link "QA-VOL-01497" [ref=e450] [cursor=pointer]:
+                  - /url: /ordenes/6362
+              - cell "TecnoPlus SpA (demo)" [ref=e451] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e452] [cursor=pointer]
+              - cell "—" [ref=e453] [cursor=pointer]
+              - cell "—" [ref=e454] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01481 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e455] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e456] [cursor=pointer]
+              - cell "Sistema" [ref=e457] [cursor=pointer]
+              - cell "—" [ref=e458] [cursor=pointer]
+              - cell "Sistema" [ref=e459] [cursor=pointer]
+              - cell "Validada" [ref=e460] [cursor=pointer]
+              - cell "QA-VOL-01481" [ref=e461] [cursor=pointer]:
+                - link "QA-VOL-01481" [ref=e462] [cursor=pointer]:
+                  - /url: /ordenes/6346
+              - cell "TecnoPlus SpA (demo)" [ref=e463] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e464] [cursor=pointer]
+              - cell "—" [ref=e465] [cursor=pointer]
+              - cell "—" [ref=e466] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01481 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e467] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e468] [cursor=pointer]
+              - cell "Sistema" [ref=e469] [cursor=pointer]
+              - cell "—" [ref=e470] [cursor=pointer]
+              - cell "Sistema" [ref=e471] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e472] [cursor=pointer]
+              - cell "QA-VOL-01481" [ref=e473] [cursor=pointer]:
+                - link "QA-VOL-01481" [ref=e474] [cursor=pointer]:
+                  - /url: /ordenes/6346
+              - cell "TecnoPlus SpA (demo)" [ref=e475] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e476] [cursor=pointer]
+              - cell "—" [ref=e477] [cursor=pointer]
+              - cell "—" [ref=e478] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01484 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e479] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e480] [cursor=pointer]
+              - cell "Sistema" [ref=e481] [cursor=pointer]
+              - cell "—" [ref=e482] [cursor=pointer]
+              - cell "Sistema" [ref=e483] [cursor=pointer]
+              - cell "Validada" [ref=e484] [cursor=pointer]
+              - cell "QA-VOL-01484" [ref=e485] [cursor=pointer]:
+                - link "QA-VOL-01484" [ref=e486] [cursor=pointer]:
+                  - /url: /ordenes/6349
+              - cell "TecnoPlus SpA (demo)" [ref=e487] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e488] [cursor=pointer]
+              - cell "—" [ref=e489] [cursor=pointer]
+              - cell "—" [ref=e490] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01484 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e491] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e492] [cursor=pointer]
+              - cell "Sistema" [ref=e493] [cursor=pointer]
+              - cell "—" [ref=e494] [cursor=pointer]
+              - cell "Sistema" [ref=e495] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e496] [cursor=pointer]
+              - cell "QA-VOL-01484" [ref=e497] [cursor=pointer]:
+                - link "QA-VOL-01484" [ref=e498] [cursor=pointer]:
+                  - /url: /ordenes/6349
+              - cell "TecnoPlus SpA (demo)" [ref=e499] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e500] [cursor=pointer]
+              - cell "—" [ref=e501] [cursor=pointer]
+              - cell "—" [ref=e502] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01483 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e503] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e504] [cursor=pointer]
+              - cell "Sistema" [ref=e505] [cursor=pointer]
+              - cell "—" [ref=e506] [cursor=pointer]
+              - cell "Sistema" [ref=e507] [cursor=pointer]
+              - cell "Validada" [ref=e508] [cursor=pointer]
+              - cell "QA-VOL-01483" [ref=e509] [cursor=pointer]:
+                - link "QA-VOL-01483" [ref=e510] [cursor=pointer]:
+                  - /url: /ordenes/6348
+              - cell "TecnoPlus SpA (demo)" [ref=e511] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e512] [cursor=pointer]
+              - cell "—" [ref=e513] [cursor=pointer]
+              - cell "—" [ref=e514] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01483 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e515] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e516] [cursor=pointer]
+              - cell "Sistema" [ref=e517] [cursor=pointer]
+              - cell "—" [ref=e518] [cursor=pointer]
+              - cell "Sistema" [ref=e519] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e520] [cursor=pointer]
+              - cell "QA-VOL-01483" [ref=e521] [cursor=pointer]:
+                - link "QA-VOL-01483" [ref=e522] [cursor=pointer]:
+                  - /url: /ordenes/6348
+              - cell "TecnoPlus SpA (demo)" [ref=e523] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e524] [cursor=pointer]
+              - cell "—" [ref=e525] [cursor=pointer]
+              - cell "—" [ref=e526] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01489 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e527] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e528] [cursor=pointer]
+              - cell "Sistema" [ref=e529] [cursor=pointer]
+              - cell "—" [ref=e530] [cursor=pointer]
+              - cell "Sistema" [ref=e531] [cursor=pointer]
+              - cell "Validada" [ref=e532] [cursor=pointer]
+              - cell "QA-VOL-01489" [ref=e533] [cursor=pointer]:
+                - link "QA-VOL-01489" [ref=e534] [cursor=pointer]:
+                  - /url: /ordenes/6354
+              - cell "TecnoPlus SpA (demo)" [ref=e535] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e536] [cursor=pointer]
+              - cell "—" [ref=e537] [cursor=pointer]
+              - cell "—" [ref=e538] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01489 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e539] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e540] [cursor=pointer]
+              - cell "Sistema" [ref=e541] [cursor=pointer]
+              - cell "—" [ref=e542] [cursor=pointer]
+              - cell "Sistema" [ref=e543] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e544] [cursor=pointer]
+              - cell "QA-VOL-01489" [ref=e545] [cursor=pointer]:
+                - link "QA-VOL-01489" [ref=e546] [cursor=pointer]:
+                  - /url: /ordenes/6354
+              - cell "TecnoPlus SpA (demo)" [ref=e547] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e548] [cursor=pointer]
+              - cell "—" [ref=e549] [cursor=pointer]
+              - cell "—" [ref=e550] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01487 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e551] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e552] [cursor=pointer]
+              - cell "Sistema" [ref=e553] [cursor=pointer]
+              - cell "—" [ref=e554] [cursor=pointer]
+              - cell "Sistema" [ref=e555] [cursor=pointer]
+              - cell "Validada" [ref=e556] [cursor=pointer]
+              - cell "QA-VOL-01487" [ref=e557] [cursor=pointer]:
+                - link "QA-VOL-01487" [ref=e558] [cursor=pointer]:
+                  - /url: /ordenes/6352
+              - cell "TecnoPlus SpA (demo)" [ref=e559] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e560] [cursor=pointer]
+              - cell "—" [ref=e561] [cursor=pointer]
+              - cell "—" [ref=e562] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01487 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e563] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e564] [cursor=pointer]
+              - cell "Sistema" [ref=e565] [cursor=pointer]
+              - cell "—" [ref=e566] [cursor=pointer]
+              - cell "Sistema" [ref=e567] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e568] [cursor=pointer]
+              - cell "QA-VOL-01487" [ref=e569] [cursor=pointer]:
+                - link "QA-VOL-01487" [ref=e570] [cursor=pointer]:
+                  - /url: /ordenes/6352
+              - cell "TecnoPlus SpA (demo)" [ref=e571] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e572] [cursor=pointer]
+              - cell "—" [ref=e573] [cursor=pointer]
+              - cell "—" [ref=e574] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01482 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e575] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e576] [cursor=pointer]
+              - cell "Sistema" [ref=e577] [cursor=pointer]
+              - cell "—" [ref=e578] [cursor=pointer]
+              - cell "Sistema" [ref=e579] [cursor=pointer]
+              - cell "Validada" [ref=e580] [cursor=pointer]
+              - cell "QA-VOL-01482" [ref=e581] [cursor=pointer]:
+                - link "QA-VOL-01482" [ref=e582] [cursor=pointer]:
+                  - /url: /ordenes/6347
+              - cell "TecnoPlus SpA (demo)" [ref=e583] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e584] [cursor=pointer]
+              - cell "—" [ref=e585] [cursor=pointer]
+              - cell "—" [ref=e586] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01482 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e587] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e588] [cursor=pointer]
+              - cell "Sistema" [ref=e589] [cursor=pointer]
+              - cell "—" [ref=e590] [cursor=pointer]
+              - cell "Sistema" [ref=e591] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e592] [cursor=pointer]
+              - cell "QA-VOL-01482" [ref=e593] [cursor=pointer]:
+                - link "QA-VOL-01482" [ref=e594] [cursor=pointer]:
+                  - /url: /ordenes/6347
+              - cell "TecnoPlus SpA (demo)" [ref=e595] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e596] [cursor=pointer]
+              - cell "—" [ref=e597] [cursor=pointer]
+              - cell "—" [ref=e598] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01490 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e599] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e600] [cursor=pointer]
+              - cell "Sistema" [ref=e601] [cursor=pointer]
+              - cell "—" [ref=e602] [cursor=pointer]
+              - cell "Sistema" [ref=e603] [cursor=pointer]
+              - cell "Validada" [ref=e604] [cursor=pointer]
+              - cell "QA-VOL-01490" [ref=e605] [cursor=pointer]:
+                - link "QA-VOL-01490" [ref=e606] [cursor=pointer]:
+                  - /url: /ordenes/6355
+              - cell "TecnoPlus SpA (demo)" [ref=e607] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e608] [cursor=pointer]
+              - cell "—" [ref=e609] [cursor=pointer]
+              - cell "—" [ref=e610] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01490 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e611] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e612] [cursor=pointer]
+              - cell "Sistema" [ref=e613] [cursor=pointer]
+              - cell "—" [ref=e614] [cursor=pointer]
+              - cell "Sistema" [ref=e615] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e616] [cursor=pointer]
+              - cell "QA-VOL-01490" [ref=e617] [cursor=pointer]:
+                - link "QA-VOL-01490" [ref=e618] [cursor=pointer]:
+                  - /url: /ordenes/6355
+              - cell "TecnoPlus SpA (demo)" [ref=e619] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e620] [cursor=pointer]
+              - cell "—" [ref=e621] [cursor=pointer]
+              - cell "—" [ref=e622] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01485 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e623] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e624] [cursor=pointer]
+              - cell "Sistema" [ref=e625] [cursor=pointer]
+              - cell "—" [ref=e626] [cursor=pointer]
+              - cell "Sistema" [ref=e627] [cursor=pointer]
+              - cell "Validada" [ref=e628] [cursor=pointer]
+              - cell "QA-VOL-01485" [ref=e629] [cursor=pointer]:
+                - link "QA-VOL-01485" [ref=e630] [cursor=pointer]:
+                  - /url: /ordenes/6350
+              - cell "TecnoPlus SpA (demo)" [ref=e631] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e632] [cursor=pointer]
+              - cell "—" [ref=e633] [cursor=pointer]
+              - cell "—" [ref=e634] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01485 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e635] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e636] [cursor=pointer]
+              - cell "Sistema" [ref=e637] [cursor=pointer]
+              - cell "—" [ref=e638] [cursor=pointer]
+              - cell "Sistema" [ref=e639] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e640] [cursor=pointer]
+              - cell "QA-VOL-01485" [ref=e641] [cursor=pointer]:
+                - link "QA-VOL-01485" [ref=e642] [cursor=pointer]:
+                  - /url: /ordenes/6350
+              - cell "TecnoPlus SpA (demo)" [ref=e643] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e644] [cursor=pointer]
+              - cell "—" [ref=e645] [cursor=pointer]
+              - cell "—" [ref=e646] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01488 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e647] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e648] [cursor=pointer]
+              - cell "Sistema" [ref=e649] [cursor=pointer]
+              - cell "—" [ref=e650] [cursor=pointer]
+              - cell "Sistema" [ref=e651] [cursor=pointer]
+              - cell "Validada" [ref=e652] [cursor=pointer]
+              - cell "QA-VOL-01488" [ref=e653] [cursor=pointer]:
+                - link "QA-VOL-01488" [ref=e654] [cursor=pointer]:
+                  - /url: /ordenes/6353
+              - cell "TecnoPlus SpA (demo)" [ref=e655] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e656] [cursor=pointer]
+              - cell "—" [ref=e657] [cursor=pointer]
+              - cell "—" [ref=e658] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01488 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e659] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e660] [cursor=pointer]
+              - cell "Sistema" [ref=e661] [cursor=pointer]
+              - cell "—" [ref=e662] [cursor=pointer]
+              - cell "Sistema" [ref=e663] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e664] [cursor=pointer]
+              - cell "QA-VOL-01488" [ref=e665] [cursor=pointer]:
+                - link "QA-VOL-01488" [ref=e666] [cursor=pointer]:
+                  - /url: /ordenes/6353
+              - cell "TecnoPlus SpA (demo)" [ref=e667] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e668] [cursor=pointer]
+              - cell "—" [ref=e669] [cursor=pointer]
+              - cell "—" [ref=e670] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01486 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e671] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e672] [cursor=pointer]
+              - cell "Sistema" [ref=e673] [cursor=pointer]
+              - cell "—" [ref=e674] [cursor=pointer]
+              - cell "Sistema" [ref=e675] [cursor=pointer]
+              - cell "Validada" [ref=e676] [cursor=pointer]
+              - cell "QA-VOL-01486" [ref=e677] [cursor=pointer]:
+                - link "QA-VOL-01486" [ref=e678] [cursor=pointer]:
+                  - /url: /ordenes/6351
+              - cell "TecnoPlus SpA (demo)" [ref=e679] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e680] [cursor=pointer]
+              - cell "—" [ref=e681] [cursor=pointer]
+              - cell "—" [ref=e682] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01486 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e683] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e684] [cursor=pointer]
+              - cell "Sistema" [ref=e685] [cursor=pointer]
+              - cell "—" [ref=e686] [cursor=pointer]
+              - cell "Sistema" [ref=e687] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e688] [cursor=pointer]
+              - cell "QA-VOL-01486" [ref=e689] [cursor=pointer]:
+                - link "QA-VOL-01486" [ref=e690] [cursor=pointer]:
+                  - /url: /ordenes/6351
+              - cell "TecnoPlus SpA (demo)" [ref=e691] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e692] [cursor=pointer]
+              - cell "—" [ref=e693] [cursor=pointer]
+              - cell "—" [ref=e694] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01475 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e695] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e696] [cursor=pointer]
+              - cell "Sistema" [ref=e697] [cursor=pointer]
+              - cell "—" [ref=e698] [cursor=pointer]
+              - cell "Sistema" [ref=e699] [cursor=pointer]
+              - cell "Validada" [ref=e700] [cursor=pointer]
+              - cell "QA-VOL-01475" [ref=e701] [cursor=pointer]:
+                - link "QA-VOL-01475" [ref=e702] [cursor=pointer]:
+                  - /url: /ordenes/6340
+              - cell "TecnoPlus SpA (demo)" [ref=e703] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e704] [cursor=pointer]
+              - cell "—" [ref=e705] [cursor=pointer]
+              - cell "—" [ref=e706] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01475 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e707] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e708] [cursor=pointer]
+              - cell "Sistema" [ref=e709] [cursor=pointer]
+              - cell "—" [ref=e710] [cursor=pointer]
+              - cell "Sistema" [ref=e711] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e712] [cursor=pointer]
+              - cell "QA-VOL-01475" [ref=e713] [cursor=pointer]:
+                - link "QA-VOL-01475" [ref=e714] [cursor=pointer]:
+                  - /url: /ordenes/6340
+              - cell "TecnoPlus SpA (demo)" [ref=e715] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e716] [cursor=pointer]
+              - cell "—" [ref=e717] [cursor=pointer]
+              - cell "—" [ref=e718] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01479 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e719] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e720] [cursor=pointer]
+              - cell "Sistema" [ref=e721] [cursor=pointer]
+              - cell "—" [ref=e722] [cursor=pointer]
+              - cell "Sistema" [ref=e723] [cursor=pointer]
+              - cell "Validada" [ref=e724] [cursor=pointer]
+              - cell "QA-VOL-01479" [ref=e725] [cursor=pointer]:
+                - link "QA-VOL-01479" [ref=e726] [cursor=pointer]:
+                  - /url: /ordenes/6344
+              - cell "TecnoPlus SpA (demo)" [ref=e727] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e728] [cursor=pointer]
+              - cell "—" [ref=e729] [cursor=pointer]
+              - cell "—" [ref=e730] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01479 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e731] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e732] [cursor=pointer]
+              - cell "Sistema" [ref=e733] [cursor=pointer]
+              - cell "—" [ref=e734] [cursor=pointer]
+              - cell "Sistema" [ref=e735] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e736] [cursor=pointer]
+              - cell "QA-VOL-01479" [ref=e737] [cursor=pointer]:
+                - link "QA-VOL-01479" [ref=e738] [cursor=pointer]:
+                  - /url: /ordenes/6344
+              - cell "TecnoPlus SpA (demo)" [ref=e739] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e740] [cursor=pointer]
+              - cell "—" [ref=e741] [cursor=pointer]
+              - cell "—" [ref=e742] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validada QA-VOL-01480 TecnoPlus SpA (demo) En validación → Validada — —" [ref=e743] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e744] [cursor=pointer]
+              - cell "Sistema" [ref=e745] [cursor=pointer]
+              - cell "—" [ref=e746] [cursor=pointer]
+              - cell "Sistema" [ref=e747] [cursor=pointer]
+              - cell "Validada" [ref=e748] [cursor=pointer]
+              - cell "QA-VOL-01480" [ref=e749] [cursor=pointer]:
+                - link "QA-VOL-01480" [ref=e750] [cursor=pointer]:
+                  - /url: /ordenes/6345
+              - cell "TecnoPlus SpA (demo)" [ref=e751] [cursor=pointer]
+              - cell "En validación → Validada" [ref=e752] [cursor=pointer]
+              - cell "—" [ref=e753] [cursor=pointer]
+              - cell "—" [ref=e754] [cursor=pointer]
+            - row "30/11/2026 23:52 hrs Sistema — Sistema Validación iniciada QA-VOL-01480 TecnoPlus SpA (demo) Pendiente → En validación — —" [ref=e755] [cursor=pointer]:
+              - cell "30/11/2026 23:52 hrs" [ref=e756] [cursor=pointer]
+              - cell "Sistema" [ref=e757] [cursor=pointer]
+              - cell "—" [ref=e758] [cursor=pointer]
+              - cell "Sistema" [ref=e759] [cursor=pointer]
+              - cell "Validación iniciada" [ref=e760] [cursor=pointer]
+              - cell "QA-VOL-01480" [ref=e761] [cursor=pointer]:
+                - link "QA-VOL-01480" [ref=e762] [cursor=pointer]:
+                  - /url: /ordenes/6345
+              - cell "TecnoPlus SpA (demo)" [ref=e763] [cursor=pointer]
+              - cell "Pendiente → En validación" [ref=e764] [cursor=pointer]
+              - cell "—" [ref=e765] [cursor=pointer]
+              - cell "—" [ref=e766] [cursor=pointer]
+        - generic [ref=e767]:
+          - generic [ref=e768]: 4804 acciones
+          - generic [ref=e769]:
+            - text: Por página
+            - combobox "Por página" [ref=e770]:
+              - option "20"
+              - option "50" [selected]
+              - option "100"
+          - button "Anterior" [disabled] [ref=e771]
+          - button "Siguiente" [ref=e772] [cursor=pointer]
+```

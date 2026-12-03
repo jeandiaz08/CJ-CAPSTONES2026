@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:211:5 › M indicador de Next.js ausente y navegación de Órdenes (34.0s)
+
+  1 passed (36.1s)

@@ -1,0 +1,8 @@
+CONTROL con go.mod original:
+github.com/jackc/pgx/v5 v5.7.5
+=== RUN   TestPackageCountAndManifest
+    packages_test.go:65: seed must include empty packages and manifests
+--- FAIL: TestPackageCountAndManifest (0.09s)
+FAIL
+FAIL	github.com/nexuswst/orders-service/internal/adapters/outbound/postgres	0.097s
+FAIL

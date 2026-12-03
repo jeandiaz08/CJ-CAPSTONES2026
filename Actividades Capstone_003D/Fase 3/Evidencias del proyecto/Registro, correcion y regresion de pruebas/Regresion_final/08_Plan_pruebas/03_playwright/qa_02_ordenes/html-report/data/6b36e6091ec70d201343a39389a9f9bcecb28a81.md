@@ -1,0 +1,299 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8] [cursor=pointer]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary "Menú principal" [ref=e13]:
+      - generic [ref=e14]:
+        - img "NexusWST" [ref=e16]
+        - generic [ref=e17]:
+          - strong [ref=e18]: WeStorage
+          - generic [ref=e19]: NexusWST
+        - button "Colapsar menú" [ref=e20] [cursor=pointer]:
+          - img [ref=e21] [cursor=pointer]
+      - navigation [ref=e23]:
+        - link "Home" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img [ref=e26] [cursor=pointer]
+          - generic [ref=e29] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e31]:
+          - img [ref=e32]
+          - generic [ref=e35]: Dashboard
+        - button "Órdenes" [ref=e37]:
+          - img [ref=e38]
+          - generic [ref=e41]: Órdenes
+          - img [ref=e42]
+        - button "Inventario" [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e56]: Inventario
+          - img [ref=e57]
+        - link "Productos" [ref=e60] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e61] [cursor=pointer]
+          - generic [ref=e66] [cursor=pointer]: Productos
+        - link "Facturación" [disabled] [ref=e68]:
+          - img [ref=e69]
+          - generic [ref=e71]: Facturación
+        - button "Clientes" [ref=e73]:
+          - img [ref=e74]
+          - generic [ref=e79]: Clientes
+          - img [ref=e80]
+        - link "Ayuda" [disabled] [ref=e83]:
+          - img [ref=e84]
+          - generic [ref=e87]: Ayuda
+      - button "Menú de usuario" [ref=e89] [cursor=pointer]:
+        - img [ref=e91] [cursor=pointer]
+        - generic [ref=e94] [cursor=pointer]:
+          - strong [ref=e95] [cursor=pointer]: Cliente Demo Uno
+          - generic [ref=e96] [cursor=pointer]: Cliente
+        - img [ref=e97] [cursor=pointer]
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - heading "Órdenes" [level=1] [ref=e104]
+        - generic [ref=e105]:
+          - status [ref=e106]: ● En vivo
+          - button "Notificaciones" [ref=e108] [cursor=pointer]:
+            - img [ref=e109] [cursor=pointer]
+      - navigation "Vistas de órdenes" [ref=e112]:
+        - link "Listado" [ref=e113] [cursor=pointer]:
+          - /url: /ordenes/todas/listado
+      - generic [ref=e114]:
+        - button "Pendiente 1" [ref=e115] [cursor=pointer]:
+          - generic [ref=e116] [cursor=pointer]: Pendiente
+          - generic [ref=e117] [cursor=pointer]:
+            - strong [ref=e118] [cursor=pointer]: "1"
+            - img [ref=e119] [cursor=pointer]
+        - button "En preparación 0" [ref=e123] [cursor=pointer]:
+          - generic [ref=e124] [cursor=pointer]: En preparación
+          - generic [ref=e125] [cursor=pointer]:
+            - strong [ref=e126] [cursor=pointer]: "0"
+            - img [ref=e127] [cursor=pointer]
+        - button "En empaque 0" [ref=e131] [cursor=pointer]:
+          - generic [ref=e132] [cursor=pointer]: En empaque
+          - generic [ref=e133] [cursor=pointer]:
+            - strong [ref=e134] [cursor=pointer]: "0"
+            - img [ref=e135] [cursor=pointer]
+        - button "Lista para retiro 0" [ref=e139] [cursor=pointer]:
+          - generic [ref=e140] [cursor=pointer]: Lista para retiro
+          - generic [ref=e141] [cursor=pointer]:
+            - strong [ref=e142] [cursor=pointer]: "0"
+            - img [ref=e143] [cursor=pointer]
+        - button "Incidencias 1" [ref=e146] [cursor=pointer]:
+          - generic [ref=e147] [cursor=pointer]: Incidencias
+          - generic [ref=e148] [cursor=pointer]:
+            - strong [ref=e149] [cursor=pointer]: "1"
+            - img [ref=e150] [cursor=pointer]
+      - generic [ref=e152]:
+        - generic [ref=e153]:
+          - generic [ref=e154]: Buscar n° de orden
+          - textbox "Buscar n° de orden" [ref=e155]
+        - button "Filtros" [ref=e156] [cursor=pointer]:
+          - img [ref=e157] [cursor=pointer]
+          - text: Filtros
+        - button "Limpiar filtros" [ref=e159] [cursor=pointer]:
+          - img [ref=e160] [cursor=pointer]
+          - text: Limpiar filtros
+        - button "Excel acciones" [ref=e165] [cursor=pointer]:
+          - img [ref=e166] [cursor=pointer]
+          - text: Excel acciones
+        - button "Nueva orden" [ref=e169] [cursor=pointer]:
+          - img [ref=e170] [cursor=pointer]
+          - text: Nueva orden
+        - button "Acciones" [disabled] [ref=e173]:
+          - img [ref=e174]
+          - text: Acciones
+      - generic [ref=e178]:
+        - region "Listado de órdenes" [ref=e179]:
+          - table [ref=e181]:
+            - rowgroup [ref=e182]:
+              - row "Seleccionar todas las órdenes de la página N° orden Cliente Origen Courier Bultos Estado Fecha" [ref=e183]:
+                - cell "Seleccionar todas las órdenes de la página" [ref=e184]:
+                  - checkbox "Seleccionar todas las órdenes de la página" [ref=e185] [cursor=pointer]
+                - cell "N° orden" [ref=e186]
+                - cell "Cliente" [ref=e187]
+                - cell "Origen" [ref=e188]
+                - cell "Courier" [ref=e189]
+                - cell "Bultos" [ref=e190]
+                - cell "Estado" [ref=e191]
+                - cell "Fecha" [ref=e192]
+            - rowgroup [ref=e193]:
+              - row "Seleccionar orden 6371 Ver detalle de orden 6371 Empresa Demo Uno SpA Carga masiva BlueExpress 0 Incidencia 01/12/2026 23:28 hrs" [ref=e194] [cursor=pointer]:
+                - cell "Seleccionar orden 6371" [ref=e195] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6371" [ref=e196] [cursor=pointer]
+                - cell "Ver detalle de orden 6371" [ref=e197] [cursor=pointer]:
+                  - button "Ver detalle de orden 6371" [ref=e200] [cursor=pointer]: QA-ING30-12012305-5
+                - cell "Empresa Demo Uno SpA" [ref=e201] [cursor=pointer]
+                - cell "Carga masiva" [ref=e203] [cursor=pointer]
+                - cell "BlueExpress" [ref=e204] [cursor=pointer]
+                - cell "0" [ref=e205] [cursor=pointer]
+                - cell "Incidencia" [ref=e206] [cursor=pointer]:
+                  - generic [ref=e207] [cursor=pointer]: Incidencia
+                - cell "01/12/2026 23:28 hrs" [ref=e208] [cursor=pointer]
+              - row "Seleccionar orden 6370 Ver detalle de orden 6370 Empresa Demo Uno SpA Carga masiva ChileExpress 0 Validada 01/12/2026 23:28 hrs" [ref=e209] [cursor=pointer]:
+                - cell "Seleccionar orden 6370" [ref=e210] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6370" [ref=e211] [cursor=pointer]
+                - cell "Ver detalle de orden 6370" [ref=e212] [cursor=pointer]:
+                  - button "Ver detalle de orden 6370" [ref=e215] [cursor=pointer]: QA-ING30-12012305-3
+                - cell "Empresa Demo Uno SpA" [ref=e216] [cursor=pointer]
+                - cell "Carga masiva" [ref=e218] [cursor=pointer]
+                - cell "ChileExpress" [ref=e219] [cursor=pointer]
+                - cell "0" [ref=e220] [cursor=pointer]
+                - cell "Validada" [ref=e221] [cursor=pointer]:
+                  - generic [ref=e222] [cursor=pointer]: Validada
+                - cell "01/12/2026 23:28 hrs" [ref=e223] [cursor=pointer]
+              - row "Seleccionar orden 6369 Ver detalle de orden 6369 Empresa Demo Uno SpA Carga masiva Starken 0 Validada 01/12/2026 23:28 hrs" [ref=e224] [cursor=pointer]:
+                - cell "Seleccionar orden 6369" [ref=e225] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6369" [ref=e226] [cursor=pointer]
+                - cell "Ver detalle de orden 6369" [ref=e227] [cursor=pointer]:
+                  - button "Ver detalle de orden 6369" [ref=e230] [cursor=pointer]: QA-ING30-12012305-2
+                - cell "Empresa Demo Uno SpA" [ref=e231] [cursor=pointer]
+                - cell "Carga masiva" [ref=e233] [cursor=pointer]
+                - cell "Starken" [ref=e234] [cursor=pointer]
+                - cell "0" [ref=e235] [cursor=pointer]
+                - cell "Validada" [ref=e236] [cursor=pointer]:
+                  - generic [ref=e237] [cursor=pointer]: Validada
+                - cell "01/12/2026 23:28 hrs" [ref=e238] [cursor=pointer]
+              - row "Seleccionar orden 6368 Ver detalle de orden 6368 Empresa Demo Uno SpA Carga masiva BlueExpress 0 Validada 01/12/2026 23:28 hrs" [ref=e239] [cursor=pointer]:
+                - cell "Seleccionar orden 6368" [ref=e240] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6368" [ref=e241] [cursor=pointer]
+                - cell "Ver detalle de orden 6368" [ref=e242] [cursor=pointer]:
+                  - button "Ver detalle de orden 6368" [ref=e245] [cursor=pointer]: QA-ING30-12012305-1
+                - cell "Empresa Demo Uno SpA" [ref=e246] [cursor=pointer]
+                - cell "Carga masiva" [ref=e248] [cursor=pointer]
+                - cell "BlueExpress" [ref=e249] [cursor=pointer]
+                - cell "0" [ref=e250] [cursor=pointer]
+                - cell "Validada" [ref=e251] [cursor=pointer]:
+                  - generic [ref=e252] [cursor=pointer]: Validada
+                - cell "01/12/2026 23:28 hrs" [ref=e253] [cursor=pointer]
+              - row "Seleccionar orden 6367 Ver detalle de orden 6367 Empresa Demo Uno SpA Orden manual BlueExpress 0 Validada 01/12/2026 23:28 hrs" [ref=e254] [cursor=pointer]:
+                - cell "Seleccionar orden 6367" [ref=e255] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 6367" [ref=e256] [cursor=pointer]
+                - cell "Ver detalle de orden 6367" [ref=e257] [cursor=pointer]:
+                  - button "Ver detalle de orden 6367" [ref=e260] [cursor=pointer]: NX-261201-2E7FEF99
+                - cell "Empresa Demo Uno SpA" [ref=e261] [cursor=pointer]
+                - cell "Orden manual" [ref=e263] [cursor=pointer]
+                - cell "BlueExpress" [ref=e264] [cursor=pointer]
+                - cell "0" [ref=e265] [cursor=pointer]
+                - cell "Validada" [ref=e266] [cursor=pointer]:
+                  - generic [ref=e267] [cursor=pointer]: Validada
+                - cell "01/12/2026 23:28 hrs" [ref=e268] [cursor=pointer]
+              - row "Seleccionar orden 4765 Ver detalle de orden 4765 Empresa Demo Uno SpA Orden manual Starken 1 Entregada al courier 16/11/2026 15:16 hrs" [ref=e269] [cursor=pointer]:
+                - cell "Seleccionar orden 4765" [ref=e270] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 4765" [ref=e271] [cursor=pointer]
+                - cell "Ver detalle de orden 4765" [ref=e272] [cursor=pointer]:
+                  - button "Ver detalle de orden 4765" [ref=e275] [cursor=pointer]: "30003"
+                - cell "Empresa Demo Uno SpA" [ref=e276] [cursor=pointer]
+                - cell "Orden manual" [ref=e278] [cursor=pointer]
+                - cell "Starken" [ref=e279] [cursor=pointer]
+                - cell "1" [ref=e280] [cursor=pointer]
+                - cell "Entregada al courier" [ref=e281] [cursor=pointer]:
+                  - generic [ref=e282] [cursor=pointer]: Entregada al courier
+                - cell "16/11/2026 15:16 hrs" [ref=e283] [cursor=pointer]
+              - row "Seleccionar orden 4764 Ver detalle de orden 4764 Empresa Demo Uno SpA Orden manual BlueExpress 0 En validación 17/11/2026 16:31 hrs" [ref=e284] [cursor=pointer]:
+                - cell "Seleccionar orden 4764" [ref=e285] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 4764" [ref=e286] [cursor=pointer]
+                - cell "Ver detalle de orden 4764" [ref=e287] [cursor=pointer]:
+                  - button "Ver detalle de orden 4764" [ref=e290] [cursor=pointer]: "30002"
+                - cell "Empresa Demo Uno SpA" [ref=e291] [cursor=pointer]
+                - cell "Orden manual" [ref=e293] [cursor=pointer]
+                - cell "BlueExpress" [ref=e294] [cursor=pointer]
+                - cell "0" [ref=e295] [cursor=pointer]
+                - cell "En validación" [ref=e296] [cursor=pointer]:
+                  - generic [ref=e297] [cursor=pointer]: En validación
+                - cell "17/11/2026 16:31 hrs" [ref=e298] [cursor=pointer]
+              - row "Seleccionar orden 4763 Ver detalle de orden 4763 Empresa Demo Uno SpA Orden manual Starken 0 Pendiente 17/11/2026 16:46 hrs" [ref=e299] [cursor=pointer]:
+                - cell "Seleccionar orden 4763" [ref=e300] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 4763" [ref=e301] [cursor=pointer]
+                - cell "Ver detalle de orden 4763" [ref=e302] [cursor=pointer]:
+                  - button "Ver detalle de orden 4763" [ref=e305] [cursor=pointer]: "30001"
+                - cell "Empresa Demo Uno SpA" [ref=e306] [cursor=pointer]
+                - cell "Orden manual" [ref=e308] [cursor=pointer]
+                - cell "Starken" [ref=e309] [cursor=pointer]
+                - cell "0" [ref=e310] [cursor=pointer]
+                - cell "Pendiente" [ref=e311] [cursor=pointer]:
+                  - generic [ref=e312] [cursor=pointer]: Pendiente
+                - cell "17/11/2026 16:46 hrs" [ref=e313] [cursor=pointer]
+          - generic [ref=e314]:
+            - generic [ref=e315]: 8 órdenes · 0 seleccionadas
+            - generic [ref=e316]:
+              - text: Por página
+              - combobox "Por página" [ref=e317]:
+                - option "20" [selected]
+                - option "50"
+                - option "100"
+            - button "Anterior" [disabled] [ref=e318]
+            - button "Siguiente" [disabled] [ref=e319]
+        - complementary [ref=e320]:
+          - paragraph [ref=e321]: Selecciona una orden para ver su detalle
+  - dialog "Exportar por filtros" [ref=e323]:
+    - generic [ref=e324]:
+      - heading "Exportar por filtros" [level=2] [ref=e325]
+      - button "Cerrar" [ref=e326] [cursor=pointer]:
+        - img [ref=e327] [cursor=pointer]
+    - generic [ref=e330]:
+      - generic [ref=e332]:
+        - paragraph [ref=e333]: Se exportan hasta 10.000 filas. Si el filtro entrega más, acota las fechas o el estado.
+        - generic [ref=e334]:
+          - generic [ref=e335]:
+            - generic [ref=e336]: Desde *
+            - textbox "Desde *" [ref=e337]
+          - generic [ref=e338]:
+            - generic [ref=e339]: Hasta *
+            - textbox "Hasta *" [ref=e340]
+        - alert [ref=e341]: Indica el rango de fechas.
+        - generic [ref=e342]:
+          - generic [ref=e343]: Courier
+          - combobox "Courier" [ref=e344]:
+            - option "Todos" [selected]
+            - option "BlueExpress"
+            - option "ChileExpress"
+            - option "Mercado Envíos"
+            - option "Recíbelo"
+            - option "Starken"
+        - group "Estado" [ref=e345]:
+          - generic [ref=e346]: Estado
+          - generic [ref=e347] [cursor=pointer]:
+            - checkbox "Pendiente" [ref=e348]
+            - text: Pendiente
+          - generic [ref=e349] [cursor=pointer]:
+            - checkbox "En validación" [ref=e350]
+            - text: En validación
+          - generic [ref=e351] [cursor=pointer]:
+            - checkbox "Validada" [ref=e352]
+            - text: Validada
+          - generic [ref=e353] [cursor=pointer]:
+            - checkbox "En preparación" [ref=e354]
+            - text: En preparación
+          - generic [ref=e355] [cursor=pointer]:
+            - checkbox "Preparada" [ref=e356]
+            - text: Preparada
+          - generic [ref=e357] [cursor=pointer]:
+            - checkbox "En empaque" [ref=e358]
+            - text: En empaque
+          - generic [ref=e359] [cursor=pointer]:
+            - checkbox "Lista para retiro" [ref=e360]
+            - text: Lista para retiro
+          - generic [ref=e361] [cursor=pointer]:
+            - checkbox "Entregada al courier" [ref=e362]
+            - text: Entregada al courier
+          - generic [ref=e363] [cursor=pointer]:
+            - checkbox "Incidencia" [ref=e364]
+            - text: Incidencia
+          - generic [ref=e365] [cursor=pointer]:
+            - checkbox "Anulada" [ref=e366]
+            - text: Anulada
+        - group "Formato" [ref=e367]:
+          - generic [ref=e368]: Formato
+          - generic [ref=e369] [cursor=pointer]:
+            - radio "xlsx" [checked] [ref=e370]
+            - text: xlsx
+          - generic [ref=e371] [cursor=pointer]:
+            - radio "csv" [ref=e372]
+            - text: csv
+      - generic [ref=e373]:
+        - button "Cerrar" [ref=e374] [cursor=pointer]
+        - button "Exportar" [active] [ref=e375] [cursor=pointer]
+```

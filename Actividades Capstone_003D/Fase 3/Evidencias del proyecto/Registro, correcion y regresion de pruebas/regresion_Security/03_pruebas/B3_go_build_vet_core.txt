@@ -1,0 +1,7 @@
+go version go1.26.11 linux/amd64
+BUILD_OK
+VET_OK
+github.com/jackc/pgx/v5 v5.9.2
+golang.org/x/text v0.41.0
+golang.org/x/sync v0.22.0
+go: module golang.org/x/crypto: not a known dependency

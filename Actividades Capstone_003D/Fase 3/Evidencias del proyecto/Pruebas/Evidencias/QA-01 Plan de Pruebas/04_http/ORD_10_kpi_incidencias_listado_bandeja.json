@@ -1,0 +1,663 @@
+{
+  "at": "2026-12-02T03:09:24.251Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders?status=incident&limit=50"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6377,
+          "companyId": 900050,
+          "externalRef": "NX-261201-60D8BE7B",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA ADM_50",
+          "addressLine": "Av. Matta 100",
+          "commune": "Santiago",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validating",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "La empresa está deshabilitada: no se aceptan órdenes nuevas",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "QA-ART-2612020251",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:54:07.227683-03:00",
+          "updatedAt": "2026-12-01T23:54:07.817248-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6374,
+          "companyId": 1,
+          "externalRef": "NX-261201-7D307A62",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA VAL_30 Invas caido",
+          "addressLine": "Av. Matta 100",
+          "commune": "Santiago",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validating",
+          "incidentKind": "invas",
+          "incidentLabel": "Invas no responde",
+          "priority": false,
+          "note": "Invas no respondió tras 5 intentos: [SIMULADO] Invas no responde",
+          "validationAttempts": 4,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-002",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:47:52.2526-03:00",
+          "updatedAt": "2026-12-01T23:50:30.775521-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6373,
+          "companyId": 1,
+          "externalRef": "NX-261201-F6466D95",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA VAL_20",
+          "addressLine": "Av. Matta 100",
+          "commune": "Comuna Inexistente QA",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validating",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "Comuna «Comuna Inexistente QA» no reconocida. Corrige la comuna del destino",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:39:52.743993-03:00",
+          "updatedAt": "2026-12-01T23:39:54.057064-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6371,
+          "companyId": 1,
+          "externalRef": "QA-ING30-12012305-5",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Sku Inexistente QA",
+          "addressLine": "Av. Grecia 200",
+          "commune": "Ñuñoa",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "QA ING_30 inválida: SKU inexistente",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validating",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "Productos inexistentes o inactivos en el catálogo del cliente: NO-EXISTE-999. Corrige el SKU o crea el producto",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "NO-EXISTE-999",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:28:37.026711-03:00",
+          "updatedAt": "2026-12-01T23:28:38.07322-03:00"
+        },
+        {
+          "packagesCount": 1,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 4760,
+          "companyId": 900001,
+          "externalRef": "20010",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "Emilia Paredes",
+          "recipientPhone": "+56912340010",
+          "recipientEmail": "emilia.paredes@correo.cl",
+          "addressLine": "Av. Recoleta 1450",
+          "commune": "Recoleta",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "packing",
+          "incidentKind": "diferencia_empaque",
+          "incidentLabel": "Diferencia en preparación o empaque",
+          "priority": false,
+          "waveId": "OLA-AO-10",
+          "wmsRef": "INV-20010",
+          "note": "Falta 1 unidad de AO-1002 al verificar",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "AO-1001",
+              "quantity": 1
+            },
+            {
+              "sku": "AO-1002",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-11-17T14:16:51.266824-03:00",
+          "updatedAt": "2026-11-17T17:08:51.266824-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 4756,
+          "companyId": 900001,
+          "externalRef": "20006",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "Josefa Vargas",
+          "recipientPhone": "+56912340006",
+          "recipientEmail": "josefa.vargas@correo.cl",
+          "addressLine": "Av. La Florida 9100",
+          "commune": "La Florida",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "picked",
+          "incidentKind": "otro",
+          "incidentLabel": "Otro",
+          "priority": false,
+          "waveId": "OLA-AO-06",
+          "wmsRef": "INV-20006",
+          "note": "Otro: Producto dañado en bodega (demo)",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 2,
+          "items": [
+            {
+              "sku": "AO-1005",
+              "quantity": 1
+            },
+            {
+              "sku": "AO-1003",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-11-17T13:01:51.266824-03:00",
+          "updatedAt": "2026-11-17T17:21:06.305902-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 4755,
+          "companyId": 900001,
+          "externalRef": "20005",
+          "channel": "mercadolibre",
+          "source": "webhook",
+          "courier": "blueexpress",
+          "recipientName": "Ignacio Torres",
+          "recipientPhone": "+56912340005",
+          "recipientEmail": "ignacio.torres@correo.cl",
+          "addressLine": "Gran Avenida 4820",
+          "commune": "San Miguel",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "picked",
+          "incidentKind": "otro",
+          "incidentLabel": "Otro",
+          "priority": false,
+          "waveId": "OLA-AO-05",
+          "wmsRef": "INV-20005",
+          "note": "Otro: Prueba de campana",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 2,
+          "items": [
+            {
+              "sku": "AO-1001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-11-17T13:16:51.266824-03:00",
+          "updatedAt": "2026-12-01T23:11:09.621879-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 4741,
+          "companyId": 900001,
+          "externalRef": "48257769236",
+          "channel": "shopify",
+          "source": "webhook",
+          "courier": "chilexpress",
+          "recipientName": "Antonia Pérez",
+          "recipientPhone": "+56912349236",
+          "recipientEmail": "antonia@correo.cl",
+          "addressLine": "Vicuña Mackenna 7110",
+          "commune": "La Florida",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "picking",
+          "incidentKind": "cancelacion",
+          "incidentLabel": "Cancelación por confirmar en Invas",
+          "priority": false,
+          "waveId": "OLA-ML-236",
+          "wmsRef": "INV-769236",
+          "note": "Cliente pidió cancelar con la orden en preparación",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "AO-1001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-11-17T09:28:51.266824-03:00",
+          "updatedAt": "2026-11-17T09:28:51.266824-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "invas_agotado",
+          "id": 4740,
+          "companyId": 900045,
+          "externalRef": "48257769235",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "Benjamín Silva",
+          "recipientPhone": "+56912349235",
+          "recipientEmail": "benjamín@correo.cl",
+          "addressLine": "Av. Pajaritos 2010",
+          "commune": "Maipú",
+          "regionCode": "RM",
+          "dispatchType": "express",
+          "warehouse": "lo espejo",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validated",
+          "incidentKind": "invas",
+          "incidentLabel": "Invas no responde",
+          "priority": false,
+          "waveId": "OLA-ST",
+          "note": "Invas no respondió tras 5 intentos",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "TP-3006",
+              "quantity": 3
+            },
+            {
+              "sku": "TP-3001",
+              "quantity": 1
+            },
+            {
+              "sku": "TP-3002",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-11-17T09:31:51.266824-03:00",
+          "updatedAt": "2026-11-17T09:31:51.266824-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 4739,
+          "companyId": 900044,
+          "externalRef": "48257769234",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Fernanda Díaz",
+          "recipientPhone": "+56912349234",
+          "recipientEmail": "fernanda@correo.cl",
+          "addressLine": "Irarrázaval 3450",
+          "commune": "Ñuñoa",
+          "regionCode": "RM",
+          "dispatchType": "retiro_oficina",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "pending",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "Dirección incompleta: falta número",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 1,
+          "items": [
+            {
+              "sku": "CB-2005",
+              "quantity": 2
+            },
+            {
+              "sku": "CB-2006",
+              "quantity": 3
+            }
+          ],
+          "createdAt": "2026-11-17T09:34:51.266824-03:00",
+          "updatedAt": "2026-11-17T09:34:51.266824-03:00"
+        },
+        {
+          "packagesCount": 1,
+          "label": {
+            "strategy": "office",
+            "status": "office"
+          },
+          "courierMaxPackages": 1,
+          "assignmentSituation": null,
+          "id": 4738,
+          "companyId": 900001,
+          "externalRef": "48257769233",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "recibelo",
+          "recipientName": "Matías González",
+          "recipientPhone": "+56912349233",
+          "recipientEmail": "matías@correo.cl",
+          "addressLine": "Av. Providencia 1208",
+          "commune": "Providencia",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "packing",
+          "incidentKind": "diferencia_empaque",
+          "incidentLabel": "Diferencia en preparación o empaque",
+          "priority": false,
+          "waveId": "OLA-AM-233",
+          "wmsRef": "INV-769233",
+          "note": "Falta 1 unidad de AO-1002 al verificar",
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "AO-1004",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-11-17T09:37:51.266824-03:00",
+          "updatedAt": "2026-11-17T09:37:51.266824-03:00"
+        },
+        {
+          "packagesCount": 1,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 4737,
+          "companyId": 900045,
+          "externalRef": "48257769232",
+          "channel": "mercadolibre",
+          "source": "webhook",
+          "courier": "mercadoenvios",
+          "courierCode": "OW257769232",
+          "recipientName": "Valentina Rojas",
+          "recipientPhone": "+56912349232",
+          "recipientEmail": "valentina@correo.cl",
+          "addressLine": "Av. Los Militares 5225",
+          "commune": "Las Condes",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "ready_pickup",
+          "incidentKind": "courier_cobertura",
+          "incidentLabel": "Courier sin cobertura",
+          "priority": false,
+          "waveId": "OLA-ML-232",
+          "wmsRef": "INV-769232",
+          "note": "Courier no llega a la dirección",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "TP-3003",
+              "quantity": 3
+            },
+            {
+              "sku": "TP-3004",
+              "quantity": 1
+            },
+            {
+              "sku": "TP-3005",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-11-17T09:40:51.266824-03:00",
+          "updatedAt": "2026-11-17T09:40:51.266824-03:00"
+        },
+        {
+          "packagesCount": 1,
+          "label": {
+            "strategy": "api",
+            "status": "ready",
+            "trackingCode": "OW257769226",
+            "documentId": 949,
+            "downloadPath": "/v1/orders/4731/documents/949/download"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 4731,
+          "companyId": 900045,
+          "externalRef": "48257769226",
+          "channel": "mercadolibre",
+          "source": "webhook",
+          "courier": "mercadoenvios",
+          "courierCode": "OW257769226",
+          "recipientName": "Antonia Pérez",
+          "recipientPhone": "+56912349226",
+          "recipientEmail": "antonia@correo.cl",
+          "addressLine": "Irarrázaval 3450",
+          "commune": "Ñuñoa",
+          "regionCode": "RM",
+          "dispatchType": "retiro_oficina",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "ready_pickup",
+          "incidentKind": "courier_cobertura",
+          "incidentLabel": "Courier sin cobertura",
+          "priority": false,
+          "waveId": "OLA-ML-226",
+          "wmsRef": "INV-769226",
+          "note": "Courier sin cobertura: Bulto NX-4731-1: QA RET_80: el courier no tiene cobertura en la comuna",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": false,
+          "version": 2,
+          "items": [
+            {
+              "sku": "TP-3003",
+              "quantity": 3
+            },
+            {
+              "sku": "TP-3004",
+              "quantity": 1
+            },
+            {
+              "sku": "TP-3005",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-11-17T08:58:51.266824-03:00",
+          "updatedAt": "2026-12-01T23:47:21.50817-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 4725,
+          "companyId": 900045,
+          "externalRef": "48257769220",
+          "channel": "mercadolibre",
+          "source": "webhook",
+          "courier": "mercadoenvios",
+          "recipientName": "Camila Soto",
+          "recipientPhone": "+56912349220",
+          "recipientEmail": "camila@correo.cl",
+          "addressLine": "Vicuña Mackenna 7110",
+          "commune": "La Florida",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "lo espejo",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "packing",
+          "incidentKind": "diferencia_empaque",
+          "incidentLabel": "Diferencia en preparación o empaque",
+          "priority": false,
+          "waveId": "OLA-ML-220",
+          "wmsRef": "INV-769220",
+          "note": "Diferencia en preparación o empaque: QA EMP_60: falta 1 unidad en la ubicación",
+          "validationAttempts": 0,
+          "claimedAt": "2026-12-01T23:40:29.54342-03:00",
+          "editable": false,
+          "itemsEditable": false,
+          "version": 3,
+          "items": [
+            {
+              "sku": "TP-3003",
+              "quantity": 3
+            },
+            {
+              "sku": "TP-3004",
+              "quantity": 1
+            },
+            {
+              "sku": "TP-3005",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-11-17T11:16:51.266824-03:00",
+          "updatedAt": "2026-12-01T23:40:31.33004-03:00"
+        }
+      ],
+      "limit": 50,
+      "offset": 0,
+      "total": 14
+    }
+  }
+}

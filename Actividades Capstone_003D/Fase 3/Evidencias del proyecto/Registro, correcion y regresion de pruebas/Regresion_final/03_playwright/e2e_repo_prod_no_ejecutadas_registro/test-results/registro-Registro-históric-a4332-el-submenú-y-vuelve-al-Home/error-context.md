@@ -1,0 +1,264 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - alert [ref=e2]
+  - generic [ref=e3]:
+    - complementary "Menú principal" [ref=e4]:
+      - generic [ref=e5]:
+        - img "NexusWST" [ref=e7]
+        - generic [ref=e8]:
+          - strong [ref=e9]: WeStorage
+          - generic [ref=e10]: NexusWST
+        - button "Cerrar menú" [ref=e11] [cursor=pointer]:
+          - img [ref=e12] [cursor=pointer]
+      - navigation [ref=e14]:
+        - link "Home" [ref=e16] [cursor=pointer]:
+          - /url: /
+          - img [ref=e17] [cursor=pointer]
+          - generic [ref=e20] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e22]:
+          - img [ref=e23]
+          - generic [ref=e26]: Dashboard
+        - button "Órdenes" [ref=e28]:
+          - img [ref=e29]
+          - generic [ref=e32]: Órdenes
+          - img [ref=e33]
+        - button "Inventario" [ref=e36]:
+          - img [ref=e37]
+          - generic [ref=e47]: Inventario
+          - img [ref=e48]
+        - link "Recepciones" [disabled] [ref=e51]:
+          - img [ref=e52]
+          - generic [ref=e56]: Recepciones
+        - link "Productos" [ref=e58] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e59] [cursor=pointer]
+          - generic [ref=e64] [cursor=pointer]: Productos
+        - link "Logística" [disabled] [ref=e66]:
+          - img [ref=e67]
+          - generic [ref=e72]: Logística
+        - link "Ayuda" [disabled] [ref=e74]:
+          - img [ref=e75]
+          - generic [ref=e78]: Ayuda
+      - button "Menú de usuario" [ref=e80] [cursor=pointer]:
+        - img [ref=e82] [cursor=pointer]
+        - generic [ref=e85] [cursor=pointer]:
+          - strong [ref=e86] [cursor=pointer]: Jefe de Operaciones Demo
+          - generic [ref=e87] [cursor=pointer]: Jefe de Operaciones
+        - img [ref=e88] [cursor=pointer]
+    - button "Abrir menú" [ref=e90]:
+      - img [ref=e91]
+    - generic [ref=e95]:
+      - generic [ref=e96]:
+        - heading "Registro histórico" [level=1] [ref=e98]
+        - generic [ref=e99]:
+          - status [ref=e100]: ● En vivo
+          - button "Notificaciones" [ref=e102] [cursor=pointer]:
+            - img [ref=e103] [cursor=pointer]
+      - navigation "Vistas de órdenes" [ref=e106]:
+        - link "Registro órdenes" [ref=e107] [cursor=pointer]:
+          - /url: /ordenes/registro
+        - link "Registro de acciones" [ref=e108] [cursor=pointer]:
+          - /url: /ordenes/registro?tab=acciones
+      - group "Apartado del registro de acciones" [ref=e109]:
+        - button "Órdenes" [ref=e110] [cursor=pointer]
+        - button "Empaque" [ref=e111] [cursor=pointer]
+        - button "Retiro y entrega" [pressed] [ref=e112] [cursor=pointer]:
+          - img [ref=e113] [cursor=pointer]
+          - text: Retiro y entrega
+        - button "Usuarios" [ref=e115] [cursor=pointer]
+        - button "Productos" [ref=e116] [cursor=pointer]
+      - heading "Retiro y entrega · 10 acciones" [level=2] [ref=e117]
+      - generic [ref=e118]:
+        - generic [ref=e119]:
+          - generic [ref=e120]: Buscar
+          - textbox "Buscar" [ref=e121]
+        - button "Filtros" [ref=e122] [cursor=pointer]:
+          - img [ref=e123] [cursor=pointer]
+          - text: Filtros
+        - button "Limpiar filtros" [ref=e125] [cursor=pointer]:
+          - img [ref=e126] [cursor=pointer]
+          - text: Limpiar filtros
+        - button "Exportar registro" [ref=e130] [cursor=pointer]:
+          - img [ref=e131] [cursor=pointer]
+          - text: Exportar registro
+      - region "Registro de acciones · Retiro y entrega" [ref=e134]:
+        - table [ref=e136]:
+          - rowgroup [ref=e151]:
+            - row "Fecha y hora Actor Perfil Acción N° manifiesto Courier Órdenes Bultos Quien retira RUT Patente Empresa del transporte Observación" [ref=e152]:
+              - cell "Fecha y hora" [ref=e153]
+              - cell "Actor" [ref=e154]
+              - cell "Perfil" [ref=e155]
+              - cell "Acción" [ref=e156]
+              - cell "N° manifiesto" [ref=e157]
+              - cell "Courier" [ref=e158]
+              - cell "Órdenes" [ref=e159]
+              - cell "Bultos" [ref=e160]
+              - cell "Quien retira" [ref=e161]
+              - cell "RUT" [ref=e162]
+              - cell "Patente" [ref=e163]
+              - cell "Empresa del transporte" [ref=e164]
+              - cell "Observación" [ref=e165]
+          - rowgroup [ref=e166]:
+            - 'row "02/12/2026 23:04 hrs Marco Rojas Pérez — Creó manifiesto #13 Mercado Envíos 1 1 — — — — —" [ref=e167] [cursor=pointer]':
+              - cell "02/12/2026 23:04 hrs" [ref=e168] [cursor=pointer]
+              - cell "Marco Rojas Pérez" [ref=e169] [cursor=pointer]
+              - cell "—" [ref=e170] [cursor=pointer]
+              - cell "Creó manifiesto" [ref=e171] [cursor=pointer]
+              - cell "#13" [ref=e172] [cursor=pointer]:
+                - link "#13" [ref=e173] [cursor=pointer]:
+                  - /url: /ordenes/registro?tab=acciones&section=dispatch&q=%2313
+              - cell "Mercado Envíos" [ref=e174] [cursor=pointer]
+              - cell "1" [ref=e175] [cursor=pointer]
+              - cell "1" [ref=e176] [cursor=pointer]
+              - cell "—" [ref=e177] [cursor=pointer]
+              - cell "—" [ref=e178] [cursor=pointer]
+              - cell "—" [ref=e179] [cursor=pointer]
+              - cell "—" [ref=e180] [cursor=pointer]
+              - cell "—" [ref=e181] [cursor=pointer]
+            - row "02/12/2026 19:39 hrs Marco Rojas Pérez — Agregó la orden al manifiesto — Mercado Envíos — 1 — — — — —" [ref=e182] [cursor=pointer]:
+              - cell "02/12/2026 19:39 hrs" [ref=e183] [cursor=pointer]
+              - cell "Marco Rojas Pérez" [ref=e184] [cursor=pointer]
+              - cell "—" [ref=e185] [cursor=pointer]
+              - cell "Agregó la orden al manifiesto" [ref=e186] [cursor=pointer]
+              - cell "—" [ref=e187] [cursor=pointer]
+              - cell "Mercado Envíos" [ref=e188] [cursor=pointer]
+              - cell "—" [ref=e189] [cursor=pointer]
+              - cell "1" [ref=e190] [cursor=pointer]
+              - cell "—" [ref=e191] [cursor=pointer]
+              - cell "—" [ref=e192] [cursor=pointer]
+              - cell "—" [ref=e193] [cursor=pointer]
+              - cell "—" [ref=e194] [cursor=pointer]
+              - cell "—" [ref=e195] [cursor=pointer]
+            - row "02/12/2026 19:38 hrs Marco Rojas Pérez — Agregó la orden al manifiesto — Mercado Envíos — 1 — — — — —" [ref=e196] [cursor=pointer]:
+              - cell "02/12/2026 19:38 hrs" [ref=e197] [cursor=pointer]
+              - cell "Marco Rojas Pérez" [ref=e198] [cursor=pointer]
+              - cell "—" [ref=e199] [cursor=pointer]
+              - cell "Agregó la orden al manifiesto" [ref=e200] [cursor=pointer]
+              - cell "—" [ref=e201] [cursor=pointer]
+              - cell "Mercado Envíos" [ref=e202] [cursor=pointer]
+              - cell "—" [ref=e203] [cursor=pointer]
+              - cell "1" [ref=e204] [cursor=pointer]
+              - cell "—" [ref=e205] [cursor=pointer]
+              - cell "—" [ref=e206] [cursor=pointer]
+              - cell "—" [ref=e207] [cursor=pointer]
+              - cell "—" [ref=e208] [cursor=pointer]
+              - cell "—" [ref=e209] [cursor=pointer]
+            - row "02/12/2026 02:14 hrs Jefe de Operaciones Demo Jefe de Operaciones Agregó la orden al manifiesto — Starken — 1 — — — — —" [ref=e210] [cursor=pointer]:
+              - cell "02/12/2026 02:14 hrs" [ref=e211] [cursor=pointer]
+              - cell "Jefe de Operaciones Demo" [ref=e212] [cursor=pointer]
+              - cell "Jefe de Operaciones" [ref=e213] [cursor=pointer]
+              - cell "Agregó la orden al manifiesto" [ref=e214] [cursor=pointer]
+              - cell "—" [ref=e215] [cursor=pointer]
+              - cell "Starken" [ref=e216] [cursor=pointer]
+              - cell "—" [ref=e217] [cursor=pointer]
+              - cell "1" [ref=e218] [cursor=pointer]
+              - cell "—" [ref=e219] [cursor=pointer]
+              - cell "—" [ref=e220] [cursor=pointer]
+              - cell "—" [ref=e221] [cursor=pointer]
+              - cell "—" [ref=e222] [cursor=pointer]
+              - cell "—" [ref=e223] [cursor=pointer]
+            - 'row "02/12/2026 02:04 hrs Jefe de Operaciones Demo Jefe de Operaciones Cerró manifiesto (entrega) #14 Starken 2 2 Rodrigo Saavedra 16.345.678-9 KX-RT-42 — SEED" [ref=e224] [cursor=pointer]':
+              - cell "02/12/2026 02:04 hrs" [ref=e225] [cursor=pointer]
+              - cell "Jefe de Operaciones Demo" [ref=e226] [cursor=pointer]
+              - cell "Jefe de Operaciones" [ref=e227] [cursor=pointer]
+              - cell "Cerró manifiesto (entrega)" [ref=e228] [cursor=pointer]
+              - cell "#14" [ref=e229] [cursor=pointer]:
+                - link "#14" [ref=e230] [cursor=pointer]:
+                  - /url: /ordenes/registro?tab=acciones&section=dispatch&q=%2314
+              - cell "Starken" [ref=e231] [cursor=pointer]
+              - cell "2" [ref=e232] [cursor=pointer]
+              - cell "2" [ref=e233] [cursor=pointer]
+              - cell "Rodrigo Saavedra" [ref=e234] [cursor=pointer]
+              - cell "16.345.678-9" [ref=e235] [cursor=pointer]
+              - cell "KX-RT-42" [ref=e236] [cursor=pointer]
+              - cell "—" [ref=e237] [cursor=pointer]
+              - cell "SEED" [ref=e238] [cursor=pointer]
+            - row "02/12/2026 01:14 hrs Jefe de Operaciones Demo Jefe de Operaciones Agregó la orden al manifiesto — Starken — 1 — — — — —" [ref=e239] [cursor=pointer]:
+              - cell "02/12/2026 01:14 hrs" [ref=e240] [cursor=pointer]
+              - cell "Jefe de Operaciones Demo" [ref=e241] [cursor=pointer]
+              - cell "Jefe de Operaciones" [ref=e242] [cursor=pointer]
+              - cell "Agregó la orden al manifiesto" [ref=e243] [cursor=pointer]
+              - cell "—" [ref=e244] [cursor=pointer]
+              - cell "Starken" [ref=e245] [cursor=pointer]
+              - cell "—" [ref=e246] [cursor=pointer]
+              - cell "1" [ref=e247] [cursor=pointer]
+              - cell "—" [ref=e248] [cursor=pointer]
+              - cell "—" [ref=e249] [cursor=pointer]
+              - cell "—" [ref=e250] [cursor=pointer]
+              - cell "—" [ref=e251] [cursor=pointer]
+              - cell "—" [ref=e252] [cursor=pointer]
+            - 'row "02/12/2026 01:04 hrs Marco Rojas Pérez — Cerró manifiesto (entrega) #12 Mercado Envíos 2 2 Luis Carrasco 15.234.567-8 RT-KP-21 — SEED" [ref=e253] [cursor=pointer]':
+              - cell "02/12/2026 01:04 hrs" [ref=e254] [cursor=pointer]
+              - cell "Marco Rojas Pérez" [ref=e255] [cursor=pointer]
+              - cell "—" [ref=e256] [cursor=pointer]
+              - cell "Cerró manifiesto (entrega)" [ref=e257] [cursor=pointer]
+              - cell "#12" [ref=e258] [cursor=pointer]:
+                - link "#12" [ref=e259] [cursor=pointer]:
+                  - /url: /ordenes/registro?tab=acciones&section=dispatch&q=%2312
+              - cell "Mercado Envíos" [ref=e260] [cursor=pointer]
+              - cell "2" [ref=e261] [cursor=pointer]
+              - cell "2" [ref=e262] [cursor=pointer]
+              - cell "Luis Carrasco" [ref=e263] [cursor=pointer]
+              - cell "15.234.567-8" [ref=e264] [cursor=pointer]
+              - cell "RT-KP-21" [ref=e265] [cursor=pointer]
+              - cell "—" [ref=e266] [cursor=pointer]
+              - cell "SEED" [ref=e267] [cursor=pointer]
+            - 'row "02/12/2026 01:04 hrs Jefe de Operaciones Demo Jefe de Operaciones Creó manifiesto #14 Starken 2 2 — — — — —" [ref=e268] [cursor=pointer]':
+              - cell "02/12/2026 01:04 hrs" [ref=e269] [cursor=pointer]
+              - cell "Jefe de Operaciones Demo" [ref=e270] [cursor=pointer]
+              - cell "Jefe de Operaciones" [ref=e271] [cursor=pointer]
+              - cell "Creó manifiesto" [ref=e272] [cursor=pointer]
+              - cell "#14" [ref=e273] [cursor=pointer]:
+                - link "#14" [ref=e274] [cursor=pointer]:
+                  - /url: /ordenes/registro?tab=acciones&section=dispatch&q=%2314
+              - cell "Starken" [ref=e275] [cursor=pointer]
+              - cell "2" [ref=e276] [cursor=pointer]
+              - cell "2" [ref=e277] [cursor=pointer]
+              - cell "—" [ref=e278] [cursor=pointer]
+              - cell "—" [ref=e279] [cursor=pointer]
+              - cell "—" [ref=e280] [cursor=pointer]
+              - cell "—" [ref=e281] [cursor=pointer]
+              - cell "—" [ref=e282] [cursor=pointer]
+            - row "02/12/2026 00:14 hrs Jefe de Operaciones Demo Jefe de Operaciones Agregó la orden al manifiesto — Starken — 1 — — — — —" [ref=e283] [cursor=pointer]:
+              - cell "02/12/2026 00:14 hrs" [ref=e284] [cursor=pointer]
+              - cell "Jefe de Operaciones Demo" [ref=e285] [cursor=pointer]
+              - cell "Jefe de Operaciones" [ref=e286] [cursor=pointer]
+              - cell "Agregó la orden al manifiesto" [ref=e287] [cursor=pointer]
+              - cell "—" [ref=e288] [cursor=pointer]
+              - cell "Starken" [ref=e289] [cursor=pointer]
+              - cell "—" [ref=e290] [cursor=pointer]
+              - cell "1" [ref=e291] [cursor=pointer]
+              - cell "—" [ref=e292] [cursor=pointer]
+              - cell "—" [ref=e293] [cursor=pointer]
+              - cell "—" [ref=e294] [cursor=pointer]
+              - cell "—" [ref=e295] [cursor=pointer]
+              - cell "—" [ref=e296] [cursor=pointer]
+            - 'row "02/12/2026 00:04 hrs Marco Rojas Pérez — Creó manifiesto #12 Mercado Envíos 2 2 — — — — —" [ref=e297] [cursor=pointer]':
+              - cell "02/12/2026 00:04 hrs" [ref=e298] [cursor=pointer]
+              - cell "Marco Rojas Pérez" [ref=e299] [cursor=pointer]
+              - cell "—" [ref=e300] [cursor=pointer]
+              - cell "Creó manifiesto" [ref=e301] [cursor=pointer]
+              - cell "#12" [ref=e302] [cursor=pointer]:
+                - link "#12" [ref=e303] [cursor=pointer]:
+                  - /url: /ordenes/registro?tab=acciones&section=dispatch&q=%2312
+              - cell "Mercado Envíos" [ref=e304] [cursor=pointer]
+              - cell "2" [ref=e305] [cursor=pointer]
+              - cell "2" [ref=e306] [cursor=pointer]
+              - cell "—" [ref=e307] [cursor=pointer]
+              - cell "—" [ref=e308] [cursor=pointer]
+              - cell "—" [ref=e309] [cursor=pointer]
+              - cell "—" [ref=e310] [cursor=pointer]
+              - cell "—" [ref=e311] [cursor=pointer]
+        - generic [ref=e312]:
+          - generic [ref=e313]: 10 acciones
+          - generic [ref=e314]:
+            - text: Por página
+            - combobox "Por página" [ref=e315]:
+              - option "20"
+              - option "50" [selected]
+              - option "100"
+          - button "Anterior" [disabled] [ref=e316]
+          - button "Siguiente" [disabled] [ref=e317]
+```

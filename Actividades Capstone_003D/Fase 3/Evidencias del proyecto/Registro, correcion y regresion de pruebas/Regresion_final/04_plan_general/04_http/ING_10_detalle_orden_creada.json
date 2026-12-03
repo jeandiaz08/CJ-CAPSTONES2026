@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-03T03:16:53.197Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/575"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [],
+      "events": [
+        {
+          "id": 3073,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Ingreso manual",
+          "occurredAt": "2026-12-03T00:16:51.485483-03:00"
+        },
+        {
+          "id": 3074,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:16:52.174132-03:00"
+        },
+        {
+          "id": 3075,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:16:52.185549-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 0,
+        "label": {
+          "strategy": "api",
+          "status": "none"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": "fuera_corte",
+        "id": 575,
+        "companyId": 1,
+        "externalRef": "NX-261203-06B5821B",
+        "channel": "manual",
+        "source": "manual",
+        "courier": "blueexpress",
+        "recipientName": "QA ING_10 2612030316",
+        "recipientPhone": "+56 9 1234 5678",
+        "recipientEmail": "qa.ing10@correo.cl",
+        "addressLine": "Av. Providencia 1550",
+        "commune": "Providencia",
+        "regionCode": "RM",
+        "dispatchType": "domicilio",
+        "warehouse": "principal",
+        "status": "validated",
+        "statusLabel": "Validada",
+        "priority": false,
+        "validationAttempts": 0,
+        "editable": true,
+        "itemsEditable": true,
+        "version": 3,
+        "items": [
+          {
+            "sku": "SKU-001",
+            "quantity": 1
+          }
+        ],
+        "createdAt": "2026-12-03T00:16:51.485483-03:00",
+        "updatedAt": "2026-12-03T00:16:52.185549-03:00"
+      },
+      "packages": [],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

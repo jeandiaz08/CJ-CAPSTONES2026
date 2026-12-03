@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-02T02:39:38.172Z",
+  "user": "cliente1@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/notifications?limit=10"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "id": 268,
+          "companyId": 1,
+          "audience": "all",
+          "orderId": 6372,
+          "kind": "voided",
+          "title": "Orden #NX-261201-409F641D Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para SKU-SINSTOCK: disponible 0 (Invas 0 − comprometido 0) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-12-01T23:39:24.093844-03:00"
+        },
+        {
+          "id": 267,
+          "companyId": 1,
+          "audience": "all",
+          "orderId": 6371,
+          "kind": "incident",
+          "title": "Orden #QA-ING30-12012305-5 en Incidencia",
+          "body": "Datos inconsistentes. Productos inexistentes o inactivos en el catálogo del cliente: NO-EXISTE-999. Corrige el SKU o crea el producto",
+          "read": false,
+          "createdAt": "2026-12-01T23:28:38.079054-03:00"
+        },
+        {
+          "id": 266,
+          "companyId": 1,
+          "audience": "all",
+          "orderId": 6366,
+          "kind": "cancelled",
+          "title": "Orden #REG-E2E-1796177616898 Cancelada",
+          "body": "Cancelada por Cliente Demo Uno (cliente): Prueba del registro (e2e)",
+          "read": false,
+          "createdAt": "2026-12-01T23:13:36.927291-03:00"
+        }
+      ],
+      "unread": 3
+    }
+  }
+}

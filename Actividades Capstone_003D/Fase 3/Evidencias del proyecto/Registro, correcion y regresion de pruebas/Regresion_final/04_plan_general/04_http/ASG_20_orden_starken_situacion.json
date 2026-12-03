@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-03T03:30:07.370Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/598"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "packagesCount": 0,
+      "label": {
+        "strategy": "api",
+        "status": "none"
+      },
+      "courierMaxPackages": null,
+      "assignmentSituation": "sin_regla",
+      "id": 598,
+      "companyId": 1,
+      "externalRef": "NX-261203-4D9BD786",
+      "channel": "manual",
+      "source": "manual",
+      "courier": "starken",
+      "recipientName": "QA ASG_20 sin regla",
+      "addressLine": "Av. Matta 100",
+      "commune": "Santiago",
+      "dispatchType": "domicilio",
+      "warehouse": "principal",
+      "status": "validated",
+      "statusLabel": "Validada",
+      "priority": false,
+      "validationAttempts": 0,
+      "editable": true,
+      "itemsEditable": true,
+      "version": 3,
+      "items": [
+        {
+          "sku": "SKU-001",
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2026-12-03T00:30:01.271867-03:00",
+      "updatedAt": "2026-12-03T00:30:01.516373-03:00",
+      "packages": [],
+      "events": [
+        {
+          "id": 3167,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Ingreso manual",
+          "occurredAt": "2026-12-03T00:30:01.271867-03:00"
+        },
+        {
+          "id": 3171,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:30:01.507244-03:00"
+        },
+        {
+          "id": 3172,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:30:01.516373-03:00"
+        }
+      ]
+    }
+  }
+}

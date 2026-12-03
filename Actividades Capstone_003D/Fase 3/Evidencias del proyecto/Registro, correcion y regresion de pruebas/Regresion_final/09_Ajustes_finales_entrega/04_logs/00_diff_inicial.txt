@@ -1,0 +1,168 @@
+diff --git a/NexsusWST/frontend-web/e2e/helpers.ts b/NexsusWST/frontend-web/e2e/helpers.ts
+index 4eafe18..1f6ed37 100644
+--- a/NexsusWST/frontend-web/e2e/helpers.ts
++++ b/NexsusWST/frontend-web/e2e/helpers.ts
+@@ -15,7 +15,6 @@ export const password = (email: string) => {
+ 
+ export async function login(page: Page, email: string) {
+   await page.goto("/login");
+-  await page.getByRole("button", { name: "Ingresar" }).click();
+   await page.waitForURL(/\/auth\/realms\//);
+   await page.fill('input[name="username"]', email);
+   await page.fill('input[name="password"]', password(email));
+diff --git a/NexsusWST/frontend-web/next.config.ts b/NexsusWST/frontend-web/next.config.ts
+index ce867d1..fef0218 100644
+--- a/NexsusWST/frontend-web/next.config.ts
++++ b/NexsusWST/frontend-web/next.config.ts
+@@ -37,6 +37,7 @@ const nextConfig: NextConfig = {
+   // En dev se accede vía Traefik (http://localhost); permite el HMR por el proxy
+   allowedDevOrigins: ["localhost", "127.0.0.1"],
+   poweredByHeader: false,
++  devIndicators: false,
+ };
+ 
+ export default nextConfig;
+diff --git a/NexsusWST/frontend-web/src/app/login/page.tsx b/NexsusWST/frontend-web/src/app/login/page.tsx
+index 98b0f18..f29ae63 100644
+--- a/NexsusWST/frontend-web/src/app/login/page.tsx
++++ b/NexsusWST/frontend-web/src/app/login/page.tsx
+@@ -1,68 +1,93 @@
+ "use client";
+ 
+-// La pantalla de usuario y contraseña es la de Keycloak (con la marca
+-// WeStorage, H-01 T07). Aquí solo se redirige; "¿Olvidaste tu contraseña?"
+-// también está en esa pantalla y envía el correo desde westorage.cl.
+-import { Suspense, useEffect, useState } from "react";
++// Punto de redirección: el formulario es el de Keycloak (con la marca WeStorage, H-01 T07), también
++// para «¿Olvidaste tu contraseña?» y Microsoft. Aquí solo se ve algo si hay un error que recuperar.
++import { Suspense, useCallback, useEffect, useRef, useState } from "react";
+ import { useRouter, useSearchParams } from "next/navigation";
+ import { useAuth } from "@/state/auth";
+ 
+-// La variable se resuelve al compilar: sin ella, esta lista no llega al build.
+-const DEMO = process.env.NEXT_PUBLIC_SHOW_DEMO_ACCOUNTS === "true" ? [
+-  ["admin@nexus.local", "Administrador (permiso Gestionar perfiles)"],
+-  ["admin.lectura@nexus.local", "Administrador sin Gestionar perfiles (lectura)"],
+-  ["jefe@nexus.local", "Jefe de Operaciones"],
+-  ["empaque@nexus.local", "Empaque (permiso Despacho)"],
+-  ["analista@nexus.local", "Analista"],
+-  ["cliente1@nexus.local", "Cliente (Empresa Demo Uno)"],
+-  ["cliente2@nexus.local", "Cliente (Empresa Demo Dos)"],
+-] : [];
++// Tope de redirecciones automáticas: si se vuelve aquí sin sesión una y otra vez (por ejemplo, la API
++// rechaza un token que Keycloak sí renueva), se detiene y el usuario decide cuándo reintentar.
++const ATTEMPTS_KEY = "nexus:login-attempts"; // el cierre de sesión limpia las claves «nexus:»
++const MAX_ATTEMPTS = 3;
++const ATTEMPTS_WINDOW_MS = 60_000;
++
++function registerAttempt(): boolean {
++  try {
++    const now = Date.now();
++    const recent = (JSON.parse(sessionStorage.getItem(ATTEMPTS_KEY) ?? "[]") as number[]).filter((t) => now - t < ATTEMPTS_WINDOW_MS);
++    if (recent.length >= MAX_ATTEMPTS) return false;
++    sessionStorage.setItem(ATTEMPTS_KEY, JSON.stringify([...recent, now]));
++    return true;
++  } catch {
++    return false; // sin almacenamiento no se puede acotar: se ofrece el botón
++  }
++}
++
++function clearAttempts() {
++  try {
++    sessionStorage.removeItem(ATTEMPTS_KEY);
++  } catch {
++    // Sin almacenamiento no hay nada que limpiar.
++  }
++}
+ 
+ function LoginInner() {
+-  const { login, session, ready } = useAuth();
++  const { login, logout, session, ready, profileError } = useAuth();
+   const router = useRouter();
+   const params = useSearchParams();
+-  const [busy, setBusy] = useState(false);
+-  const message = params.get("error") ? "No se pudo iniciar sesión. Vuelve a intentarlo." : null;
++  const started = useRef(false); // una sola llamada a signIn por carga
++  const [failed, setFailed] = useState(false);
++  const hasError = !!params.get("error");
+   const next = params.get("next");
+   const returnTo = next?.startsWith("/") && !next.startsWith("//") ? next : "/";
+ 
++  const go = useCallback(async (automatic: boolean) => {
++    if (started.current) return;
++    started.current = true;
++    try {
++      if (automatic && !registerAttempt()) throw new Error("Demasiados intentos");
++      await login(returnTo);
++    } catch {
++      started.current = false;
++      setFailed(true);
++    }
++  }, [login, returnTo]);
++
++  useEffect(() => {
++    if (!ready) return;
++    if (session) {
++      clearAttempts();
++      router.replace(returnTo);
++    } else if (!profileError && !hasError && !failed) {
++      go(true);
++    }
++  }, [ready, session, profileError, hasError, failed, router, returnTo, go]);
++
++  // «Atrás» desde Keycloak puede restaurar esta página ya redirigida: se vuelve a evaluar la sesión.
+   useEffect(() => {
+-    if (ready && session) router.replace(returnTo);
+-  }, [ready, session, router, returnTo]);
++    const onPageShow = (e: PageTransitionEvent) => {
++      if (e.persisted) window.location.reload();
++    };
++    window.addEventListener("pageshow", onPageShow);
++    return () => window.removeEventListener("pageshow", onPageShow);
++  }, []);
++
++  if (!ready || session || (!profileError && !hasError && !failed)) return <p className="muted pad">Cargando…</p>;
+ 
+-  const go = async () => {
+-    setBusy(true);
+-    await login(returnTo);
++  const retry = () => {
++    clearAttempts();
++    void go(false);
+   };
+ 
+   return (
+     <main className="login">
+       <div className="login-card">
+-        <div className="sidebar-brand dark">
+-          <span className="brand-mark">N</span>
+-          <span>NexusWST</span>
+-        </div>
+-        <h1>Iniciar sesión</h1>
+-        <p className="muted small">Ingresarás con tu cuenta de WeStorage. Si olvidaste tu contraseña, puedes recuperarla en la siguiente pantalla.</p>
+-        {message && <p className="error">{message}</p>}
+-        <button type="button" className="btn primary block" disabled={busy} onClick={go}>
+-          {busy ? "Redirigiendo…" : "Ingresar"}
+-        </button>
+-        {process.env.NEXT_PUBLIC_SHOW_DEMO_ACCOUNTS === "true" && (
+-          <div className="demo-users">
+-            <p className="muted small">
+-              Usuarios de prueba en Keycloak (contraseña <code>[OMITIDO]</code>):
+-            </p>
+-            <ul className="muted small">
+-              {DEMO.map(([mail, label]) => (
+-                <li key={mail}>
+-                  <code>{mail}</code> · {label}
+-                </li>
+-              ))}
+-            </ul>
+-          </div>
+-        )}
++        <h1>No se pudo iniciar sesión</h1>
++        <p className="error" role="alert">{profileError ?? "No se pudo iniciar sesión. Vuelve a intentarlo."}</p>
++        {profileError
++          ? <button type="button" className="btn primary block" onClick={logout}>Volver al inicio de sesión</button>
++          : <button type="button" className="btn primary block" onClick={retry}>Reintentar</button>}
+       </div>
+     </main>
+   );

@@ -1,0 +1,229 @@
+{
+  "at": "2026-12-02T02:47:23.040Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/4731"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [
+        {
+          "id": 937,
+          "orderId": 4731,
+          "kind": "etiqueta",
+          "filename": "EQT-4731.pdf",
+          "contentType": "application/pdf",
+          "sizeBytes": 48213,
+          "sha256": "5600f181b7180b1d2ad5e9cc17014c47db65684577662d09cf4c2333b12fa5a3",
+          "uploadedBy": "seed",
+          "uploadedAt": "2026-11-17T17:16:51.266824-03:00"
+        },
+        {
+          "id": 949,
+          "orderId": 4731,
+          "kind": "etiqueta",
+          "filename": "etiqueta-mercadoenvios-4731.pdf",
+          "contentType": "application/pdf",
+          "sizeBytes": 917,
+          "sha256": "a4c5527585004e550813b99175ad6374ef0331070dfbcc408c17c4e18c6484b7",
+          "uploadedBy": "system:courier",
+          "uploadedAt": "2026-11-24T21:46:43.399165-03:00"
+        }
+      ],
+      "events": [
+        {
+          "id": 25452,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-11-17T08:58:51.266824-03:00"
+        },
+        {
+          "id": 25453,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-11-17T09:47:51.266824-03:00"
+        },
+        {
+          "id": 25454,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "Sistema",
+          "reason": "Stock disponible en Invas",
+          "occurredAt": "2026-11-17T10:37:51.266824-03:00"
+        },
+        {
+          "id": 25455,
+          "type": "wave_requested",
+          "event": "assign_wave",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Marco Rojas Pérez",
+          "reason": "",
+          "occurredAt": "2026-11-17T11:27:51.266824-03:00"
+        },
+        {
+          "id": 25456,
+          "type": "status_change",
+          "event": "wave_confirmed",
+          "fromStatus": "validated",
+          "toStatus": "picking",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-11-17T12:17:51.266824-03:00"
+        },
+        {
+          "id": 25457,
+          "type": "status_change",
+          "event": "pick_confirmed",
+          "fromStatus": "picking",
+          "toStatus": "picked",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-11-17T13:07:51.266824-03:00"
+        },
+        {
+          "id": 25458,
+          "type": "status_change",
+          "event": "start_packing",
+          "fromStatus": "picked",
+          "toStatus": "packing",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-11-17T13:56:51.266824-03:00"
+        },
+        {
+          "id": 25459,
+          "type": "packages",
+          "event": "register",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-11-17T14:46:51.266824-03:00"
+        },
+        {
+          "id": 25460,
+          "type": "print",
+          "event": "label",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-11-17T15:36:51.266824-03:00"
+        },
+        {
+          "id": 25461,
+          "type": "status_change",
+          "event": "packed",
+          "fromStatus": "packing",
+          "toStatus": "ready_pickup",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-11-17T16:26:51.266824-03:00"
+        },
+        {
+          "id": 25668,
+          "type": "label",
+          "event": "ready",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "system:courier",
+          "reason": "Etiqueta lista (1 bulto/s)",
+          "occurredAt": "2026-11-24T21:46:43.399165-03:00"
+        },
+        {
+          "id": 30524,
+          "type": "status_change",
+          "event": "incident",
+          "fromStatus": "ready_pickup",
+          "toStatus": "incident",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Courier sin cobertura: Bulto NX-4731-1: QA RET_80: el courier no tiene cobertura en la comuna",
+          "occurredAt": "2026-12-01T23:47:21.50817-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 1,
+        "label": {
+          "strategy": "api",
+          "status": "ready",
+          "trackingCode": "OW257769226",
+          "documentId": 949,
+          "downloadPath": "/v1/orders/4731/documents/949/download"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": null,
+        "id": 4731,
+        "companyId": 900045,
+        "externalRef": "48257769226",
+        "channel": "mercadolibre",
+        "source": "webhook",
+        "courier": "mercadoenvios",
+        "courierCode": "OW257769226",
+        "recipientName": "Antonia Pérez",
+        "recipientPhone": "+56912349226",
+        "recipientEmail": "antonia@correo.cl",
+        "addressLine": "Irarrázaval 3450",
+        "commune": "Ñuñoa",
+        "regionCode": "RM",
+        "dispatchType": "retiro_oficina",
+        "warehouse": "principal",
+        "status": "incident",
+        "statusLabel": "Incidencia",
+        "prevStatus": "ready_pickup",
+        "incidentKind": "courier_cobertura",
+        "incidentLabel": "Courier sin cobertura",
+        "priority": false,
+        "waveId": "OLA-ML-226",
+        "wmsRef": "INV-769226",
+        "note": "Courier sin cobertura: Bulto NX-4731-1: QA RET_80: el courier no tiene cobertura en la comuna",
+        "validationAttempts": 0,
+        "editable": true,
+        "itemsEditable": false,
+        "version": 2,
+        "items": [
+          {
+            "sku": "TP-3003",
+            "quantity": 3
+          },
+          {
+            "sku": "TP-3004",
+            "quantity": 1
+          },
+          {
+            "sku": "TP-3005",
+            "quantity": 2
+          }
+        ],
+        "createdAt": "2026-11-17T08:58:51.266824-03:00",
+        "updatedAt": "2026-12-01T23:47:21.50817-03:00"
+      },
+      "packages": [
+        {
+          "manifestId": null,
+          "id": 1790,
+          "code": "NX-4731-1",
+          "weightKg": 1.5,
+          "lengthCm": 40,
+          "widthCm": 30,
+          "heightCm": 20
+        }
+      ],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

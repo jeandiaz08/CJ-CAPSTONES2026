@@ -1,0 +1,27 @@
+Comparación de la hoja «Menú por perfil» con los menús observados (UI) y con menuAccess.ts de main c6d0147.
+Entorno UI: desarrollo local, código 21c243a (producto idéntico a c6d0147).
+
+v1.3 | UI admin@nexus.local | DIFIERE (matriz, app): {'Configuración › Ajustes generales': (None, 'Próximamente'), 'Integraciones': ('Próximamente', 'Sí')}
+v1.3 | UI admin.lectura@nexus.local | DIFIERE (matriz, app): {'Configuración › Ajustes generales': (None, 'Próximamente'), 'Integraciones': ('Próximamente', 'Sí')}
+v1.3 | UI jefe@nexus.local | COINCIDE
+v1.3 | UI empaque@nexus.local | COINCIDE
+v1.3 | UI cliente1@nexus.local | COINCIDE
+v1.3 | menuAccess admin | DIFIERE (matriz, app): {'Configuración › Ajustes generales': (None, 'Próximamente'), 'Integraciones': ('Próximamente', 'Sí')}
+v1.3 | menuAccess admin+gestionar_perfiles | DIFIERE (matriz, app): {'Configuración › Ajustes generales': (None, 'Próximamente'), 'Integraciones': ('Próximamente', 'Sí')}
+v1.3 | menuAccess jefe_operaciones | COINCIDE
+v1.3 | menuAccess jefe_operaciones+despacho | COINCIDE
+v1.3 | menuAccess empaque | COINCIDE
+v1.3 | menuAccess empaque+despacho | COINCIDE
+v1.3 | menuAccess cliente | COINCIDE
+v1.4 | UI admin@nexus.local | COINCIDE
+v1.4 | UI admin.lectura@nexus.local | COINCIDE
+v1.4 | UI jefe@nexus.local | COINCIDE
+v1.4 | UI empaque@nexus.local | COINCIDE
+v1.4 | UI cliente1@nexus.local | COINCIDE
+v1.4 | menuAccess admin | COINCIDE
+v1.4 | menuAccess admin+gestionar_perfiles | COINCIDE
+v1.4 | menuAccess jefe_operaciones | COINCIDE
+v1.4 | menuAccess jefe_operaciones+despacho | COINCIDE
+v1.4 | menuAccess empaque | COINCIDE
+v1.4 | menuAccess empaque+despacho | COINCIDE
+v1.4 | menuAccess cliente | COINCIDE

@@ -1,0 +1,95 @@
+{
+  "at": "2026-12-03T03:36:48.088Z",
+  "stage": "final",
+  "base": "http://localhost",
+  "data": [
+    {
+      "url": "/ordenes/registro",
+      "name": "Excel acciones",
+      "w": 360,
+      "x": 16,
+      "right": 276,
+      "doc": {
+        "scrollWidth": 360,
+        "clientWidth": 360
+      }
+    },
+    {
+      "url": "/ordenes/registro",
+      "name": "Excel acciones",
+      "w": 440,
+      "x": 172,
+      "right": 432,
+      "doc": {
+        "scrollWidth": 440,
+        "clientWidth": 440
+      }
+    },
+    {
+      "url": "/productos",
+      "name": "Excel acciones",
+      "w": 360,
+      "x": 16,
+      "right": 276,
+      "doc": {
+        "scrollWidth": 360,
+        "clientWidth": 360
+      }
+    },
+    {
+      "url": "/productos",
+      "name": "Excel acciones",
+      "w": 440,
+      "x": 172,
+      "right": 432,
+      "doc": {
+        "scrollWidth": 440,
+        "clientWidth": 440
+      }
+    },
+    {
+      "url": "/ordenes/todas/asignacion",
+      "name": "Configurar asignaciones",
+      "w": 360,
+      "x": 16,
+      "right": 276,
+      "doc": {
+        "scrollWidth": 360,
+        "clientWidth": 360
+      }
+    },
+    {
+      "url": "/ordenes/todas/asignacion",
+      "name": "Configurar asignaciones",
+      "w": 440,
+      "x": 16,
+      "right": 276,
+      "doc": {
+        "scrollWidth": 440,
+        "clientWidth": 440
+      }
+    },
+    {
+      "url": "/ordenes/todas/listado",
+      "name": "Más acciones",
+      "w": 360,
+      "x": 16,
+      "right": 276,
+      "doc": {
+        "scrollWidth": 360,
+        "clientWidth": 360
+      }
+    },
+    {
+      "url": "/ordenes/todas/listado",
+      "name": "Más acciones",
+      "w": 440,
+      "x": 16,
+      "right": 276,
+      "doc": {
+        "scrollWidth": 440,
+        "clientWidth": 440
+      }
+    }
+  ]
+}

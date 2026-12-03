@@ -1,0 +1,17 @@
+# 02-12-2026 23:38:51 -0300
+## test...origin/test
+85ada2dac5f70980532f683a5985f7453340b607
+85ada2dac5f70980532f683a5985f7453340b607
+test vs origin/test (adelante/atrás):
+0	0
+contiene b0dee36 fix(security): patch vulnerable dependencies and harden security headers
+contiene ac3894d fix(performance): batch WebSocket events and prevent excessive requests
+contiene bb8c680 fix(orders): resolve functional defects and improve order validation
+contiene 8bec310 fix(ui): improve responsive menus, scrolling and icon consistency
+contiene ac04ec2 fix(orders): el consumidor no confirma trabajos cuyo estado no pudo leer ni guardar (QA-07 IC-01)
+contiene f7ccd63 fix(orders): webhooks distinguen la base caída de una firma inválida (QA-07 IC-05)
+contiene 65e3af2 fix: las búsquedas tratan % y _ como texto, no como comodines (QA-07 IC-04)
+contiene b828faa fix(frontend): el BFF reenvía los bytes tal cual y no acepta cualquier origen sin APP_PUBLIC_URL (QA-07 IC-01 Jean)
+contiene 02c48a7 fix: auditoría y motivo de despacho; pruebas que dependían del seed (QA-07 IC-03 Jean, IC-04)
+contiene 95db218 fix(frontend): hallazgos de SonarQube — orden explícito, promesas y expresiones de tiempo cuadrático (QA-07)
+contiene 85ada2d fix(frontend): actorName sin expresión regular (SonarQube S8786, QA-07)

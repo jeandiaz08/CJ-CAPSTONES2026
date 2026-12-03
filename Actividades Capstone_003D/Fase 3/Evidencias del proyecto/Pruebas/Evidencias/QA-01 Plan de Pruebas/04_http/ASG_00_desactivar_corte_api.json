@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-02T03:49:54.498Z",
+  "request": {
+    "method": "DELETE",
+    "path": "/v1/cutoffs/298"
+  },
+  "response": {
+    "status": 204,
+    "body": {}
+  }
+}

@@ -1,0 +1,13 @@
+
+Running 1 test using 1 worker
+
+
+  ok 1 ..\test\qa\specs\12-ord60-diagnostico.spec.ts:10:5 › ORD_60 repetición con diagnóstico (4.4m)
+
+  1 passed (4.5m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_12b_ord60_sin_espera\html-report[39m
+[36m[39m
+EXIT=0

@@ -1,0 +1,133 @@
+{
+  "at": "2026-12-03T03:17:36.463Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/509"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [],
+      "events": [
+        {
+          "id": 2738,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-12-02T18:15:16.048094-03:00"
+        },
+        {
+          "id": 2739,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-12-02T19:14:16.048094-03:00"
+        },
+        {
+          "id": 2740,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "Sistema",
+          "reason": "Stock disponible en Invas",
+          "occurredAt": "2026-12-02T20:13:16.048094-03:00"
+        },
+        {
+          "id": 2741,
+          "type": "wave_requested",
+          "event": "assign_wave",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Marco Rojas Pérez",
+          "reason": "",
+          "occurredAt": "2026-12-02T21:12:16.048094-03:00"
+        },
+        {
+          "id": 2742,
+          "type": "status_change",
+          "event": "wave_confirmed",
+          "fromStatus": "validated",
+          "toStatus": "picking",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-12-02T22:11:16.048094-03:00"
+        },
+        {
+          "id": 2743,
+          "type": "status_change",
+          "event": "pick_confirmed",
+          "fromStatus": "picking",
+          "toStatus": "picked",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-12-02T23:10:16.048094-03:00"
+        },
+        {
+          "id": 3086,
+          "type": "status_change",
+          "event": "start_packing",
+          "fromStatus": "picked",
+          "toStatus": "packing",
+          "actor": "user:3 Empaque Demo",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:17:34.086334-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 0,
+        "label": {
+          "strategy": "api",
+          "status": "none"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": null,
+        "id": 509,
+        "companyId": 900001,
+        "externalRef": "48257769218",
+        "channel": "manual",
+        "source": "bulk",
+        "courier": "blueexpress",
+        "recipientName": "Javiera Morales",
+        "recipientPhone": "+56912349218",
+        "recipientEmail": "javiera@correo.cl",
+        "addressLine": "Irarrázaval 3450",
+        "commune": "Ñuñoa",
+        "regionCode": "RM",
+        "dispatchType": "retiro_oficina",
+        "warehouse": "principal",
+        "status": "packing",
+        "statusLabel": "En empaque",
+        "priority": false,
+        "waveId": "OLA-ML-218",
+        "wmsRef": "INV-769218",
+        "validationAttempts": 0,
+        "claimedBy": 3,
+        "claimedByName": "Empaque Demo",
+        "claimedAt": "2026-12-03T00:17:34.086208-03:00",
+        "editable": false,
+        "itemsEditable": false,
+        "version": 2,
+        "items": [
+          {
+            "sku": "AO-1001",
+            "quantity": 1
+          }
+        ],
+        "createdAt": "2026-12-02T18:15:16.048094-03:00",
+        "updatedAt": "2026-12-03T00:17:34.086334-03:00"
+      },
+      "packages": [],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

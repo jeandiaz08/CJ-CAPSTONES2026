@@ -1,0 +1,11 @@
+fecha: 2026-12-02T02:10:04-03:00
+rama: jean_dev
+HEAD: 48c3b9e0eb48c69db8c397f3b8808dba630f53ad
+48c3b9e chore: ignore local QA files and evidence
+3d0ab06 fix(bluexpress): código de comuna (districtId) en la entrega
+645e16f feat(integraciones): API Mock de Ismael por consulta (Shopify, Mercado Libre), Blue Express e Invas
+git status --short:
+(vacío = árbol limpio)
+
+NexsusWST/.gitignore:40:/test/	test/
+NexsusWST/.gitignore:40:/test/	test/Security/regresion_2026-12-02/LEEME.md

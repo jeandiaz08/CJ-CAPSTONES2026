@@ -1,0 +1,13 @@
+retiro:111 — manifiesto cerrado por la prueba (solo lectura)
+-[ RECORD 1 ]-----+----------------
+id                | 27
+status            | closed
+vehicle_plate     | AB12CD
+transport_company | Transportes Sur
+notes             | 
+
+-[ RECORD 1 ]+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+external_ref | 48257769227
+status       | handed_over
+details      | {"kind": "despacho_incompleto", "reason": "Bulto 2 dañado (prueba)", "waveId": "OLA-ML-227", "courier": "blueexpress", "manifestId": 27, "authorizedBy": "user:2 Jefe de Operaciones Demo", "packagesTotal": 2, "missingPackages": ["NX-457-1"], "scannedPackages": ["NX-457-2"]}
+

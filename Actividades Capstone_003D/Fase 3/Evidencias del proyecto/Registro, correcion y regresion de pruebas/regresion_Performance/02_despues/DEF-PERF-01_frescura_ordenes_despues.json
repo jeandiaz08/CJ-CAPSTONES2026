@@ -1,0 +1,56 @@
+[
+  {
+    "avisos": 1,
+    "publicacionMs": 256,
+    "solicitudes": 3,
+    "primeraTrasUltimoAvisoMs": 2,
+    "ultimaTrasUltimoAvisoMs": 134,
+    "detalle": [
+      [
+        2,
+        "/bff/orders/v1/orders/summary"
+      ],
+      [
+        2,
+        "/bff/orders/v1/orders"
+      ],
+      [
+        134,
+        "/bff/orders/v1/orders/summary"
+      ]
+    ]
+  },
+  {
+    "avisos": 500,
+    "publicacionMs": 338,
+    "solicitudes": 6,
+    "primeraTrasUltimoAvisoMs": 3,
+    "ultimaTrasUltimoAvisoMs": 1053,
+    "detalle": [
+      [
+        3,
+        "/bff/orders/v1/orders/summary"
+      ],
+      [
+        3,
+        "/bff/orders/v1/orders"
+      ],
+      [
+        100,
+        "/bff/orders/v1/orders/summary"
+      ],
+      [
+        916,
+        "/bff/orders/v1/orders/summary"
+      ],
+      [
+        916,
+        "/bff/orders/v1/orders"
+      ],
+      [
+        1053,
+        "/bff/orders/v1/orders/summary"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-03T03:39:46.758Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders/registry?q=48257769243&limit=5"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "id": 643,
+          "externalRef": "48257769243",
+          "companyId": 900030,
+          "companyName": "Casa Bella Ltda (demo)",
+          "courier": "blueexpress",
+          "courierName": "BlueExpress",
+          "status": "voided",
+          "statusLabel": "Anulada",
+          "previousStatus": "validating",
+          "previousStatusLabel": "En validación",
+          "closedAt": "2025-11-03T00:34:32.105942-03:00",
+          "closedBy": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "reason": "Sin stock: CB-2001 (faltan 3)",
+          "motive": "Más de 1 año sin movimiento · Sin stock: CB-2001 (faltan 3)",
+          "stale": true
+        }
+      ],
+      "limit": 5,
+      "offset": 0,
+      "total": 1
+    }
+  }
+}

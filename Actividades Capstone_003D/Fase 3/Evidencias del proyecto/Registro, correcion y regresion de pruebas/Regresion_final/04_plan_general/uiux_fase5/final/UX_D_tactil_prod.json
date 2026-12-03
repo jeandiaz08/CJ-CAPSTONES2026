@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-03T03:38:24.228Z",
+  "stage": "final",
+  "base": "http://localhost",
+  "data": {
+    "inicio": {
+      "pageY": 900,
+      "pageMax": 3236,
+      "innerTop": 0,
+      "innerMax": 187,
+      "overscrollY": "auto"
+    },
+    "deslizar1": {
+      "pageY": 900,
+      "pageMax": 3236,
+      "innerTop": 75,
+      "innerMax": 187,
+      "overscrollY": "auto"
+    },
+    "trasFinal": {
+      "pageY": 2075,
+      "pageMax": 3236,
+      "innerTop": 187,
+      "innerMax": 187,
+      "overscrollY": "auto"
+    },
+    "vuelta": {
+      "pageY": 430,
+      "pageMax": 3236,
+      "innerTop": 0,
+      "innerMax": 187,
+      "overscrollY": "auto"
+    },
+    "sinDesbordeInicio": {
+      "pageY": 0,
+      "pageMax": 5194,
+      "innerTop": 0,
+      "innerMax": 0,
+      "overscrollY": "auto"
+    },
+    "sinDesbordeTras": {
+      "pageY": 600,
+      "pageMax": 5194,
+      "innerTop": 0,
+      "innerMax": 0,
+      "overscrollY": "auto"
+    },
+    "modalMovil": {
+      "fondoAntes": 0,
+      "fondoDespues": 0
+    }
+  }
+}

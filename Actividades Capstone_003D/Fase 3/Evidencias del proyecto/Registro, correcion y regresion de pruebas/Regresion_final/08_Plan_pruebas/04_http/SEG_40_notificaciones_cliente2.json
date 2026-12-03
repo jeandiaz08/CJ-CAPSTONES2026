@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-02T02:52:37.034Z",
+  "user": "cliente2@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/notifications?limit=100"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [],
+      "unread": 0
+    }
+  }
+}

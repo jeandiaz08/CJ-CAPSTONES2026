@@ -1,0 +1,326 @@
+{
+  "config": {
+    "configFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\playwright.final.config.ts",
+    "rootDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/frontend-web/e2e",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\global-setup.ts",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\regresion_final_2026-12-03\\03_playwright\\e2e_repo_prod_retiro_completo\\resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/evidencias/regresion_final_2026-12-03/03_playwright/e2e_repo_prod_retiro_completo/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/frontend-web/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "retiro.spec.ts",
+      "file": "retiro.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Retiro y entrega",
+          "file": "retiro.spec.ts",
+          "line": 12,
+          "column": 15,
+          "specs": [
+            {
+              "title": "Fase 1: lista por courier, lector y bloqueo por etiqueta",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 799,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T03:09:02.344Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d9a445bd67392ea947d8-14be52ef44b40fa84f02",
+              "file": "retiro.spec.ts",
+              "line": 39,
+              "column": 7
+            },
+            {
+              "title": "Fase 2: detalle de la orden e «Informar problema»",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 281,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T03:09:05.540Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d9a445bd67392ea947d8-333b4c3962a8525a50ce",
+              "file": "retiro.spec.ts",
+              "line": 69,
+              "column": 7
+            },
+            {
+              "title": "Fase 1: generar manifiesto reenvía lo leído, limpia lo guardado y abre el modal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 263,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T03:09:05.837Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d9a445bd67392ea947d8-4cddde7bedc703f07e77",
+              "file": "retiro.spec.ts",
+              "line": 91,
+              "column": 7
+            },
+            {
+              "title": "Fase 3: «Despachar igual» entrega con bultos faltantes; la observación queda en las notas",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 518,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\n\u001b[1mMatcher error\u001b[22m: \u001b[31mreceived\u001b[39m value must not be null nor undefined\n\nReceived has value: \u001b[31mundefined\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\n\u001b[1mMatcher error\u001b[22m: \u001b[31mreceived\u001b[39m value must not be null nor undefined\n\nReceived has value: \u001b[31mundefined\u001b[39m\n    at E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\retiro.spec.ts:170:26",
+                        "location": {
+                          "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\retiro.spec.ts",
+                          "column": 26,
+                          "line": 170
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 168 |\u001b[39m     \u001b[36mconst\u001b[39m closed \u001b[33m=\u001b[39m (\u001b[36mawait\u001b[39m api\u001b[33m<\u001b[39m\u001b[33mManifest\u001b[39m \u001b[33m&\u001b[39m { notes\u001b[33m:\u001b[39m string\u001b[33m;\u001b[39m status\u001b[33m:\u001b[39m string\u001b[33m;\u001b[39m vehiclePlate\u001b[33m:\u001b[39m string }\u001b[33m>\u001b[39m(\u001b[32m\"GET\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m`/v1/dispatch/manifests/${manifestId}`\u001b[39m))\u001b[33m.\u001b[39mbody\u001b[33m;\u001b[39m\n \u001b[90m 169 |\u001b[39m     expect([closed\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m closed\u001b[33m.\u001b[39mvehiclePlate])\u001b[33m.\u001b[39mtoEqual([\u001b[32m\"closed\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"AB12CD\"\u001b[39m])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 170 |\u001b[39m     expect(closed\u001b[33m.\u001b[39mnotes)\u001b[33m.\u001b[39mtoContain(\u001b[32m\"Empresa del transporte: Transportes Sur\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 171 |\u001b[39m     expect(closed\u001b[33m.\u001b[39mnotes)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContain(\u001b[32m\"Autorizado sin bulto\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 172 |\u001b[39m     expect(closed\u001b[33m.\u001b[39mnotes)\u001b[33m.\u001b[39mtoContain(\u001b[32m`Observación · #${READY} · Faltó un producto dentro del bulto 1 (prueba)`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 173 |\u001b[39m     \u001b[90m// La orden sale «Entregada al courier» y el historial guarda qué bultos faltaron.\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\retiro.spec.ts",
+                            "column": 26,
+                            "line": 170
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\n\u001b[1mMatcher error\u001b[22m: \u001b[31mreceived\u001b[39m value must not be null nor undefined\n\nReceived has value: \u001b[31mundefined\u001b[39m\n\n  168 |     const closed = (await api<Manifest & { notes: string; status: string; vehiclePlate: string }>(\"GET\", `/v1/dispatch/manifests/${manifestId}`)).body;\n  169 |     expect([closed.status, closed.vehiclePlate]).toEqual([\"closed\", \"AB12CD\"]);\n> 170 |     expect(closed.notes).toContain(\"Empresa del transporte: Transportes Sur\");\n      |                          ^\n  171 |     expect(closed.notes).not.toContain(\"Autorizado sin bulto\");\n  172 |     expect(closed.notes).toContain(`Observación · #${READY} · Faltó un producto dentro del bulto 1 (prueba)`);\n  173 |     // La orden sale «Entregada al courier» y el historial guarda qué bultos faltaron.\n    at E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\retiro.spec.ts:170:26"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T03:09:06.117Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\regresion_final_2026-12-03\\03_playwright\\e2e_repo_prod_retiro_completo\\test-results\\retiro-Retiro-y-entrega-Fa-e2030-ervación-queda-en-las-notas\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\regresion_final_2026-12-03\\03_playwright\\e2e_repo_prod_retiro_completo\\test-results\\retiro-Retiro-y-entrega-Fa-e2030-ervación-queda-en-las-notas\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\frontend-web\\e2e\\retiro.spec.ts",
+                        "column": 26,
+                        "line": 170
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d9a445bd67392ea947d8-b49135ae9a0abaa9b537",
+              "file": "retiro.spec.ts",
+              "line": 111,
+              "column": 7
+            },
+            {
+              "title": "Fase 3: manifiesto abierto del seed; la orden sin etiqueta queda fuera; se entrega",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T03:09:06.846Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d9a445bd67392ea947d8-6220c2fe6453e58a41c5",
+              "file": "retiro.spec.ts",
+              "line": 184,
+              "column": 7
+            },
+            {
+              "title": "Administrador: solo lectura",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T03:09:06.847Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d9a445bd67392ea947d8-bb6dbb6cf2489ba1172d",
+              "file": "retiro.spec.ts",
+              "line": 201,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T03:08:58.161Z",
+    "duration": 8706.751,
+    "expected": 3,
+    "skipped": 2,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

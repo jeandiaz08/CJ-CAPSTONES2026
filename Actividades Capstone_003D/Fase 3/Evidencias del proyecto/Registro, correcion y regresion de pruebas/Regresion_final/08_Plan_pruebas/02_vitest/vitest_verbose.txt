@@ -1,0 +1,134 @@
+
+ RUN  v2.1.8 E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/frontend-web
+
+ ✓ tests/integrations.test.jsx > Lista única de proveedores > los soportados son los que acepta el backend; Shopify queda «Próximamente»
+ ✓ tests/clients-companies.test.jsx > RUT y olas > valida el dígito verificador y da formato
+ ✓ tests/clients-companies.test.jsx > RUT y olas > «General (según reglas)» siempre primero; el código actual no se pierde
+ ✓ tests/settings-users.test.jsx > Menú: Configuración › Usuarios WeStorage > solo el Administrador; «Ajustes generales» es Próximamente
+ ✓ tests/registry.test.jsx > Registro histórico: menú y rutas > submenú a /ordenes/registro para Admin, Jefe y Cliente; no para Empaque ni Analista
+ ✓ tests/registry.test.jsx > Registro histórico: menú y rutas > actor de los eventos: usuario, proceso o nombre suelto
+ ✓ tests/home.test.jsx > Home · tarjetas y accesos por perfil > Administrador: la tercera tarjeta depende de «Gestionar perfiles»
+ ✓ tests/home.test.jsx > Home · tarjetas y accesos por perfil > Jefe de Operaciones: estados reales de la bandeja y Retiro solo con Despacho
+ ✓ tests/home.test.jsx > Home · tarjetas y accesos por perfil > Empaque: «Listas para retiro» y Retiro solo con Despacho; nada de Integraciones ni órdenes
+ ✓ tests/home.test.jsx > Home · tarjetas y accesos por perfil > Cliente: sus tarjetas y accesos; el texto de solicitudes habla de su empresa
+ ✓ tests/home.test.jsx > Home · tarjetas y accesos por perfil > Analista: sin tarjetas ni accesos
+ ✓ tests/home.test.jsx > Home · tarjetas y accesos por perfil > Fechas: Hoy, Mañana, Ayer, En N días
+ ✓ tests/home.test.jsx > Home · pantalla > Administrador con «Gestionar perfiles»: saludo, números y enlaces filtrados 468ms
+ ✓ tests/home.test.jsx > Home · pantalla > Empaque sin Despacho: una tarjeta, un acceso y no consulta integraciones ni solicitudes
+ ✓ tests/home.test.jsx > Home · pantalla > Cliente: «en curso» suma sus estados y pide el resumen de su empresa
+ ✓ tests/home.test.jsx > Home · pantalla > Recordatorios: lista con fecha y tachado; marcar hecha y borrar
+ ✓ tests/integrations.test.jsx > Integraciones > tarjetas: secciones, un badge por estado y resumen por proveedor 1216ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Jefe: dos pestañas, columnas del mockup y una fila por orden 1146ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > columnas, estado con texto y ola «General (según reglas)» 1401ms
+ ✓ tests/integrations.test.jsx > Integraciones > tarjetas: buscar por nombre
+ ✓ tests/clients-company.test.jsx > Clientes › Perfiles empresa > Mis perfiles: título con la empresa, columnas y «Solicitud pendiente» en la fila 1552ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Perfiles > «Perfiles WeStorage»: columnas, usuario sin correo, rol y permisos en chips; alcance internal 1250ms
+ ✓ tests/clients-profiles.test.jsx > Administración clientes › Perfiles > pestaña por defecto: «Todos los perfiles», columnas y alcance client 1505ms
+ ✓ tests/products.test.jsx > Productos > tabla: columnas, chip de tipo, ola «General» y filtros en la URL van al servidor 1616ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Cliente: solo «Registro órdenes», aunque la URL pida la otra pestaña
+ ✓ tests/integrations.test.jsx > Integraciones > clientes: columnas (sin «Último evento» ni «Errores 24 h») y filas
+ ✓ tests/products.test.jsx > Productos > panel de un kit: composición, nota de stock y quién lo modificó
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > panel: solo el botón que corresponde al estado; Ver integraciones con la empresa 387ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > KPI con el total, tarjetas por courier y la seleccionada resaltada 1938ms
+ ✓ tests/home.test.jsx > Home · pantalla > Nueva nota: contador visible, tope de 140 y fecha opcional 643ms
+ ✓ tests/clients-profiles.test.jsx > Administración clientes › Perfiles > panel: rol Cliente sin permisos, último acceso si existe y solo el botón que corresponde 439ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Perfiles > panel sin empresa; sin «Gestionar perfiles» queda en lectura 456ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Filtros de la URL van al servidor; clic en una fila deja la orden en la URL 331ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > solo la pestaña «Entrega de órdenes»; el manifiesto abierto se abre desde el conteo y no se genera otro 2046ms
+ ✓ tests/home.test.jsx > Home · pantalla > Sin notas: estado vacío
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > sin «Gestionar perfiles»: lectura (sin Nueva empresa, Editar, Activar ni Desactivar)
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Detalle: datos del cierre y línea de tiempo ordenada por fecha (en tablet y teléfono, en un modal)
+ ✓ tests/dispatch-detail.test.jsx > Retiro Fase 2: detalle e «Informar problema» > VER abre el detalle con los datos del mockup y la columna Bulto en «—» 2234ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Lista: subtítulo, columnas y fila sin etiqueta bloqueada
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > el código Invas solo para el Administrador
+ ✓ tests/products.test.jsx > Productos > Jefe y Cliente: solo lectura; el Cliente no filtra por cliente 545ms
+ ✓ tests/clients-profiles.test.jsx > Administración clientes › Perfiles > sin «Gestionar perfiles»: sin Nuevo perfil, botones ni carga masiva 378ms
+ ✓ tests/clients-company.test.jsx > Clientes › Perfiles empresa > panel: el botón que corresponde, deshabilitado si ya hay una pendiente; pide motivo 997ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > modal: encabezado, «Órdenes» abierto con tabla compacta y «Bultos» cerrado 561ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Una orden que no está en la página se pide por id; si no está en el registro, se avisa 435ms
+ ✓ tests/integrations.test.jsx > Integraciones > clientes: ?empresa= sin pestaña abre Clientes filtrada; ?proveedor=, tipo, estado y búsqueda 1096ms
+ ✓ tests/products.test.jsx > Productos > Nuevo producto: obligatorios, kit con componentes del mismo cliente y ola General = null 782ms
+ ✓ tests/clients-profiles.test.jsx > Administración clientes › Perfiles > Nuevo perfil: correo obligatorio, sin «Usuario sin correo» y rol Cliente fijo 745ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Perfiles > Nuevo perfil: rol obligatorio, permisos según el rol y usuario sin correo con contraseña temporal 1272ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > Nueva empresa: obligatorios de la BD y ola; «General» se guarda como null y el RUT con formato 996ms
+ ✓ tests/clients-company.test.jsx > Clientes › Perfiles empresa > Solicitar nuevo perfil: nombre, correo y motivo obligatorios 780ms
+ ✓ tests/clients-company.test.jsx > Clientes › Perfiles empresa > Mis solicitudes: KPIs, columnas del Cliente, estado de la solicitud y sin acciones
+ ✓ tests/integrations.test.jsx > Integraciones > clientes: aplicar filtros y limpiar escriben la URL 654ms
+ ✓ tests/products.test.jsx > Productos > Editar: cliente, SKU y tipo fijos 421ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Perfiles > Editar el propio perfil: rol y permisos bloqueados 413ms
+ ✓ tests/clients-profiles.test.jsx > Administración clientes › Perfiles > Restablecer contraseña: siempre por enlace al correo 597ms
+ ✓ tests/activity.test.jsx > Registro de acciones > Órdenes por defecto: chips, título con total, últimos 7 días y columnas del apartado 469ms
+ ✓ tests/dispatch-detail.test.jsx > Retiro Fase 2: detalle e «Informar problema» > Informar problema: tipos, bulto o producto, motivo obligatorio; sale de la lista 1536ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Lector: marca, selecciona la orden y pinta parcial/completo; ajeno rojo, repetido amarillo 1545ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > RUT repetido: el error del servidor queda en el campo 503ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Excel acciones: las mismas que en Todas las órdenes sin importar, más «Exportar masivo» 1516ms
+ ✓ tests/integrations.test.jsx > Integraciones > panel: datos, URL completa del webhook, secreto enmascarado y solo el botón que corresponde 678ms
+ ✓ tests/activity.test.jsx > Registro de acciones > Clic en la fila: se despliega el antes y el después; otro clic la cierra 542ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Perfiles > Restablecer sin correo: contraseña temporal una sola vez 588ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Sin órdenes: un texto claro
+ ✓ tests/clients-profiles.test.jsx > Administración clientes › Perfiles > Importar perfiles: informa las filas inválidas con su fila y motivo 692ms
+ ✓ tests/products.test.jsx > Productos > menú Excel: plantilla e importación solo para el Administrador; exportar seleccionados o con filtros 840ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > «Despachar igual»: solo en incompletas; deshabilitado sin bultos escaneados; pide quién retira y por qué 1889ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > Desactivar pide motivo y avisa que sus usuarios dejan de operar 730ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Lo marcado sobrevive a una recarga, por courier 810ms
+ ✓ tests/dispatch-detail.test.jsx > Retiro Fase 2: detalle e «Informar problema» > Toda la orden: el motivo va sin prefijo y el kind por defecto es cobertura 1015ms
+ ✓ tests/activity.test.jsx > Registro de acciones > Apartado, búsqueda y filtros de la URL van al servidor; Retiro y entrega y Usuarios con sus columnas 554ms
+ ✓ tests/integrations.test.jsx > Integraciones > desactivar y activar: con confirmación, llama al endpoint y recarga 937ms
+ ✓ tests/products.test.jsx > Productos > Importar productos: reutiliza el resultado de la carga masiva con fila y motivo 791ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Solicitudes (Fase 2) > sin el permiso: «Solicitar nuevo perfil» con rol, permisos y motivo 927ms
+ ✓ tests/activity.test.jsx > Registro de acciones > Usuarios: usuario y perfil afectados; sin acciones, un texto claro 390ms
+ ✓ tests/integrations.test.jsx > Integraciones > 403 del servidor: se muestra el error y no hay filas
+ ✓ tests/clients-requests.test.jsx > Administración clientes › Solicitudes > KPIs que filtran, columnas y búsqueda por empresa 743ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Solo se selecciona con al menos un bulto escaneado 800ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > Excel: exportar las seleccionadas o por filtros, desde el Core 883ms
+ ✓ tests/clients-requests.test.jsx > Administración clientes › Solicitudes > panel: sin rol ni permisos; respondida muestra quién, cuándo y el motivo del rechazo
+ ✓ tests/activity.test.jsx > /ordenes/[id] > abre Todas las órdenes con el detalle; si está en el registro, abre su registro 352ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Solicitudes (Fase 2) > sin el permiso: el panel ofrece solicitar desactivación, salvo del propio perfil 412ms
+ ✓ tests/dispatch-detail.test.jsx > Retiro Fase 2: detalle e «Informar problema» > Error del servidor: se muestra en el diálogo y la orden sigue 1026ms
+ ✓ tests/modals.test.jsx > Bloqueo de scroll de los modales > Escape, clic afuera y la X devuelven el scroll
+ ✓ tests/modals.test.jsx > Bloqueo de scroll de los modales > Dos modales apilados: el scroll vuelve solo al cerrar ambos, en cualquier orden
+ ✓ tests/modals.test.jsx > Bloqueo de scroll de los modales > Navegación (desmontar con modales abiertos) y el menú móvil cerrándose antes devuelven el scroll
+ ✓ tests/modals.test.jsx > Filtros e historial > El modal de Filtros se abre centrado, como los demás
+ ✓ tests/notifications.test.jsx > Campana: avisos del WebSocket en memoria > sin avisos: sin contador y con un texto que explica qué aparece 382ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > «Agregar observación» por orden (opcional) y queda en las notas 1571ms
+ ✓ tests/modals.test.jsx > Filtros e historial > «Ver todo» muestra todos los eventos de la orden en horizontal, del primero al último
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Solicitudes (Fase 2) > pestaña Solicitudes: columnas internas y, con el permiso, aprobar muestra la contraseña temporal una vez 593ms
+ ✓ tests/clients-requests.test.jsx > Administración clientes › Solicitudes > pendiente de perfil nuevo: Aceptar, Editar y aceptar y Rechazar (con motivo obligatorio) 734ms
+ ✓ tests/dispatch-detail.test.jsx > Retiro Fase 2: detalle e «Informar problema» > Sin permiso Despacho: el detalle se ve, pero sin «Informar problema» 521ms
+ ✓ tests/integrations.test.jsx > Integraciones > Conectar cliente: valida, solo proveedores del backend y muestra secreto y URL una sola vez 1235ms
+ ✓ tests/clients-access.test.jsx > Clientes en el menú > Perfiles empresa solo para el Cliente; Administración clientes para el Administrador
+ ✓ tests/clients-access.test.jsx > Clientes en el menú > el Jefe de Operaciones, Empaque y Analista ya no ven Clientes
+ ✓ tests/clients-access.test.jsx > Clientes en el menú > se valida por permiso: otro perfil con «Gestionar perfiles» entra a Administración clientes
+ ✓ tests/clients-access.test.jsx > Clientes por URL > cada submenú exige su perfil o el permiso
+ ✓ tests/clients-access.test.jsx > Integraciones > el Administrador lo ve como enlace a la página de relleno; el resto no
+ ✓ tests/clients-access.test.jsx > canManageProfiles > pregunta por el permiso, nunca por el perfil
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Generar manifiesto: solo las seleccionadas con bultos, reenvía lo leído, limpia y abre el modal 1271ms
+ ✓ tests/menu-access.test.jsx > Retiro en el mapa de acceso > el menú apunta a /ordenes/retiro solo con despacho (Admin siempre, en lectura)
+ ✓ tests/menu-access.test.jsx > Retiro en el mapa de acceso > la ruta exige el permiso, aunque /ordenes sea del Cliente
+ ✓ tests/menu-access.test.jsx > Retiro en el mapa de acceso > la ruta antigua ya no existe como pantalla
+ ✓ tests/clients-requests.test.jsx > Administración clientes › Solicitudes > Editar y aceptar: formulario con los datos, empresa fija y aprueba con lo editado 528ms
+ ✓ tests/notifications.test.jsx > Campana: avisos del WebSocket en memoria > incidencia, etiqueta disponible, despacho incompleto y entrega; lo demás no entra 971ms
+ ✓ tests/integrations.test.jsx > Integraciones > Conectar cliente: toma empresa, tipo y proveedor de los filtros; el error del servidor queda en el formulario 471ms
+ ✓ tests/clients-requests.test.jsx > Administración clientes › Solicitudes > activación o desactivación: sin «Editar y aceptar»; sin el permiso, sin acciones 362ms
+ ✓ tests/dispatch-detail.test.jsx > Retiro Fase 2: detalle e «Informar problema» > Si otra persona saca la orden mientras se mira, el detalle se cierra 1010ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Excluidas por cobertura: aviso 807ms
+ ✓ tests/integrations.test.jsx > Integraciones > Rotar secreto: con confirmación; el secreto nuevo se muestra una sola vez 708ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > Confirmar entrega: «Despachar igual» va en dispatchAnyway, sale entregada y el resumen muestra lo incompleto 1771ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > En vivo: una orden que sale de la lista se va y deja de contar 1069ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Recíbelo («Buscar en oficina») se puede entregar sin etiqueta 488ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Sin el permiso Despacho: solo lectura
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > Autorizada pero el servidor no la entrega: queda para el siguiente retiro con el motivo 1485ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Sin courier elegido: pide elegir uno
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > Error al cerrar: se muestra en el formulario y el modal sigue abierto 1043ms
+ ✓ tests/notifications.test.jsx > Campana: avisos del WebSocket en memoria > no repite un aviso y guarda solo los últimos 20 3591ms
+ ✓ tests/notifications.test.jsx > Campana: avisos del WebSocket en memoria > se cierra con Escape o con un clic afuera
+ ✓ tests/notifications.test.jsx > Seguimiento en el detalle > sin datos: «Sin seguimiento disponible», sin inventar estados
+ ✓ tests/notifications.test.jsx > Seguimiento en el detalle > con datos: estado, origen y fecha
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > Sin el permiso Despacho: el manifiesto se ve, sin acciones 474ms
+
+ Test Files  17 passed (17)
+      Tests  124 passed (124)
+   Start at  22:56:51
+   Duration  13.39s (transform 4.78s, setup 0ms, collect 5.63s, tests 76.01s, environment 21.73s, prepare 3.99s)
+
+EXIT=0

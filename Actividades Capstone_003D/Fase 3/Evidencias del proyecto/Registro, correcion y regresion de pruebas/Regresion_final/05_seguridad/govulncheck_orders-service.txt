@@ -1,0 +1,9 @@
+# 02-12-2026 23:41:40 -0300 · commit 85ada2d · orders-service
+go version go1.26.11 linux/amd64
+Go: go1.26.11
+Scanner: govulncheck@v1.10.0
+DB: https://vuln.go.dev
+DB updated: 2026-11-24 15:56:00 +0000 UTC
+
+No vulnerabilities found.
+exit 0

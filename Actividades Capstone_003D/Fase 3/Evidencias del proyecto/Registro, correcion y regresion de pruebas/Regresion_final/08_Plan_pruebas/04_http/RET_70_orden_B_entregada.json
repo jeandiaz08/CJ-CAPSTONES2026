@@ -1,0 +1,241 @@
+{
+  "at": "2026-12-02T02:42:40.417Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/4733"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [
+        {
+          "id": 939,
+          "orderId": 4733,
+          "kind": "etiqueta",
+          "filename": "EQT-4733.pdf",
+          "contentType": "application/pdf",
+          "sizeBytes": 48213,
+          "sha256": "d77126820dd2cef7623ef0c4c0fe42e04365ad42d4d334a0420e058fde5fbffd",
+          "uploadedBy": "seed",
+          "uploadedAt": "2026-11-17T17:16:51.266824-03:00"
+        },
+        {
+          "id": 950,
+          "orderId": 4733,
+          "kind": "etiqueta",
+          "filename": "etiqueta-blueexpress-4733.pdf",
+          "contentType": "application/pdf",
+          "sizeBytes": 1531,
+          "sha256": "aa0224eda8de5bc6ee1300bbf364356bc7ab0436ef33166be8133a7f48dc2e43",
+          "uploadedBy": "system:courier",
+          "uploadedAt": "2026-11-24T21:46:43.421419-03:00"
+        }
+      ],
+      "events": [
+        {
+          "id": 25472,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-11-17T08:52:51.266824-03:00"
+        },
+        {
+          "id": 25473,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-11-17T09:42:51.266824-03:00"
+        },
+        {
+          "id": 25474,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "Sistema",
+          "reason": "Stock disponible en Invas",
+          "occurredAt": "2026-11-17T10:32:51.266824-03:00"
+        },
+        {
+          "id": 25475,
+          "type": "wave_requested",
+          "event": "assign_wave",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Marco Rojas Pérez",
+          "reason": "",
+          "occurredAt": "2026-11-17T11:23:51.266824-03:00"
+        },
+        {
+          "id": 25476,
+          "type": "status_change",
+          "event": "wave_confirmed",
+          "fromStatus": "validated",
+          "toStatus": "picking",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-11-17T12:13:51.266824-03:00"
+        },
+        {
+          "id": 25477,
+          "type": "status_change",
+          "event": "pick_confirmed",
+          "fromStatus": "picking",
+          "toStatus": "picked",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-11-17T13:04:51.266824-03:00"
+        },
+        {
+          "id": 25478,
+          "type": "status_change",
+          "event": "start_packing",
+          "fromStatus": "picked",
+          "toStatus": "packing",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-11-17T13:54:51.266824-03:00"
+        },
+        {
+          "id": 25479,
+          "type": "packages",
+          "event": "register",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-11-17T14:44:51.266824-03:00"
+        },
+        {
+          "id": 25480,
+          "type": "print",
+          "event": "label",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-11-17T15:35:51.266824-03:00"
+        },
+        {
+          "id": 25481,
+          "type": "status_change",
+          "event": "packed",
+          "fromStatus": "packing",
+          "toStatus": "ready_pickup",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-11-17T16:25:51.266824-03:00"
+        },
+        {
+          "id": 25669,
+          "type": "label",
+          "event": "ready",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "system:courier",
+          "reason": "Etiqueta lista (2 bulto/s)",
+          "occurredAt": "2026-11-24T21:46:43.421419-03:00"
+        },
+        {
+          "id": 30517,
+          "type": "manifest",
+          "event": "add",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Agregada al manifiesto #293",
+          "occurredAt": "2026-12-01T23:42:37.599576-03:00"
+        },
+        {
+          "id": 30520,
+          "type": "status_change",
+          "event": "hand_over",
+          "fromStatus": "ready_pickup",
+          "toStatus": "handed_over",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Manifiesto #293 · retira Pedro Conductor QA (12.345.678-5) · patente QA12CD · 2 bulto(s)",
+          "occurredAt": "2026-12-01T23:42:40.087596-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 2,
+        "label": {
+          "strategy": "api",
+          "status": "ready",
+          "trackingCode": "OW257769228",
+          "documentId": 950,
+          "downloadPath": "/v1/orders/4733/documents/950/download"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": null,
+        "id": 4733,
+        "companyId": 900044,
+        "externalRef": "48257769228",
+        "channel": "manual",
+        "source": "bulk",
+        "courier": "blueexpress",
+        "courierCode": "OW257769228",
+        "recipientName": "Javiera Morales",
+        "recipientPhone": "+56912349228",
+        "recipientEmail": "javiera@correo.cl",
+        "addressLine": "Vicuña Mackenna 7110",
+        "commune": "La Florida",
+        "regionCode": "RM",
+        "dispatchType": "domicilio",
+        "warehouse": "principal",
+        "status": "handed_over",
+        "statusLabel": "Entregada al courier",
+        "priority": false,
+        "waveId": "OLA-ML-228",
+        "wmsRef": "INV-769228",
+        "validationAttempts": 0,
+        "editable": false,
+        "itemsEditable": false,
+        "version": 2,
+        "items": [
+          {
+            "sku": "CB-2005",
+            "quantity": 2
+          },
+          {
+            "sku": "CB-2006",
+            "quantity": 3
+          }
+        ],
+        "createdAt": "2026-11-17T08:52:51.266824-03:00",
+        "updatedAt": "2026-12-01T23:42:40.087596-03:00",
+        "handedOverAt": "2026-12-01T23:42:40.087596-03:00"
+      },
+      "packages": [
+        {
+          "manifestId": 293,
+          "id": 1793,
+          "code": "NX-4733-2",
+          "weightKg": 3,
+          "lengthCm": 40,
+          "widthCm": 30,
+          "heightCm": 20
+        },
+        {
+          "manifestId": 293,
+          "id": 1794,
+          "code": "NX-4733-1",
+          "weightKg": 1.5,
+          "lengthCm": 40,
+          "widthCm": 30,
+          "heightCm": 20
+        }
+      ],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

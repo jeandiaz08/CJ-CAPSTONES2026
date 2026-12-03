@@ -1,0 +1,40 @@
+# 02-12-2026 23:44:16 · 85ada2d · backend-core · go test -race sin PostgreSQL (equivalente al CI)
+?   	github.com/nexuswst/backend-core/cmd/api	[no test files]
+ok  	github.com/nexuswst/backend-core/internal/modules/auth_roles/adapters/inbound/http	1.160s
+?   	github.com/nexuswst/backend-core/internal/modules/auth_roles/adapters/outbound/keycloak	[no test files]
+ok  	github.com/nexuswst/backend-core/internal/modules/auth_roles/adapters/outbound/postgres	1.024s
+ok  	github.com/nexuswst/backend-core/internal/modules/auth_roles/application	1.034s
+ok  	github.com/nexuswst/backend-core/internal/modules/auth_roles/domain	1.045s
+?   	github.com/nexuswst/backend-core/internal/modules/auth_roles/ports	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/billing	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/catalogs/adapters/inbound/http	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/catalogs/adapters/outbound/postgres	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/catalogs/adapters/outbound/rediscache	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/catalogs/application	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/catalogs/domain	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/catalogs/ports	[no test files]
+ok  	github.com/nexuswst/backend-core/internal/modules/clients/adapters/inbound/http	1.048s
+?   	github.com/nexuswst/backend-core/internal/modules/clients/adapters/outbound/postgres	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/clients/application	[no test files]
+ok  	github.com/nexuswst/backend-core/internal/modules/clients/domain	1.023s
+?   	github.com/nexuswst/backend-core/internal/modules/clients/ports	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/inventory	[no test files]
+ok  	github.com/nexuswst/backend-core/internal/modules/products/adapters/inbound/http	1.131s
+ok  	github.com/nexuswst/backend-core/internal/modules/products/adapters/outbound/postgres	1.030s
+ok  	github.com/nexuswst/backend-core/internal/modules/products/application	1.025s
+?   	github.com/nexuswst/backend-core/internal/modules/products/domain	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/products/ports	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/reception	[no test files]
+ok  	github.com/nexuswst/backend-core/internal/platform/auth	1.260s
+?   	github.com/nexuswst/backend-core/internal/platform/cache	[no test files]
+?   	github.com/nexuswst/backend-core/internal/platform/config	[no test files]
+?   	github.com/nexuswst/backend-core/internal/platform/database	[no test files]
+?   	github.com/nexuswst/backend-core/internal/platform/events	[no test files]
+ok  	github.com/nexuswst/backend-core/internal/platform/httpserver	1.025s
+?   	github.com/nexuswst/backend-core/internal/platform/mailer	[no test files]
+ok  	github.com/nexuswst/backend-core/internal/platform/xlsx	1.052s
+?   	github.com/nexuswst/backend-core/internal/shared/httpx	[no test files]
+ok  	github.com/nexuswst/backend-core/internal/shared/likeq	1.015s
+ok  	github.com/nexuswst/backend-core/internal/shared/tenant	1.017s
+?   	github.com/nexuswst/backend-core/internal/shared/wave	[no test files]
+exit 0

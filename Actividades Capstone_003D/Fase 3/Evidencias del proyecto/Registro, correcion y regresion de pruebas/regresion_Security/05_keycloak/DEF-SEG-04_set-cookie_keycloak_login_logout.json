@@ -1,0 +1,114 @@
+{
+  "fecha": "2026-12-02T06:15:08.928Z",
+  "nota": "Valores omitidos; solo forma y atributos. Entorno http://localhost.",
+  "setCookie": [
+    {
+      "endpoint": "/api/auth/csrf",
+      "cookie": "authjs.csrf-token",
+      "valor": "otro formato, 131 car.",
+      "atributos": "Path=/; HttpOnly; SameSite=Lax"
+    },
+    {
+      "endpoint": "/api/auth/csrf",
+      "cookie": "authjs.callback-url",
+      "valor": "otro formato, 22 car.",
+      "atributos": "Path=/; HttpOnly; SameSite=Lax"
+    },
+    {
+      "endpoint": "/api/auth/signin/keycloak",
+      "cookie": "authjs.callback-url",
+      "valor": "otro formato, 25 car.",
+      "atributos": "Path=/; HttpOnly; SameSite=Lax"
+    },
+    {
+      "endpoint": "/api/auth/signin/keycloak",
+      "cookie": "authjs.state",
+      "valor": "JWE cifrado (5 partes), 990 car.",
+      "atributos": "Max-Age=900; Path=/; Expires=Wed, 02 Dec 2026 06:30:04 GMT; HttpOnly; SameSite=Lax"
+    },
+    {
+      "endpoint": "/api/auth/signin/keycloak",
+      "cookie": "authjs.pkce.code_verifier",
+      "valor": "JWE cifrado (5 partes), 457 car.",
+      "atributos": "Max-Age=900; Path=/; Expires=Wed, 02 Dec 2026 06:30:04 GMT; HttpOnly; SameSite=Lax"
+    },
+    {
+      "endpoint": "/auth/realms/nexuswst/protocol/openid-connect/auth",
+      "cookie": "AUTH_SESSION_ID",
+      "valor": "identificador/hash opaco, 148 car.",
+      "atributos": "Path=/auth/realms/nexuswst/; Secure; HttpOnly; SameSite=None"
+    },
+    {
+      "endpoint": "/auth/realms/nexuswst/protocol/openid-connect/auth",
+      "cookie": "KC_AUTH_SESSION_HASH",
+      "valor": "otro formato, 66 car.",
+      "atributos": "Path=/auth/realms/nexuswst/; Max-Age=60; Secure; SameSite=None"
+    },
+    {
+      "endpoint": "/auth/realms/nexuswst/protocol/openid-connect/auth",
+      "cookie": "KC_RESTART",
+      "valor": "JWE cifrado (5 partes), 1920 car.",
+      "atributos": "Path=/auth/realms/nexuswst/; Secure; HttpOnly; SameSite=None"
+    },
+    {
+      "endpoint": "/auth/realms/nexuswst/login-actions/authenticate",
+      "cookie": "KC_RESTART",
+      "valor": "vacío (borrado)",
+      "atributos": "Path=/auth/realms/nexuswst/; Max-Age=0"
+    },
+    {
+      "endpoint": "/auth/realms/nexuswst/login-actions/authenticate",
+      "cookie": "KEYCLOAK_IDENTITY",
+      "valor": "JWS firmado (alg HS512), 574 car.",
+      "atributos": "Path=/auth/realms/nexuswst/; Secure; HttpOnly; SameSite=None"
+    },
+    {
+      "endpoint": "/auth/realms/nexuswst/login-actions/authenticate",
+      "cookie": "KEYCLOAK_SESSION",
+      "valor": "identificador/hash opaco, 64 car.",
+      "atributos": "Path=/auth/realms/nexuswst/; Max-Age=43200; Secure; SameSite=None"
+    },
+    {
+      "endpoint": "/api/auth/callback/keycloak",
+      "cookie": "authjs.state",
+      "valor": "vacío (borrado)",
+      "atributos": "Max-Age=0; Path=/; HttpOnly; SameSite=Lax"
+    },
+    {
+      "endpoint": "/api/auth/callback/keycloak",
+      "cookie": "authjs.pkce.code_verifier",
+      "valor": "vacío (borrado)",
+      "atributos": "Max-Age=0; Path=/; HttpOnly; SameSite=Lax"
+    },
+    {
+      "endpoint": "/api/auth/callback/keycloak",
+      "cookie": "authjs.session-token.0",
+      "valor": "otro formato, 3936 car.",
+      "atributos": "Path=/; Expires=Wed, 02 Dec 2026 18:15:04 GMT; HttpOnly; SameSite=Lax"
+    },
+    {
+      "endpoint": "/api/auth/callback/keycloak",
+      "cookie": "authjs.session-token.1",
+      "valor": "otro formato, 787 car.",
+      "atributos": "Path=/; Expires=Wed, 02 Dec 2026 18:15:04 GMT; HttpOnly; SameSite=Lax"
+    },
+    {
+      "endpoint": "/auth/realms/nexuswst/protocol/openid-connect/logout",
+      "cookie": "AUTH_SESSION_ID",
+      "valor": "identificador/hash opaco, 148 car.",
+      "atributos": "Path=/auth/realms/nexuswst/; Secure; HttpOnly; SameSite=None"
+    },
+    {
+      "endpoint": "/auth/realms/nexuswst/protocol/openid-connect/logout",
+      "cookie": "KEYCLOAK_IDENTITY",
+      "valor": "vacío (borrado)",
+      "atributos": "Path=/auth/realms/nexuswst/; Max-Age=0"
+    },
+    {
+      "endpoint": "/auth/realms/nexuswst/protocol/openid-connect/logout",
+      "cookie": "KEYCLOAK_SESSION",
+      "valor": "vacío (borrado)",
+      "atributos": "Path=/auth/realms/nexuswst/; Max-Age=0"
+    }
+  ]
+}

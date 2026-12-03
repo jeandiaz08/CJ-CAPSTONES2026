@@ -1,0 +1,54 @@
+
+Running 11 tests using 1 worker
+
+Internal error: step id not found: fixture@63Internal error: step id not found: fixture@63
+  ok  1 e2e\clientes.spec.ts:378:7 › Clientes · Fase 4: Solicitudes › Campana: la solicitud nueva le llega en vivo al Administrador con el permiso, no al Jefe (19.8s)
+Internal error: step id not found: fixture@58Internal error: step id not found: fixture@58
+  ok  2 e2e\clientes.spec.ts:404:7 › Clientes · Fase 4: Solicitudes › UI: KPIs que filtran, aceptar desde el panel y lectura sin el permiso (14.3s)
+Internal error: step id not found: fixture@83
+  ok  3 e2e\home.spec.ts:81:7 › Home por perfil › Recordatorios: crear con contador, marcar hecha y borrar; otro usuario no la ve (13.4s)
+Internal error: step id not found: fixture@35
+  ok  4 e2e\registro.spec.ts:40:7 › Registro histórico › API: Empaque recibe 403; el Cliente ve solo lo de su empresa (192ms)
+  ok  5 e2e\registro.spec.ts:62:7 › Registro histórico › API /v1/activity: solo Admin y Jefe, por apartado, sin secretos ni nada de más de 1 año (588ms)
+  ok  6 e2e\registro.spec.ts:84:7 › Registro histórico › Jefe: menú, pestañas, tabla, panel y filtros (17.3s)
+  ok  7 e2e\registro.spec.ts:144:7 › Registro histórico › Teléfono: el registro abre en un modal de pantalla completa, sin scroll de la página (3.9s)
+  ok  8 e2e\registro.spec.ts:161:7 › Registro histórico › Registro de acciones: chips, título con total, columnas por apartado, fila desplegable y Excel (5.0s)
+  x   9 e2e\registro.spec.ts:203:7 › Registro histórico › N° de orden: abre el detalle de Todas las órdenes; /ordenes/[id] redirige (o al registro) (3.0m)
+  -  10 e2e\registro.spec.ts:217:7 › Registro histórico › Teléfono: los chips del registro de acciones se desplazan en una fila, sin scroll de la página
+  -  11 e2e\registro.spec.ts:228:7 › Registro histórico › Cliente: solo «Registro órdenes»; Empaque no tiene el submenú y vuelve al Home
+
+
+  1) e2e\registro.spec.ts:203:7 › Registro histórico › N° de orden: abre el detalle de Todas las órdenes; /ordenes/[id] redirige (o al registro) 
+
+    [31mTest timeout of 180000ms exceeded.[39m
+
+    Error: locator.click: Target page, context or browser has been closed
+    Call log:
+    [2m  - waiting for locator('.activity-list tbody tr').filter({ hasText: '48257769201' }).first().locator('a.activity-link')[22m
+
+
+      205 |     await page.goto("/ordenes/registro?tab=acciones&section=orders");
+      206 |     const link = page.locator(".activity-list tbody tr", { hasText: "48257769201" }).first().locator("a.activity-link");
+    > 207 |     await link.click();
+          |                ^
+      208 |     await expect(page).toHaveURL(/\/ordenes\/todas\/listado$/, { timeout: 60_000 });
+      209 |     await expect(page.locator(".orders-detail-panel h2")).toHaveText("Detalle de orden #48257769201");
+      210 |
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\frontend-web\e2e\registro.spec.ts:207:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo_reejecucion\test-results\registro-Registro-históric-53199--id-redirige-o-al-registro-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo_reejecucion\test-results\registro-Registro-históric-53199--id-redirige-o-al-registro-\error-context.md
+
+  1 failed
+    e2e\registro.spec.ts:203:7 › Registro histórico › N° de orden: abre el detalle de Todas las órdenes; /ordenes/[id] redirige (o al registro) 
+  2 did not run
+  8 passed (4.4m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\e2e_repo_reejecucion\html-report[39m
+[36m[39m
+EXIT=1

@@ -1,0 +1,372 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.95kB 0.0s done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 1.2s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.1s done
+#3 CACHED
+
+#4 [internal] load metadata for gcr.io/distroless/static-debian12:nonroot
+#4 ...
+
+#5 [internal] load metadata for docker.io/library/golang:1.26.11-alpine
+#5 DONE 0.7s
+
+#4 [internal] load metadata for gcr.io/distroless/static-debian12:nonroot
+#4 DONE 2.8s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 78B done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 DONE 0.0s
+
+#8 [prod 1/4] FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+#8 resolve gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+#8 ...
+
+#9 [base 1/3] FROM docker.io/library/golang:1.26.11-alpine@sha256:ecb67f987aa1a57794c91d19ade7ae0209f2f0f5496aaef9e6ae85ddf92d02ab
+#9 resolve docker.io/library/golang:1.26.11-alpine@sha256:ecb67f987aa1a57794c91d19ade7ae0209f2f0f5496aaef9e6ae85ddf92d02ab 0.1s done
+#9 DONE 0.1s
+
+#10 [base 2/3] WORKDIR /app
+#10 CACHED
+
+#8 [prod 1/4] FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+#8 resolve gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab 0.0s done
+#8 ...
+
+#11 [base 3/3] RUN apk add --no-cache git ca-certificates tzdata
+#11 CACHED
+
+#7 [internal] load build context
+#7 transferring context: 489.32kB 0.5s done
+#7 DONE 0.7s
+
+#8 [prod 1/4] FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+#8 sha256:b839dfae01f66e15c6a8b63520557ed315bdfe036342fa7a0c537259f10d7a9a 0B / 351B 0.2s
+#8 sha256:dcaa5a89b0ccda4b283e16d0b4d0891cd93d5fe05c6798f7806781a6a2d84354 0B / 314B 0.2s
+#8 ...
+
+#12 [build 1/4] COPY go.mod go.sum* ./
+#12 DONE 0.4s
+
+#8 [prod 1/4] FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+#8 sha256:b839dfae01f66e15c6a8b63520557ed315bdfe036342fa7a0c537259f10d7a9a 351B / 351B 0.4s done
+#8 sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112 0B / 80B 0.2s
+#8 sha256:96ed2737ae312e0bc637b40783f7c2f23416cb72ca957aa01855f1614278e64b 0B / 143.35kB 0.2s
+#8 sha256:52630fc75a18675c530ed9eba5f55eca09b03e91bd5bc15307918bbc1a7e7296 0B / 162B 0.2s
+#8 sha256:dcaa5a89b0ccda4b283e16d0b4d0891cd93d5fe05c6798f7806781a6a2d84354 314B / 314B 1.2s done
+#8 sha256:7c12895b777bcaa8ccae0605b4de635b68fc32d60fa08f421dc3818bf55ee212 0B / 188B 0.2s
+#8 sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112 80B / 80B 1.2s
+#8 sha256:52630fc75a18675c530ed9eba5f55eca09b03e91bd5bc15307918bbc1a7e7296 162B / 162B 1.2s done
+#8 sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112 80B / 80B 1.3s done
+#8 sha256:7c12895b777bcaa8ccae0605b4de635b68fc32d60fa08f421dc3818bf55ee212 188B / 188B 0.3s done
+#8 sha256:3214acf345c0cc6bbdb56b698a41ccdefc624a09d6beb0d38b5de0b2303ecaf4 0B / 123B 0.2s
+#8 sha256:2780920e5dbfbe103d03a583ed75345306e572ec5a48cb10361f046767d9f29a 0B / 67B 0.2s
+#8 sha256:bf7a4185f01524837d19abde915ffde84e64368b250f5b5e9f6f75aea62a11d4 0B / 29.00kB 0.2s
+#8 sha256:3214acf345c0cc6bbdb56b698a41ccdefc624a09d6beb0d38b5de0b2303ecaf4 123B / 123B 0.3s done
+#8 sha256:2780920e5dbfbe103d03a583ed75345306e572ec5a48cb10361f046767d9f29a 67B / 67B 0.3s done
+#8 sha256:39dc083afc39bd8dc43d456fe7ff7d39292e593bb2769972c11bb2e5f9119386 0B / 445.71kB 0.2s
+#8 sha256:990a9c434e5e0f11549a8d4a41a1991e621b04e30cd63269adbc97b1dc38fd7e 0B / 12.48kB 0.2s
+#8 sha256:96ed2737ae312e0bc637b40783f7c2f23416cb72ca957aa01855f1614278e64b 143.35kB / 143.35kB 2.4s done
+#8 sha256:990a9c434e5e0f11549a8d4a41a1991e621b04e30cd63269adbc97b1dc38fd7e 12.48kB / 12.48kB 0.8s done
+#8 sha256:a5789fc40e828c4e7467626e3f69ec5dea8e5da22fe660db8ae6d16f777b0bbf 0B / 83.90kB 0.2s
+#8 sha256:a5789fc40e828c4e7467626e3f69ec5dea8e5da22fe660db8ae6d16f777b0bbf 83.90kB / 83.90kB 0.8s done
+#8 extracting sha256:a5789fc40e828c4e7467626e3f69ec5dea8e5da22fe660db8ae6d16f777b0bbf 0.1s done
+#8 extracting sha256:990a9c434e5e0f11549a8d4a41a1991e621b04e30cd63269adbc97b1dc38fd7e 0.0s done
+#8 sha256:bf7a4185f01524837d19abde915ffde84e64368b250f5b5e9f6f75aea62a11d4 29.00kB / 29.00kB 2.3s done
+#8 ...
+
+#13 [build 2/4] RUN --mount=type=cache,target=/go/pkg/mod go mod download
+#13 DONE 4.2s
+
+#8 [prod 1/4] FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+#8 sha256:39dc083afc39bd8dc43d456fe7ff7d39292e593bb2769972c11bb2e5f9119386 445.71kB / 445.71kB 2.8s done
+#8 extracting sha256:39dc083afc39bd8dc43d456fe7ff7d39292e593bb2769972c11bb2e5f9119386
+#8 ...
+
+#14 [build 3/4] COPY . .
+#14 DONE 0.3s
+
+#8 [prod 1/4] FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+#8 extracting sha256:39dc083afc39bd8dc43d456fe7ff7d39292e593bb2769972c11bb2e5f9119386 0.3s done
+#8 extracting sha256:bf7a4185f01524837d19abde915ffde84e64368b250f5b5e9f6f75aea62a11d4 0.1s done
+#8 DONE 5.9s
+
+#15 [build 4/4] RUN --mount=type=cache,target=/go/pkg/mod     --mount=type=cache,target=/root/.cache/go-build     go build -mod=mod -trimpath -ldflags="-s -w" -o /out/api ./cmd/api
+#15 ...
+
+#8 [prod 1/4] FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+#8 extracting sha256:2780920e5dbfbe103d03a583ed75345306e572ec5a48cb10361f046767d9f29a 0.0s done
+#8 extracting sha256:7c12895b777bcaa8ccae0605b4de635b68fc32d60fa08f421dc3818bf55ee212 0.0s done
+#8 extracting sha256:3214acf345c0cc6bbdb56b698a41ccdefc624a09d6beb0d38b5de0b2303ecaf4 0.0s done
+#8 DONE 6.0s
+
+#8 [prod 1/4] FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+#8 extracting sha256:52630fc75a18675c530ed9eba5f55eca09b03e91bd5bc15307918bbc1a7e7296 0.0s done
+#8 extracting sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112 0.0s done
+#8 extracting sha256:b839dfae01f66e15c6a8b63520557ed315bdfe036342fa7a0c537259f10d7a9a 0.0s done
+#8 extracting sha256:dcaa5a89b0ccda4b283e16d0b4d0891cd93d5fe05c6798f7806781a6a2d84354 0.0s done
+#8 extracting sha256:96ed2737ae312e0bc637b40783f7c2f23416cb72ca957aa01855f1614278e64b 0.0s done
+#8 DONE 6.1s
+
+#15 [build 4/4] RUN --mount=type=cache,target=/go/pkg/mod     --mount=type=cache,target=/root/.cache/go-build     go build -mod=mod -trimpath -ldflags="-s -w" -o /out/api ./cmd/api
+#15 ...
+
+#16 [prod 2/4] WORKDIR /app
+#16 DONE 0.0s
+
+#15 [build 4/4] RUN --mount=type=cache,target=/go/pkg/mod     --mount=type=cache,target=/root/.cache/go-build     go build -mod=mod -trimpath -ldflags="-s -w" -o /out/api ./cmd/api
+#15 DONE 18.9s
+
+#17 [prod 3/4] COPY --from=build /usr/share/zoneinfo /usr/share/zoneinfo
+#17 DONE 0.2s
+
+#18 [prod 4/4] COPY --from=build /out/api /app/api
+#18 DONE 0.1s
+
+#19 exporting to image
+#19 exporting layers
+#19 exporting layers 0.7s done
+#19 exporting manifest sha256:22b4f930cea25566d78ddd10f1e8834c919f57e0af85e37f050098aabecc333c
+#19 exporting manifest sha256:22b4f930cea25566d78ddd10f1e8834c919f57e0af85e37f050098aabecc333c 0.0s done
+#19 exporting config sha256:92217736264978ef64fce48f1922f0585e94f6eae8cf9493e71b426767eb4481 0.0s done
+#19 exporting attestation manifest sha256:0bd20be389c7ddcbfd5125a330b0a4919a6103184be49fb1a38895d16c04f346 0.0s done
+#19 exporting manifest list sha256:53701d6d07dcbd27f3c42168c39a821cc1b6a13288c3a437c290d05766e834d2 0.0s done
+#19 naming to docker.io/library/nexuswst-core:seg-prod-2026-12-02 done
+#19 unpacking to docker.io/library/nexuswst-core:seg-prod-2026-12-02
+#19 unpacking to docker.io/library/nexuswst-core:seg-prod-2026-12-02 0.3s done
+#19 DONE 1.2s
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 2.15kB 0.0s done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.6s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/golang:1.26.11-alpine
+#4 ...
+
+#5 [internal] load metadata for gcr.io/distroless/static-debian12:nonroot
+#5 DONE 0.4s
+
+#4 [internal] load metadata for docker.io/library/golang:1.26.11-alpine
+#4 DONE 0.6s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 78B done
+#6 DONE 0.0s
+
+#7 [base 1/3] FROM docker.io/library/golang:1.26.11-alpine@sha256:ecb67f987aa1a57794c91d19ade7ae0209f2f0f5496aaef9e6ae85ddf92d02ab
+#7 resolve docker.io/library/golang:1.26.11-alpine@sha256:ecb67f987aa1a57794c91d19ade7ae0209f2f0f5496aaef9e6ae85ddf92d02ab 0.1s done
+#7 DONE 0.1s
+
+#8 [prod 1/5] FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+#8 resolve gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab 0.1s done
+#8 DONE 0.1s
+
+#9 [internal] load build context
+#9 transferring context: 729.79kB 0.6s done
+#9 DONE 0.6s
+
+#10 [base 2/3] WORKDIR /app
+#10 CACHED
+
+#11 [base 3/3] RUN apk add --no-cache git ca-certificates tzdata
+#11 CACHED
+
+#12 [build 1/5] COPY go.mod go.sum* ./
+#12 DONE 0.1s
+
+#13 [build 2/5] RUN --mount=type=cache,target=/go/pkg/mod go mod download
+#13 DONE 2.6s
+
+#14 [build 3/5] COPY . .
+#14 DONE 0.1s
+
+#15 [build 4/5] RUN --mount=type=cache,target=/go/pkg/mod     --mount=type=cache,target=/root/.cache/go-build     go build -mod=mod -trimpath -ldflags="-s -w" -o /out/api ./cmd/api
+#15 DONE 2.1s
+
+#16 [build 5/5] RUN mkdir -p /out/data/attachments && chown -R 65532:65532 /out/data
+#16 DONE 0.3s
+
+#17 [prod 2/5] WORKDIR /app
+#17 CACHED
+
+#18 [prod 3/5] COPY --from=build /usr/share/zoneinfo /usr/share/zoneinfo
+#18 CACHED
+
+#19 [prod 4/5] COPY --from=build /out/api /app/api
+#19 DONE 0.1s
+
+#20 [prod 5/5] COPY --from=build --chown=65532:65532 /out/data /data
+#20 DONE 0.1s
+
+#21 exporting to image
+#21 exporting layers
+#21 exporting layers 0.7s done
+#21 exporting manifest sha256:b5f652cca565ab0702a6917c24d0678037c4971a8ad268e2b4cf8cd667e431f9 0.0s done
+#21 exporting config sha256:a467233b21387d7061600786a0eeb40e44e173788a0de055981e1d1db15b1003 0.0s done
+#21 exporting attestation manifest sha256:53ac1499a7edb2131b37f8a1a28f226517e12b9793b76d175e1f27ec6d98929f 0.0s done
+#21 exporting manifest list sha256:6f14143b0283b0967da13b1774222c2bc374a5e33941412d082cca3cb003fabe
+#21 exporting manifest list sha256:6f14143b0283b0967da13b1774222c2bc374a5e33941412d082cca3cb003fabe 0.0s done
+#21 naming to docker.io/library/nexuswst-orders:seg-prod-2026-12-02 done
+#21 unpacking to docker.io/library/nexuswst-orders:seg-prod-2026-12-02 0.1s done
+#21 DONE 1.0s
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.72kB done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.3s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/node:22-alpine
+#4 DONE 0.8s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 86B done
+#5 DONE 0.0s
+
+#6 [deps 1/5] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+#6 resolve docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a 0.0s done
+#6 DONE 0.0s
+
+#7 [deps 2/5] WORKDIR /app
+#7 CACHED
+
+#8 [internal] load build context
+#8 ...
+
+#9 [prod 3/6] RUN addgroup -S nodejs -g 1001 && adduser -S nextjs -u 1001 -G nodejs
+#9 DONE 0.4s
+
+#8 [internal] load build context
+#8 transferring context: 2.04MB 0.6s done
+#8 DONE 0.6s
+
+#10 [deps 3/5] RUN apk add --no-cache libc6-compat
+#10 CACHED
+
+#11 [deps 4/5] COPY package.json package-lock.json ./
+#11 CACHED
+
+#12 [deps 5/5] RUN --mount=type=cache,target=/root/.npm npm ci
+#12 CACHED
+
+#13 [build 1/2] COPY . .
+#13 DONE 0.1s
+
+#14 [build 2/2] RUN npm run build
+#14 0.588 
+#14 0.588 > nexuswst-frontend@0.1.0 build
+#14 0.588 > next build
+#14 0.588 
+#14 1.376 ▲ Next.js 16.4.6 (Turbopack)
+#14 1.770 ✓ Running next.config.ts took 393ms
+#14 1.790 
+#14 1.847   Creating an optimized production build ...
+#14 7.055 ✓ Compiled successfully in 5.2s
+#14 7.060   Running TypeScript ...
+#14 19.89   Finished TypeScript in 12.8s ...
+#14 19.90   Collecting page data using 11 workers ...
+#14 21.87   Generating static pages using 11 workers (0/36) ...
+#14 22.53   Generating static pages using 11 workers (9/36) 
+#14 22.78   Generating static pages using 11 workers (18/36) 
+#14 22.87   Generating static pages using 11 workers (27/36) 
+#14 22.94 ✓ Generating static pages using 11 workers (36/36) in 1066ms
+#14 22.95   Finalizing page optimization ...
+#14 23.99 
+#14 23.99 Route (app)
+#14 23.99 ┌ ○ /
+#14 23.99 ├ ○ /_not-found
+#14 23.99 ├ ƒ /api/auth/[...nextauth]
+#14 23.99 ├ ○ /apple-icon.png
+#14 23.99 ├ ○ /ayuda
+#14 23.99 ├ ƒ /bff/[service]/[...path]
+#14 23.99 ├ ƒ /bff/logout
+#14 23.99 ├ ○ /clientes
+#14 23.99 ├ ○ /clientes/administracion
+#14 23.99 ├ ○ /clientes/perfiles-empresa
+#14 23.99 ├ ○ /configuracion
+#14 23.99 ├ ○ /configuracion/usuarios
+#14 23.99 ├ ○ /dashboard
+#14 23.99 ├ ○ /empaque
+#14 23.99 ├ ○ /facturacion
+#14 23.99 ├ ○ /icon.png
+#14 23.99 ├ ○ /incidencias
+#14 23.99 ├ ○ /integraciones
+#14 23.99 ├ ○ /inventario
+#14 23.99 ├ ○ /inventario/diferencias
+#14 23.99 ├ ○ /inventario/lpn
+#14 23.99 ├ ○ /inventario/stock
+#14 23.99 ├ ○ /login
+#14 23.99 ├ ○ /logistica
+#14 23.99 ├ ○ /olas
+#14 23.99 ├ ○ /ordenes
+#14 23.99 ├ ƒ /ordenes/[id]
+#14 23.99 ├ ○ /ordenes/empaque
+#14 23.99 ├ ƒ /ordenes/empaque/[id]
+#14 23.99 ├ ○ /ordenes/historial
+#14 23.99 ├ ○ /ordenes/registro
+#14 23.99 ├ ○ /ordenes/retiro
+#14 23.99 ├ ○ /ordenes/todas
+#14 23.99 ├ ○ /ordenes/todas/asignacion
+#14 23.99 ├ ○ /ordenes/todas/listado
+#14 23.99 ├ ○ /productos
+#14 23.99 ├ ○ /recepciones
+#14 23.99 ├ ○ /reglas-olas
+#14 23.99 └ ○ /usuarios
+#14 23.99 
+#14 23.99 
+#14 23.99 ƒ Proxy (Middleware)
+#14 23.99 
+#14 23.99 ○  (Static)   prerendered as static content
+#14 23.99 ƒ  (Dynamic)  server-rendered on demand
+#14 23.99 
+#14 24.05 npm notice
+#14 24.05 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#14 24.05 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#14 24.05 npm notice To update run: npm install -g npm@12.2.3
+#14 24.05 npm notice
+#14 DONE 24.2s
+
+#15 [prod 4/6] COPY --from=build --chown=nextjs:nodejs /app/.next/standalone ./
+#15 DONE 1.1s
+
+#16 [prod 5/6] COPY --from=build --chown=nextjs:nodejs /app/.next/static ./.next/static
+#16 DONE 0.1s
+
+#17 [prod 6/6] COPY --from=build --chown=nextjs:nodejs /app/public ./public
+#17 DONE 0.1s
+
+#18 exporting to image
+#18 exporting layers
+#18 exporting layers 2.8s done
+#18 exporting manifest sha256:84211b0c8431e04a92dac00d336bc59dbb29e5c2f46c8cd741d82a5d5cae83b2 0.0s done
+#18 exporting config sha256:f34a1d3146cbfecf25233108722a1a46541013f25f43ac60af430a3bf35d0c20 0.0s done
+#18 exporting attestation manifest sha256:6c8b98a2a00922fc4969636b05c0cdee32519742d0eb1b8763c44bfdcad307c1 0.0s done
+#18 exporting manifest list sha256:773f302c37a8706e7563159db86db410cf75cc46cce28b9af3c817a53514632d
+#18 exporting manifest list sha256:773f302c37a8706e7563159db86db410cf75cc46cce28b9af3c817a53514632d 0.0s done
+#18 naming to docker.io/library/nexuswst-frontend:seg-prod-2026-12-02 done
+#18 unpacking to docker.io/library/nexuswst-frontend:seg-prod-2026-12-02
+#18 unpacking to docker.io/library/nexuswst-frontend:seg-prod-2026-12-02 1.4s done
+#18 DONE 4.3s

@@ -1,0 +1,107 @@
+{
+  "at": "2026-12-02T03:49:48.423Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/6378"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [],
+      "events": [
+        {
+          "id": 30739,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Ingreso manual",
+          "occurredAt": "2026-12-02T00:49:30.10371-03:00"
+        },
+        {
+          "id": 30741,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-02T00:49:31.506031-03:00"
+        },
+        {
+          "id": 30742,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-02T00:49:31.529534-03:00"
+        },
+        {
+          "id": 30745,
+          "type": "wave_requested",
+          "event": "assign_wave",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Asignación manual a OLA-0212-GEN",
+          "occurredAt": "2026-12-02T00:49:45.919258-03:00"
+        },
+        {
+          "id": 30746,
+          "type": "status_change",
+          "event": "wave_confirmed",
+          "fromStatus": "validated",
+          "toStatus": "picking",
+          "actor": "system:invas",
+          "reason": "OS SIM-OS-6378",
+          "occurredAt": "2026-12-02T00:49:47.004189-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 0,
+        "label": {
+          "strategy": "api",
+          "status": "none"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": null,
+        "id": 6378,
+        "companyId": 1,
+        "externalRef": "NX-261202-27AB5CED",
+        "channel": "manual",
+        "source": "manual",
+        "courier": "starken",
+        "recipientName": "QA ASG_20 sin regla",
+        "addressLine": "Av. Matta 100",
+        "commune": "Santiago",
+        "dispatchType": "domicilio",
+        "warehouse": "principal",
+        "status": "picking",
+        "statusLabel": "En preparación",
+        "priority": false,
+        "waveId": "OLA-0212-GEN",
+        "wmsRef": "SIM-OS-6378",
+        "validationAttempts": 0,
+        "editable": false,
+        "itemsEditable": false,
+        "version": 5,
+        "items": [
+          {
+            "sku": "SKU-001",
+            "quantity": 1
+          }
+        ],
+        "createdAt": "2026-12-02T00:49:30.10371-03:00",
+        "updatedAt": "2026-12-02T00:49:47.004189-03:00"
+      },
+      "packages": [],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

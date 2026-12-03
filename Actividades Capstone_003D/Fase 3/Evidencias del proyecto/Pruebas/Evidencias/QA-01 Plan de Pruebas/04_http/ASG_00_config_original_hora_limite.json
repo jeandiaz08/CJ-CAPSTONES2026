@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-02T03:49:16.714Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/ops-settings/assignment-deadline"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": {
+        "assignmentDeadline": "12:00"
+      }
+    }
+  }
+}

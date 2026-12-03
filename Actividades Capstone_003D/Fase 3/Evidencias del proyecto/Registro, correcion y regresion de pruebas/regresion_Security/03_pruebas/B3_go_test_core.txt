@@ -1,0 +1,284 @@
+go version go1.26.11 linux/amd64
+TEST_DATABASE_URL -> base nexuswst_qa (copia aislada); TEST_REDIS_URL -> Redis base 15
+?   	github.com/nexuswst/backend-core/cmd/api	[no test files]
+=== RUN   TestNotesHandlers
+=== RUN   TestNotesHandlers/GET/v1/me/notes1
+=== RUN   TestNotesHandlers/GET/v1/me/notes2
+=== RUN   TestNotesHandlers/POST/v1/me/notes{"body":"__Recordatorio__","dueDate":"2026-11-02"}1
+=== RUN   TestNotesHandlers/POST/v1/me/notes{"body":"_"}1
+=== RUN   TestNotesHandlers/POST/v1/me/notes{"body":"hola","dueDate":"2026-02-30"}1
+=== RUN   TestNotesHandlers/POST/v1/me/notes{"body":"hola","userId":2}1
+=== RUN   TestNotesHandlers/POST/v1/me/notes{"body":null}1
+=== RUN   TestNotesHandlers/PATCH/v1/me/notes/8{"done":true}1
+=== RUN   TestNotesHandlers/PATCH/v1/me/notes/8{"dueDate":null}1
+=== RUN   TestNotesHandlers/PATCH/v1/me/notes/8{}1
+=== RUN   TestNotesHandlers/PATCH/v1/me/notes/8{"body":"ajena"}2
+=== RUN   TestNotesHandlers/DELETE/v1/me/notes/82
+=== RUN   TestNotesHandlers/DELETE/v1/me/notes/81
+--- PASS: TestNotesHandlers (0.00s)
+    --- PASS: TestNotesHandlers/GET/v1/me/notes1 (0.00s)
+    --- PASS: TestNotesHandlers/GET/v1/me/notes2 (0.00s)
+    --- PASS: TestNotesHandlers/POST/v1/me/notes{"body":"__Recordatorio__","dueDate":"2026-11-02"}1 (0.00s)
+    --- PASS: TestNotesHandlers/POST/v1/me/notes{"body":"_"}1 (0.00s)
+    --- PASS: TestNotesHandlers/POST/v1/me/notes{"body":"hola","dueDate":"2026-02-30"}1 (0.00s)
+    --- PASS: TestNotesHandlers/POST/v1/me/notes{"body":"hola","userId":2}1 (0.00s)
+    --- PASS: TestNotesHandlers/POST/v1/me/notes{"body":null}1 (0.00s)
+    --- PASS: TestNotesHandlers/PATCH/v1/me/notes/8{"done":true}1 (0.00s)
+    --- PASS: TestNotesHandlers/PATCH/v1/me/notes/8{"dueDate":null}1 (0.00s)
+    --- PASS: TestNotesHandlers/PATCH/v1/me/notes/8{}1 (0.00s)
+    --- PASS: TestNotesHandlers/PATCH/v1/me/notes/8{"body":"ajena"}2 (0.00s)
+    --- PASS: TestNotesHandlers/DELETE/v1/me/notes/82 (0.00s)
+    --- PASS: TestNotesHandlers/DELETE/v1/me/notes/81 (0.00s)
+=== RUN   TestInternalProfilesAccess
+--- PASS: TestInternalProfilesAccess (0.00s)
+=== RUN   TestInternalProfilesCreate
+--- PASS: TestInternalProfilesCreate (0.00s)
+=== RUN   TestInternalProfilesProtections
+--- PASS: TestInternalProfilesProtections (0.00s)
+=== RUN   TestInternalLastManagerUnderConcurrency
+--- PASS: TestInternalLastManagerUnderConcurrency (0.03s)
+=== RUN   TestInternalProfileRoleChangeRollsBack
+--- PASS: TestInternalProfileRoleChangeRollsBack (0.00s)
+=== RUN   TestInternalProfilesImport
+--- PASS: TestInternalProfilesImport (0.00s)
+=== RUN   TestProfilesAccess
+--- PASS: TestProfilesAccess (0.00s)
+=== RUN   TestProfilesCreateAndEdit
+--- PASS: TestProfilesCreateAndEdit (0.00s)
+=== RUN   TestProfilesImport
+--- PASS: TestProfilesImport (0.00s)
+=== RUN   TestInternalRequestsAccess
+--- PASS: TestInternalRequestsAccess (0.00s)
+=== RUN   TestInternalRequestsFlow
+--- PASS: TestInternalRequestsFlow (0.01s)
+=== RUN   TestInternalRequestCannotLeaveNoManager
+--- PASS: TestInternalRequestCannotLeaveNoManager (0.00s)
+=== RUN   TestRequestsFlow
+--- PASS: TestRequestsFlow (0.02s)
+=== RUN   TestRequestsEditAndAccept
+--- PASS: TestRequestsEditAndAccept (0.00s)
+=== RUN   TestUsersWritesRequireManageProfiles
+=== RUN   TestUsersWritesRequireManageProfiles/sin_permiso_POST_/v1/users
+=== RUN   TestUsersWritesRequireManageProfiles/con_permiso_POST_/v1/users
+=== RUN   TestUsersWritesRequireManageProfiles/sin_permiso_PATCH_/v1/users/9
+=== RUN   TestUsersWritesRequireManageProfiles/con_permiso_PATCH_/v1/users/9
+=== RUN   TestUsersWritesRequireManageProfiles/sin_permiso_POST_/v1/users/9/disable
+=== RUN   TestUsersWritesRequireManageProfiles/con_permiso_POST_/v1/users/9/disable
+=== RUN   TestUsersWritesRequireManageProfiles/sin_permiso_POST_/v1/users/9/enable
+=== RUN   TestUsersWritesRequireManageProfiles/con_permiso_POST_/v1/users/9/enable
+=== RUN   TestUsersWritesRequireManageProfiles/sin_permiso_POST_/v1/users/9/password-email
+=== RUN   TestUsersWritesRequireManageProfiles/con_permiso_POST_/v1/users/9/password-email
+=== RUN   TestUsersWritesRequireManageProfiles/sin_permiso_POST_/v1/users/9/password-reset
+=== RUN   TestUsersWritesRequireManageProfiles/con_permiso_POST_/v1/users/9/password-reset
+=== RUN   TestUsersWritesRequireManageProfiles/lectura_GET_/v1/users
+=== RUN   TestUsersWritesRequireManageProfiles/lectura_GET_/v1/users/9
+=== RUN   TestUsersWritesRequireManageProfiles/lectura_GET_/v1/users/9/history
+--- PASS: TestUsersWritesRequireManageProfiles (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/sin_permiso_POST_/v1/users (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/con_permiso_POST_/v1/users (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/sin_permiso_PATCH_/v1/users/9 (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/con_permiso_PATCH_/v1/users/9 (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/sin_permiso_POST_/v1/users/9/disable (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/con_permiso_POST_/v1/users/9/disable (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/sin_permiso_POST_/v1/users/9/enable (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/con_permiso_POST_/v1/users/9/enable (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/sin_permiso_POST_/v1/users/9/password-email (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/con_permiso_POST_/v1/users/9/password-email (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/sin_permiso_POST_/v1/users/9/password-reset (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/con_permiso_POST_/v1/users/9/password-reset (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/lectura_GET_/v1/users (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/lectura_GET_/v1/users/9 (0.00s)
+    --- PASS: TestUsersWritesRequireManageProfiles/lectura_GET_/v1/users/9/history (0.00s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/modules/auth_roles/adapters/inbound/http	0.098s
+?   	github.com/nexuswst/backend-core/internal/modules/auth_roles/adapters/outbound/keycloak	[no test files]
+=== RUN   TestNotesOwnershipAndPartialUpdates
+--- PASS: TestNotesOwnershipAndPartialUpdates (0.03s)
+=== RUN   TestWithManagerLockSerializes
+--- PASS: TestWithManagerLockSerializes (0.16s)
+=== RUN   TestInternalPendingRequestIsUnique
+--- PASS: TestInternalPendingRequestIsUnique (0.03s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/modules/auth_roles/adapters/outbound/postgres	0.236s
+=== RUN   TestValidateNote
+--- PASS: TestValidateNote (0.00s)
+=== RUN   TestTemporaryPassword
+--- PASS: TestTemporaryPassword (0.00s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/modules/auth_roles/application	0.022s
+=== RUN   TestDraftEmailOrUsername
+=== RUN   TestDraftEmailOrUsername/con_correo
+=== RUN   TestDraftEmailOrUsername/sin_correo_con_usuario
+=== RUN   TestDraftEmailOrUsername/ni_correo_ni_usuario
+=== RUN   TestDraftEmailOrUsername/ambos
+=== RUN   TestDraftEmailOrUsername/cliente_sin_correo
+=== RUN   TestDraftEmailOrUsername/usuario_con_arroba
+=== RUN   TestDraftEmailOrUsername/usuario_corto
+=== RUN   TestDraftEmailOrUsername/usuario_empieza_con_punto
+=== RUN   TestDraftEmailOrUsername/usuario_con_espacio
+=== RUN   TestDraftEmailOrUsername/jefe_sin_correo
+--- PASS: TestDraftEmailOrUsername (0.00s)
+    --- PASS: TestDraftEmailOrUsername/con_correo (0.00s)
+    --- PASS: TestDraftEmailOrUsername/sin_correo_con_usuario (0.00s)
+    --- PASS: TestDraftEmailOrUsername/ni_correo_ni_usuario (0.00s)
+    --- PASS: TestDraftEmailOrUsername/ambos (0.00s)
+    --- PASS: TestDraftEmailOrUsername/cliente_sin_correo (0.00s)
+    --- PASS: TestDraftEmailOrUsername/usuario_con_arroba (0.00s)
+    --- PASS: TestDraftEmailOrUsername/usuario_corto (0.00s)
+    --- PASS: TestDraftEmailOrUsername/usuario_empieza_con_punto (0.00s)
+    --- PASS: TestDraftEmailOrUsername/usuario_con_espacio (0.00s)
+    --- PASS: TestDraftEmailOrUsername/jefe_sin_correo (0.00s)
+=== RUN   TestDraftPermissions
+=== RUN   TestDraftPermissions/admin_con_gestionar_perfiles
+=== RUN   TestDraftPermissions/permiso_desconocido
+=== RUN   TestDraftPermissions/cliente_con_gestionar_perfiles
+=== RUN   TestDraftPermissions/cliente_con_despacho
+--- PASS: TestDraftPermissions (0.00s)
+    --- PASS: TestDraftPermissions/admin_con_gestionar_perfiles (0.00s)
+    --- PASS: TestDraftPermissions/permiso_desconocido (0.00s)
+    --- PASS: TestDraftPermissions/cliente_con_gestionar_perfiles (0.00s)
+    --- PASS: TestDraftPermissions/cliente_con_despacho (0.00s)
+=== RUN   TestApplyKeepsUsername
+--- PASS: TestApplyKeepsUsername (0.00s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/modules/auth_roles/domain	0.013s
+?   	github.com/nexuswst/backend-core/internal/modules/auth_roles/ports	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/billing	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/catalogs/adapters/inbound/http	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/catalogs/adapters/outbound/postgres	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/catalogs/adapters/outbound/rediscache	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/catalogs/application	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/catalogs/domain	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/catalogs/ports	[no test files]
+=== RUN   TestCompaniesAccess
+--- PASS: TestCompaniesAccess (0.00s)
+=== RUN   TestCompaniesWrites
+--- PASS: TestCompaniesWrites (0.00s)
+=== RUN   TestCompaniesWMSOnlyAdmin
+--- PASS: TestCompaniesWMSOnlyAdmin (0.00s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/modules/clients/adapters/inbound/http	0.032s
+?   	github.com/nexuswst/backend-core/internal/modules/clients/adapters/outbound/postgres	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/clients/application	[no test files]
+=== RUN   TestNormalizeRUT
+--- PASS: TestNormalizeRUT (0.00s)
+=== RUN   TestDraftNormalize
+--- PASS: TestDraftNormalize (0.00s)
+=== RUN   TestNormalizeReason
+--- PASS: TestNormalizeReason (0.00s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/modules/clients/domain	0.021s
+?   	github.com/nexuswst/backend-core/internal/modules/clients/ports	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/inventory	[no test files]
+=== RUN   TestCatalogImport
+--- PASS: TestCatalogImport (0.01s)
+=== RUN   TestCatalogExportAndTemplate
+--- PASS: TestCatalogExportAndTemplate (0.01s)
+=== RUN   TestCatalogEmpaqueCannotWrite
+--- PASS: TestCatalogEmpaqueCannotWrite (0.00s)
+=== RUN   TestCatalogAccess
+--- PASS: TestCatalogAccess (0.00s)
+=== RUN   TestCatalogCreate
+--- PASS: TestCatalogCreate (0.00s)
+=== RUN   TestCatalogUpdateAndActive
+--- PASS: TestCatalogUpdateAndActive (0.00s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/modules/products/adapters/inbound/http	0.034s
+=== RUN   TestCatalogRepository
+--- PASS: TestCatalogRepository (0.05s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/modules/products/adapters/outbound/postgres	0.073s
+=== RUN   TestSetComponentsOK
+--- PASS: TestSetComponentsOK (0.00s)
+=== RUN   TestSetComponentsRejects
+=== RUN   TestSetComponentsRejects/repetido
+=== RUN   TestSetComponentsRejects/a_sí_mismo
+=== RUN   TestSetComponentsRejects/kit_en_kit
+=== RUN   TestSetComponentsRejects/otra_empresa
+=== RUN   TestSetComponentsRejects/inactivo
+=== RUN   TestSetComponentsRejects/no_existe
+=== RUN   TestSetComponentsRejects/vacío
+=== RUN   TestSetComponentsRejects/cantidad_0
+--- PASS: TestSetComponentsRejects (0.00s)
+    --- PASS: TestSetComponentsRejects/repetido (0.00s)
+    --- PASS: TestSetComponentsRejects/a_sí_mismo (0.00s)
+    --- PASS: TestSetComponentsRejects/kit_en_kit (0.00s)
+    --- PASS: TestSetComponentsRejects/otra_empresa (0.00s)
+    --- PASS: TestSetComponentsRejects/inactivo (0.00s)
+    --- PASS: TestSetComponentsRejects/no_existe (0.00s)
+    --- PASS: TestSetComponentsRejects/vacío (0.00s)
+    --- PASS: TestSetComponentsRejects/cantidad_0 (0.00s)
+=== RUN   TestSetComponentsOnlyKits
+--- PASS: TestSetComponentsOnlyKits (0.00s)
+=== RUN   TestKitCompanyIsolation
+--- PASS: TestKitCompanyIsolation (0.00s)
+=== RUN   TestCreateNormalizesSKU
+--- PASS: TestCreateNormalizesSKU (0.00s)
+=== RUN   TestCreateRejectsInvalid
+--- PASS: TestCreateRejectsInvalid (0.00s)
+=== RUN   TestCompanyIsolation
+--- PASS: TestCompanyIsolation (0.00s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/modules/products/application	0.022s
+?   	github.com/nexuswst/backend-core/internal/modules/products/domain	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/products/ports	[no test files]
+?   	github.com/nexuswst/backend-core/internal/modules/reception	[no test files]
+=== RUN   TestVerifyRS256
+--- PASS: TestVerifyRS256 (0.16s)
+=== RUN   TestVerifyEdDSA
+--- PASS: TestVerifyEdDSA (0.00s)
+=== RUN   TestParseJWKSIgnoresEncryptionKeys
+--- PASS: TestParseJWKSIgnoresEncryptionKeys (0.07s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/platform/auth	0.240s
+?   	github.com/nexuswst/backend-core/internal/platform/cache	[no test files]
+?   	github.com/nexuswst/backend-core/internal/platform/config	[no test files]
+?   	github.com/nexuswst/backend-core/internal/platform/database	[no test files]
+?   	github.com/nexuswst/backend-core/internal/platform/events	[no test files]
+=== RUN   TestInternalErrorCarriesReferenceAndLogsCause
+--- PASS: TestInternalErrorCarriesReferenceAndLogsCause (0.00s)
+=== RUN   TestClientErrorsCarryReferenceToo
+--- PASS: TestClientErrorsCarryReferenceToo (0.00s)
+=== RUN   TestRequestIDFromTraefikIsKeptAndBadOnesReplaced
+--- PASS: TestRequestIDFromTraefikIsKeptAndBadOnesReplaced (0.00s)
+=== RUN   TestPanicAnswersJSONWithReference
+--- PASS: TestPanicAnswersJSONWithReference (0.00s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/platform/httpserver	0.022s
+?   	github.com/nexuswst/backend-core/internal/platform/mailer	[no test files]
+=== RUN   TestRoundTrip
+--- PASS: TestRoundTrip (0.00s)
+=== RUN   TestColumns
+--- PASS: TestColumns (0.00s)
+=== RUN   TestRejectsGarbage
+--- PASS: TestRejectsGarbage (0.00s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/platform/xlsx	0.022s
+?   	github.com/nexuswst/backend-core/internal/shared/httpx	[no test files]
+=== RUN   TestMiddlewareSessionCases
+=== RUN   TestMiddlewareSessionCases/sesión_válida
+=== RUN   TestMiddlewareSessionCases/sin_token
+=== RUN   TestMiddlewareSessionCases/token_manipulado_o_de_otro_sistema
+=== RUN   TestMiddlewareSessionCases/token_vencido
+=== RUN   TestMiddlewareSessionCases/usuario_deshabilitado_(aunque_su_token_siga_vigente)
+=== RUN   TestMiddlewareSessionCases/sin_perfil_en_Nexus
+=== RUN   TestMiddlewareSessionCases/primer_ingreso:_se_crea_el_perfil
+=== RUN   TestMiddlewareSessionCases/empresa_deshabilitada
+--- PASS: TestMiddlewareSessionCases (0.00s)
+    --- PASS: TestMiddlewareSessionCases/sesión_válida (0.00s)
+    --- PASS: TestMiddlewareSessionCases/sin_token (0.00s)
+    --- PASS: TestMiddlewareSessionCases/token_manipulado_o_de_otro_sistema (0.00s)
+    --- PASS: TestMiddlewareSessionCases/token_vencido (0.00s)
+    --- PASS: TestMiddlewareSessionCases/usuario_deshabilitado_(aunque_su_token_siga_vigente) (0.00s)
+    --- PASS: TestMiddlewareSessionCases/sin_perfil_en_Nexus (0.00s)
+    --- PASS: TestMiddlewareSessionCases/primer_ingreso:_se_crea_el_perfil (0.00s)
+    --- PASS: TestMiddlewareSessionCases/empresa_deshabilitada (0.00s)
+=== RUN   TestQueryTokenOnlyForWebSocket
+--- PASS: TestQueryTokenOnlyForWebSocket (0.00s)
+=== RUN   TestCanManageProfiles
+--- PASS: TestCanManageProfiles (0.00s)
+=== RUN   TestRequireManageProfiles
+--- PASS: TestRequireManageProfiles (0.00s)
+PASS
+ok  	github.com/nexuswst/backend-core/internal/shared/tenant	0.014s
+?   	github.com/nexuswst/backend-core/internal/shared/wave	[no test files]

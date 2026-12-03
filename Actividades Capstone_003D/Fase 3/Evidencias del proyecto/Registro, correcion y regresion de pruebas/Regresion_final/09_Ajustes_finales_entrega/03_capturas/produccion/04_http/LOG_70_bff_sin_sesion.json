@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-03T05:03:50.718Z",
+  "request": {
+    "method": "GET",
+    "path": "/bff/orders/v1/orders?limit=5"
+  },
+  "response": {
+    "status": 401,
+    "body": "{\"error\":\"session_expired\",\"message\":\"Tu sesión terminó. Vuelve a iniciar sesión.\"}"
+  }
+}

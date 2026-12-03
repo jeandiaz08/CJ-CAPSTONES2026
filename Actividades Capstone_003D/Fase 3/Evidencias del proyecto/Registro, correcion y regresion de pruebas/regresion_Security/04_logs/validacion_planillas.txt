@@ -1,0 +1,26 @@
+# Validación de planillas (archivos finales recalculados con Excel 16) 2026-12-02T03:00:18
+[SEG] hojas v1.1: ['Plan de seguridad', 'Hallazgos', 'Resultados detallados', 'Regresión v1.1', 'Historial de cambios']
+[SEG] Plan de seguridad: celdas originales modificadas=0 | nuevas=29 | DV=[('H11:H17 J11:J17', '"Pendiente,Aprobado,Fallido,Bloqueado,No aplica"')]
+[SEG] Hallazgos: celdas originales modificadas=0 | nuevas=62 | DV=[('J11:J28', '"Pendiente,Aprobado,Fallido,Bloqueado,No aplica"')]
+[SEG] Resultados detallados: celdas originales modificadas=0 | nuevas=104 | DV=[('H11:H42 J11:J42', '"Pendiente,Aprobado,Fallido,Bloqueado,No aplica"')]
+[DEF] hojas: ['Registro de defectos', 'Corrección de defectos', 'Observaciones QA-05', '- Descargo de responsabilidad -', 'Observaciones QA-06']
+[DEF] Registro de defectos: diferencias=0 DV iguales=True comentarios 0->0 hipervínculos 3->3
+[DEF] Observaciones QA-05: diferencias=0 DV iguales=True comentarios 3->3 hipervínculos 3->3
+[DEF] - Descargo de responsabilidad -: diferencias=0 DV iguales=True comentarios 0->0 hipervínculos 0->0
+[DEF] Observaciones QA-06: diferencias=0 DV iguales=True comentarios 3->3 hipervínculos 1->1
+[DEF] Corrección de defectos: listas x14 = [("'Registro de defectos'!$V$4:$V$7", 'F4:F40'), ("'Registro de defectos'!$X$4:$X$7", 'G4:G40'), ("'Registro de defectos'!$Z$4:$Z$6", 'H4:H40 R4:R40')]
+[FX] Pruebas seguridad NexusWST v1.1.xlsx: fórmulas=15 errores=[]
+[FX] Registro defectos NexusWST v1.0 (1).xlsx: fórmulas=4 errores=[]
+   Resumen Regresión v1.1: ['Aprobado', 7, 15, 0]
+   Resumen Regresión v1.1: ['Pendiente', 1, 0, 5]
+   Resumen Regresión v1.1: ['Fallido', 0, 0, 1]
+   Resumen Regresión v1.1: ['No aplica', 0, 0, 3]
+   Resumen Regresión v1.1: ['Total', 8, 15, 9]
+   Resumen DEF-SEG: Abrir 2
+   Resumen DEF-SEG: Resuelto 0
+   Resumen DEF-SEG: Cerrado 9
+   Resumen DEF-SEG: Total 11
+[ID] DEF-SEG registro: 11 corrección: 11 faltan: set() sobran: set()
+[ID] estados válidos (Abrir/Resuelto/Cerrado): True
+[ID] Corrección vs Hallazgos v1.1: {'DEF-SEG-01': ('Abrir', 'Pendiente'), 'DEF-SEG-02': ('Cerrado', 'Aprobado'), 'DEF-SEG-03': ('Cerrado', 'Aprobado'), 'DEF-SEG-04': ('Abrir', 'Pendiente'), 'DEF-SEG-05': ('Cerrado', 'Aprobado'), 'DEF-SEG-06': ('Cerrado', 'Aprobado'), 'DEF-SEG-07': ('Cerrado', 'Aprobado'), 'DEF-SEG-08': ('Cerrado', 'Aprobado'), 'DEF-SEG-09': ('Cerrado', 'Aprobado'), 'DEF-SEG-10': ('Cerrado', 'Aprobado'), 'DEF-SEG-11': ('Cerrado', 'Aprobado')} incoherencias: []
+[EV] evidencias citadas en Corrección de defectos: 30 inexistentes: []

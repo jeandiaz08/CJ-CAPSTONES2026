@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-03T03:10:13.915Z",
+  "request": {
+    "method": "PATCH",
+    "path": "/v1/users/2",
+    "body": {
+      "role": "admin",
+      "permissions": [
+        "gestionar_perfiles"
+      ]
+    }
+  },
+  "response": {
+    "status": 403,
+    "body": {
+      "error": "forbidden",
+      "message": "Necesitas el permiso Gestionar perfiles para crear o modificar perfiles, empresas o solicitudes.",
+      "ref": "c5624e1d2ddb59ef"
+    }
+  }
+}

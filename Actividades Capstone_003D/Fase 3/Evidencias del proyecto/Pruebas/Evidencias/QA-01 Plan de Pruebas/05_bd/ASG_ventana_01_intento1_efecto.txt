@@ -1,0 +1,22 @@
+-- ASG intento 1 (falló el script): efecto de la ventana abierta 00:47:56-00:48:34 (solo lectura) 2026-12-02T00:48:40-03:00
+    status    | count | revisadas | con_ola 
+--------------+-------+-----------+---------
+ cancelled    |     4 |         0 |       0
+ handed_over  |    10 |         0 |       8
+ incident     |    14 |         0 |       9
+ packing      |     6 |         0 |       6
+ pending      |     6 |         0 |       0
+ picked       |     3 |         0 |       3
+ picking      |    66 |         0 |      66
+ ready_pickup |     6 |         0 |       6
+ validated    |  1448 |       736 |       2
+ validating   |     4 |         0 |       0
+ voided       |   105 |         0 |       0
+(11 rows)
+
+   event_type   |     event      |     actor     | count 
+----------------+----------------+---------------+-------
+ wave_requested | assign_wave    | system:reglas |    66
+ status_change  | wave_confirmed | system:invas  |    66
+(2 rows)
+

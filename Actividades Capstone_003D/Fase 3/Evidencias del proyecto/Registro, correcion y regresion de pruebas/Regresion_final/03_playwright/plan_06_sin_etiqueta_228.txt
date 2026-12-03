@@ -1,0 +1,39 @@
+
+Running 8 tests using 1 worker
+
+  ok 1 ..\test\qa\specs-final\06-retiro.spec.ts:45:7 › Retiro y entrega › RET_10 couriers y conteo (1.4s)
+  ok 2 ..\test\qa\specs-final\06-retiro.spec.ts:64:7 › Retiro y entrega › RET_40 generar manifiesto exige al menos un bulto escaneado (87ms)
+  ok 3 ..\test\qa\specs-final\06-retiro.spec.ts:74:7 › Retiro y entrega › RET_20 lector de bultos (2.4s)
+  x  4 ..\test\qa\specs-final\06-retiro.spec.ts:92:7 › Retiro y entrega › RET_50 manifiesto en pantalla (dos órdenes, acordeones, 390 px) (1.5s)
+  -  5 ..\test\qa\specs-final\06-retiro.spec.ts:114:7 › Retiro y entrega › RET_60 despachar igual con bultos faltantes (con permiso)
+  -  6 ..\test\qa\specs-final\06-retiro.spec.ts:134:7 › Retiro y entrega › RET_70 confirmar entrega
+  -  7 ..\test\qa\specs-final\06-retiro.spec.ts:167:7 › Retiro y entrega › RET_30 Recíbelo (Buscar en oficina) se puede seleccionar sin etiqueta
+  -  8 ..\test\qa\specs-final\06-retiro.spec.ts:187:7 › Retiro y entrega › RET_80 informar problema de cobertura
+
+
+  1) ..\test\qa\specs-final\06-retiro.spec.ts:92:7 › Retiro y entrega › RET_50 manifiesto en pantalla (dos órdenes, acordeones, 390 px) 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/Órdenes \(2\)/[39m
+    Received string:  [31m"Órdenes (1)"[39m
+
+      109 |     await page.setViewportSize({ width: 1440, height: 900 });
+      110 |     note("RET_50", "manifiesto", { status: res.status(), encabezado: header.slice(0, 300), acordeones: summaries, productosBultos: products.slice(0, 6), caja390: box });
+    > 111 |     expect(summaries[0]).toMatch(/Órdenes \(2\)/);
+          |                          ^
+      112 |   });
+      113 |
+      114 |   test("RET_60 despachar igual con bultos faltantes (con permiso)", async () => {
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs-final\06-retiro.spec.ts:111:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\regresion_final_2026-12-03\03_playwright\plan_06\test-results\06-retiro-Retiro-y-entrega-2c099--órdenes-acordeones-390-px-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\regresion_final_2026-12-03\03_playwright\plan_06\test-results\06-retiro-Retiro-y-entrega-2c099--órdenes-acordeones-390-px-\error-context.md
+
+  1 failed
+    ..\test\qa\specs-final\06-retiro.spec.ts:92:7 › Retiro y entrega › RET_50 manifiesto en pantalla (dos órdenes, acordeones, 390 px) 
+  4 did not run
+  3 passed (9.0s)

@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-02T02:40:50.585Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders/registry/export?status=cancelled"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "body": "(binario guardado en test\\evidencias\\plan_pruebas_2026-12-01\\04_http\\REG_30_export_registro_canceladas.xlsx, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet)"
+  }
+}

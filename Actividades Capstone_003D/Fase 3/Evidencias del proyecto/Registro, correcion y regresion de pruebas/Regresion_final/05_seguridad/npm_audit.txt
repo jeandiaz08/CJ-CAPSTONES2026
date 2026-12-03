@@ -1,0 +1,20 @@
+# 02-12-2026 23:41:21 -0300 · commit 85ada2d
+Unable to find image 'node:22-alpine' locally
+22-alpine: Pulling from library/node
+Digest: sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+Status: Downloaded newer image for node:22-alpine
+npm audit
+found 0 vulnerabilities
+npm notice
+npm notice New major version of npm available! 10.9.9 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+exit 0
+
+npm audit --omit=dev
+found 0 vulnerabilities
+exit 0
+
+metadata (json)
+{"vulnerabilities":{"info":0,"low":0,"moderate":0,"high":0,"critical":0,"total":0},"dependencies":{"prod":30,"dev":437,"optional":113,"peer":0,"peerOptional":0,"total":504}}

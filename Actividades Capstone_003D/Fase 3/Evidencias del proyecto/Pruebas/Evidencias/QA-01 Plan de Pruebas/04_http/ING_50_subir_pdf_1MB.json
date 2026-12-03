@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-02T02:28:43.648Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/orders/6367/documents",
+    "body": "(multipart)"
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "id": 951,
+      "orderId": 6367,
+      "kind": "factura",
+      "filename": "QA_ING50_factura_1MB.pdf",
+      "contentType": "application/pdf",
+      "sizeBytes": 1048576,
+      "sha256": "31f8bd6ebb4626ab76a14c1503744746191a1301f287fd333f7a9b77f2157527",
+      "uploadedBy": "user:2 Jefe de Operaciones Demo",
+      "uploadedAt": "2026-12-01T23:28:43.628553-03:00"
+    }
+  }
+}

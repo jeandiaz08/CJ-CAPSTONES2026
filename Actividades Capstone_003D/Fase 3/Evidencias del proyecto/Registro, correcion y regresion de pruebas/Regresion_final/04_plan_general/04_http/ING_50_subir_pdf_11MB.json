@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T03:16:53.462Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/orders/575/documents",
+    "body": "(multipart)"
+  },
+  "response": {
+    "status": 422,
+    "body": {
+      "error": "invalid",
+      "message": "Envía el archivo en el campo «file» (máx. 10 MB)"
+    }
+  }
+}

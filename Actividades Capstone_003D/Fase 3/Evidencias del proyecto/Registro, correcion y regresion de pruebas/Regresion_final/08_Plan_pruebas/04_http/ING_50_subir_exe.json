@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-02T02:28:43.673Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/orders/6367/documents",
+    "body": "(multipart)"
+  },
+  "response": {
+    "status": 422,
+    "body": {
+      "error": "invalid",
+      "message": "Tipo de archivo no permitido. Se aceptan PDF, PNG, JPG y XML."
+    }
+  }
+}

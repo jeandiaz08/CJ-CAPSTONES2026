@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-03T03:39:44.603Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders?q=48257769240&limit=5"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [],
+      "limit": 5,
+      "offset": 0,
+      "total": 0
+    }
+  }
+}

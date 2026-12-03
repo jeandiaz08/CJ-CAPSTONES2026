@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-03T03:18:54.417Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/dispatch/manifests",
+    "body": {
+      "courier": "blueexpress"
+    }
+  },
+  "response": {
+    "status": 403,
+    "body": {
+      "error": "forbidden",
+      "message": "Necesitas el permiso Despacho."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+### 2026-12-02T03:28:01-03:00 Estado final tras el cierre de Keycloak
+NAME                  IMAGE                              STATUS
+nexuswst-adminer-1    adminer:latest                     Up 2 hours
+nexuswst-core-1       nexuswst-core                      Up About an hour (healthy)
+nexuswst-frontend-1   nexuswst-frontend                  Up 57 minutes
+nexuswst-keycloak-1   quay.io/keycloak/keycloak:26.8.1   Up 2 hours (healthy)
+nexuswst-mailpit-1    axllent/mailpit:v1.32.0            Up 2 hours (healthy)
+nexuswst-orders-1     nexuswst-orders                    Up About an hour (healthy)
+nexuswst-postgres-1   postgres:17-alpine                 Up 5 hours (healthy)
+nexuswst-redis-1      redis:7.4-alpine                   Up 5 hours (healthy)
+nexuswst-traefik-1    traefik:v3.6                       Up 2 hours
+/login -> 200
+/api/core/health -> 200
+/api/orders/health -> 200
+/auth/realms/nexuswst/.well-known/openid-configuration -> 200
+rama: jean_dev  HEAD: 48c3b9e
+ M backend-core/Dockerfile
+ M backend-core/go.mod
+ M backend-core/go.sum
+ M frontend-web/next.config.ts
+ M frontend-web/package-lock.json
+ M frontend-web/package.json
+ M infrastructure/keycloak/import/nexuswst-realm.json
+ M orders-service/Dockerfile
+ M orders-service/go.mod
+ M orders-service/go.sum
+ M scripts/keycloak-update.sh
+ NexsusWST/backend-core/Dockerfile                  |    4 +-
+ NexsusWST/backend-core/go.mod                      |   20 +-
+ NexsusWST/backend-core/go.sum                      |   32 +-
+ NexsusWST/frontend-web/next.config.ts              |   29 +
+ NexsusWST/frontend-web/package-lock.json           | 1066 +++++++++++---------
+ NexsusWST/frontend-web/package.json                |    8 +-
+ .../keycloak/import/nexuswst-realm.json            |    9 +
+ NexsusWST/orders-service/Dockerfile                |    4 +-
+ NexsusWST/orders-service/go.mod                    |   20 +-
+ NexsusWST/orders-service/go.sum                    |   32 +-
+ NexsusWST/scripts/keycloak-update.sh               |   24 +-
+ 11 files changed, 717 insertions(+), 531 deletions(-)
+NexsusWST/.gitignore:40:/test/	test/Security/regresion_2026-12-02/05_keycloak/REVERTIR.md

@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-02T02:54:07.244Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/orders",
+    "body": {
+      "companyId": 900050,
+      "courier": "starken",
+      "recipientName": "QA ADM_50",
+      "addressLine": "Av. Matta 100",
+      "commune": "Santiago",
+      "items": [
+        {
+          "sku": "QA-ART-2612020251",
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "packagesCount": 0,
+      "label": {
+        "strategy": "api",
+        "status": "none"
+      },
+      "courierMaxPackages": null,
+      "assignmentSituation": null,
+      "id": 6377,
+      "companyId": 900050,
+      "externalRef": "NX-261201-60D8BE7B",
+      "channel": "manual",
+      "source": "manual",
+      "courier": "starken",
+      "recipientName": "QA ADM_50",
+      "addressLine": "Av. Matta 100",
+      "commune": "Santiago",
+      "dispatchType": "domicilio",
+      "warehouse": "principal",
+      "status": "pending",
+      "statusLabel": "Pendiente",
+      "priority": false,
+      "validationAttempts": 0,
+      "editable": true,
+      "itemsEditable": true,
+      "version": 1,
+      "items": [
+        {
+          "sku": "QA-ART-2612020251",
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2026-12-01T23:54:07.227683-03:00",
+      "updatedAt": "2026-12-01T23:54:07.227683-03:00"
+    }
+  }
+}

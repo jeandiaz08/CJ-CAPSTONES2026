@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-02T03:09:23.954Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders/summary"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": {
+        "cancelled": 4,
+        "handed_over": 10,
+        "incident": 15,
+        "packing": 6,
+        "pending": 6,
+        "picked": 3,
+        "ready_pickup": 6,
+        "validated": 1513,
+        "validating": 4,
+        "voided": 105
+      }
+    }
+  }
+}

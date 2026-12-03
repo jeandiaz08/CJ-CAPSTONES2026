@@ -1,0 +1,120 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - alert [ref=e2]
+  - generic [ref=e3]:
+    - complementary "Menú principal" [ref=e4]:
+      - generic [ref=e5]:
+        - img "NexusWST" [ref=e7]
+        - generic [ref=e8]:
+          - strong [ref=e9]: WeStorage
+          - generic [ref=e10]: NexusWST
+        - button "Colapsar menú" [ref=e11] [cursor=pointer]:
+          - img [ref=e12] [cursor=pointer]
+      - navigation [ref=e14]:
+        - link "Home" [ref=e16] [cursor=pointer]:
+          - /url: /
+          - img [ref=e17] [cursor=pointer]
+          - generic [ref=e20] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e22]:
+          - img [ref=e23]
+          - generic [ref=e26]: Dashboard
+        - button "Órdenes" [ref=e28]:
+          - img [ref=e29]
+          - generic [ref=e32]: Órdenes
+          - img [ref=e33]
+        - button "Inventario" [ref=e36]:
+          - img [ref=e37]
+          - generic [ref=e47]: Inventario
+          - img [ref=e48]
+        - link "Recepciones" [disabled] [ref=e51]:
+          - img [ref=e52]
+          - generic [ref=e56]: Recepciones
+        - link "Productos" [ref=e58] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e59] [cursor=pointer]
+          - generic [ref=e64] [cursor=pointer]: Productos
+        - link "Logística" [disabled] [ref=e66]:
+          - img [ref=e67]
+          - generic [ref=e72]: Logística
+        - link "Ayuda" [disabled] [ref=e74]:
+          - img [ref=e75]
+          - generic [ref=e78]: Ayuda
+      - button "Menú de usuario" [ref=e80] [cursor=pointer]:
+        - img [ref=e82] [cursor=pointer]
+        - generic [ref=e85] [cursor=pointer]:
+          - strong [ref=e86] [cursor=pointer]: Jefe de Operaciones Demo
+          - generic [ref=e87] [cursor=pointer]: Jefe de Operaciones
+        - img [ref=e88] [cursor=pointer]
+    - generic [ref=e92]:
+      - generic [ref=e93]:
+        - heading "Retiro y entrega" [level=1] [ref=e95]
+        - generic [ref=e96]:
+          - status [ref=e97]: ● En vivo
+          - button "Notificaciones, 3 sin leer" [ref=e99] [cursor=pointer]:
+            - img [ref=e100] [cursor=pointer]
+            - generic [ref=e103] [cursor=pointer]: "3"
+      - navigation "Vistas de órdenes" [ref=e104]:
+        - link "Entrega de órdenes" [ref=e105] [cursor=pointer]:
+          - /url: /ordenes/retiro?courier=blueexpress
+      - generic [ref=e106]:
+        - article [ref=e108]:
+          - generic [ref=e109]: Lista para el retiro
+          - generic [ref=e110]:
+            - strong [ref=e111]: "6"
+            - img [ref=e112]
+        - group "Couriers:" [ref=e115]:
+          - heading "Couriers:" [level=2] [ref=e116]
+          - generic [ref=e117]:
+            - button "Mercado Envíos Mercado Envíos 2 órdenes listas" [ref=e118] [cursor=pointer]:
+              - img "Mercado Envíos" [ref=e119] [cursor=pointer]
+              - generic [ref=e120] [cursor=pointer]: Mercado Envíos
+              - strong [ref=e121] [cursor=pointer]: "2"
+            - button "Recíbelo Recíbelo 1 órdenes listas" [ref=e122] [cursor=pointer]:
+              - img "Recíbelo" [ref=e123] [cursor=pointer]
+              - generic [ref=e124] [cursor=pointer]: Recíbelo
+              - strong [ref=e125] [cursor=pointer]: "1"
+            - button "Starken Starken 2 órdenes listas" [ref=e126] [cursor=pointer]:
+              - img "Starken" [ref=e127] [cursor=pointer]
+              - generic [ref=e128] [cursor=pointer]: Starken
+              - strong [ref=e129] [cursor=pointer]: "2"
+      - generic [ref=e130]:
+        - region "Lista de retiro BlueExpress" [ref=e131]:
+          - generic [ref=e132]:
+            - heading "Lista de retiro BlueExpress" [level=2] [ref=e133]:
+              - text: Lista de retiro
+              - generic [ref=e134]: •
+              - text: BlueExpress
+            - generic [ref=e135]: 0 órdenes – 0 bultos esperados
+          - generic [ref=e136]:
+            - img [ref=e137]
+            - generic [ref=e142]: Código de la etiqueta
+            - textbox "Código de la etiqueta" [ref=e143]
+            - generic [ref=e144]: Cada lectura marca el bulto
+          - status [ref=e145]: "Bulto NX-628-1 · orden #48257769228 (2/2)."
+          - paragraph [ref=e146]: No hay órdenes Listas para retiro de BlueExpress.
+        - complementary "Conteo al retirar" [ref=e147]:
+          - heading "Conteo al retirar" [level=2] [ref=e148]
+          - generic [ref=e149]:
+            - generic [ref=e150]:
+              - generic [ref=e151]: Esperados
+              - strong [ref=e152]: "0"
+            - generic [ref=e153]:
+              - generic [ref=e154]: Marcados
+              - strong [ref=e155]: "0"
+          - generic [ref=e156]:
+            - paragraph [ref=e157]: Órdenes seleccionadas 0 de 0
+            - button "Generar manifiesto" [disabled] [ref=e158]
+    - generic [ref=e160]:
+      - generic [ref=e161]:
+        - img [ref=e162]
+        - generic [ref=e165]: "Manifiesto #35 generado con 2 órdenes."
+        - button "Cerrar aviso" [ref=e166] [cursor=pointer]:
+          - img [ref=e167] [cursor=pointer]
+      - generic [ref=e170]:
+        - img [ref=e171]
+        - generic [ref=e173]: "Manifiesto #35: 2 órdenes entregadas (1 con bultos faltantes)."
+        - button "Cerrar aviso" [ref=e174] [cursor=pointer]:
+          - img [ref=e175] [cursor=pointer]
+```

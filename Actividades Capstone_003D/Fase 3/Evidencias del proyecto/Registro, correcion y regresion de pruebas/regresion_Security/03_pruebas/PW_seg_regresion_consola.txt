@@ -1,0 +1,16 @@
+
+Running 6 tests using 1 worker
+
+  ok 1 ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:56:5 › SEGR-01 login Jefe, navegación, WebSocket y CSP sin violaciones (DEF-SEG-02/03/05/06) (45.5s)
+  ok 2 ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:97:5 › SEGR-02 impresión de PDF en iframe blob: (printPdf) no bloqueada por la CSP (4.7s)
+  ok 3 ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:135:5 › SEGR-03 anti-clickjacking: /login no se puede encuadrar desde otro origen (DEF-SEG-03) (4.4s)
+  ok 4 ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:148:5 › SEGR-04 aislamiento multicliente y permisos vía BFF (cliente1) (4.1s)
+  ok 5 ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:186:5 › SEGR-05 sesión sin tokens expuestos y cierre de sesión (Keycloak + Auth.js) (10.3s)
+  ok 6 ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:216:5 › SEGR-06 Empaque y Administrador: módulos propios sin violaciones CSP (35.8s)
+
+  6 passed (1.8m)
+
+To open last HTML report run:
+
+  npx playwright show-report ..\test\Security\regresion_2026-12-02\03_pruebas\playwright\html-report
+

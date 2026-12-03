@@ -1,0 +1,28 @@
+{
+  "defecto": "DEF-PLN-030",
+  "caso": "ORD_60",
+  "intento": "1",
+  "esperaAntesDeIniciarMs": 0,
+  "orden": "NX-261203-4D9BD786",
+  "msDeteccionReconectando": 6,
+  "msHastaHealthy": 5542,
+  "tomaPorApi": {
+    "status": 200,
+    "msTrasIniciar": 5657
+  },
+  "msHastaEnVivoSinRecargar": 13777,
+  "msHastaOrdenActualizada": 13900,
+  "websocket": [
+    "1.4 s abre /api/orders/ws?ticket=***",
+    "6.4 s cierra",
+    "9.1 s abre /api/orders/ws?ticket=***",
+    "19.2 s error WebSocket is closed before the connection is established.",
+    "19.2 s cierra",
+    "22.2 s abre /api/orders/ws?ticket=***"
+  ],
+  "tickets": [
+    "1.4 s ws-ticket 200",
+    "9.1 s ws-ticket 200",
+    "22.2 s ws-ticket 200"
+  ]
+}

@@ -1,0 +1,32 @@
+nexuswst-adminer-1 | adminer:latest | Up 54 minutes
+nexuswst-core-1 | nexuswst-core:final-85ada2d | Up 12 seconds (healthy)
+nexuswst-frontend-1 | nexuswst-frontend:final-85ada2d | Up 16 seconds (healthy)
+nexuswst-keycloak-1 | quay.io/keycloak/keycloak:26.8.1 | Up 54 minutes (healthy)
+nexuswst-mailpit-1 | axllent/mailpit:v1.32.0 | Up 54 minutes (healthy)
+nexuswst-orders-1 | nexuswst-orders:final-85ada2d | Up 11 seconds (healthy)
+nexuswst-postgres-1 | postgres:17-alpine | Up 54 minutes (healthy)
+nexuswst-redis-1 | redis:7.4-alpine | Up 54 minutes (healthy)
+nexuswst-traefik-1 | traefik:v3.6 | Up 54 minutes
+cancelled|2
+handed_over|7
+incident|7
+packing|5
+pending|6
+picked|6
+picking|4
+ready_pickup|7
+validated|9
+validating|4
+voided|4
+time=2026-12-02T23:40:55.188-03:00 level=INFO msg="servidor HTTP escuchando" service=core addr=:8080
+time=2026-12-02T23:40:55.761-03:00 level=INFO msg="servidor HTTP escuchando" service=orders addr=:8081
+time=2026-12-02T23:40:55.767-03:00 level=INFO msg="consumidor iniciado" service=orders component=consumer stream=nexus:jobs:orders group=orders-workers consumer=2ffb9111008d
+/login 200
+/api/auth/providers 200
+/api/core/health 200
+/api/orders/health 200
+/auth/realms/nexuswst/.well-known/openid-configuration 200
+migraciones core|14|f
+migraciones orders|15|f
+realm|master
+realm|nexuswst

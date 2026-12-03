@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-02T03:51:25.491Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/ops-settings/operation"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": {
+        "assignmentDeadline": "12:00",
+        "operationStart": "06:30",
+        "operationDays": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "priorityOverridesDeadline": false,
+        "operationDay": true,
+        "beforeStart": true,
+        "afterDeadline": false,
+        "nextRelease": "2026-12-02T06:30:00-03:00"
+      }
+    }
+  }
+}

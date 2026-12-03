@@ -1,0 +1,15 @@
+
+Running 10 tests using 1 worker
+
+  ok  1 ..\test\qa\specs-final\05-operacion-ui.spec.ts:45:7 › Operación › ASG_30 prioridad de una orden (2.2s)
+  ok  2 ..\test\qa\specs-final\05-operacion-ui.spec.ts:84:7 › Operación › INC_10 listado de incidencias (3.7s)
+  ok  3 ..\test\qa\specs-final\05-operacion-ui.spec.ts:100:7 › Operación › INC_20 resolver incidencia por dirección (#48257769234) (4.8s)
+  ok  4 ..\test\qa\specs-final\05-operacion-ui.spec.ts:128:7 › Operación › EDI_30 + ORD_50 cancelar orden y verla cambiar en vivo en otra ventana (6.2s)
+  ok  5 ..\test\qa\specs-final\05-operacion-ui.spec.ts:168:7 › Operación › ORD_60 conexión perdida y reconexión (servicio de Órdenes detenido) (20.5s)
+  ok  6 ..\test\qa\specs-final\05-operacion-ui.spec.ts:202:7 › Diseño › NAV_40 diseño responsivo (57.6s)
+  ok  7 ..\test\qa\specs-final\05-operacion-ui.spec.ts:229:7 › Diseño › NAV_50 consistencia visual (7.8s)
+  ok  8 ..\test\qa\specs-final\05-operacion-ui.spec.ts:261:7 › Administración de catálogo › ADM_40 + ADM_50 empresa con ola, producto con SKU único y uso en una orden (2.5s)
+  ok  9 ..\test\qa\specs-final\05-operacion-ui.spec.ts:289:7 › Administración de catálogo › ADM_60 kit de productos en pantalla (AO-KIT-01) (3.2s)
+  ok 10 ..\test\qa\specs-final\05-operacion-ui.spec.ts:303:7 › Administración de catálogo › ADM_80 credenciales de integración no aparecen en listados ni en el registro (65ms)
+
+  10 passed (1.8m)

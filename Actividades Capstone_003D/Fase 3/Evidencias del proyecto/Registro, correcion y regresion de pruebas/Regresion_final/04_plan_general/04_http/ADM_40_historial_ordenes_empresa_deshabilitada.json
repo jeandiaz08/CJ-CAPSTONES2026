@@ -1,0 +1,373 @@
+{
+  "at": "2026-12-03T03:25:52.557Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders?view=all&companyId=900029&limit=10"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 596,
+          "companyId": 900029,
+          "externalRef": "NX-261203-DA406CD6",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA ADM_50",
+          "addressLine": "Av. Matta 100",
+          "commune": "Santiago",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "pending",
+          "statusLabel": "Pendiente",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 1,
+          "items": [
+            {
+              "sku": "QA-ART-2612030324",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-03T00:25:52.383794-03:00",
+          "updatedAt": "2026-12-03T00:25:52.383794-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 595,
+          "companyId": 1,
+          "externalRef": "RF010C-2612-3",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "chilexpress",
+          "recipientName": "Sin Stock QA",
+          "addressLine": "Irarrázaval 2500",
+          "commune": "Ñuñoa",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "RF010 producto existente sin stock",
+          "status": "voided",
+          "statusLabel": "Anulada",
+          "priority": false,
+          "note": "Sin stock para SKU-SINSTOCK: disponible 0 (Invas 0 − comprometido 0) < pedido 1",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-SINSTOCK",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-03T00:23:25.899993-03:00",
+          "updatedAt": "2026-12-03T00:23:26.185057-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 594,
+          "companyId": 1,
+          "externalRef": "RF010C-2612-2",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "starken",
+          "recipientName": "Válida Dos QA",
+          "addressLine": "Los Leones 456",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "RF010 válida",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-002",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-12-03T00:23:25.894515-03:00",
+          "updatedAt": "2026-12-03T00:23:26.225372-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 593,
+          "companyId": 1,
+          "externalRef": "RF010C-2612-1",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Válida Uno QA",
+          "addressLine": "Av. Providencia 1234",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "RF010 válida",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-03T00:23:25.886649-03:00",
+          "updatedAt": "2026-12-03T00:23:26.207622-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 592,
+          "companyId": 1,
+          "externalRef": "RF040-1796268180757-d",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "starken",
+          "recipientName": "QA",
+          "addressLine": "Av. Ñuñoa 1234 ááááááááááááááááááááááááá",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-03T00:23:00.815256-03:00",
+          "updatedAt": "2026-12-03T00:23:02.216849-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 591,
+          "companyId": 1,
+          "externalRef": "RF040-1796268180757-a",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "starken",
+          "recipientName": "QA",
+          "addressLine": "Av. Ñuñoa 1234 ááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááá",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-03T00:23:00.806814-03:00",
+          "updatedAt": "2026-12-03T00:23:02.244627-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 590,
+          "companyId": 1,
+          "externalRef": "NX-261203-C4E4E611",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA RF040",
+          "addressLine": "Av. Ñuñoa 1234 ááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááááá",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 4,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-03T00:23:00.653561-03:00",
+          "updatedAt": "2026-12-03T00:23:02.26221-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 589,
+          "companyId": 1,
+          "externalRef": "NX-261203-E4211835",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA RF040",
+          "addressLine": "Av. Ñuñoa 1234 ááááááááááááááááááááááááá",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-03T00:23:00.62382-03:00",
+          "updatedAt": "2026-12-03T00:23:02.191035-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 585,
+          "companyId": 1,
+          "externalRef": "RF010A-2612-V2",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "starken",
+          "recipientName": "Válida V2 QA",
+          "addressLine": "Los Leones 77",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "RF010 solo válidas",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-002",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-03T00:22:40.094154-03:00",
+          "updatedAt": "2026-12-03T00:22:40.236565-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 584,
+          "companyId": 1,
+          "externalRef": "RF010A-2612-V1",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Válida V1 QA",
+          "addressLine": "Av. Providencia 99",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "RF010 solo válidas",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-03T00:22:40.088317-03:00",
+          "updatedAt": "2026-12-03T00:22:40.203736-03:00"
+        }
+      ],
+      "limit": 10,
+      "offset": 0,
+      "total": 99
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-02T02:42:33.618Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/dispatch/couriers"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "courier": "blueexpress",
+          "orders": 3,
+          "packages": 5
+        },
+        {
+          "courier": "mercadoenvios",
+          "orders": 3,
+          "packages": 3
+        },
+        {
+          "courier": "starken",
+          "orders": 2,
+          "packages": 3
+        }
+      ]
+    }
+  }
+}

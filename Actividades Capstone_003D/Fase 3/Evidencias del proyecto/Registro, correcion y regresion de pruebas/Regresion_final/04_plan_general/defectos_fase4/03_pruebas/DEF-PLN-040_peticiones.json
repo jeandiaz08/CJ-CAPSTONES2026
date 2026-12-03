@@ -1,0 +1,92 @@
+{
+  "crear": [
+    {
+      "n": 40,
+      "status": 201,
+      "guardada": 40,
+      "fields": null,
+      "id": 589
+    },
+    {
+      "n": 200,
+      "status": 201,
+      "guardada": 200,
+      "fields": null,
+      "id": 590
+    },
+    {
+      "n": 201,
+      "status": 422,
+      "guardada": null,
+      "fields": [
+        {
+          "field": "addressLine",
+          "message": "máximo 200 caracteres"
+        }
+      ]
+    },
+    {
+      "n": 1005,
+      "status": 422,
+      "guardada": null,
+      "fields": [
+        {
+          "field": "addressLine",
+          "message": "máximo 200 caracteres"
+        }
+      ]
+    }
+  ],
+  "importar": {
+    "status": 207,
+    "creadas": 2,
+    "errores": [
+      {
+        "row": 3,
+        "ref": "RF040-1796268180757-b",
+        "message": "filas 3: addressLine: máximo 200 caracteres"
+      },
+      {
+        "row": 4,
+        "ref": "RF040-1796268180757-c",
+        "message": "filas 4: addressLine: máximo 200 caracteres"
+      }
+    ]
+  },
+  "editar": [
+    {
+      "n": 201,
+      "status": 422,
+      "error": [
+        {
+          "field": "addressLine",
+          "message": "máximo 200 caracteres"
+        }
+      ],
+      "quedaEn": 200
+    },
+    {
+      "n": 1005,
+      "status": 422,
+      "error": [
+        {
+          "field": "addressLine",
+          "message": "máximo 200 caracteres"
+        }
+      ],
+      "quedaEn": 200
+    },
+    {
+      "n": 150,
+      "status": 200,
+      "error": null,
+      "quedaEn": 150
+    }
+  ],
+  "existentes": {
+    "status": 200,
+    "total": 95,
+    "leidas": 95
+  },
+  "versionInicial": 1
+}

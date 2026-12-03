@@ -1,0 +1,308 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8] [cursor=pointer]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary "Menú principal" [ref=e13]:
+      - generic [ref=e14]:
+        - img "NexusWST" [ref=e16]
+        - generic [ref=e17]:
+          - strong [ref=e18]: WeStorage
+          - generic [ref=e19]: NexusWST
+        - button "Colapsar menú" [ref=e20] [cursor=pointer]:
+          - img [ref=e21] [cursor=pointer]
+      - navigation [ref=e23]:
+        - link "Home" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img [ref=e26] [cursor=pointer]
+          - generic [ref=e29] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e31]:
+          - img [ref=e32]
+          - generic [ref=e35]: Dashboard
+        - button "Órdenes" [ref=e37]:
+          - img [ref=e38]
+          - generic [ref=e41]: Órdenes
+          - img [ref=e42]
+        - button "Inventario" [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e56]: Inventario
+          - img [ref=e57]
+        - link "Recepciones" [disabled] [ref=e60]:
+          - img [ref=e61]
+          - generic [ref=e65]: Recepciones
+        - link "Productos" [ref=e67] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e68] [cursor=pointer]
+          - generic [ref=e73] [cursor=pointer]: Productos
+        - link "Logística" [disabled] [ref=e75]:
+          - img [ref=e76]
+          - generic [ref=e81]: Logística
+        - link "Ayuda" [disabled] [ref=e83]:
+          - img [ref=e84]
+          - generic [ref=e87]: Ayuda
+      - button "Menú de usuario" [ref=e89] [cursor=pointer]:
+        - img [ref=e91] [cursor=pointer]
+        - generic [ref=e94] [cursor=pointer]:
+          - strong [ref=e95] [cursor=pointer]: Jefe de Operaciones Demo
+          - generic [ref=e96] [cursor=pointer]: Jefe de Operaciones
+        - img [ref=e97] [cursor=pointer]
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - heading "Órdenes" [level=1] [ref=e104]
+        - generic [ref=e105]:
+          - status [ref=e106]: ● En vivo
+          - button "Notificaciones" [ref=e108] [cursor=pointer]:
+            - img [ref=e109] [cursor=pointer]
+      - navigation "Vistas de órdenes" [ref=e112]:
+        - link "Listado" [ref=e113] [cursor=pointer]:
+          - /url: /ordenes/todas/listado
+        - link "Asignación de órdenes" [ref=e114] [cursor=pointer]:
+          - /url: /ordenes/todas/asignacion
+      - generic [ref=e115]:
+        - button "Pendiente 6" [ref=e116] [cursor=pointer]:
+          - generic [ref=e117] [cursor=pointer]: Pendiente
+          - generic [ref=e118] [cursor=pointer]:
+            - strong [ref=e119] [cursor=pointer]: "6"
+            - img [ref=e120] [cursor=pointer]
+        - button "En preparación 0" [ref=e124] [cursor=pointer]:
+          - generic [ref=e125] [cursor=pointer]: En preparación
+          - generic [ref=e126] [cursor=pointer]:
+            - strong [ref=e127] [cursor=pointer]: "0"
+            - img [ref=e128] [cursor=pointer]
+        - button "En empaque 6" [ref=e132] [cursor=pointer]:
+          - generic [ref=e133] [cursor=pointer]: En empaque
+          - generic [ref=e134] [cursor=pointer]:
+            - strong [ref=e135] [cursor=pointer]: "6"
+            - img [ref=e136] [cursor=pointer]
+        - button "Lista para retiro 6" [ref=e140] [cursor=pointer]:
+          - generic [ref=e141] [cursor=pointer]: Lista para retiro
+          - generic [ref=e142] [cursor=pointer]:
+            - strong [ref=e143] [cursor=pointer]: "6"
+            - img [ref=e144] [cursor=pointer]
+        - button "Incidencias 15" [ref=e147] [cursor=pointer]:
+          - generic [ref=e148] [cursor=pointer]: Incidencias
+          - generic [ref=e149] [cursor=pointer]:
+            - strong [ref=e150] [cursor=pointer]: "15"
+            - img [ref=e151] [cursor=pointer]
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - generic [ref=e155]: Buscar n° de orden
+          - textbox "Buscar n° de orden" [ref=e156]: "48257769234"
+        - button "Filtros" [ref=e157] [cursor=pointer]:
+          - img [ref=e158] [cursor=pointer]
+          - text: Filtros
+        - button "Limpiar filtros" [ref=e160] [cursor=pointer]:
+          - img [ref=e161] [cursor=pointer]
+          - text: Limpiar filtros
+        - button "Excel acciones" [ref=e166] [cursor=pointer]:
+          - img [ref=e167] [cursor=pointer]
+          - text: Excel acciones
+        - button "Nueva orden" [ref=e170] [cursor=pointer]:
+          - img [ref=e171] [cursor=pointer]
+          - text: Nueva orden
+        - button "Acciones" [disabled] [ref=e174]:
+          - img [ref=e175]
+          - text: Acciones
+      - generic [ref=e179]:
+        - region "Listado de órdenes" [ref=e180]:
+          - table [ref=e182]:
+            - rowgroup [ref=e183]:
+              - row "Seleccionar todas las órdenes de la página N° orden Cliente Origen Courier Bultos Estado Fecha" [ref=e184]:
+                - cell "Seleccionar todas las órdenes de la página" [ref=e185]:
+                  - checkbox "Seleccionar todas las órdenes de la página" [ref=e186] [cursor=pointer]
+                - cell "N° orden" [ref=e187]
+                - cell "Cliente" [ref=e188]
+                - cell "Origen" [ref=e189]
+                - cell "Courier" [ref=e190]
+                - cell "Bultos" [ref=e191]
+                - cell "Estado" [ref=e192]
+                - cell "Fecha" [ref=e193]
+            - rowgroup [ref=e194]:
+              - row "Seleccionar orden 4739 Ver detalle de orden 4739 Casa Bella Ltda (demo) Carga masiva BlueExpress 0 Incidencia 17/11/2026 09:34 hrs" [ref=e195] [cursor=pointer]:
+                - cell "Seleccionar orden 4739" [ref=e196] [cursor=pointer]:
+                  - checkbox "Seleccionar orden 4739" [ref=e197] [cursor=pointer]
+                - cell "Ver detalle de orden 4739" [ref=e198] [cursor=pointer]:
+                  - button "Ver detalle de orden 4739" [ref=e201] [cursor=pointer]: "48257769234"
+                - cell "Casa Bella Ltda (demo)" [ref=e202] [cursor=pointer]
+                - cell "Carga masiva" [ref=e204] [cursor=pointer]
+                - cell "BlueExpress" [ref=e205] [cursor=pointer]
+                - cell "0" [ref=e206] [cursor=pointer]
+                - cell "Incidencia" [ref=e207] [cursor=pointer]:
+                  - generic [ref=e208] [cursor=pointer]: Incidencia
+                - cell "17/11/2026 09:34 hrs" [ref=e209] [cursor=pointer]
+          - generic [ref=e210]:
+            - generic [ref=e211]: 1 órdenes · 0 seleccionadas
+            - generic [ref=e212]:
+              - text: Por página
+              - combobox "Por página" [ref=e213]:
+                - option "20" [selected]
+                - option "50"
+                - option "100"
+            - button "Anterior" [disabled] [ref=e214]
+            - button "Siguiente" [disabled] [ref=e215]
+        - complementary [ref=e216]:
+          - generic [ref=e217]:
+            - 'heading "Detalle de orden #48257769234" [level=2] [ref=e218]'
+            - generic [ref=e219]:
+              - generic [ref=e221]: Incidencia
+              - generic [ref=e222]:
+                - heading "Información adicional" [level=3] [ref=e223]
+                - region "Información adicional" [ref=e224]:
+                  - table [ref=e225]:
+                    - rowgroup [ref=e226]:
+                      - row "Origen Canal Cliente Courier N° seguimiento Tipo de despacho Bodega Destinatario Teléfono Correo Dirección Comuna Región Notas del cliente Ola Referencia WMS Prioridad Tomada por Tipo de incidencia Motivo de incidencia Creada Actualizada Entregada Cancelada" [ref=e227]:
+                        - columnheader "Origen" [ref=e228]
+                        - columnheader "Canal" [ref=e229]
+                        - columnheader "Cliente" [ref=e230]
+                        - columnheader "Courier" [ref=e231]
+                        - columnheader "N° seguimiento" [ref=e232]
+                        - columnheader "Tipo de despacho" [ref=e233]
+                        - columnheader "Bodega" [ref=e234]
+                        - columnheader "Destinatario" [ref=e235]
+                        - columnheader "Teléfono" [ref=e236]
+                        - columnheader "Correo" [ref=e237]
+                        - columnheader "Dirección" [ref=e238]
+                        - columnheader "Comuna" [ref=e239]
+                        - columnheader "Región" [ref=e240]
+                        - columnheader "Notas del cliente" [ref=e241]
+                        - columnheader "Ola" [ref=e242]
+                        - columnheader "Referencia WMS" [ref=e243]
+                        - columnheader "Prioridad" [ref=e244]
+                        - columnheader "Tomada por" [ref=e245]
+                        - columnheader "Tipo de incidencia" [ref=e246]
+                        - columnheader "Motivo de incidencia" [ref=e247]
+                        - columnheader "Creada" [ref=e248]
+                        - columnheader "Actualizada" [ref=e249]
+                        - columnheader "Entregada" [ref=e250]
+                        - columnheader "Cancelada" [ref=e251]
+                    - rowgroup [ref=e252]:
+                      - 'row "Carga masiva Manual Casa Bella Ltda (demo) BlueExpress — Retiro en oficina del courier Principal Fernanda Díaz +56912349234 fernanda@correo.cl Irarrázaval 3450 Ñuñoa RM — — — No — Datos inconsistentes Dirección incompleta: falta número 17/11/2026 09:34 hrs 17/11/2026 09:34 hrs — —" [ref=e253]':
+                        - cell "Carga masiva" [ref=e254]
+                        - cell "Manual" [ref=e255]
+                        - cell "Casa Bella Ltda (demo)" [ref=e256]
+                        - cell "BlueExpress" [ref=e257]
+                        - cell "—" [ref=e258]
+                        - cell "Retiro en oficina del courier" [ref=e259]
+                        - cell "Principal" [ref=e260]
+                        - cell "Fernanda Díaz" [ref=e261]
+                        - cell "+56912349234" [ref=e262]
+                        - cell "fernanda@correo.cl" [ref=e263]
+                        - cell "Irarrázaval 3450" [ref=e264]
+                        - cell "Ñuñoa" [ref=e265]
+                        - cell "RM" [ref=e266]
+                        - cell "—" [ref=e267]
+                        - cell "—" [ref=e268]
+                        - cell "—" [ref=e269]
+                        - cell "No" [ref=e270]
+                        - cell "—" [ref=e271]
+                        - cell "Datos inconsistentes" [ref=e272]
+                        - 'cell "Dirección incompleta: falta número" [ref=e273]'
+                        - cell "17/11/2026 09:34 hrs" [ref=e274]
+                        - cell "17/11/2026 09:34 hrs" [ref=e275]
+                        - cell "—" [ref=e276]
+                        - cell "—" [ref=e277]
+              - generic [ref=e278]:
+                - generic [ref=e279]:
+                  - heading "Historial de estados" [level=3] [ref=e280]
+                  - button "Ver todo" [ref=e281] [cursor=pointer]
+                - generic [ref=e282]:
+                  - generic [ref=e283]:
+                    - strong [ref=e284]: Pendiente
+                    - generic [ref=e285]: Sistema
+                    - generic [ref=e286]: 17/11/2026 09:34 hrs
+                  - img "Cambió a" [ref=e287]
+                  - generic [ref=e289]:
+                    - strong [ref=e290]: Incidencia
+                    - generic [ref=e291]: Marco Rojas Pérez
+                    - generic [ref=e292]: 17/11/2026 13:25 hrs
+              - generic [ref=e293]:
+                - heading "Líneas de orden" [level=3] [ref=e294]
+                - table [ref=e296]:
+                  - rowgroup [ref=e297]:
+                    - row "SKU Producto Cantidad" [ref=e298]:
+                      - cell "SKU" [ref=e299]
+                      - cell "Producto" [ref=e300]
+                      - cell "Cantidad" [ref=e301]
+                  - rowgroup [ref=e302]:
+                    - row "CB-2005 Organizador de cocina bambú 2" [ref=e303]:
+                      - cell "CB-2005" [ref=e304]
+                      - cell "Organizador de cocina bambú" [ref=e305]
+                      - cell "2" [ref=e306]
+                    - row "CB-2006 Toalla de baño algodón 3" [ref=e307]:
+                      - cell "CB-2006" [ref=e308]
+                      - cell "Toalla de baño algodón" [ref=e309]
+                      - cell "3" [ref=e310]
+              - generic [ref=e311]:
+                - heading "Bultos y documentos" [level=3] [ref=e312]
+                - paragraph [ref=e313]: Sin bultos registrados
+              - generic [ref=e314]:
+                - heading "Seguimiento" [level=3] [ref=e315]
+                - paragraph [ref=e316]: Sin seguimiento disponible
+            - generic [ref=e317]:
+              - button "Resolver incidencia" [ref=e318] [cursor=pointer]
+              - generic [ref=e319]:
+                - button "Editar" [ref=e320] [cursor=pointer]
+                - button "Cancelar" [ref=e322] [cursor=pointer]
+  - 'dialog "Resolver incidencia • #48257769234" [ref=e324]':
+    - generic [ref=e325]:
+      - 'heading "Resolver incidencia • #48257769234" [level=2] [ref=e326]'
+      - generic [ref=e328]: Incidencia
+      - button "Cerrar" [ref=e329] [cursor=pointer]:
+        - img [ref=e330] [cursor=pointer]
+    - generic [ref=e333]:
+      - generic [ref=e334]:
+        - generic [ref=e335]:
+          - generic [ref=e336]:
+            - term [ref=e337]: Etapa
+            - definition [ref=e338]: Pendiente
+          - generic [ref=e339]:
+            - term [ref=e340]: Dirección
+            - definition [ref=e341]: Irarrázaval 3450
+          - generic [ref=e342]:
+            - term [ref=e343]: Comuna
+            - definition [ref=e344]: Ñuñoa
+          - generic [ref=e345]:
+            - term [ref=e346]: Motivo
+            - definition [ref=e347]: Datos inconsistentes
+          - generic [ref=e348]:
+            - term [ref=e349]: Hora detectado
+            - definition [ref=e350]: 17/11/2026 13:25 hrs
+          - generic [ref=e351]:
+            - term [ref=e352]: Courier
+            - definition [ref=e353]: BlueExpress
+          - generic [ref=e354]:
+            - term [ref=e355]: Notificó
+            - definition [ref=e356]: Marco Rojas Pérez
+          - generic [ref=e357]:
+            - term [ref=e358]: Comentario
+            - definition [ref=e359]: "Dirección incompleta: falta número"
+        - group "¿Cómo se resuelve?" [ref=e360]:
+          - generic [ref=e361]: ¿Cómo se resuelve?
+          - generic [ref=e363] [cursor=pointer]:
+            - radio "Corregir dirección" [ref=e364]
+            - strong [ref=e366] [cursor=pointer]: Corregir dirección
+          - generic [ref=e368] [cursor=pointer]:
+            - radio "Cambiar courier" [ref=e369]
+            - strong [ref=e371] [cursor=pointer]: Cambiar courier
+          - generic [ref=e373] [cursor=pointer]:
+            - radio "Reanudar sin cambios Vuelve a la etapa donde estaba." [ref=e374]
+            - generic [ref=e375] [cursor=pointer]:
+              - strong [ref=e376] [cursor=pointer]: Reanudar sin cambios
+              - generic [ref=e377] [cursor=pointer]: Vuelve a la etapa donde estaba.
+          - generic [ref=e379] [cursor=pointer]:
+            - radio "Cancelar orden Definitivo. La orden queda en el Registro histórico." [ref=e380]
+            - generic [ref=e381] [cursor=pointer]:
+              - strong [ref=e382] [cursor=pointer]: Cancelar orden
+              - generic [ref=e383] [cursor=pointer]: Definitivo. La orden queda en el Registro histórico.
+          - alert [ref=e384]: Elige cómo se resuelve.
+        - generic [ref=e385]:
+          - generic [ref=e386]: Observaciones de la resolución (140 máx.) *
+          - textbox "Observaciones de la resolución (140 máx.) *" [ref=e387]: "QA INC_20: dirección corregida con el cliente"
+          - generic [ref=e389]: 45/140
+      - generic [ref=e390]:
+        - button "Cerrar" [ref=e391] [cursor=pointer]
+        - button "Resolver" [active] [ref=e392] [cursor=pointer]
+```

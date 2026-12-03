@@ -1,0 +1,206 @@
+{
+  "at": "2026-12-03T03:36:29.888Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/626"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [
+        {
+          "id": 122,
+          "orderId": 626,
+          "kind": "etiqueta",
+          "filename": "EQT-626.pdf",
+          "contentType": "application/pdf",
+          "sizeBytes": 48213,
+          "sha256": "5600f181b7180b1d2ad5e9cc17014c47db65684577662d09cf4c2333b12fa5a3",
+          "uploadedBy": "seed",
+          "uploadedAt": "2026-12-03T00:34:32.105942-03:00"
+        }
+      ],
+      "events": [
+        {
+          "id": 3293,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-12-02T16:16:32.105942-03:00"
+        },
+        {
+          "id": 3294,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-12-02T17:05:32.105942-03:00"
+        },
+        {
+          "id": 3295,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "Sistema",
+          "reason": "Stock disponible en Invas",
+          "occurredAt": "2026-12-02T17:55:32.105942-03:00"
+        },
+        {
+          "id": 3296,
+          "type": "wave_requested",
+          "event": "assign_wave",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Marco Rojas Pérez",
+          "reason": "",
+          "occurredAt": "2026-12-02T18:45:32.105942-03:00"
+        },
+        {
+          "id": 3297,
+          "type": "status_change",
+          "event": "wave_confirmed",
+          "fromStatus": "validated",
+          "toStatus": "picking",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-12-02T19:35:32.105942-03:00"
+        },
+        {
+          "id": 3298,
+          "type": "status_change",
+          "event": "pick_confirmed",
+          "fromStatus": "picking",
+          "toStatus": "picked",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-12-02T20:25:32.105942-03:00"
+        },
+        {
+          "id": 3299,
+          "type": "status_change",
+          "event": "start_packing",
+          "fromStatus": "picked",
+          "toStatus": "packing",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-12-02T21:14:32.105942-03:00"
+        },
+        {
+          "id": 3300,
+          "type": "packages",
+          "event": "register",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-12-02T22:04:32.105942-03:00"
+        },
+        {
+          "id": 3301,
+          "type": "print",
+          "event": "label",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-12-02T22:54:32.105942-03:00"
+        },
+        {
+          "id": 3302,
+          "type": "status_change",
+          "event": "packed",
+          "fromStatus": "packing",
+          "toStatus": "ready_pickup",
+          "actor": "Paola Pérez",
+          "reason": "",
+          "occurredAt": "2026-12-02T23:44:32.105942-03:00"
+        },
+        {
+          "id": 3516,
+          "type": "status_change",
+          "event": "incident",
+          "fromStatus": "ready_pickup",
+          "toStatus": "incident",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Courier sin cobertura: Bulto NX-626-1: QA RET_80: el courier no tiene cobertura en la comuna",
+          "occurredAt": "2026-12-03T00:36:28.350227-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 1,
+        "label": {
+          "strategy": "api",
+          "status": "pending",
+          "nextAttemptAt": "2026-12-03T12:34:32.105942-03:00"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": null,
+        "id": 626,
+        "companyId": 900031,
+        "externalRef": "48257769226",
+        "channel": "mercadolibre",
+        "source": "webhook",
+        "courier": "mercadoenvios",
+        "courierCode": "OW257769226",
+        "recipientName": "Antonia Pérez",
+        "recipientPhone": "+56912349226",
+        "recipientEmail": "antonia@correo.cl",
+        "addressLine": "Irarrázaval 3450",
+        "commune": "Ñuñoa",
+        "regionCode": "RM",
+        "dispatchType": "retiro_oficina",
+        "warehouse": "principal",
+        "status": "incident",
+        "statusLabel": "Incidencia",
+        "prevStatus": "ready_pickup",
+        "incidentKind": "courier_cobertura",
+        "incidentLabel": "Courier sin cobertura",
+        "priority": false,
+        "waveId": "OLA-ML-226",
+        "wmsRef": "INV-769226",
+        "note": "Courier sin cobertura: Bulto NX-626-1: QA RET_80: el courier no tiene cobertura en la comuna",
+        "validationAttempts": 0,
+        "editable": true,
+        "itemsEditable": false,
+        "version": 2,
+        "items": [
+          {
+            "sku": "TP-3005",
+            "quantity": 2
+          },
+          {
+            "sku": "TP-3004",
+            "quantity": 1
+          },
+          {
+            "sku": "TP-3003",
+            "quantity": 3
+          }
+        ],
+        "createdAt": "2026-12-02T16:16:32.105942-03:00",
+        "updatedAt": "2026-12-03T00:36:28.350227-03:00"
+      },
+      "packages": [
+        {
+          "manifestId": null,
+          "id": 196,
+          "code": "NX-626-1",
+          "weightKg": 1.5,
+          "lengthCm": 40,
+          "widthCm": 30,
+          "heightCm": 20
+        }
+      ],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8] [cursor=pointer]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary "Menú principal" [ref=e13]:
+      - generic [ref=e14]:
+        - img "NexusWST" [ref=e16]
+        - generic [ref=e17]:
+          - strong [ref=e18]: WeStorage
+          - generic [ref=e19]: NexusWST
+        - button "Colapsar menú" [ref=e20] [cursor=pointer]:
+          - img [ref=e21] [cursor=pointer]
+      - navigation [ref=e23]:
+        - link "Home" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img [ref=e26] [cursor=pointer]
+          - generic [ref=e29] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e31]:
+          - img [ref=e32]
+          - generic [ref=e35]: Dashboard
+        - button "Órdenes" [ref=e37]:
+          - img [ref=e38]
+          - generic [ref=e41]: Órdenes
+          - img [ref=e42]
+        - button "Inventario" [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e56]: Inventario
+          - img [ref=e57]
+        - link "Recepciones" [disabled] [ref=e60]:
+          - img [ref=e61]
+          - generic [ref=e65]: Recepciones
+        - link "Productos" [ref=e67] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e68] [cursor=pointer]
+          - generic [ref=e73] [cursor=pointer]: Productos
+        - link "Logística" [disabled] [ref=e75]:
+          - img [ref=e76]
+          - generic [ref=e81]: Logística
+        - link "Ayuda" [disabled] [ref=e83]:
+          - img [ref=e84]
+          - generic [ref=e87]: Ayuda
+      - button "Menú de usuario" [ref=e89] [cursor=pointer]:
+        - img [ref=e91] [cursor=pointer]
+        - generic [ref=e94] [cursor=pointer]:
+          - strong [ref=e95] [cursor=pointer]: Jefe de Operaciones Demo
+          - generic [ref=e96] [cursor=pointer]: Jefe de Operaciones
+        - img [ref=e97] [cursor=pointer]
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - heading "Home" [level=1] [ref=e104]
+        - generic [ref=e105]:
+          - status [ref=e106]: ● Reconectando…
+          - button "Notificaciones" [ref=e108] [cursor=pointer]:
+            - img [ref=e109] [cursor=pointer]
+      - generic [ref=e112]:
+        - paragraph [ref=e113]: Bienvenido a NexusWST
+        - heading "Hola, Jefe" [level=2] [ref=e114]:
+          - text: Hola, Jefe
+          - generic [ref=e115]: 👋
+        - paragraph [ref=e116]: Aquí tienes un resumen de tu operación de hoy
+      - region "Resumen" [ref=e117]:
+        - generic [ref=e118]:
+          - link "Órdenes por validar — Pendientes y En validación Ver órdenes" [ref=e119] [cursor=pointer]:
+            - /url: /ordenes/todas/listado?status=pending,validating
+            - generic [ref=e120] [cursor=pointer]:
+              - img [ref=e121] [cursor=pointer]
+              - text: Órdenes por validar
+            - generic [ref=e124] [cursor=pointer]:
+              - strong [ref=e125] [cursor=pointer]: —
+              - generic [ref=e126] [cursor=pointer]: Pendientes y En validación
+            - generic [ref=e127] [cursor=pointer]:
+              - text: Ver órdenes
+              - img [ref=e128] [cursor=pointer]
+          - link "Órdenes con incidencia — Incidencias abiertas Ver órdenes" [ref=e130] [cursor=pointer]:
+            - /url: /ordenes/todas/listado?status=incident
+            - generic [ref=e131] [cursor=pointer]:
+              - img [ref=e132] [cursor=pointer]
+              - text: Órdenes con incidencia
+            - generic [ref=e134] [cursor=pointer]:
+              - strong [ref=e135] [cursor=pointer]: —
+              - generic [ref=e136] [cursor=pointer]: Incidencias abiertas
+            - generic [ref=e137] [cursor=pointer]:
+              - text: Ver órdenes
+              - img [ref=e138] [cursor=pointer]
+          - link "Listas para retiro — Esperan al courier Ver órdenes" [ref=e140] [cursor=pointer]:
+            - /url: /ordenes/todas/listado?status=ready_pickup
+            - generic [ref=e141] [cursor=pointer]:
+              - img [ref=e142] [cursor=pointer]
+              - text: Listas para retiro
+            - generic [ref=e147] [cursor=pointer]:
+              - strong [ref=e148] [cursor=pointer]: —
+              - generic [ref=e149] [cursor=pointer]: Esperan al courier
+            - generic [ref=e150] [cursor=pointer]:
+              - text: Ver órdenes
+              - img [ref=e151] [cursor=pointer]
+      - region "Acceso rápido" [ref=e153]:
+        - heading "Acceso rápido" [level=2] [ref=e154]
+        - paragraph [ref=e155]: Llega más rápido donde lo necesites
+        - navigation "Acceso rápido" [ref=e156]:
+          - link "Todas las órdenes" [ref=e157] [cursor=pointer]:
+            - /url: /ordenes/todas/listado
+            - img [ref=e158] [cursor=pointer]
+            - text: Todas las órdenes
+          - link "Órdenes manuales" [ref=e161] [cursor=pointer]:
+            - /url: /ordenes/todas/listado?origin=manual
+            - img [ref=e162] [cursor=pointer]
+            - text: Órdenes manuales
+          - link "Retiro y entrega" [ref=e164] [cursor=pointer]:
+            - /url: /ordenes/retiro
+            - img [ref=e165] [cursor=pointer]
+            - text: Retiro y entrega
+          - link "Registro histórico" [ref=e170] [cursor=pointer]:
+            - /url: /ordenes/registro
+            - img [ref=e171] [cursor=pointer]
+            - text: Registro histórico
+      - region "Recordatorios" [ref=e175]:
+        - generic [ref=e176]:
+          - heading "Recordatorios" [level=2] [ref=e177]
+          - paragraph [ref=e178]: Agrega notas y no olvides las tareas pendientes
+        - generic [ref=e179]:
+          - generic [ref=e180]:
+            - img [ref=e181]
+            - button "Nueva nota" [ref=e184] [cursor=pointer]:
+              - img [ref=e185] [cursor=pointer]
+              - text: Nueva nota
+          - paragraph [ref=e187]: Cargando…
+```

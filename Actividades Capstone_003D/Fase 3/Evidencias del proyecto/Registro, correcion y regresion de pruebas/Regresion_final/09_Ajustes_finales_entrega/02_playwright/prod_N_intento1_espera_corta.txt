@@ -1,0 +1,41 @@
+
+Running 2 tests using 1 worker
+
+  ok 1 ..\test\qa\specs-ajustes\01-login.spec.ts:83:7 › Inicio de sesión › LOG_70 ruta protegida sin sesión (1.6s)
+  x  2 ..\test\qa\specs-ajustes\02-ajustes.spec.ts:236:5 › N sesión de Keycloak revocada: al renovar vuelve a Keycloak sin bucle (8.7m)
+
+
+  1) ..\test\qa\specs-ajustes\02-ajustes.spec.ts:236:5 › N sesión de Keycloak revocada: al renovar vuelve a Keycloak sin bucle 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+    Locator:  locator('#kc-form-login')
+    Expected: visible
+    Received: <element(s) not found>
+    Timeout:  30000ms
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 30000ms[22m
+    [2m  - waiting for locator('#kc-form-login')[22m
+
+
+      243 |   while (Date.now() - t0 < 480_000 && !KC.test(page.url())) { await page.waitForTimeout(20_000); if (!KC.test(page.url())) await page.reload().catch(() => undefined); await page.waitForTimeout(2000); }
+      244 |   note("N", "revocada", { segundos: Math.round((Date.now() - t0) / 1000), signIns: w.signIns.length });
+    > 245 |   await expect(page.locator("#kc-form-login")).toBeVisible({ timeout: 30_000 });
+          |                                                ^
+      246 |   await shot(page, "N", "sesion_revocada");
+      247 |   expect(w.signIns).toHaveLength(1);
+      248 |   await fill(page); await sidebar(page);
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs-ajustes\02-ajustes.spec.ts:245:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\ajustes_finales_entrega\02_playwright\prod_N\test-results\02-ajustes-N-sesión-de-Key-0b13b-vuelve-a-Keycloak-sin-bucle\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\ajustes_finales_entrega\02_playwright\prod_N\test-results\02-ajustes-N-sesión-de-Key-0b13b-vuelve-a-Keycloak-sin-bucle\error-context.md
+
+  Slow test file: ..\test\qa\specs-ajustes\02-ajustes.spec.ts (8.7m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  1 failed
+    ..\test\qa\specs-ajustes\02-ajustes.spec.ts:236:5 › N sesión de Keycloak revocada: al renovar vuelve a Keycloak sin bucle 
+  1 passed (8.8m)

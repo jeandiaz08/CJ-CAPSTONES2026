@@ -1,0 +1,9 @@
+# Solo para el caso VAL_30 de la ejecución QA (01-12-2026): Invas simulado sin respuesta.
+# Se aplica de forma temporal y se revierte recreando «orders» con los archivos normales:
+#   docker compose -f docker-compose.yml -f docker-compose.override.yml -f test/qa/compose.val30-invas-caido.yml up -d orders
+#   docker compose up -d orders      # vuelve a WMS_SIMULATE_DOWN=false (.env)
+# No modifica .env ni el código.
+services:
+  orders:
+    environment:
+      WMS_SIMULATE_DOWN: "true"

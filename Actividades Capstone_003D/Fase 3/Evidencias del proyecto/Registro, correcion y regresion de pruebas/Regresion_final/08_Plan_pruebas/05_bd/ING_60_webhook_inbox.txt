@@ -1,0 +1,7 @@
+-- ING_60 webhook_inbox (solo lectura) 2026-12-01T23:52:11-03:00
+ id | integration_id |  status   | err |     received_at     
+----+----------------+-----------+-----+---------------------
+ 15 |            390 | processed |     | 2026-12-01 23:51:52
+ 16 |            390 | duplicate |     | 2026-12-01 23:51:58
+(2 rows)
+

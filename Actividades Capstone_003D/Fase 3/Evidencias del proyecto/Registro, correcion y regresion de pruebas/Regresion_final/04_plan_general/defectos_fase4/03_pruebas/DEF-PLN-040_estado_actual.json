@@ -1,0 +1,21 @@
+{
+  "caracteresEscritos": 1005,
+  "caracteresAceptadosUI": 1005,
+  "servidorSinItems": {
+    "status": 422,
+    "body": {
+      "error": "validation_error",
+      "fields": [
+        {
+          "field": "items",
+          "message": "agrega al menos un producto"
+        },
+        {
+          "field": "addressLine",
+          "message": "máximo 200 caracteres"
+        }
+      ],
+      "message": "Revisa los datos marcados"
+    }
+  }
+}

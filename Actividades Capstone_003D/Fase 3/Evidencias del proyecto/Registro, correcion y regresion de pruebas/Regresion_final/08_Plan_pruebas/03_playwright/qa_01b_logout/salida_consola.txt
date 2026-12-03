@@ -1,0 +1,36 @@
+
+Running 1 test using 1 worker
+
+  x  1 ..\test\qa\specs\01-login-nav.spec.ts:103:7 › Inicio de sesión › LOG_80 cerrar sesión (15.8s)
+
+
+  1) ..\test\qa\specs\01-login-nav.spec.ts:103:7 › Inicio de sesión › LOG_80 cerrar sesión ─────────
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32mtrue[39m
+    Received: [31mfalse[39m
+
+      122 |     note("LOG_80", "logout", { afterBack, sidebarAfterBack, keycloakPideCredenciales: kcForm, url: page.url() });
+      123 |     expect(sidebarAfterBack).toBe(false);
+    > 124 |     expect(kcForm).toBe(true);
+          |                    ^
+      125 |   });
+      126 | });
+      127 |
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\01-login-nav.spec.ts:124:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_01b_logout\test-results\01-login-nav-Inicio-de-sesión-LOG-80-cerrar-sesión\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_01b_logout\test-results\01-login-nav-Inicio-de-sesión-LOG-80-cerrar-sesión\error-context.md
+
+  1 failed
+    ..\test\qa\specs\01-login-nav.spec.ts:103:7 › Inicio de sesión › LOG_80 cerrar sesión ──────────
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_01b_logout\html-report[39m
+[36m[39m
+EXIT=1

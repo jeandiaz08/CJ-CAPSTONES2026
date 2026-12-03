@@ -1,0 +1,167 @@
+{
+  "at": "2026-12-02T02:39:28.366Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/4723"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [],
+      "events": [
+        {
+          "id": 25396,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-11-17T11:22:51.266824-03:00"
+        },
+        {
+          "id": 25397,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "Sistema",
+          "reason": "",
+          "occurredAt": "2026-11-17T12:21:51.266824-03:00"
+        },
+        {
+          "id": 25398,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "Sistema",
+          "reason": "Stock disponible en Invas",
+          "occurredAt": "2026-11-17T13:20:51.266824-03:00"
+        },
+        {
+          "id": 25399,
+          "type": "wave_requested",
+          "event": "assign_wave",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "Marco Rojas Pérez",
+          "reason": "",
+          "occurredAt": "2026-11-17T14:19:51.266824-03:00"
+        },
+        {
+          "id": 25400,
+          "type": "status_change",
+          "event": "wave_confirmed",
+          "fromStatus": "validated",
+          "toStatus": "picking",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-11-17T15:18:51.266824-03:00"
+        },
+        {
+          "id": 25401,
+          "type": "status_change",
+          "event": "pick_confirmed",
+          "fromStatus": "picking",
+          "toStatus": "picked",
+          "actor": "Invas",
+          "reason": "",
+          "occurredAt": "2026-11-17T16:17:51.266824-03:00"
+        },
+        {
+          "id": 30495,
+          "type": "status_change",
+          "event": "start_packing",
+          "fromStatus": "picked",
+          "toStatus": "packing",
+          "actor": "user:3 Empaque Demo",
+          "reason": "",
+          "occurredAt": "2026-12-01T23:39:12.332489-03:00"
+        },
+        {
+          "id": 30499,
+          "type": "packages",
+          "event": "register",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "user:3 Empaque Demo",
+          "reason": "1 bulto(s) registrados",
+          "occurredAt": "2026-12-01T23:39:24.608123-03:00"
+        },
+        {
+          "id": 30500,
+          "type": "label",
+          "event": "pending",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "user:3 Empaque Demo",
+          "reason": "Etiqueta pendiente: se reintenta sola",
+          "occurredAt": "2026-12-01T23:39:25.01091-03:00"
+        },
+        {
+          "id": 30501,
+          "type": "status_change",
+          "event": "packed",
+          "fromStatus": "packing",
+          "toStatus": "ready_pickup",
+          "actor": "user:3 Empaque Demo",
+          "reason": "1 bulto(s) verificados",
+          "occurredAt": "2026-12-01T23:39:27.650748-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 1,
+        "label": {
+          "strategy": "api",
+          "status": "pending",
+          "nextAttemptAt": "2026-12-01T23:39:55.008822-03:00"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": null,
+        "id": 4723,
+        "companyId": 900001,
+        "externalRef": "48257769218",
+        "channel": "manual",
+        "source": "bulk",
+        "courier": "blueexpress",
+        "recipientName": "Javiera Morales",
+        "recipientPhone": "+56912349218",
+        "recipientEmail": "javiera@correo.cl",
+        "addressLine": "Irarrázaval 3450",
+        "commune": "Ñuñoa",
+        "regionCode": "RM",
+        "dispatchType": "retiro_oficina",
+        "warehouse": "principal",
+        "status": "ready_pickup",
+        "statusLabel": "Lista para retiro",
+        "priority": false,
+        "waveId": "OLA-ML-218",
+        "wmsRef": "INV-769218",
+        "validationAttempts": 0,
+        "editable": false,
+        "itemsEditable": false,
+        "version": 3,
+        "items": [
+          {
+            "sku": "AO-1001",
+            "quantity": 1
+          }
+        ],
+        "createdAt": "2026-11-17T11:22:51.266824-03:00",
+        "updatedAt": "2026-12-01T23:39:27.650748-03:00"
+      },
+      "packages": [
+        {
+          "manifestId": null,
+          "id": 1808,
+          "code": "NX-4723-1"
+        }
+      ],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

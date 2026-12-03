@@ -1,0 +1,181 @@
+{
+  "config": {
+    "configFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\playwright.final.config.ts",
+    "rootDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs-final-rf",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\regresion_final_2026-12-03\\03_playwright\\rf_030_ws\\resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/evidencias/regresion_final_2026-12-03/03_playwright/rf_030_ws/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs-final-rf",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "rf-030-ws-reconexion.spec.ts",
+      "file": "rf-030-ws-reconexion.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "ORD_60 · reconexión tras reiniciar Órdenes (intento 1, espera 0 ms)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 720000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 22668,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "03_pruebas/DEF-PLN-030_reconexion_intento1.json {\"defecto\":\"DEF-PLN-030\",\"caso\":\"ORD_60\",\"intento\":\"1\",\"esperaAntesDeIniciarMs\":0,\"orden\":\"NX-261203-4D9BD786\",\"msDeteccionReconectando\":6,\"msHastaHealthy\":5542,\"tomaPorApi\":{\"status\":200,\"msTrasIniciar\":5657},\"msHastaEnVivoSinRecargar\":13777,\"msHastaOrdenActualizada\":13900,\"websocket\":[\"1.4 s abre /api/orders/ws?ticket=***\",\"6.4 s cierra\",\"9.1 s abre /api/orders/ws?ticket=***\",\"19.2 s error WebSocket is closed before the connection is established.\",\"19.2 s cierra\",\"22.2 s abre /api/orders/ws?ticket=***\"],\"tickets\":[\"1.4 s ws-ticket 200\",\"9.1 s ws-ticket 200\",\"22.2 s ws-ticket 200\"]}\n"
+                    }
+                  ],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    },
+                    {
+                      "buffer": ""
+                    },
+                    {
+                      "buffer": ""
+                    },
+                    {
+                      "buffer": ""
+                    },
+                    {
+                      "buffer": ""
+                    },
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-03T03:38:36.009Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1c5b313ce20278f2ec17-48c8f3c8b70c74ea60df",
+          "file": "rf-030-ws-reconexion.spec.ts",
+          "line": 17,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "rf-030b-handshake-colgado.spec.ts",
+      "file": "rf-030b-handshake-colgado.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "ORD_60 · handshake retenido",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 540000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 36375,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "03_pruebas/DEF-PLN-030_handshake_retenido.json {\"msHastaEnVivoSinRecargar\":16197,\"ticketsPedidos\":2,\"eventos\":[\"3.0 s proxy retiene el handshake\",\"16.1 s proxy deja pasar el WebSocket\"]}\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T03:38:58.958Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0557883c15d6ea45b316-e6c77bf7e6718affb54d",
+          "file": "rf-030b-handshake-colgado.spec.ts",
+          "line": 9,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T03:38:34.667Z",
+    "duration": 60815.839,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

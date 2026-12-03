@@ -1,0 +1,243 @@
+# 02-12-2026 23:39:35 -0300 · commit 85ada2d · contenedor frontend dev (node v22.23.5)
+
+ RUN  v4.1.12 /app
+
+ ✓ tests/integrations.test.jsx > Lista única de proveedores > los soportados son los que acepta el backend (Shopify por consulta del API Mock) 10ms
+ ✓ tests/settings-users.test.jsx > Menú: Configuración › Usuarios WeStorage > solo el Administrador; «Ajustes generales» es Próximamente 6ms
+ ✓ tests/registry.test.jsx > Registro histórico: menú y rutas > submenú a /ordenes/registro para Admin, Jefe y Cliente; no para Empaque ni Analista 6ms
+ ✓ tests/registry.test.jsx > Registro histórico: menú y rutas > actor de los eventos: usuario, proceso o nombre suelto 1ms
+ ✓ tests/clients-companies.test.jsx > RUT y olas > valida el dígito verificador y da formato 12ms
+ ✓ tests/clients-companies.test.jsx > RUT y olas > «General (según reglas)» siempre primero; el código actual no se pierde 2ms
+ ✓ tests/notifications.test.jsx > Campana: avisos del WebSocket en memoria > sin avisos: sin contador y con un texto que explica qué aparece 1968ms
+ ✓ tests/notifications.test.jsx > Campana: avisos del WebSocket en memoria > incidencia, etiqueta disponible, despacho incompleto y entrega; lo demás no entra 816ms
+ ✓ tests/notifications.test.jsx > Campana: avisos del WebSocket en memoria > no repite un aviso y guarda solo los últimos 20 2856ms
+ ✓ tests/notifications.test.jsx > Campana: avisos del WebSocket en memoria > se cierra con Escape o con un clic afuera 98ms
+ ✓ tests/notifications.test.jsx > Seguimiento en el detalle > sin datos: «Sin seguimiento disponible», sin inventar estados 172ms
+ ✓ tests/notifications.test.jsx > Seguimiento en el detalle > con datos: estado, origen y fecha 26ms
+ ✓ tests/integrations.test.jsx > Integraciones > tarjetas: secciones, un badge por estado y resumen por proveedor 8257ms
+ ✓ tests/integrations.test.jsx > Integraciones > tarjetas: buscar por nombre 160ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Jefe: dos pestañas, columnas del mockup y una fila por orden 7842ms
+ ✓ tests/integrations.test.jsx > Integraciones > clientes: columnas (con «Último evento» y «Errores 24 h») y filas 185ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Cliente: solo «Registro órdenes», aunque la URL pida la otra pestaña 196ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Filtros de la URL van al servidor; clic en una fila deja la orden en la URL 312ms
+ ✓ tests/activity.test.jsx > Registro de acciones > Órdenes por defecto: chips, título con total, últimos 7 días y columnas del apartado 1640ms
+ ✓ tests/integrations.test.jsx > Integraciones > clientes: ?empresa= sin pestaña abre Clientes filtrada; ?proveedor=, tipo, estado y búsqueda 823ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Detalle: datos del cierre y línea de tiempo ordenada por fecha (en tablet y teléfono, en un modal) 185ms
+ ✓ tests/activity.test.jsx > Registro de acciones > Clic en la fila: se despliega el antes y el después; otro clic la cierra 437ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Una orden que no está en la página se pide por id; si no está en el registro, se avisa 387ms
+ ✓ tests/integrations.test.jsx > Integraciones > clientes: aplicar filtros y limpiar escriben la URL 598ms
+ ✓ tests/activity.test.jsx > Registro de acciones > Apartado, búsqueda y filtros de la URL van al servidor; Retiro y entrega y Usuarios con sus columnas 476ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > columnas, estado con texto y ola «General (según reglas)» 9166ms
+ ✓ tests/clients-company.test.jsx > Clientes › Perfiles empresa > Mis perfiles: título con la empresa, columnas y «Solicitud pendiente» en la fila 10873ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Perfiles > «Perfiles WeStorage»: columnas, usuario sin correo, rol y permisos en chips; alcance internal 9732ms
+ ✓ tests/clients-profiles.test.jsx > Administración clientes › Perfiles > pestaña por defecto: «Todos los perfiles», columnas y alcance client 10428ms
+ ✓ tests/activity.test.jsx > Registro de acciones > Usuarios: usuario y perfil afectados; sin acciones, un texto claro 327ms
+ ✓ tests/integrations.test.jsx > Integraciones > panel: datos, URL completa del webhook, secreto enmascarado y solo el botón que corresponde 630ms
+ ✓ tests/products.test.jsx > Productos > tabla: columnas, chip de tipo, ola «General» y filtros en la URL van al servidor 11226ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > panel: solo el botón que corresponde al estado; Ver integraciones con la empresa 380ms
+ ✓ tests/clients-profiles.test.jsx > Administración clientes › Perfiles > panel: rol Cliente sin permisos, último acceso si existe y solo el botón que corresponde 379ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Perfiles > panel sin empresa; sin «Gestionar perfiles» queda en lectura 392ms
+ ✓ tests/activity.test.jsx > /ordenes/[id] > abre Todas las órdenes con el detalle; si está en el registro, abre su registro 371ms
+ ✓ tests/products.test.jsx > Productos > panel de un kit: composición, nota de stock y quién lo modificó 159ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > sin «Gestionar perfiles»: lectura (sin Nueva empresa, Editar, Activar ni Desactivar) 166ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Excel acciones: las mismas que en Todas las órdenes sin importar, más «Exportar masivo» 1262ms
+ ✓ tests/registry.test.jsx > Registro histórico: «Registro órdenes» > Sin órdenes: un texto claro 171ms
+ ✓ tests/clients-profiles.test.jsx > Administración clientes › Perfiles > sin «Gestionar perfiles»: sin Nuevo perfil, botones ni carga masiva 304ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > el código Invas solo para el Administrador 187ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > KPI con el total, tarjetas por courier y la seleccionada resaltada 11627ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > solo la pestaña «Entrega de órdenes»; el manifiesto abierto se abre desde el conteo y no se genera otro 11695ms
+ ✓ tests/clients-company.test.jsx > Clientes › Perfiles empresa > panel: el botón que corresponde, deshabilitado si ya hay una pendiente; pide motivo 843ms
+ ✓ tests/dispatch-detail.test.jsx > Retiro Fase 2: detalle e «Informar problema» > VER abre el detalle con los datos del mockup y la columna Bulto en «—» 11844ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Lista: subtítulo, columnas y fila sin etiqueta bloqueada 247ms
+ ✓ tests/products.test.jsx > Productos > Jefe y Cliente: solo lectura; el Cliente no filtra por cliente 493ms
+ ✓ tests/integrations.test.jsx > Integraciones > desactivar y activar: con confirmación, llama al endpoint y recarga 807ms
+ ✓ tests/integrations.test.jsx > Integraciones > 403 del servidor: se muestra el error y no hay filas 160ms
+ ✓ tests/clients-profiles.test.jsx > Administración clientes › Perfiles > Nuevo perfil: correo obligatorio, sin «Usuario sin correo» y rol Cliente fijo 625ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > modal: encabezado, «Órdenes» abierto con tabla compacta y «Bultos» cerrado 575ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Perfiles > Nuevo perfil: rol obligatorio, permisos según el rol y usuario sin correo con contraseña temporal 1106ms
+ ✓ tests/clients-company.test.jsx > Clientes › Perfiles empresa > Solicitar nuevo perfil: nombre, correo y motivo obligatorios 676ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > Nueva empresa: obligatorios de la BD y ola; «General» se guarda como null y el RUT con formato 820ms
+ ✓ tests/clients-company.test.jsx > Clientes › Perfiles empresa > Mis solicitudes: KPIs, columnas del Cliente, estado de la solicitud y sin acciones 228ms
+ ✓ tests/products.test.jsx > Productos > Nuevo producto: obligatorios, kit con componentes del mismo cliente y ola General = null 785ms
+ ✓ tests/clients-profiles.test.jsx > Administración clientes › Perfiles > Restablecer contraseña: siempre por enlace al correo 580ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Perfiles > Editar el propio perfil: rol y permisos bloqueados 436ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > RUT repetido: el error del servidor queda en el campo 577ms
+ ✓ tests/products.test.jsx > Productos > Editar: cliente, SKU y tipo fijos 371ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Lector: marca, selecciona la orden y pinta parcial/completo; ajeno rojo, repetido amarillo 1268ms
+ ✓ tests/dispatch-detail.test.jsx > Retiro Fase 2: detalle e «Informar problema» > Informar problema: tipos, bulto o producto, motivo obligatorio; sale de la lista 1325ms
+ ✓ tests/integrations.test.jsx > Integraciones > Conectar cliente: valida, solo proveedores del backend y muestra secreto y URL una sola vez 1168ms
+ ✓ tests/clients-profiles.test.jsx > Administración clientes › Perfiles > Importar perfiles: informa las filas inválidas con su fila y motivo 677ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Perfiles > Restablecer sin correo: contraseña temporal una sola vez 624ms
+ ✓ tests/home.test.jsx > Home · tarjetas y accesos por perfil > Administrador: la tercera tarjeta depende de «Gestionar perfiles» 5ms
+ ✓ tests/home.test.jsx > Home · tarjetas y accesos por perfil > Jefe de Operaciones: estados reales de la bandeja y Retiro solo con Despacho 3ms
+ ✓ tests/home.test.jsx > Home · tarjetas y accesos por perfil > Empaque: «Listas para retiro» y Retiro solo con Despacho; nada de Integraciones ni órdenes 1ms
+ ✓ tests/home.test.jsx > Home · tarjetas y accesos por perfil > Cliente: sus tarjetas y accesos; el texto de solicitudes habla de su empresa 1ms
+ ✓ tests/home.test.jsx > Home · tarjetas y accesos por perfil > Analista: sin tarjetas ni accesos 2ms
+ ✓ tests/home.test.jsx > Home · tarjetas y accesos por perfil > Fechas: Hoy, Mañana, Ayer, En N días 1ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > Desactivar pide motivo y avisa que sus usuarios dejan de operar 671ms
+ ✓ tests/integrations.test.jsx > Integraciones > Conectar cliente: toma empresa, tipo y proveedor de los filtros; el error del servidor queda en el formulario 419ms
+ ✓ tests/products.test.jsx > Productos > menú Excel: plantilla e importación solo para el Administrador; exportar seleccionados o con filtros 734ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Lo marcado sobrevive a una recarga, por courier 657ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > «Despachar igual»: solo en incompletas; deshabilitado sin bultos escaneados; pide quién retira y por qué 1625ms
+ ✓ tests/dispatch-detail.test.jsx > Retiro Fase 2: detalle e «Informar problema» > Toda la orden: el motivo va sin prefijo y el kind por defecto es cobertura 906ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Solicitudes (Fase 2) > sin el permiso: «Solicitar nuevo perfil» con rol, permisos y motivo 815ms
+ ✓ tests/integrations.test.jsx > Integraciones > Rotar secreto: con confirmación; el secreto nuevo se muestra una sola vez 682ms
+ ✓ tests/clients-companies.test.jsx > Administración clientes › Empresas > Excel: exportar las seleccionadas o por filtros, desde el Core 713ms
+ ✓ tests/products.test.jsx > Productos > Importar productos: reutiliza el resultado de la carga masiva con fila y motivo 681ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Solo se selecciona con al menos un bulto escaneado 628ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Solicitudes (Fase 2) > sin el permiso: el panel ofrece solicitar desactivación, salvo del propio perfil 372ms
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > con intervalo: el primer aviso llega al instante y una ráfaga de 500 se agrupa en UNA llamada final con el último aviso
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > con intervalo: el primer aviso llega al instante y una ráfaga de 500 se agrupa en UNA llamada final con el último aviso
+The current testing environment is not configured to support act(...)
+
+ ✓ tests/home.test.jsx > Home · pantalla > Administrador con «Gestionar perfiles»: saludo, números y enlaces filtrados 1277ms
+ ✓ tests/home.test.jsx > Home · pantalla > Empaque sin Despacho: una tarjeta, un acceso y no consulta integraciones ni solicitudes 100ms
+ ✓ tests/dispatch-detail.test.jsx > Retiro Fase 2: detalle e «Informar problema» > Error del servidor: se muestra en el diálogo y la orden sigue 814ms
+ ✓ tests/home.test.jsx > Home · pantalla > Cliente: «en curso» suma sus estados y pide el resumen de su empresa 140ms
+ ✓ tests/settings-users.test.jsx > Usuarios WeStorage › Solicitudes (Fase 2) > pestaña Solicitudes: columnas internas y, con el permiso, aprobar muestra la contraseña temporal una vez 544ms
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > con intervalo: el primer aviso llega al instante y una ráfaga de 500 se agrupa en UNA llamada final con el último aviso
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > sin intervalo (campana, detalle de empaque): una llamada por aviso
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > sin intervalo (campana, detalle de empaque): una llamada por aviso
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > sin intervalo (campana, detalle de empaque): una llamada por aviso
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > una sola conexión y un solo ticket aunque lleguen muchos avisos
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > una sola conexión y un solo ticket aunque lleguen muchos avisos
+The current testing environment is not configured to support act(...)
+
+ ✓ tests/integrations.test.jsx > Integraciones > Shopify por consulta: token al conectar, sin guardarlo en el navegador 773ms
+ ✓ tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > con intervalo: el primer aviso llega al instante y una ráfaga de 500 se agrupa en UNA llamada final con el último aviso 426ms
+ ✓ tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > sin intervalo (campana, detalle de empaque): una llamada por aviso 30ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > «Agregar observación» por orden (opcional) y queda en las notas 1279ms
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > una sola conexión y un solo ticket aunque lleguen muchos avisos
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al desmontar con una agrupación pendiente no se llama después (temporizador limpio)
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al desmontar con una agrupación pendiente no se llama después (temporizador limpio)
+The current testing environment is not configured to support act(...)
+
+ ✓ tests/home.test.jsx > Home · pantalla > Recordatorios: lista con fecha y tachado; marcar hecha y borrar 326ms
+ ✓ tests/clients-requests.test.jsx > Administración clientes › Solicitudes > KPIs que filtran, columnas y búsqueda por empresa 2029ms
+ ✓ tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > una sola conexión y un solo ticket aunque lleguen muchos avisos 155ms
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al desmontar con una agrupación pendiente no se llama después (temporizador limpio)
+The current testing environment is not configured to support act(...)
+
+ ✓ tests/dispatch-detail.test.jsx > Retiro Fase 2: detalle e «Informar problema» > Sin permiso Despacho: el detalle se ve, pero sin «Informar problema» 533ms
+ ✓ tests/modals.test.jsx > Bloqueo de scroll de los modales > Escape, clic afuera y la X devuelven el scroll 523ms
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al desmontar con una agrupación pendiente no se llama después (temporizador limpio)
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al cerrar sesión se cancela la agrupación pendiente y se cierra la conexión
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al cerrar sesión se cancela la agrupación pendiente y se cierra la conexión
+The current testing environment is not configured to support act(...)
+
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Generar manifiesto: solo las seleccionadas con bultos, reenvía lo leído, limpia y abre el modal 1180ms
+ ✓ tests/modals.test.jsx > Bloqueo de scroll de los modales > Dos modales apilados: el scroll vuelve solo al cerrar ambos, en cualquier orden 58ms
+ ✓ tests/modals.test.jsx > Bloqueo de scroll de los modales > Navegación (desmontar con modales abiertos) y el menú móvil cerrándose antes devuelven el scroll 11ms
+ ✓ tests/modals.test.jsx > Filtros e historial > El modal de Filtros se abre centrado, como los demás 26ms
+ ✓ tests/clients-requests.test.jsx > Administración clientes › Solicitudes > panel: sin rol ni permisos; respondida muestra quién, cuándo y el motivo del rechazo 280ms
+ ✓ tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al desmontar con una agrupación pendiente no se llama después (temporizador limpio) 302ms
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al cerrar sesión se cancela la agrupación pendiente y se cierra la conexión
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al cerrar sesión se cancela la agrupación pendiente y se cierra la conexión
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al cambiar de empresa dentro del intervalo, la llamada final usa la vista nueva y el último aviso
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al cambiar de empresa dentro del intervalo, la llamada final usa la vista nueva y el último aviso
+The current testing environment is not configured to support act(...)
+
+ ✓ tests/modals.test.jsx > Filtros e historial > «Ver todo» muestra todos los eventos de la orden en horizontal, del primero al último 286ms
+ ✓ tests/integrations.test.jsx > Integraciones > panel de una conexión consultada: última consulta, sincronizar ahora, token y últimos eventos 895ms
+ ✓ tests/home.test.jsx > Home · pantalla > Nueva nota: contador visible, tope de 140 y fecha opcional 616ms
+ ✓ tests/home.test.jsx > Home · pantalla > Sin notas: estado vacío 89ms
+ ✓ tests/validation.test.jsx > EMAIL_RE > acepta correos válidos y rechaza los inválidos, como antes 10ms
+ ✓ tests/validation.test.jsx > EMAIL_RE > responde rápido con un texto largo de puntos (antes retrocedía en tiempo cuadrático) 2ms
+ ✓ tests/validation.test.jsx > groupThousands > agrupa de a tres desde la derecha 0ms
+ ✓ tests/validation.test.jsx > actorName > lee «user:{id} {nombre}» igual que antes 1ms
+ ✓ tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al cerrar sesión se cancela la agrupación pendiente y se cierra la conexión 307ms
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al cambiar de empresa dentro del intervalo, la llamada final usa la vista nueva y el último aviso
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al cambiar de empresa dentro del intervalo, la llamada final usa la vista nueva y el último aviso
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: handshake sin respuesta (DEF-PLN-030) > se abandona a los 10 s y se reintenta una vez, con un ticket nuevo
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: handshake sin respuesta (DEF-PLN-030) > se abandona a los 10 s y se reintenta una vez, con un ticket nuevo
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: handshake sin respuesta (DEF-PLN-030) > se abandona a los 10 s y se reintenta una vez, con un ticket nuevo
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: handshake sin respuesta (DEF-PLN-030) > si sigue sin responder, como máximo una conexión cada 13 s
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: handshake sin respuesta (DEF-PLN-030) > si sigue sin responder, como máximo una conexión cada 13 s
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: handshake sin respuesta (DEF-PLN-030) > al cerrar sesión durante el handshake no se reintenta
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: handshake sin respuesta (DEF-PLN-030) > al cerrar sesión durante el handshake no se reintenta
+The current testing environment is not configured to support act(...)
+
+ ✓ tests/dispatch-detail.test.jsx > Retiro Fase 2: detalle e «Informar problema» > Si otra persona saca la orden mientras se mira, el detalle se cierra 858ms
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: handshake sin respuesta (DEF-PLN-030) > al cerrar sesión durante el handshake no se reintenta
+The current testing environment is not configured to support act(...)
+
+stderr | tests/orders-socket.test.jsx > useOrdersSocket: handshake sin respuesta (DEF-PLN-030) > al cerrar sesión durante el handshake no se reintenta
+The current testing environment is not configured to support act(...)
+
+ ✓ tests/orders-socket.test.jsx > useOrdersSocket: agrupación de avisos (DEF-PERF-01) > al cambiar de empresa dentro del intervalo, la llamada final usa la vista nueva y el último aviso 267ms
+ ✓ tests/orders-socket.test.jsx > useOrdersSocket: handshake sin respuesta (DEF-PLN-030) > se abandona a los 10 s y se reintenta una vez, con un ticket nuevo 17ms
+ ✓ tests/orders-socket.test.jsx > useOrdersSocket: handshake sin respuesta (DEF-PLN-030) > si sigue sin responder, como máximo una conexión cada 13 s 7ms
+ ✓ tests/orders-socket.test.jsx > useOrdersSocket: handshake sin respuesta (DEF-PLN-030) > al cerrar sesión durante el handshake no se reintenta 9ms
+ ✓ tests/clients-access.test.jsx > Clientes en el menú > Perfiles empresa solo para el Cliente; Administración clientes para el Administrador 5ms
+ ✓ tests/clients-access.test.jsx > Clientes en el menú > el Jefe de Operaciones, Empaque y Analista ya no ven Clientes 1ms
+ ✓ tests/clients-access.test.jsx > Clientes en el menú > se valida por permiso: otro perfil con «Gestionar perfiles» entra a Administración clientes 1ms
+ ✓ tests/clients-access.test.jsx > Clientes por URL > cada submenú exige su perfil o el permiso 1ms
+ ✓ tests/clients-access.test.jsx > Integraciones > el Administrador lo ve como enlace a la página de relleno; el resto no 4ms
+ ✓ tests/clients-access.test.jsx > canManageProfiles > pregunta por el permiso, nunca por el perfil 1ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Excluidas por cobertura: aviso 730ms
+ ✓ tests/clients-requests.test.jsx > Administración clientes › Solicitudes > pendiente de perfil nuevo: Aceptar, Editar y aceptar y Rechazar (con motivo obligatorio) 740ms
+ ✓ tests/menu-access.test.jsx > Retiro en el mapa de acceso > el menú apunta a /ordenes/retiro solo con despacho (Admin siempre, en lectura) 9ms
+ ✓ tests/menu-access.test.jsx > Retiro en el mapa de acceso > la ruta exige el permiso, aunque /ordenes sea del Cliente 1ms
+ ✓ tests/menu-access.test.jsx > Retiro en el mapa de acceso > la ruta antigua ya no existe como pantalla 0ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > Confirmar entrega: «Despachar igual» va en dispatchAnyway, sale entregada y el resumen muestra lo incompleto 1664ms
+ ✓ tests/session-origin.test.jsx > sameOrigin > con APP_PUBLIC_URL acepta solo ese origen 2ms
+ ✓ tests/session-origin.test.jsx > sameOrigin > sin APP_PUBLIC_URL compara con el host de la petición (antes aceptaba cualquiera) 1ms
+ ✓ tests/session-origin.test.jsx > sameOrigin > sin cabecera Origin (navegación o servidor) deja pasar, como antes 1ms
+ ✓ tests/clients-requests.test.jsx > Administración clientes › Solicitudes > Editar y aceptar: formulario con los datos, empresa fija y aprueba con lo editado 551ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > En vivo: una orden que sale de la lista se va y deja de contar 804ms
+ ✓ tests/clients-requests.test.jsx > Administración clientes › Solicitudes > activación o desactivación: sin «Editar y aceptar»; sin el permiso, sin acciones 369ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Recíbelo («Buscar en oficina») se puede entregar sin etiqueta 378ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Sin el permiso Despacho: solo lectura 229ms
+ ✓ tests/dispatch-list.test.jsx > Retiro Fase 1 > Sin courier elegido: pide elegir uno 187ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > Autorizada pero el servidor no la entrega: queda para el siguiente retiro con el motivo 1123ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > Error al cerrar: se muestra en el formulario y el modal sigue abierto 737ms
+ ✓ tests/dispatch-manifest.test.jsx > Retiro: manifiesto en un modal y entrega > Sin el permiso Despacho: el manifiesto se ve, sin acciones 424ms
+
+ Test Files  20 passed (20)
+      Tests  142 passed (142)
+   Start at  02:40:08
+   Duration  23.10s (transform 103.09s, setup 0ms, import 32.10s, tests 164.32s, environment 20.96s)
+
+exit 0

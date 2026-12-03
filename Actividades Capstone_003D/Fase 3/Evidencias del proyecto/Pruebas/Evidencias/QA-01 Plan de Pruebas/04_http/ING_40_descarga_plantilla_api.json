@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-02T02:04:46.172Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders/import/template?companyId=1"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "body": "(binario guardado en test\\qa\\data\\plantilla_importacion_empresa1.xlsx, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet)"
+  }
+}

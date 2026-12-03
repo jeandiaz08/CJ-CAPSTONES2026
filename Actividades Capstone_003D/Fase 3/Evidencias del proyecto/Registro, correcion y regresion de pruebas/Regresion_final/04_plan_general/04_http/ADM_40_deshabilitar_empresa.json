@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-03T03:25:52.494Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/companies/900029/disable",
+    "body": {
+      "reason": "QA ADM_40: término de contrato de prueba"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "active": false,
+      "createdAt": "2026-12-03T00:25:52.302678-03:00",
+      "email": "qa@empresa.cl",
+      "id": 900029,
+      "name": "QA Empresa 2612030324",
+      "phone": "+56 9 1234 5678",
+      "profilesCount": 0,
+      "taxId": "77.832.191-2",
+      "updatedAt": "2026-12-03T00:25:52.40338-03:00",
+      "waveCode": "PM",
+      "wmsCode": "QA0324"
+    }
+  }
+}

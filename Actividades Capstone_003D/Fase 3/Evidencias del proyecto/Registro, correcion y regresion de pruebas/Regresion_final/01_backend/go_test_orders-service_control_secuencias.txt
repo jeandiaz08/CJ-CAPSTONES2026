@@ -1,0 +1,580 @@
+# 02-12-2026 23:42:56 · 85ada2d · misma suite; copia aislada con secuencias de users y manifests adelantadas (control)
+?   	github.com/nexuswst/orders-service/cmd/api	[no test files]
+=== RUN   TestCutoffHandlers
+=== RUN   TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"09:00","couriers":[{"code":"inactive","arrivalTime":"10:00"}]}admin
+=== RUN   TestCutoffHandlers/GET/v1/cutoffsadmin
+=== RUN   TestCutoffHandlers/GET/v1/cutoffscliente
+=== RUN   TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"09:00","couriers":[{"code":"starken","arrivalTime":"09:30"}]}jefe_operaciones
+=== RUN   TestCutoffHandlers/PUT/v1/cutoffs/1{"cutoffTime":"09:00","couriers":[{"code":"starken","arrivalTime":"09:30"}]}admin
+=== RUN   TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"08:00","couriers":[{"code":"starken","arrivalTime":"09:30"}]}admin
+=== RUN   TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"13:00","couriers":[{"code":"starken","arrivalTime":"13:30"}]}admin
+=== RUN   TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"25:00","couriers":[]}admin
+=== RUN   TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"06:30","couriers":[{"code":"starken","arrivalTime":"09:30"}]}admin
+=== RUN   TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"09:00","couriers":[{"code":"starken","arrivalTime":"08:00"}]}admin
+=== RUN   TestCutoffHandlers/DELETE/v1/cutoffs/1admin
+=== RUN   TestCutoffHandlers/DELETE/v1/cutoffs/1empaque
+--- PASS: TestCutoffHandlers (0.00s)
+    --- PASS: TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"09:00","couriers":[{"code":"inactive","arrivalTime":"10:00"}]}admin (0.00s)
+    --- PASS: TestCutoffHandlers/GET/v1/cutoffsadmin (0.00s)
+    --- PASS: TestCutoffHandlers/GET/v1/cutoffscliente (0.00s)
+    --- PASS: TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"09:00","couriers":[{"code":"starken","arrivalTime":"09:30"}]}jefe_operaciones (0.00s)
+    --- PASS: TestCutoffHandlers/PUT/v1/cutoffs/1{"cutoffTime":"09:00","couriers":[{"code":"starken","arrivalTime":"09:30"}]}admin (0.00s)
+    --- PASS: TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"08:00","couriers":[{"code":"starken","arrivalTime":"09:30"}]}admin (0.00s)
+    --- PASS: TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"13:00","couriers":[{"code":"starken","arrivalTime":"13:30"}]}admin (0.00s)
+    --- PASS: TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"25:00","couriers":[]}admin (0.00s)
+    --- PASS: TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"06:30","couriers":[{"code":"starken","arrivalTime":"09:30"}]}admin (0.00s)
+    --- PASS: TestCutoffHandlers/POST/v1/cutoffs{"cutoffTime":"09:00","couriers":[{"code":"starken","arrivalTime":"08:00"}]}admin (0.00s)
+    --- PASS: TestCutoffHandlers/DELETE/v1/cutoffs/1admin (0.00s)
+    --- PASS: TestCutoffHandlers/DELETE/v1/cutoffs/1empaque (0.00s)
+=== RUN   TestListFiltersSummaryAndCourierSettings
+--- PASS: TestListFiltersSummaryAndCourierSettings (0.00s)
+=== RUN   TestSettingsHandlers
+=== RUN   TestSettingsHandlers/GET/v1/ops-settings/assignment-deadlineadmin
+=== RUN   TestSettingsHandlers/PUT/v1/ops-settings/assignment-deadlinejefe_operaciones{"assignmentDeadline":"13:05"}
+=== RUN   TestSettingsHandlers/PUT/v1/ops-settings/assignment-deadlineadmin{"assignmentDeadline":"24:00"}
+=== RUN   TestSettingsHandlers/PUT/v1/ops-settings/assignment-deadlineadmin{"assignmentDeadline":"10:59"}
+=== RUN   TestSettingsHandlers/GET/v1/ops-settings/operationjefe_operaciones
+=== RUN   TestSettingsHandlers/GET/v1/ops-settings/operationcliente
+=== RUN   TestSettingsHandlers/PUT/v1/ops-settings/operationjefe_operaciones{"operationStart":"07:00","operationDays":["sun","mon"]}
+=== RUN   TestSettingsHandlers/PUT/v1/ops-settings/operationadmin{"operationStart":"11:00","operationDays":["mon"]}
+=== RUN   TestSettingsHandlers/PUT/v1/ops-settings/operationadmin{"operationStart":"07:00","operationDays":[]}
+=== RUN   TestSettingsHandlers/PUT/v1/ops-settings/operationadmin{"operationStart":"07:00","operationDays":["lunes"]}
+=== RUN   TestSettingsHandlers/PUT/v1/ops-settings/operationadmin{"operationStart":"7","operationDays":["mon"]}
+=== RUN   TestSettingsHandlers/PUT/v1/ops-settings/operationcliente{"operationStart":"07:00","operationDays":["mon"]}
+=== RUN   TestSettingsHandlers/PUT/v1/ops-settings/assignment-deadlineadmin{"assignmentDeadline":"9:00"}
+=== RUN   TestSettingsHandlers/GET/v1/ops-settings/assignment-deadlinecliente
+=== RUN   TestSettingsHandlers/PUT/v1/ops-settings/assignment-deadlineempaque{"assignmentDeadline":"12:00"}
+=== RUN   TestSettingsHandlers/PUT/v1/couriers/blueexpress/settingsadmin{"arrivalTime":"10:00","cutoffTime":"09:00","coversAll":true}
+=== RUN   TestSettingsHandlers/GET/v1/couriers/settingsadmin
+=== RUN   TestSettingsHandlers/PUT/v1/couriers/blueexpress/settingsadmin{"arrivalTime":"10:00","cutoffTime":"10:00","coversAll":true}
+=== RUN   TestSettingsHandlers/PUT/v1/couriers/blueexpress/settingsadmin{"arrivalTime":"10:00","cutoffTime":"11:00","coversAll":true}
+=== RUN   TestSettingsHandlers/PUT/v1/couriers/blueexpress/settingsadmin{"cutoffTime":"25:00","coversAll":true}
+=== RUN   TestSettingsHandlers/PUT/v1/couriers/blueexpress/settingscliente{"cutoffTime":"09:00","coversAll":true}
+=== RUN   TestSettingsHandlers/GET/v1/orders?view=asignacion&without_wave=trueadmin
+--- PASS: TestSettingsHandlers (0.01s)
+    --- PASS: TestSettingsHandlers/GET/v1/ops-settings/assignment-deadlineadmin (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/ops-settings/assignment-deadlinejefe_operaciones{"assignmentDeadline":"13:05"} (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/ops-settings/assignment-deadlineadmin{"assignmentDeadline":"24:00"} (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/ops-settings/assignment-deadlineadmin{"assignmentDeadline":"10:59"} (0.00s)
+    --- PASS: TestSettingsHandlers/GET/v1/ops-settings/operationjefe_operaciones (0.00s)
+    --- PASS: TestSettingsHandlers/GET/v1/ops-settings/operationcliente (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/ops-settings/operationjefe_operaciones{"operationStart":"07:00","operationDays":["sun","mon"]} (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/ops-settings/operationadmin{"operationStart":"11:00","operationDays":["mon"]} (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/ops-settings/operationadmin{"operationStart":"07:00","operationDays":[]} (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/ops-settings/operationadmin{"operationStart":"07:00","operationDays":["lunes"]} (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/ops-settings/operationadmin{"operationStart":"7","operationDays":["mon"]} (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/ops-settings/operationcliente{"operationStart":"07:00","operationDays":["mon"]} (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/ops-settings/assignment-deadlineadmin{"assignmentDeadline":"9:00"} (0.00s)
+    --- PASS: TestSettingsHandlers/GET/v1/ops-settings/assignment-deadlinecliente (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/ops-settings/assignment-deadlineempaque{"assignmentDeadline":"12:00"} (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/couriers/blueexpress/settingsadmin{"arrivalTime":"10:00","cutoffTime":"09:00","coversAll":true} (0.00s)
+    --- PASS: TestSettingsHandlers/GET/v1/couriers/settingsadmin (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/couriers/blueexpress/settingsadmin{"arrivalTime":"10:00","cutoffTime":"10:00","coversAll":true} (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/couriers/blueexpress/settingsadmin{"arrivalTime":"10:00","cutoffTime":"11:00","coversAll":true} (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/couriers/blueexpress/settingsadmin{"cutoffTime":"25:00","coversAll":true} (0.00s)
+    --- PASS: TestSettingsHandlers/PUT/v1/couriers/blueexpress/settingscliente{"cutoffTime":"09:00","coversAll":true} (0.00s)
+    --- PASS: TestSettingsHandlers/GET/v1/orders?view=asignacion&without_wave=trueadmin (0.00s)
+=== RUN   TestWSTicketIsSingleUseAndExpires
+--- PASS: TestWSTicketIsSingleUseAndExpires (0.01s)
+=== RUN   TestWSHandshakeRejectsAccessToken
+--- PASS: TestWSHandshakeRejectsAccessToken (0.00s)
+=== RUN   TestWSTicketChecksProfileAgain
+--- PASS: TestWSTicketChecksProfileAgain (0.00s)
+=== RUN   TestWSTicketRedisDown
+--- PASS: TestWSTicketRedisDown (0.00s)
+PASS
+ok  	github.com/nexuswst/orders-service/internal/adapters/inbound/http	0.034s
+=== RUN   TestWebhookValidSignatureIsAcceptedAndStored
+--- PASS: TestWebhookValidSignatureIsAcceptedAndStored (0.00s)
+=== RUN   TestWebhookRejectedStoresNothing
+=== RUN   TestWebhookRejectedStoresNothing/sin_firma_ni_token
+=== RUN   TestWebhookRejectedStoresNothing/firma_de_otro_secreto
+=== RUN   TestWebhookRejectedStoresNothing/firma_con_formato_inválido
+=== RUN   TestWebhookRejectedStoresNothing/cuerpo_alterado
+=== RUN   TestWebhookRejectedStoresNothing/token_incorrecto
+=== RUN   TestWebhookRejectedStoresNothing/firma_inválida_aunque_el_token_sea_correcto
+=== RUN   TestWebhookRejectedStoresNothing/integración_inactiva_con_firma_válida
+=== RUN   TestWebhookRejectedStoresNothing/proveedor_que_no_coincide_con_la_integración
+=== RUN   TestWebhookRejectedStoresNothing/integración_inexistente
+=== RUN   TestWebhookRejectedStoresNothing/id_no_numérico
+--- PASS: TestWebhookRejectedStoresNothing (0.01s)
+    --- PASS: TestWebhookRejectedStoresNothing/sin_firma_ni_token (0.00s)
+    --- PASS: TestWebhookRejectedStoresNothing/firma_de_otro_secreto (0.00s)
+    --- PASS: TestWebhookRejectedStoresNothing/firma_con_formato_inválido (0.00s)
+    --- PASS: TestWebhookRejectedStoresNothing/cuerpo_alterado (0.00s)
+    --- PASS: TestWebhookRejectedStoresNothing/token_incorrecto (0.00s)
+    --- PASS: TestWebhookRejectedStoresNothing/firma_inválida_aunque_el_token_sea_correcto (0.00s)
+    --- PASS: TestWebhookRejectedStoresNothing/integración_inactiva_con_firma_válida (0.00s)
+    --- PASS: TestWebhookRejectedStoresNothing/proveedor_que_no_coincide_con_la_integración (0.00s)
+    --- PASS: TestWebhookRejectedStoresNothing/integración_inexistente (0.00s)
+    --- PASS: TestWebhookRejectedStoresNothing/id_no_numérico (0.00s)
+=== RUN   TestWebhookDuplicateOrderIsCreatedOnce
+--- PASS: TestWebhookDuplicateOrderIsCreatedOnce (0.00s)
+=== RUN   TestWebhookDuplicateTrackingEventIsStoredOnce
+--- PASS: TestWebhookDuplicateTrackingEventIsStoredOnce (0.00s)
+=== RUN   TestWebhookTransientErrorsAreNotAuthFailures
+--- PASS: TestWebhookTransientErrorsAreNotAuthFailures (0.01s)
+=== RUN   TestProcessInboxKeepsItemOnTransientError
+--- PASS: TestProcessInboxKeepsItemOnTransientError (0.00s)
+PASS
+ok  	github.com/nexuswst/orders-service/internal/adapters/inbound/webhooks	0.031s
+=== RUN   TestShopifyPoll
+--- PASS: TestShopifyPoll (0.00s)
+=== RUN   TestMercadoLibrePoll
+--- PASS: TestMercadoLibrePoll (0.03s)
+=== RUN   TestChannelErrorsDoNotLeakToken
+--- PASS: TestChannelErrorsDoNotLeakToken (0.00s)
+PASS
+ok  	github.com/nexuswst/orders-service/internal/adapters/outbound/channels	0.034s
+=== RUN   TestBlueExpressLabel
+--- PASS: TestBlueExpressLabel (0.01s)
+=== RUN   TestRouter
+--- PASS: TestRouter (0.00s)
+=== RUN   TestBlueExpressDropoffDistrict
+--- PASS: TestBlueExpressDropoffDistrict (0.00s)
+PASS
+ok  	github.com/nexuswst/orders-service/internal/adapters/outbound/courier	0.010s
+?   	github.com/nexuswst/orders-service/internal/adapters/outbound/mailer	[no test files]
+=== RUN   TestActivityLogView
+--- PASS: TestActivityLogView (0.16s)
+=== RUN   TestAssignmentSituationSQL
+=== RUN   TestAssignmentSituationSQL/en_cola_con_ola
+=== RUN   TestAssignmentSituationSQL/agotó_reintentos
+=== RUN   TestAssignmentSituationSQL/sin_regla
+=== RUN   TestAssignmentSituationSQL/normal
+=== RUN   TestAssignmentSituationSQL/fuera_del_universo
+=== RUN   TestAssignmentSituationSQL/otra_incidencia
+=== RUN   TestAssignmentSituationSQL/último_trabajo_completado
+=== RUN   TestAssignmentSituationSQL/pasó_el_último_corte_de_su_courier
+=== RUN   TestAssignmentSituationSQL/fuera_de_corte_manda_sobre_sin_regla
+=== RUN   TestAssignmentSituationSQL/prioritaria_fuera_de_corte_no_queda_retenida
+=== RUN   TestAssignmentSituationSQL/courier_sin_cortes_no_queda_retenido
+=== RUN   TestAssignmentSituationSQL/después_de_la_hora_límite
+=== RUN   TestAssignmentSituationSQL/la_prioridad_no_salta_la_hora_límite
+=== RUN   TestAssignmentSituationSQL/con_el_parámetro,_sí_la_salta
+=== RUN   TestAssignmentSituationSQL/antes_del_inicio_de_operación
+=== RUN   TestAssignmentSituationSQL/día_sin_operación
+--- PASS: TestAssignmentSituationSQL (0.07s)
+    --- PASS: TestAssignmentSituationSQL/en_cola_con_ola (0.01s)
+    --- PASS: TestAssignmentSituationSQL/agotó_reintentos (0.00s)
+    --- PASS: TestAssignmentSituationSQL/sin_regla (0.00s)
+    --- PASS: TestAssignmentSituationSQL/normal (0.00s)
+    --- PASS: TestAssignmentSituationSQL/fuera_del_universo (0.00s)
+    --- PASS: TestAssignmentSituationSQL/otra_incidencia (0.00s)
+    --- PASS: TestAssignmentSituationSQL/último_trabajo_completado (0.00s)
+    --- PASS: TestAssignmentSituationSQL/pasó_el_último_corte_de_su_courier (0.00s)
+    --- PASS: TestAssignmentSituationSQL/fuera_de_corte_manda_sobre_sin_regla (0.00s)
+    --- PASS: TestAssignmentSituationSQL/prioritaria_fuera_de_corte_no_queda_retenida (0.00s)
+    --- PASS: TestAssignmentSituationSQL/courier_sin_cortes_no_queda_retenido (0.00s)
+    --- PASS: TestAssignmentSituationSQL/después_de_la_hora_límite (0.00s)
+    --- PASS: TestAssignmentSituationSQL/la_prioridad_no_salta_la_hora_límite (0.00s)
+    --- PASS: TestAssignmentSituationSQL/con_el_parámetro,_sí_la_salta (0.00s)
+    --- PASS: TestAssignmentSituationSQL/antes_del_inicio_de_operación (0.00s)
+    --- PASS: TestAssignmentSituationSQL/día_sin_operación (0.00s)
+=== RUN   TestRetainedSQLMatchesEngine
+--- PASS: TestRetainedSQLMatchesEngine (0.06s)
+=== RUN   TestAssignmentViewShowsTheQueueOrder
+--- PASS: TestAssignmentViewShowsTheQueueOrder (0.04s)
+=== RUN   TestLabelClaimLeaseAndRetry
+--- PASS: TestLabelClaimLeaseAndRetry (0.05s)
+=== RUN   TestLabelCompleteSavesAllAndIgnoresStaleResult
+--- PASS: TestLabelCompleteSavesAllAndIgnoresStaleResult (0.10s)
+=== RUN   TestLabelPackagesChangeInvalidatesIt
+--- PASS: TestLabelPackagesChangeInvalidatesIt (0.07s)
+=== RUN   TestLabelStrategyAndLimitInOrder
+--- PASS: TestLabelStrategyAndLimitInOrder (0.06s)
+=== RUN   TestPackageCountAndManifest
+--- PASS: TestPackageCountAndManifest (0.05s)
+=== RUN   TestPackingQueueOrderAndOrphans
+--- PASS: TestPackingQueueOrderAndOrphans (0.04s)
+=== RUN   TestRegistryRuleAndTrayAreComplementary
+=== RUN   TestRegistryRuleAndTrayAreComplementary/alcance_del_cliente
+=== RUN   TestRegistryRuleAndTrayAreComplementary/estado
+=== RUN   TestRegistryRuleAndTrayAreComplementary/búsqueda_por_n°_de_orden
+=== RUN   TestRegistryRuleAndTrayAreComplementary/fechas_del_cierre
+=== RUN   TestRegistryRuleAndTrayAreComplementary/seleccionadas
+=== RUN   TestRegistryRuleAndTrayAreComplementary/paginado:_el_total_no_depende_de_la_página
+--- PASS: TestRegistryRuleAndTrayAreComplementary (0.07s)
+    --- PASS: TestRegistryRuleAndTrayAreComplementary/alcance_del_cliente (0.00s)
+    --- PASS: TestRegistryRuleAndTrayAreComplementary/estado (0.00s)
+    --- PASS: TestRegistryRuleAndTrayAreComplementary/búsqueda_por_n°_de_orden (0.00s)
+    --- PASS: TestRegistryRuleAndTrayAreComplementary/fechas_del_cierre (0.00s)
+    --- PASS: TestRegistryRuleAndTrayAreComplementary/seleccionadas (0.00s)
+    --- PASS: TestRegistryRuleAndTrayAreComplementary/paginado:_el_total_no_depende_de_la_página (0.00s)
+=== RUN   TestResolutionLeavesOpenManifest
+--- PASS: TestResolutionLeavesOpenManifest (0.06s)
+=== RUN   TestTrayRegistryAndFilters
+=== RUN   TestTrayRegistryAndFilters/bandeja:_en_curso_y_Entregadas_de_hasta_365_días,_reciente_primero
+=== RUN   TestTrayRegistryAndFilters/registro:_Canceladas_y_Entregadas_de_más_de_365_días
+=== RUN   TestTrayRegistryAndFilters/la_bandeja_no_muestra_Canceladas_ni_filtrando_por_estado
+=== RUN   TestTrayRegistryAndFilters/bandeja_filtrada_por_Entregada
+=== RUN   TestTrayRegistryAndFilters/filtro_de_origen
+=== RUN   TestTrayRegistryAndFilters/filtro_de_situación_con_total_correcto
+=== RUN   TestTrayRegistryAndFilters/Asignación_mantiene_la_prioridad_primero
+--- PASS: TestTrayRegistryAndFilters (0.10s)
+    --- PASS: TestTrayRegistryAndFilters/bandeja:_en_curso_y_Entregadas_de_hasta_365_días,_reciente_primero (0.01s)
+    --- PASS: TestTrayRegistryAndFilters/registro:_Canceladas_y_Entregadas_de_más_de_365_días (0.00s)
+    --- PASS: TestTrayRegistryAndFilters/la_bandeja_no_muestra_Canceladas_ni_filtrando_por_estado (0.00s)
+    --- PASS: TestTrayRegistryAndFilters/bandeja_filtrada_por_Entregada (0.00s)
+    --- PASS: TestTrayRegistryAndFilters/filtro_de_origen (0.00s)
+    --- PASS: TestTrayRegistryAndFilters/filtro_de_situación_con_total_correcto (0.01s)
+    --- PASS: TestTrayRegistryAndFilters/Asignación_mantiene_la_prioridad_primero (0.00s)
+=== RUN   TestWavePreferenceReadsCoreViews
+--- PASS: TestWavePreferenceReadsCoreViews (0.02s)
+=== RUN   TestChannelSyncEndToEnd
+2026/12/02 23:42:54 WARN consulta al canal integration_id=17 provider=shopify err="el canal rechazó el token de acceso"
+--- PASS: TestChannelSyncEndToEnd (0.11s)
+=== RUN   TestQA07LastUnitIsReservedOnce
+--- PASS: TestQA07LastUnitIsReservedOnce (0.22s)
+=== RUN   TestQA07SearchTreatsWildcardsLiterally
+--- PASS: TestQA07SearchTreatsWildcardsLiterally (0.07s)
+PASS
+ok  	github.com/nexuswst/orders-service/internal/adapters/outbound/postgres	1.353s
+?   	github.com/nexuswst/orders-service/internal/adapters/outbound/redisbus	[no test files]
+?   	github.com/nexuswst/orders-service/internal/adapters/outbound/storage	[no test files]
+=== RUN   TestInvasUpload
+--- PASS: TestInvasUpload (0.00s)
+PASS
+ok  	github.com/nexuswst/orders-service/internal/adapters/outbound/wms	0.008s
+=== RUN   TestActivityAccessAndValidation
+--- PASS: TestActivityAccessAndValidation (0.00s)
+=== RUN   TestActivityRetentionLimitAndSafeDetails
+--- PASS: TestActivityRetentionLimitAndSafeDetails (0.00s)
+=== RUN   TestActivityTexts
+--- PASS: TestActivityTexts (0.00s)
+=== RUN   TestFirstMatchingRuleWins
+--- PASS: TestFirstMatchingRuleWins (0.00s)
+=== RUN   TestWebhookSignature
+--- PASS: TestWebhookSignature (0.00s)
+=== RUN   TestSecretBox
+--- PASS: TestSecretBox (0.00s)
+=== RUN   TestParseCSVWithSemicolonAndHeaders
+--- PASS: TestParseCSVWithSemicolonAndHeaders (0.00s)
+=== RUN   TestDetectDocType
+--- PASS: TestDetectDocType (0.00s)
+=== RUN   TestClaimSweeperReleasesInactiveClaims
+--- PASS: TestClaimSweeperReleasesInactiveClaims (0.00s)
+=== RUN   TestCloseDetails
+=== RUN   TestCloseDetails/campos_propios
+=== RUN   TestCloseDetails/front_anterior:_todo_dentro_de_notes
+=== RUN   TestCloseDetails/rechazos
+--- PASS: TestCloseDetails (0.00s)
+    --- PASS: TestCloseDetails/campos_propios (0.00s)
+    --- PASS: TestCloseDetails/front_anterior:_todo_dentro_de_notes (0.00s)
+    --- PASS: TestCloseDetails/rechazos (0.00s)
+=== RUN   TestSplitPackages
+--- PASS: TestSplitPackages (0.00s)
+=== RUN   TestCheckDispatchAnyway
+=== RUN   TestCheckDispatchAnyway/sin_autorizaciones_no_exige_rol
+=== RUN   TestCheckDispatchAnyway/jefe_con_motivo
+=== RUN   TestCheckDispatchAnyway/empaque_con_permiso_Despacho
+=== RUN   TestCheckDispatchAnyway/empaque_sin_permiso_Despacho
+=== RUN   TestCheckDispatchAnyway/jefe_sin_permiso_Despacho
+=== RUN   TestCheckDispatchAnyway/admin_sin_permiso_Despacho
+=== RUN   TestCheckDispatchAnyway/motivo_vacío
+=== RUN   TestCheckDispatchAnyway/motivo_muy_corto
+=== RUN   TestCheckDispatchAnyway/motivo_de_más_de_500_caracteres_(QA-07_IC-04)
+=== RUN   TestCheckDispatchAnyway/motivo_de_500_caracteres_justos
+=== RUN   TestCheckDispatchAnyway/orden_fuera_del_manifiesto
+=== RUN   TestCheckDispatchAnyway/orden_movida_a_otro_courier
+=== RUN   TestCheckDispatchAnyway/orden_completa_no_necesita
+=== RUN   TestCheckDispatchAnyway/ningún_bulto_escaneado
+=== RUN   TestCheckDispatchAnyway/orden_repetida
+--- PASS: TestCheckDispatchAnyway (0.00s)
+    --- PASS: TestCheckDispatchAnyway/sin_autorizaciones_no_exige_rol (0.00s)
+    --- PASS: TestCheckDispatchAnyway/jefe_con_motivo (0.00s)
+    --- PASS: TestCheckDispatchAnyway/empaque_con_permiso_Despacho (0.00s)
+    --- PASS: TestCheckDispatchAnyway/empaque_sin_permiso_Despacho (0.00s)
+    --- PASS: TestCheckDispatchAnyway/jefe_sin_permiso_Despacho (0.00s)
+    --- PASS: TestCheckDispatchAnyway/admin_sin_permiso_Despacho (0.00s)
+    --- PASS: TestCheckDispatchAnyway/motivo_vacío (0.00s)
+    --- PASS: TestCheckDispatchAnyway/motivo_muy_corto (0.00s)
+    --- PASS: TestCheckDispatchAnyway/motivo_de_más_de_500_caracteres_(QA-07_IC-04) (0.00s)
+    --- PASS: TestCheckDispatchAnyway/motivo_de_500_caracteres_justos (0.00s)
+    --- PASS: TestCheckDispatchAnyway/orden_fuera_del_manifiesto (0.00s)
+    --- PASS: TestCheckDispatchAnyway/orden_movida_a_otro_courier (0.00s)
+    --- PASS: TestCheckDispatchAnyway/orden_completa_no_necesita (0.00s)
+    --- PASS: TestCheckDispatchAnyway/ningún_bulto_escaneado (0.00s)
+    --- PASS: TestCheckDispatchAnyway/orden_repetida (0.00s)
+=== RUN   TestSummarizeManifest
+--- PASS: TestSummarizeManifest (0.00s)
+=== RUN   TestImportTemplateListsAndInstructions
+--- PASS: TestImportTemplateListsAndInstructions (0.00s)
+=== RUN   TestImportTemplateWithoutCompanyHasNoSKUList
+--- PASS: TestImportTemplateWithoutCompanyHasNoSKUList (0.00s)
+=== RUN   TestImportTemplateRejectsForeignCompany
+--- PASS: TestImportTemplateRejectsForeignCompany (0.00s)
+=== RUN   TestImportSkipsExampleRows
+--- PASS: TestImportSkipsExampleRows (0.00s)
+=== RUN   TestImportOnlyExamplesHasNoData
+--- PASS: TestImportOnlyExamplesHasNoData (0.00s)
+=== RUN   TestImportReportsUnknownSKUPerRow
+--- PASS: TestImportReportsUnknownSKUPerRow (0.00s)
+=== RUN   TestImportUnknownSKUOtherCompany
+--- PASS: TestImportUnknownSKUOtherCompany (0.00s)
+=== RUN   TestLabelBlock
+--- PASS: TestLabelBlock (0.00s)
+=== RUN   TestOfficeLabelNeverCallsTheCourier
+--- PASS: TestOfficeLabelNeverCallsTheCourier (0.00s)
+=== RUN   TestLabelReadyAtOnceIsPrintable
+--- PASS: TestLabelReadyAtOnceIsPrintable (0.00s)
+=== RUN   TestLabelPendingArrivesLaterAndNotifies
+--- PASS: TestLabelPendingArrivesLaterAndNotifies (0.00s)
+=== RUN   TestLabelFailsAfterLastAttemptAndCanRetry
+2026/12/02 23:42:55 WARN no se pudo obtener la etiqueta order_id=1 attempt=1 err="courier caído"
+2026/12/02 23:42:55 WARN no se pudo obtener la etiqueta order_id=1 attempt=2 err="courier caído"
+2026/12/02 23:42:55 WARN no se pudo obtener la etiqueta order_id=1 attempt=3 err="courier caído"
+2026/12/02 23:42:55 WARN no se pudo obtener la etiqueta order_id=1 attempt=4 err="courier caído"
+2026/12/02 23:42:55 WARN no se pudo obtener la etiqueta order_id=1 attempt=5 err="courier caído"
+2026/12/02 23:42:55 WARN no se pudo obtener la etiqueta order_id=1 attempt=6 err="courier caído"
+2026/12/02 23:42:55 WARN no se pudo obtener la etiqueta order_id=1 attempt=7 err="courier caído"
+2026/12/02 23:42:55 WARN no se pudo obtener la etiqueta order_id=1 attempt=8 err="courier caído"
+2026/12/02 23:42:55 WARN no se pudo obtener la etiqueta order_id=1 attempt=9 err="courier caído"
+2026/12/02 23:42:55 WARN no se pudo obtener la etiqueta order_id=1 attempt=10 err="courier caído"
+2026/12/02 23:42:55 WARN no se pudo obtener la etiqueta order_id=1 attempt=11 err="courier caído"
+2026/12/02 23:42:55 WARN no se pudo obtener la etiqueta order_id=1 attempt=12 err="courier caído"
+--- PASS: TestLabelFailsAfterLastAttemptAndCanRetry (0.00s)
+=== RUN   TestLabelWorkerStopsWhenOrderLeftPacking
+--- PASS: TestLabelWorkerStopsWhenOrderLeftPacking (0.00s)
+=== RUN   TestConfirmPackingRequestsLabelOnlyWhenNoneWasRequested
+--- PASS: TestConfirmPackingRequestsLabelOnlyWhenNoneWasRequested (0.00s)
+=== RUN   TestScopeManifest
+--- PASS: TestScopeManifest (0.00s)
+=== RUN   TestClampPage
+--- PASS: TestClampPage (0.00s)
+=== RUN   TestIncidentNoticeText
+=== RUN   TestIncidentNoticeText/motivo_con_el_tipo_(ReportIncident)
+=== RUN   TestIncidentNoticeText/motivo_sin_el_tipo_(worker)
+=== RUN   TestIncidentNoticeText/sin_motivo
+--- PASS: TestIncidentNoticeText (0.00s)
+    --- PASS: TestIncidentNoticeText/motivo_con_el_tipo_(ReportIncident) (0.00s)
+    --- PASS: TestIncidentNoticeText/motivo_sin_el_tipo_(worker) (0.00s)
+    --- PASS: TestIncidentNoticeText/sin_motivo (0.00s)
+=== RUN   TestOrderRefFallback
+--- PASS: TestOrderRefFallback (0.00s)
+=== RUN   TestEngineReleasesOnNextOperationDay
+=== RUN   TestEngineReleasesOnNextOperationDay/viernes_después_de_la_hora_límite
+=== RUN   TestEngineReleasesOnNextOperationDay/sábado
+=== RUN   TestEngineReleasesOnNextOperationDay/domingo
+=== RUN   TestEngineReleasesOnNextOperationDay/lunes_un_minuto_antes_del_inicio
+--- PASS: TestEngineReleasesOnNextOperationDay (0.00s)
+    --- PASS: TestEngineReleasesOnNextOperationDay/viernes_después_de_la_hora_límite (0.00s)
+    --- PASS: TestEngineReleasesOnNextOperationDay/sábado (0.00s)
+    --- PASS: TestEngineReleasesOnNextOperationDay/domingo (0.00s)
+    --- PASS: TestEngineReleasesOnNextOperationDay/lunes_un_minuto_antes_del_inicio (0.00s)
+=== RUN   TestEngineCutoffRules
+=== RUN   TestEngineCutoffRules/creada_10:55_y_validada_11:05_con_corte_11:00:_retenida
+=== RUN   TestEngineCutoffRules/la_retenida_sale_al_día_siguiente
+=== RUN   TestEngineCutoffRules/prioritaria_fuera_de_corte_sale_el_mismo_día,_antes_que_las_demás
+=== RUN   TestEngineCutoffRules/la_prioridad_no_salta_la_hora_límite
+=== RUN   TestEngineCutoffRules/con_priority_overrides_deadline,_sí_la_salta
+--- PASS: TestEngineCutoffRules (0.00s)
+    --- PASS: TestEngineCutoffRules/creada_10:55_y_validada_11:05_con_corte_11:00:_retenida (0.00s)
+    --- PASS: TestEngineCutoffRules/la_retenida_sale_al_día_siguiente (0.00s)
+    --- PASS: TestEngineCutoffRules/prioritaria_fuera_de_corte_sale_el_mismo_día,_antes_que_las_demás (0.00s)
+    --- PASS: TestEngineCutoffRules/la_prioridad_no_salta_la_hora_límite (0.00s)
+    --- PASS: TestEngineCutoffRules/con_priority_overrides_deadline,_sí_la_salta (0.00s)
+=== RUN   TestEngineLimitKeepsEarliestCutoffs
+--- PASS: TestEngineLimitKeepsEarliestCutoffs (0.00s)
+=== RUN   TestEngineWithoutRulesOnlyChecksWhatItCouldAssign
+--- PASS: TestEngineWithoutRulesOnlyChecksWhatItCouldAssign (0.00s)
+=== RUN   TestManualAssignment
+=== RUN   TestManualAssignment/fuera_de_corte_se_permite_y_va_al_final
+=== RUN   TestManualAssignment/en_un_día_sin_operación_se_permite
+=== RUN   TestManualAssignment/antes_del_inicio_se_permite
+=== RUN   TestManualAssignment/después_de_la_hora_límite_se_bloquea,_aun_siendo_prioritaria
+=== RUN   TestManualAssignment/con_priority_overrides_deadline_pasan_solo_las_prioritarias
+--- PASS: TestManualAssignment (0.00s)
+    --- PASS: TestManualAssignment/fuera_de_corte_se_permite_y_va_al_final (0.00s)
+    --- PASS: TestManualAssignment/en_un_día_sin_operación_se_permite (0.00s)
+    --- PASS: TestManualAssignment/antes_del_inicio_se_permite (0.00s)
+    --- PASS: TestManualAssignment/después_de_la_hora_límite_se_bloquea,_aun_siendo_prioritaria (0.00s)
+    --- PASS: TestManualAssignment/con_priority_overrides_deadline_pasan_solo_las_prioritarias (0.00s)
+=== RUN   TestPackingQueueDisabledOnlyForManagers
+--- PASS: TestPackingQueueDisabledOnlyForManagers (0.00s)
+=== RUN   TestParseActor
+--- PASS: TestParseActor (0.00s)
+=== RUN   TestRegistryMotive
+--- PASS: TestRegistryMotive (0.00s)
+=== RUN   TestRegistryAccess
+--- PASS: TestRegistryAccess (0.00s)
+=== RUN   TestResolveCorrections
+=== RUN   TestResolveCorrections/Lista_para_retiro_vuelve_a_su_etapa_con_otro_courier
+=== RUN   TestResolveCorrections/en_preparación_se_corrige_sin_revalidar
+=== RUN   TestResolveCorrections/Validada_en_ola_no_revalida
+=== RUN   TestResolveCorrections/Validada_sin_ola_revalida_y_libera_stock
+=== RUN   TestResolveCorrections/Pendiente_revalida
+--- PASS: TestResolveCorrections (0.00s)
+    --- PASS: TestResolveCorrections/Lista_para_retiro_vuelve_a_su_etapa_con_otro_courier (0.00s)
+    --- PASS: TestResolveCorrections/en_preparación_se_corrige_sin_revalidar (0.00s)
+    --- PASS: TestResolveCorrections/Validada_en_ola_no_revalida (0.00s)
+    --- PASS: TestResolveCorrections/Validada_sin_ola_revalida_y_libera_stock (0.00s)
+    --- PASS: TestResolveCorrections/Pendiente_revalida (0.00s)
+=== RUN   TestResolveCorrectionsRejected
+=== RUN   TestResolveCorrectionsRejected/courier_inactivo
+=== RUN   TestResolveCorrectionsRejected/courier_sin_cobertura
+=== RUN   TestResolveCorrectionsRejected/courier_no_admite_los_bultos
+=== RUN   TestResolveCorrectionsRejected/comuna_desconocida
+=== RUN   TestResolveCorrectionsRejected/dirección_sin_número
+--- PASS: TestResolveCorrectionsRejected (0.00s)
+    --- PASS: TestResolveCorrectionsRejected/courier_inactivo (0.00s)
+    --- PASS: TestResolveCorrectionsRejected/courier_sin_cobertura (0.00s)
+    --- PASS: TestResolveCorrectionsRejected/courier_no_admite_los_bultos (0.00s)
+    --- PASS: TestResolveCorrectionsRejected/comuna_desconocida (0.00s)
+    --- PASS: TestResolveCorrectionsRejected/dirección_sin_número (0.00s)
+=== RUN   TestDeadlineNamesTheLatestCutoff
+--- PASS: TestDeadlineNamesTheLatestCutoff (0.00s)
+=== RUN   TestResolveCorrectionsRules
+--- PASS: TestResolveCorrectionsRules (0.00s)
+=== RUN   TestEngineWaveByProductAndClient
+--- PASS: TestEngineWaveByProductAndClient (0.00s)
+=== RUN   TestEngineWaveWithoutRules
+--- PASS: TestEngineWaveWithoutRules (0.00s)
+PASS
+ok  	github.com/nexuswst/orders-service/internal/application	0.016s
+=== RUN   TestAddressLineMax
+--- PASS: TestAddressLineMax (0.00s)
+=== RUN   TestClientCanCancel
+--- PASS: TestClientCanCancel (0.00s)
+=== RUN   TestLabelRetryDelayGrows
+--- PASS: TestLabelRetryDelayGrows (0.00s)
+=== RUN   TestLabelRetryDelayEveryIsConfigurable
+--- PASS: TestLabelRetryDelayEveryIsConfigurable (0.00s)
+=== RUN   TestDecide
+=== RUN   TestDecide/antes_del_primer_corte
+=== RUN   TestDecide/un_corte_vale_hasta_su_minuto_exacto
+=== RUN   TestDecide/pasa_al_próximo_corte
+=== RUN   TestDecide/creada_10:55_y_validada_11:05_con_corte_11:00:_retenida
+=== RUN   TestDecide/prioritaria_fuera_de_corte_sale_el_mismo_día,_adelante
+=== RUN   TestDecide/prioritaria_en_hora_normal_respeta_su_corte
+=== RUN   TestDecide/viernes_después_de_la_hora_límite:_lunes_06:30
+=== RUN   TestDecide/la_hora_límite_vale_hasta_su_minuto_exacto
+=== RUN   TestDecide/sábado:_lunes
+=== RUN   TestDecide/domingo:_lunes
+=== RUN   TestDecide/lunes_antes_del_inicio:_hoy_06:30
+=== RUN   TestDecide/lunes_a_la_hora_de_inicio:_se_libera
+=== RUN   TestDecide/la_prioridad_no_salta_la_hora_límite
+=== RUN   TestDecide/con_el_parámetro,_la_prioridad_salta_la_hora_límite
+=== RUN   TestDecide/con_el_parámetro,_las_normales_no_la_saltan
+=== RUN   TestDecide/la_prioridad_no_asigna_en_días_sin_operación
+=== RUN   TestDecide/courier_sin_cortes_se_asigna_al_final
+=== RUN   TestDecide/courier_sin_cortes_respeta_la_hora_límite
+--- PASS: TestDecide (0.00s)
+    --- PASS: TestDecide/antes_del_primer_corte (0.00s)
+    --- PASS: TestDecide/un_corte_vale_hasta_su_minuto_exacto (0.00s)
+    --- PASS: TestDecide/pasa_al_próximo_corte (0.00s)
+    --- PASS: TestDecide/creada_10:55_y_validada_11:05_con_corte_11:00:_retenida (0.00s)
+    --- PASS: TestDecide/prioritaria_fuera_de_corte_sale_el_mismo_día,_adelante (0.00s)
+    --- PASS: TestDecide/prioritaria_en_hora_normal_respeta_su_corte (0.00s)
+    --- PASS: TestDecide/viernes_después_de_la_hora_límite:_lunes_06:30 (0.00s)
+    --- PASS: TestDecide/la_hora_límite_vale_hasta_su_minuto_exacto (0.00s)
+    --- PASS: TestDecide/sábado:_lunes (0.00s)
+    --- PASS: TestDecide/domingo:_lunes (0.00s)
+    --- PASS: TestDecide/lunes_antes_del_inicio:_hoy_06:30 (0.00s)
+    --- PASS: TestDecide/lunes_a_la_hora_de_inicio:_se_libera (0.00s)
+    --- PASS: TestDecide/la_prioridad_no_salta_la_hora_límite (0.00s)
+    --- PASS: TestDecide/con_el_parámetro,_la_prioridad_salta_la_hora_límite (0.00s)
+    --- PASS: TestDecide/con_el_parámetro,_las_normales_no_la_saltan (0.00s)
+    --- PASS: TestDecide/la_prioridad_no_asigna_en_días_sin_operación (0.00s)
+    --- PASS: TestDecide/courier_sin_cortes_se_asigna_al_final (0.00s)
+    --- PASS: TestDecide/courier_sin_cortes_respeta_la_hora_límite (0.00s)
+=== RUN   TestDecideUsesSantiagoTime
+--- PASS: TestDecideUsesSantiagoTime (0.00s)
+=== RUN   TestNextReleaseWithoutOperationDays
+--- PASS: TestNextReleaseWithoutOperationDays (0.00s)
+=== RUN   TestQueueLess
+=== RUN   TestQueueLess/el_corte_manda_sobre_la_prioridad
+=== RUN   TestQueueLess/mismo_corte:_la_prioridad_va_primero
+=== RUN   TestQueueLess/mismo_corte_y_prioridad:_lo_más_antiguo_primero
+=== RUN   TestQueueLess/sin_corte_va_al_final
+=== RUN   TestQueueLess/prioritaria_fuera_de_corte_adelante
+--- PASS: TestQueueLess (0.00s)
+    --- PASS: TestQueueLess/el_corte_manda_sobre_la_prioridad (0.00s)
+    --- PASS: TestQueueLess/mismo_corte:_la_prioridad_va_primero (0.00s)
+    --- PASS: TestQueueLess/mismo_corte_y_prioridad:_lo_más_antiguo_primero (0.00s)
+    --- PASS: TestQueueLess/sin_corte_va_al_final (0.00s)
+    --- PASS: TestQueueLess/prioritaria_fuera_de_corte_adelante (0.00s)
+=== RUN   TestHappyPath
+--- PASS: TestHappyPath (0.00s)
+=== RUN   TestRejectsSkippingStates
+--- PASS: TestRejectsSkippingStates (0.00s)
+=== RUN   TestIncidentReturnsToPreviousState
+--- PASS: TestIncidentReturnsToPreviousState (0.00s)
+=== RUN   TestVoidedIsRecoverable
+--- PASS: TestVoidedIsRecoverable (0.00s)
+=== RUN   TestCancelledIsFinal
+--- PASS: TestCancelledIsFinal (0.00s)
+=== RUN   TestNewOrderValidatesItems
+--- PASS: TestNewOrderValidatesItems (0.00s)
+=== RUN   TestDraftValidation
+--- PASS: TestDraftValidation (0.00s)
+=== RUN   TestEditRules
+--- PASS: TestEditRules (0.00s)
+=== RUN   TestCommuneMatching
+--- PASS: TestCommuneMatching (0.00s)
+=== RUN   TestPackingDiscrepancies
+--- PASS: TestPackingDiscrepancies (0.00s)
+=== RUN   TestResolveWavePreference
+=== RUN   TestResolveWavePreference/un_producto_con_ola_gana_al_cliente
+=== RUN   TestResolveWavePreference/todos_los_productos_con_la_misma_ola
+=== RUN   TestResolveWavePreference/olas_distintas_->_cliente
+=== RUN   TestResolveWavePreference/olas_distintas_sin_cliente_->_reglas
+=== RUN   TestResolveWavePreference/sin_ola_de_producto_->_cliente
+=== RUN   TestResolveWavePreference/nada_->_reglas
+--- PASS: TestResolveWavePreference (0.00s)
+    --- PASS: TestResolveWavePreference/un_producto_con_ola_gana_al_cliente (0.00s)
+    --- PASS: TestResolveWavePreference/todos_los_productos_con_la_misma_ola (0.00s)
+    --- PASS: TestResolveWavePreference/olas_distintas_->_cliente (0.00s)
+    --- PASS: TestResolveWavePreference/olas_distintas_sin_cliente_->_reglas (0.00s)
+    --- PASS: TestResolveWavePreference/sin_ola_de_producto_->_cliente (0.00s)
+    --- PASS: TestResolveWavePreference/nada_->_reglas (0.00s)
+PASS
+ok  	github.com/nexuswst/orders-service/internal/domain	0.007s
+=== RUN   TestVerifyRS256
+--- PASS: TestVerifyRS256 (0.13s)
+=== RUN   TestVerifyEdDSA
+--- PASS: TestVerifyEdDSA (0.00s)
+=== RUN   TestParseJWKSIgnoresEncryptionKeys
+--- PASS: TestParseJWKSIgnoresEncryptionKeys (0.05s)
+PASS
+ok  	github.com/nexuswst/orders-service/internal/platform/auth	0.186s
+?   	github.com/nexuswst/orders-service/internal/platform/cache	[no test files]
+?   	github.com/nexuswst/orders-service/internal/platform/config	[no test files]
+?   	github.com/nexuswst/orders-service/internal/platform/database	[no test files]
+?   	github.com/nexuswst/orders-service/internal/platform/httpserver	[no test files]
+=== RUN   TestRoundTrip
+--- PASS: TestRoundTrip (0.00s)
+=== RUN   TestColumns
+--- PASS: TestColumns (0.00s)
+=== RUN   TestRejectsGarbage
+--- PASS: TestRejectsGarbage (0.00s)
+PASS
+ok  	github.com/nexuswst/orders-service/internal/platform/xlsx	0.004s
+?   	github.com/nexuswst/orders-service/internal/ports	[no test files]
+?   	github.com/nexuswst/orders-service/internal/shared/httpx	[no test files]
+?   	github.com/nexuswst/orders-service/internal/shared/tenant	[no test files]
+=== RUN   TestConsumerHandle
+=== RUN   TestConsumerHandle/éxito:_guarda_y_confirma
+=== RUN   TestConsumerHandle/trabajo_inexistente:_confirma_sin_ejecutar
+=== RUN   TestConsumerHandle/base_caída_al_leer:_NO_confirma_(antes_se_perdía)
+=== RUN   TestConsumerHandle/ya_completado:_confirma_sin_ejecutar
+=== RUN   TestConsumerHandle/base_caída_al_guardar_el_éxito:_NO_confirma_(antes_se_perdía)
+=== RUN   TestConsumerHandle/falla_con_intentos:_registra_y_no_confirma
+=== RUN   TestConsumerHandle/último_intento:_marca_fallido_y_confirma
+=== RUN   TestConsumerHandle/último_intento_sin_poder_guardarlo:_NO_confirma
+=== RUN   TestConsumerHandle/payload_ilegible:_no_ejecuta_y_reintenta
+--- PASS: TestConsumerHandle (0.00s)
+    --- PASS: TestConsumerHandle/éxito:_guarda_y_confirma (0.00s)
+    --- PASS: TestConsumerHandle/trabajo_inexistente:_confirma_sin_ejecutar (0.00s)
+    --- PASS: TestConsumerHandle/base_caída_al_leer:_NO_confirma_(antes_se_perdía) (0.00s)
+    --- PASS: TestConsumerHandle/ya_completado:_confirma_sin_ejecutar (0.00s)
+    --- PASS: TestConsumerHandle/base_caída_al_guardar_el_éxito:_NO_confirma_(antes_se_perdía) (0.00s)
+    --- PASS: TestConsumerHandle/falla_con_intentos:_registra_y_no_confirma (0.00s)
+    --- PASS: TestConsumerHandle/último_intento:_marca_fallido_y_confirma (0.00s)
+    --- PASS: TestConsumerHandle/último_intento_sin_poder_guardarlo:_NO_confirma (0.00s)
+    --- PASS: TestConsumerHandle/payload_ilegible:_no_ejecuta_y_reintenta (0.00s)
+=== RUN   TestClaimJobsOrder
+--- PASS: TestClaimJobsOrder (0.02s)
+PASS
+ok  	github.com/nexuswst/orders-service/internal/workers	0.025s
+exit 0

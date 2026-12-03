@@ -1,0 +1,12 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs\01-login-nav.spec.ts:103:7 › Inicio de sesión › LOG_80 cerrar sesión (11.1s)
+
+  1 passed (13.1s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_01c_logout\html-report[39m
+[36m[39m
+EXIT=0

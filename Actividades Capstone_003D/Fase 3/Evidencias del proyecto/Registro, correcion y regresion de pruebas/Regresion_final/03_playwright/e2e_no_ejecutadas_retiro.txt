@@ -1,0 +1,8 @@
+[e2e] Seed de demostración recargado.
+
+Running 2 tests using 1 worker
+
+  ok 1 e2e\retiro.spec.ts:184:7 › Retiro y entrega › Fase 3: manifiesto abierto del seed; la orden sin etiqueta queda fuera; se entrega (892ms)
+  ok 2 e2e\retiro.spec.ts:201:7 › Retiro y entrega › Administrador: solo lectura (1.2s)
+
+  2 passed (7.4s)

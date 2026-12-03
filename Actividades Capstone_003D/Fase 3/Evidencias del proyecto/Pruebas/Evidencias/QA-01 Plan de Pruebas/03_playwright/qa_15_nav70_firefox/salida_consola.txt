@@ -1,0 +1,12 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs\10-navegadores.spec.ts:8:5 › NAV_70 flujo principal en firefox (17.8s)
+
+  1 passed (21.5s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_15_nav70_firefox\html-report[39m
+[36m[39m
+EXIT=0

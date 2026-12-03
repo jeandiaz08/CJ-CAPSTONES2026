@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-03T03:16:53.469Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/575/documents"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "id": 118,
+          "orderId": 575,
+          "kind": "factura",
+          "filename": "QA_ING50_factura_1MB.pdf",
+          "contentType": "application/pdf",
+          "sizeBytes": 1048576,
+          "sha256": "31f8bd6ebb4626ab76a14c1503744746191a1301f287fd333f7a9b77f2157527",
+          "uploadedBy": "user:2 Jefe de Operaciones Demo",
+          "uploadedAt": "2026-12-03T00:16:53.285695-03:00"
+        }
+      ]
+    }
+  }
+}

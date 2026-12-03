@@ -1,0 +1,23 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.12 [39m[90m/app[39m
+
+ [32m✓[39m tests/menu-access.test.jsx [2m([22m[2m3 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m tests/clients-access.test.jsx [2m([22m[2m6 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m tests/home.test.jsx [2m([22m[2m12 tests[22m[2m)[22m[33m 2158[2mms[22m[39m
+     [33m[2m✓[22m[39m Administrador con «Gestionar perfiles»: saludo, números y enlaces filtrados [33m 1147[2mms[22m[39m
+     [33m[2m✓[22m[39m Nueva nota: contador visible, tope de 140 y fecha opcional [33m 444[2mms[22m[39m
+ [32m✓[39m tests/settings-users.test.jsx [2m([22m[2m9 tests[22m[2m)[22m[33m 10960[2mms[22m[39m
+     [33m[2m✓[22m[39m «Perfiles WeStorage»: columnas, usuario sin correo, rol y permisos en chips; alcance internal [33m 7219[2mms[22m[39m
+     [33m[2m✓[22m[39m panel sin empresa; sin «Gestionar perfiles» queda en lectura [33m 397[2mms[22m[39m
+     [33m[2m✓[22m[39m Nuevo perfil: rol obligatorio, permisos según el rol y usuario sin correo con contraseña temporal [33m 1033[2mms[22m[39m
+     [33m[2m✓[22m[39m Editar el propio perfil: rol y permisos bloqueados [33m 353[2mms[22m[39m
+     [33m[2m✓[22m[39m Restablecer sin correo: contraseña temporal una sola vez [33m 485[2mms[22m[39m
+     [33m[2m✓[22m[39m sin el permiso: «Solicitar nuevo perfil» con rol, permisos y motivo [33m 693[2mms[22m[39m
+     [33m[2m✓[22m[39m sin el permiso: el panel ofrece solicitar desactivación, salvo del propio perfil [33m 321[2mms[22m[39m
+     [33m[2m✓[22m[39m pestaña Solicitudes: columnas internas y, con el permiso, aprobar muestra la contraseña temporal una vez [33m 449[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m4 passed[39m[22m[90m (4)[39m
+[2m      Tests [22m [1m[32m30 passed[39m[22m[90m (30)[39m
+[2m   Start at [22m 06:17:05
+[2m   Duration [22m 14.32s[2m (transform 10.79s, setup 0ms, import 5.60s, tests 13.14s, environment 6.87s)[22m
+

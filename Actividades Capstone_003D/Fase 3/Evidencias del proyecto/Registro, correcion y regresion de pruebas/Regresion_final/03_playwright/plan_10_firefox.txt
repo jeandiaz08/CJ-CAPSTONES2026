@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs-final\10-navegadores.spec.ts:8:5 › NAV_70 flujo principal en firefox (5.7s)
+
+  1 passed (11.0s)

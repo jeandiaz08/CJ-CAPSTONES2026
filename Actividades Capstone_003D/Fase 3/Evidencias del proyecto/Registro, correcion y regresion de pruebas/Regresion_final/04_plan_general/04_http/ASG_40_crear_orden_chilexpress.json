@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-03T03:30:01.295Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/orders",
+    "body": {
+      "companyId": 1,
+      "courier": "chilexpress",
+      "recipientName": "QA ASG_40 fuera de corte",
+      "addressLine": "Av. Matta 100",
+      "commune": "Santiago",
+      "items": [
+        {
+          "sku": "SKU-001",
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "packagesCount": 0,
+      "label": {
+        "strategy": "api",
+        "status": "none"
+      },
+      "courierMaxPackages": null,
+      "assignmentSituation": null,
+      "id": 599,
+      "companyId": 1,
+      "externalRef": "NX-261203-395B7C0E",
+      "channel": "manual",
+      "source": "manual",
+      "courier": "chilexpress",
+      "recipientName": "QA ASG_40 fuera de corte",
+      "addressLine": "Av. Matta 100",
+      "commune": "Santiago",
+      "dispatchType": "domicilio",
+      "warehouse": "principal",
+      "status": "pending",
+      "statusLabel": "Pendiente",
+      "priority": false,
+      "validationAttempts": 0,
+      "editable": true,
+      "itemsEditable": true,
+      "version": 1,
+      "items": [
+        {
+          "sku": "SKU-001",
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2026-12-03T00:30:01.287593-03:00",
+      "updatedAt": "2026-12-03T00:30:01.287593-03:00"
+    }
+  }
+}

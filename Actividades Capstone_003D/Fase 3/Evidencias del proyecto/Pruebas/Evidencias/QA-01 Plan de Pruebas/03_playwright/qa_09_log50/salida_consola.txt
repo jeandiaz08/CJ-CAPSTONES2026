@@ -1,0 +1,12 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs\09-log50-verificacion.spec.ts:34:5 › LOG_50 verificación: nueva contraseña por enlace, ingreso con ella y enlace de un solo uso (44.4s)
+
+  1 passed (46.5s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_09_log50\html-report[39m
+[36m[39m
+EXIT=0

@@ -1,0 +1,390 @@
+{
+  "at": "2026-12-02T02:54:07.345Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders?view=all&companyId=900050&limit=10"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6377,
+          "companyId": 900050,
+          "externalRef": "NX-261201-60D8BE7B",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA ADM_50",
+          "addressLine": "Av. Matta 100",
+          "commune": "Santiago",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "pending",
+          "statusLabel": "Pendiente",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 1,
+          "items": [
+            {
+              "sku": "QA-ART-2612020251",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:54:07.227683-03:00",
+          "updatedAt": "2026-12-01T23:54:07.227683-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 6375,
+          "companyId": 1,
+          "externalRef": "QA-WEB-1796179911974",
+          "channel": "generic",
+          "source": "webhook",
+          "courier": "starken",
+          "recipientName": "QA ING_60 Webhook",
+          "addressLine": "Av. Providencia 1208",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:51:52.786897-03:00",
+          "updatedAt": "2026-12-01T23:51:53.807122-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6374,
+          "companyId": 1,
+          "externalRef": "NX-261201-7D307A62",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA VAL_30 Invas caido",
+          "addressLine": "Av. Matta 100",
+          "commune": "Santiago",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validating",
+          "incidentKind": "invas",
+          "incidentLabel": "Invas no responde",
+          "priority": false,
+          "note": "Invas no respondió tras 5 intentos: [SIMULADO] Invas no responde",
+          "validationAttempts": 4,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-002",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:47:52.2526-03:00",
+          "updatedAt": "2026-12-01T23:50:30.775521-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6373,
+          "companyId": 1,
+          "externalRef": "NX-261201-F6466D95",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA VAL_20",
+          "addressLine": "Av. Matta 100",
+          "commune": "Comuna Inexistente QA",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validating",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "Comuna «Comuna Inexistente QA» no reconocida. Corrige la comuna del destino",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:39:52.743993-03:00",
+          "updatedAt": "2026-12-01T23:39:54.057064-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6372,
+          "companyId": 1,
+          "externalRef": "NX-261201-409F641D",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "starken",
+          "recipientName": "QA VAL_40 sin stock",
+          "addressLine": "Av. Matta 100",
+          "commune": "Santiago",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "voided",
+          "statusLabel": "Anulada",
+          "priority": false,
+          "note": "Sin stock para SKU-SINSTOCK: disponible 0 (Invas 0 − comprometido 0) < pedido 1",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-SINSTOCK",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:39:22.065271-03:00",
+          "updatedAt": "2026-12-01T23:39:24.076698-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6371,
+          "companyId": 1,
+          "externalRef": "QA-ING30-12012305-5",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Sku Inexistente QA",
+          "addressLine": "Av. Grecia 200",
+          "commune": "Ñuñoa",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "QA ING_30 inválida: SKU inexistente",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validating",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "Productos inexistentes o inactivos en el catálogo del cliente: NO-EXISTE-999. Corrige el SKU o crea el producto",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "NO-EXISTE-999",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:28:37.026711-03:00",
+          "updatedAt": "2026-12-01T23:28:38.07322-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 6370,
+          "companyId": 1,
+          "externalRef": "QA-ING30-12012305-3",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "chilexpress",
+          "recipientName": "Paula Rivas QA",
+          "addressLine": "Irarrázaval 2500",
+          "commune": "Ñuñoa",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "QA ING_30 fila válida 3",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:28:37.017965-03:00",
+          "updatedAt": "2026-12-01T23:28:38.125217-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 6369,
+          "companyId": 1,
+          "externalRef": "QA-ING30-12012305-2",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "starken",
+          "recipientName": "Diego Soto QA",
+          "recipientPhone": "+56 9 3333 4444",
+          "addressLine": "Los Leones 456",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "QA ING_30 fila válida 2",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-002",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-12-01T23:28:37.007883-03:00",
+          "updatedAt": "2026-12-01T23:28:38.146009-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 6368,
+          "companyId": 1,
+          "externalRef": "QA-ING30-12012305-1",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Carla Muñoz QA",
+          "recipientPhone": "+56 9 1111 2222",
+          "recipientEmail": "carla.qa@correo.cl",
+          "addressLine": "Av. Providencia 1234",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "QA ING_30 fila válida 1",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:28:37.000935-03:00",
+          "updatedAt": "2026-12-01T23:28:38.095917-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 6367,
+          "companyId": 1,
+          "externalRef": "NX-261201-2E7FEF99",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "blueexpress",
+          "recipientName": "QA ING_10 2612020228",
+          "recipientPhone": "+56 9 1234 5678",
+          "recipientEmail": "qa.ing10@correo.cl",
+          "addressLine": "Av. Providencia 2020",
+          "commune": "Providencia",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 7,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:28:27.334113-03:00",
+          "updatedAt": "2026-12-01T23:32:44.066777-03:00"
+        }
+      ],
+      "limit": 10,
+      "offset": 0,
+      "total": 1672
+    }
+  }
+}

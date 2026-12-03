@@ -1,0 +1,48 @@
+
+Running 6 tests using 1 worker
+
+  x  1 ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:37:5 › SEGR-01 login Jefe, navegación, WebSocket y CSP sin violaciones (DEF-SEG-02/03/05/06) (3.0m)
+  -  2 ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:78:5 › SEGR-02 impresión de PDF en iframe blob: (printPdf) no bloqueada por la CSP
+  -  3 ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:116:5 › SEGR-03 anti-clickjacking: /login no se puede encuadrar desde otro origen (DEF-SEG-03)
+  -  4 ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:129:5 › SEGR-04 aislamiento multicliente y permisos vía BFF (cliente1)
+  -  5 ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:167:5 › SEGR-05 sesión sin tokens expuestos y cierre de sesión (Keycloak + Auth.js)
+  -  6 ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:197:5 › SEGR-06 Empaque y Administrador: módulos propios sin violaciones CSP
+
+
+  1) ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:37:5 › SEGR-01 login Jefe, navegación, WebSocket y CSP sin violaciones (DEF-SEG-02/03/05/06) 
+
+    Test timeout of 180000ms exceeded.
+
+    Error: page.waitForURL: Test timeout of 180000ms exceeded.
+    =========================== logs ===========================
+    waiting for navigation until "load"
+      navigated to "http://localhost/login"
+      navigated to "http://localhost/login"
+    ============================================================
+
+       at ..\..\..\..\frontend-web\e2e\helpers.ts:19
+
+      17 |   await page.goto("/login");
+      18 |   await page.getByRole("button", { name: "Ingresar" }).click();
+    > 19 |   await page.waitForURL(/\/auth\/realms\//);
+         |              ^
+      20 |   await page.fill('input[name="username"]', email);
+      21 |   await page.fill('input[name="password"]', password(email));
+      22 |   await page.locator('#kc-form-login button[type="submit"]').first().click();
+        at login (E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\frontend-web\e2e\helpers.ts:19:14)
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:46:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\Security\regresion_2026-12-02\03_pruebas\playwright\test-results\seg-regresion-SEGR-01-logi-5658d-ciones-DEF-SEG-02-03-05-06-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\Security\regresion_2026-12-02\03_pruebas\playwright\test-results\seg-regresion-SEGR-01-logi-5658d-ciones-DEF-SEG-02-03-05-06-\error-context.md
+
+  1 failed
+    ..\test\Security\regresion_2026-12-02\playwright\seg-regresion.spec.ts:37:5 › SEGR-01 login Jefe, navegación, WebSocket y CSP sin violaciones (DEF-SEG-02/03/05/06) 
+  5 did not run
+
+To open last HTML report run:
+
+  npx playwright show-report ..\test\Security\regresion_2026-12-02\03_pruebas\playwright\html-report
+

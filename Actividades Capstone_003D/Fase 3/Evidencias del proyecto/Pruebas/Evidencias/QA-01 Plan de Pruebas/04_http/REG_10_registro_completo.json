@@ -1,0 +1,145 @@
+{
+  "at": "2026-12-02T02:40:47.921Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders/registry?limit=200"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "id": 6366,
+          "externalRef": "REG-E2E-1796177616898",
+          "companyId": 1,
+          "companyName": "Empresa Demo Uno SpA",
+          "courier": "starken",
+          "courierName": "Starken",
+          "status": "cancelled",
+          "statusLabel": "Cancelada",
+          "previousStatus": "pending",
+          "previousStatusLabel": "Pendiente",
+          "closedAt": "2026-12-01T23:13:36.921013-03:00",
+          "closedBy": {
+            "id": 5,
+            "name": "Cliente Demo Uno",
+            "role": "cliente",
+            "kind": "human"
+          },
+          "reason": "Cancelada por Cliente Demo Uno (cliente): Prueba del registro (e2e)",
+          "motive": "Prueba del registro (e2e)",
+          "stale": false
+        },
+        {
+          "id": 4745,
+          "externalRef": "48257769240",
+          "companyId": 900044,
+          "companyName": "Casa Bella Ltda (demo)",
+          "courier": "recibelo",
+          "courierName": "Recíbelo",
+          "status": "cancelled",
+          "statusLabel": "Cancelada",
+          "previousStatus": "pending",
+          "previousStatusLabel": "Pendiente",
+          "closedAt": "2026-11-17T08:46:51.266824-03:00",
+          "closedBy": {
+            "name": "Marco Rojas Pérez",
+            "kind": "human"
+          },
+          "reason": "Cliente se arrepintió de la compra",
+          "motive": "Cliente se arrepintió de la compra",
+          "stale": false
+        },
+        {
+          "id": 4746,
+          "externalRef": "48257769241",
+          "companyId": 900045,
+          "companyName": "TecnoPlus SpA (demo)",
+          "courier": "mercadoenvios",
+          "courierName": "Mercado Envíos",
+          "status": "cancelled",
+          "statusLabel": "Cancelada",
+          "previousStatus": "pending",
+          "previousStatusLabel": "Pendiente",
+          "closedAt": "2026-11-17T08:44:51.266824-03:00",
+          "closedBy": {
+            "name": "Marco Rojas Pérez",
+            "kind": "human"
+          },
+          "reason": "Venta anulada en Mercado Libre",
+          "motive": "Venta anulada en Mercado Libre",
+          "stale": false
+        },
+        {
+          "id": 4748,
+          "externalRef": "48257769243",
+          "companyId": 900044,
+          "companyName": "Casa Bella Ltda (demo)",
+          "courier": "blueexpress",
+          "courierName": "BlueExpress",
+          "status": "voided",
+          "statusLabel": "Anulada",
+          "previousStatus": "validating",
+          "previousStatusLabel": "En validación",
+          "closedAt": "2025-10-17T17:16:51.266824-03:00",
+          "closedBy": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "reason": "Sin stock: CB-2001 (faltan 3)",
+          "motive": "Más de 1 año sin movimiento · Sin stock: CB-2001 (faltan 3)",
+          "stale": true
+        },
+        {
+          "id": 4747,
+          "externalRef": "48257769242",
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "courier": "mercadoenvios",
+          "courierName": "Mercado Envíos",
+          "status": "handed_over",
+          "statusLabel": "Entregada al courier",
+          "previousStatus": "ready_pickup",
+          "previousStatusLabel": "Lista para retiro",
+          "closedAt": "2025-09-17T17:16:51.266824-03:00",
+          "closedBy": {
+            "id": 2,
+            "name": "Jefe de Operaciones Demo",
+            "role": "jefe_operaciones",
+            "kind": "human"
+          },
+          "reason": "Retiro confirmado",
+          "motive": "Más de 1 año sin movimiento · Retiro confirmado",
+          "stale": true
+        },
+        {
+          "id": 4749,
+          "externalRef": "48257769244",
+          "companyId": 900045,
+          "companyName": "TecnoPlus SpA (demo)",
+          "courier": "starken",
+          "courierName": "Starken",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "previousStatus": "pending",
+          "previousStatusLabel": "Pendiente",
+          "closedAt": "2025-08-17T17:16:51.266824-04:00",
+          "closedBy": {
+            "id": 2,
+            "name": "Jefe de Operaciones Demo",
+            "role": "jefe_operaciones",
+            "kind": "human"
+          },
+          "reason": "Dirección sin número",
+          "motive": "Más de 1 año sin movimiento · Dirección sin número",
+          "stale": true
+        }
+      ],
+      "limit": 200,
+      "offset": 0,
+      "total": 6
+    }
+  }
+}

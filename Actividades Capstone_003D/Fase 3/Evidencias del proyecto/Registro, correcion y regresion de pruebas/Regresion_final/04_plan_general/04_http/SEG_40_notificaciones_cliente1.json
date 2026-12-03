@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-03T03:17:23.114Z",
+  "user": "cliente1@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/notifications?limit=100"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "id": 10,
+          "companyId": 1,
+          "audience": "all",
+          "orderId": 578,
+          "kind": "voided",
+          "title": "Orden #NX-261203-782597EE Anulada por falta de stock",
+          "body": "La orden quedó Anulada porque el stock disponible no alcanza. Sin stock para SKU-SINSTOCK: disponible 0 (Invas 0 − comprometido 0) < pedido 1 Seguirá visible y se puede reintentar cuando haya reposición.",
+          "read": false,
+          "createdAt": "2026-12-03T00:17:10.21962-03:00"
+        },
+        {
+          "id": 9,
+          "companyId": 1,
+          "audience": "all",
+          "orderId": 577,
+          "kind": "incident",
+          "title": "Orden #NX-261203-AFF7230E en Incidencia",
+          "body": "Datos inconsistentes. Comuna «Comuna Inexistente QA» no reconocida. Corrige la comuna del destino",
+          "read": false,
+          "createdAt": "2026-12-03T00:17:10.199231-03:00"
+        }
+      ],
+      "unread": 2
+    }
+  }
+}

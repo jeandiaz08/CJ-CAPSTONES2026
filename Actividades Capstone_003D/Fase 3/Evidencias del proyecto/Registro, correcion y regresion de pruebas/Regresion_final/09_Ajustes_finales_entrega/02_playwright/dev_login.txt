@@ -1,0 +1,11 @@
+
+Running 6 tests using 1 worker
+
+  ok 1 ..\test\qa\specs-ajustes\01-login.spec.ts:12:7 › Inicio de sesión › LOG_10 inicio de sesión con correo (Jefe de Operaciones) (4.7s)
+  ok 2 ..\test\qa\specs-ajustes\01-login.spec.ts:30:7 › Inicio de sesión › LOG_30 credenciales inválidas (4.3s)
+  ok 3 ..\test\qa\specs-ajustes\01-login.spec.ts:53:7 › Inicio de sesión › LOG_40 validaciones del formulario de inicio (4.5s)
+  ok 4 ..\test\qa\specs-ajustes\01-login.spec.ts:74:7 › Inicio de sesión › LOG_60 botón Continuar con Microsoft sin configuración (2.0s)
+  ok 5 ..\test\qa\specs-ajustes\01-login.spec.ts:83:7 › Inicio de sesión › LOG_70 ruta protegida sin sesión (2.7s)
+  ok 6 ..\test\qa\specs-ajustes\01-login.spec.ts:102:7 › Inicio de sesión › LOG_80 cerrar sesión (13.3s)
+
+  6 passed (33.5s)

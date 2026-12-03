@@ -1,0 +1,31 @@
+{
+  "requests": {
+    "carga /bff/core/v1/auth/me": 1,
+    "carga /bff/orders/v1/orders/summary": 5,
+    "carga /bff/orders/v1/ws-ticket": 1,
+    "carga /bff/orders/v1/orders": 2,
+    "carga /bff/core/v1/clients": 1,
+    "carga /bff/core/v1/catalogs/couriers": 1,
+    "carga /bff/orders/v1/meta": 1,
+    "rafaga /bff/orders/v1/orders/summary": 16,
+    "rafaga /bff/orders/v1/orders": 8
+  },
+  "failed": {},
+  "ws": {
+    "carga": 1,
+    "rafaga": 0
+  },
+  "documents": 1,
+  "console": [],
+  "pageErrors": [],
+  "urlAfterLoad": "http://localhost/ordenes/todas/listado",
+  "homeVisible": 0,
+  "burstSeconds": 14.533,
+  "totalSeconds": 60.63,
+  "consoleCount": 0,
+  "totals": {
+    "cargaRequests": 12,
+    "rafagaRequests": 24,
+    "rafagaFailed": 0
+  }
+}

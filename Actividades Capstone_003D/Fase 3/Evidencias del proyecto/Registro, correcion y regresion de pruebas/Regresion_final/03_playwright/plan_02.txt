@@ -1,0 +1,44 @@
+
+Running 13 tests using 1 worker
+
+  ok  1 ..\test\qa\specs-final\02-ordenes.spec.ts:40:7 › Ingreso, consulta y edición de órdenes › ING_10 crear orden manual (2.8s)
+  ok  2 ..\test\qa\specs-final\02-ordenes.spec.ts:74:7 › Ingreso, consulta y edición de órdenes › ING_20 validaciones del formulario de orden (1.5s)
+  ok  3 ..\test\qa\specs-final\02-ordenes.spec.ts:118:7 › Ingreso, consulta y edición de órdenes › ING_30 carga masiva con filas inválidas (1.2s)
+  ok  4 ..\test\qa\specs-final\02-ordenes.spec.ts:134:7 › Ingreso, consulta y edición de órdenes › ING_40 descarga de plantilla de importación (UI) (915ms)
+  ok  5 ..\test\qa\specs-final\02-ordenes.spec.ts:147:7 › Ingreso, consulta y edición de órdenes › ING_50 adjuntar documentos (2.2s)
+  x   6 ..\test\qa\specs-final\02-ordenes.spec.ts:177:7 › Ingreso, consulta y edición de órdenes › ORD_10 listado, paginación, filtros en URL y KPIs (2.0s)
+  -   7 ..\test\qa\specs-final\02-ordenes.spec.ts:207:7 › Ingreso, consulta y edición de órdenes › ORD_30 detalle e historial (#48257769227)
+  -   8 ..\test\qa\specs-final\02-ordenes.spec.ts:222:7 › Ingreso, consulta y edición de órdenes › ORD_40 exportar listado filtrado por courier
+  -   9 ..\test\qa\specs-final\02-ordenes.spec.ts:235:7 › Ingreso, consulta y edición de órdenes › EDI_10 editar orden editable
+  -  10 ..\test\qa\specs-final\02-ordenes.spec.ts:255:7 › Ingreso, consulta y edición de órdenes › EDI_20 editar orden ya enviada a preparación
+  ok 11 ..\test\qa\specs-final\02-ordenes.spec.ts:272:7 › Perfil Cliente › ORD_20 aislamiento por empresa (Cliente) (4.5s)
+  ok 12 ..\test\qa\specs-final\02-ordenes.spec.ts:294:7 › Perfil Cliente › ORD_40 exportar como Cliente (solo su empresa) (1.6s)
+  ok 13 ..\test\qa\specs-final\02-ordenes.spec.ts:308:7 › Perfil Cliente › EDI_40 Cliente no cancela una orden que ya pasó la preparación (54ms)
+
+
+  1) ..\test\qa\specs-final\02-ordenes.spec.ts:177:7 › Ingreso, consulta y edición de órdenes › ORD_10 listado, paginación, filtros en URL y KPIs 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+    Expected substring: [32m"status=incident"[39m
+    Received string:    [31m"http://localhost/ordenes/todas/listado"[39m
+
+      202 |     note("ORD_10", "listado", { total, urlFiltered, filasFiltradasMuestra: rowsFiltered.slice(0, 5), todasBlueExpress: rowsFiltered.every((r) => r.includes("BlueExpress")), urlAfterReload, filterLabel, urlKpi, estadosTrasKpi: [...new Set(kpiStatuses)] });
+      203 |     expect(urlAfterReload).toContain("courier=blueexpress");
+    > 204 |     expect(urlKpi).toContain("status=incident");
+          |                    ^
+      205 |   });
+      206 |
+      207 |   test("ORD_30 detalle e historial (#48257769227)", async () => {
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs-final\02-ordenes.spec.ts:204:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\regresion_final_2026-12-03\03_playwright\plan_02\test-results\02-ordenes-Ingreso-consult-abcc0-ación-filtros-en-URL-y-KPIs\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\regresion_final_2026-12-03\03_playwright\plan_02\test-results\02-ordenes-Ingreso-consult-abcc0-ación-filtros-en-URL-y-KPIs\error-context.md
+
+  1 failed
+    ..\test\qa\specs-final\02-ordenes.spec.ts:177:7 › Ingreso, consulta y edición de órdenes › ORD_10 listado, paginación, filtros en URL y KPIs 
+  4 did not run
+  8 passed (21.4s)

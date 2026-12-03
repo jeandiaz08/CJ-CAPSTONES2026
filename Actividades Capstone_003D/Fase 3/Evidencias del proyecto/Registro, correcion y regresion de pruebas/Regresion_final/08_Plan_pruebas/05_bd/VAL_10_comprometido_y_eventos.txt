@@ -1,0 +1,46 @@
+-- VAL_10: comprometido de la orden ING_10 (id 6367) y eventos de validación (solo lectura) 2026-12-01T23:39:49-03:00
+                     Table "public.stock_committed"
+   Column   |           Type           | Collation | Nullable | Default 
+------------+--------------------------+-----------+----------+---------
+ company_id | bigint                   |           | not null | 
+ sku        | text                     |           | not null | 
+ quantity   | integer                  |           | not null | 0
+ updated_at | timestamp with time zone |           | not null | now()
+Indexes:
+    "stock_committed_pkey" PRIMARY KEY, btree (company_id, sku)
+Check constraints:
+    "stock_committed_quantity_check" CHECK (quantity >= 0)
+Foreign-key constraints:
+ERROR:  column "order_id" does not exist
+LINE 1: select * from stock_committed where order_id in (6367,6372)
+                                            ^
+ order_id |   sku   | quantity 
+----------+---------+----------
+     6367 | SKU-001 |        1
+(1 row)
+
+ERROR:  column "type" does not exist
+LINE 1: select id,order_id,type,from_status,to_status,actor,created_...
+                           ^
+-- VAL_10 (cont.) stock_committed y eventos (solo lectura) 2026-12-01T23:40:06-03:00
+ company_id |     sku      | quantity |     updated_at      
+------------+--------------+----------+---------------------
+          1 | SKU-002      |        2 | 2026-12-01 23:28:38
+          1 | SKU-001      |        3 | 2026-12-01 23:32:44
+          1 | SKU-SINSTOCK |        0 | 2026-12-01 23:39:24
+(3 rows)
+
+                                       Table "public.order_events"
+   Column    |           Type           | Collation | Nullable |                 Default                  
+-------------+--------------------------+-----------+----------+------------------------------------------
+ id          | bigint                   |           | not null | nextval('order_events_id_seq'::regclass)
+ order_id    | bigint                   |           | not null | 
+ event_type  | text                     |           | not null | 
+ event       | text                     |           | not null | 
+ from_status | text                     |           |          | 
+ to_status   | text                     |           |          | 
+ actor       | text                     |           | not null | 
+ reason      | text                     |           |          | 
+ occurred_at | timestamp with time zone |           | not null | now()
+ company_id  | bigint                   |           |          | 
+ warehouse   | text                     |           |          | 

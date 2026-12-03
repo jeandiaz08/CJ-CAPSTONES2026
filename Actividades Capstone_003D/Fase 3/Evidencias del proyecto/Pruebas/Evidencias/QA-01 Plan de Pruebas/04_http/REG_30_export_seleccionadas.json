@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-02T02:40:51.413Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders/registry/export?ids=6366,4745"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "body": "(binario guardado en test\\evidencias\\plan_pruebas_2026-12-01\\04_http\\REG_30_export_registro_seleccionadas.xlsx, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet)"
+  }
+}

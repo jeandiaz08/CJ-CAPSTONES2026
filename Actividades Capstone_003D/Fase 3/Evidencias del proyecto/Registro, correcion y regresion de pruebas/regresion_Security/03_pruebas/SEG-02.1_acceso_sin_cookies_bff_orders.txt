@@ -1,0 +1,6 @@
+# SEG-02.1 repetido 02-12-2026 2026-12-02T02:53:06-03:00: curl sin cookie jar ni cabecera Cookie
+HTTP/1.1 401 Unauthorized
+Cache-Control: no-store
+Content-Type: application/json
+{"error":"session_expired","message":"Tu sesión terminó. Vuelve a iniciar sesión."}
+

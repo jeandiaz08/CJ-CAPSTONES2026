@@ -1,0 +1,15 @@
+
+Running 2 tests using 1 worker
+
+Internal error: step id not found: fixture@105
+  ok 1 ..\test\qa\specs\04-empaque.spec.ts:265:7 › Empaque › RET_60 sin permiso Despacho: no ve Retiro y la API responde 403 (9.0s)
+Internal error: step id not found: fixture@64Internal error: step id not found: fixture@64
+  ok 2 ..\test\qa\specs\04-empaque.spec.ts:286:7 › Empaque › LOG_90 usuario deshabilitado con sesión abierta y orden tomada (22.7s)
+
+  2 passed (34.8s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_04c_ret60_log90\html-report[39m
+[36m[39m
+EXIT=0

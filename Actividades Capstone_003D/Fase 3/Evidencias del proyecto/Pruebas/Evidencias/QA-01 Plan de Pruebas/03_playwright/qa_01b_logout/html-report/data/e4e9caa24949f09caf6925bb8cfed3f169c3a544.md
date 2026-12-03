@@ -1,0 +1,43 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: "N"
+        - generic [ref=e6]: NexusWST
+      - heading "Iniciar sesión" [level=1] [ref=e7]
+      - paragraph [ref=e8]: Ingresarás con tu cuenta de WeStorage. Si olvidaste tu contraseña, puedes recuperarla en la siguiente pantalla.
+      - button "Ingresar" [active] [ref=e9] [cursor=pointer]
+      - generic [ref=e10]:
+        - paragraph [ref=e11]:
+          - text: Usuarios de prueba en Keycloak (contraseña
+          - code [ref=e12]: [REDACTADO]
+          - text: "):"
+        - list [ref=e13]:
+          - listitem [ref=e14]:
+            - code [ref=e15]: admin@nexus.local
+            - text: · Administrador (permiso Gestionar perfiles)
+          - listitem [ref=e16]:
+            - code [ref=e17]: admin.lectura@nexus.local
+            - text: · Administrador sin Gestionar perfiles (lectura)
+          - listitem [ref=e18]:
+            - code [ref=e19]: jefe@nexus.local
+            - text: · Jefe de Operaciones
+          - listitem [ref=e20]:
+            - code [ref=e21]: empaque@nexus.local
+            - text: · Empaque (permiso Despacho)
+          - listitem [ref=e22]:
+            - code [ref=e23]: analista@nexus.local
+            - text: · Analista
+          - listitem [ref=e24]:
+            - code [ref=e25]: cliente1@nexus.local
+            - text: · Cliente (Empresa Demo Uno)
+          - listitem [ref=e26]:
+            - code [ref=e27]: cliente2@nexus.local
+            - text: · Cliente (Empresa Demo Dos)
+  - button "Open Next.js Dev Tools" [ref=e33] [cursor=pointer]:
+    - img [ref=e34] [cursor=pointer]
+  - alert [ref=e37]
+```

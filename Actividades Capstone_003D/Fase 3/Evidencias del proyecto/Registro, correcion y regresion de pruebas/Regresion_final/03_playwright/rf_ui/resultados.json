@@ -1,0 +1,358 @@
+{
+  "config": {
+    "configFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\qa\\playwright.final.config.ts",
+    "rootDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs-final-rf",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "E:\\uni\\8ºSemestre\\Capstone\\CJ-CAPSTONES2026\\NexsusWST\\test\\evidencias\\regresion_final_2026-12-03\\03_playwright\\rf_ui\\resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/evidencias/regresion_final_2026-12-03/03_playwright/rf_ui/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/uni/8ºSemestre/Capstone/CJ-CAPSTONES2026/NexsusWST/test/qa/specs-final-rf",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "rf-040-direccion.spec.ts",
+      "file": "rf-040-direccion.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "peticiones directas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 332,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "03_pruebas/DEF-PLN-040_peticiones.json {\n \"crear\": [\n  {\n   \"n\": 40,\n   \"status\": 201,\n   \"guardada\": 40,\n   \"fields\": null,\n   \"id\": 589\n  },\n  {\n   \"n\": 200,\n   \"status\": 201,\n   \"guardada\": 200,\n   \"fields\": null,\n   \"id\": 590\n  },\n  {\n   \"n\": 201,\n   \"status\": 422,\n   \"guardada\": null,\n   \"fields\": [\n    {\n     \"field\": \"addressLine\",\n     \"message\": \"máximo 200 caracteres\"\n    }\n   ]\n  },\n  {\n   \"n\": 1005,\n   \"status\": 422,\n   \"guardada\": null,\n   \"fields\": [\n    {\n     \"field\": \"addressLine\",\n     \"message\": \"máximo 200 caracteres\"\n    }\n   ]\n  }\n ],\n \"importar\": {\n  \"status\": 207,\n  \"creadas\": 2,\n  \"errores\": [\n   {\n    \"row\": 3,\n    \"ref\": \"RF040-1796268180757-b\",\n    \"message\": \"filas 3: addressLine: máximo 200 caracteres\"\n   },\n   {\n    \"row\": 4,\n    \"ref\": \"RF040-1796268180757-c\",\n    \"message\": \"filas 4: addressLine: máximo 200 caracteres\"\n   }\n  ]\n },\n \"editar\": [\n  {\n   \"n\": 201,\n   \"status\": 422,\n   \"error\": [\n    {\n     \"field\": \"addressLine\",\n     \"message\": \"máximo 200 caracteres\"\n    }\n   ],\n   \"quedaEn\": 200\n  },\n  {\n   \"n\": 1005,\n   \"status\": 422,\n   \"error\": [\n    {\n     \"field\": \"addressLine\",\n     \"message\": \"máximo 200 caracteres\"\n    }\n   ],\n   \"quedaEn\": 200\n  },\n  {\n   \"n\": 150,\n   \"status\": 200,\n   \"error\": null,\n   \"quedaEn\": 150\n  }\n ],\n \"existentes\": {\n  \"status\": 200,\n  \"total\": 95,\n  \"leidas\": 95\n },\n \"versionInicial\": 1\n}\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T03:23:00.501Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "341cb39d228d73e4db20-d54c915ec9285f6b7b44",
+          "file": "rf-040-direccion.spec.ts",
+          "line": 8,
+          "column": 5
+        },
+        {
+          "title": "interfaz: nueva orden y edición",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4333,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "03_pruebas/DEF-PLN-040_interfaz.json [{\"n\":40,\"escrito\":40,\"error\":null},{\"n\":200,\"escrito\":200,\"error\":null},{\"n\":201,\"escrito\":201,\"error\":\"Máximo 200 caracteres.\"},{\"n\":1005,\"escrito\":1005,\"error\":\"Máximo 200 caracteres.\"}]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T03:23:00.870Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "341cb39d228d73e4db20-ecd67761b2e493ce2f55",
+          "file": "rf-040-direccion.spec.ts",
+          "line": 40,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "rf-ui-regresion.spec.ts",
+      "file": "rf-ui-regresion.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "DEF-PLN-020 · la orden vuelve a «Por empacar» de otro Empaque, en vivo",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 18102,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "registra 1 bulto {\"status\":200}\neventos de la orden (BD) [\"00:23:16|status_change|release_packing|packing|picked|system:worker|Vuelve a la bandeja: la tenía tomada el usuario #170, hoy deshabilitado\",\"00:23:11|packages|register|||user:170 QA RF020 2612030323|1 bulto(s) registrados\",\"00:23:11|status_change|start_packing|picked|packing|user:170 QA RF020 2612030323|\",\"00:22:20|status_change|release_packing|packing|picked|user:2 Jefe de Operaciones Demo|DEF-PLN-020 limpieza de la prueba\"]\ntomas activas de usuarios inactivos (BD) \"0\"\nCliente de otra empresa {\"empresaOrden\":\"900026\",\"detalle\":404,\"bandeja\":403}\nbultos conservados (BD) \"1\"\ntoma simultánea (Empaque y Jefe) [{\"status\":200,\"claimedBy\":3},{\"status\":409,\"mensaje\":\"Otra persona tomó la orden recién.\"}]\nse devuelve a la bandeja (limpieza) {\"status\":200,\"estado\":\"picked\"}\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Expect \"poll toContain\"",
+                      "duration": 3896
+                    }
+                  ],
+                  "startTime": "2026-12-03T03:23:05.998Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ca7d56e4f311b9ba5d3c-0ba8507baef50ac7280e",
+          "file": "rf-ui-regresion.spec.ts",
+          "line": 8,
+          "column": 5
+        },
+        {
+          "title": "DEF-PLN-010 · resultado por fila en la interfaz",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2026,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T03:23:24.133Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ca7d56e4f311b9ba5d3c-7176ff59b9505f6d19e1",
+          "file": "rf-ui-regresion.spec.ts",
+          "line": 30,
+          "column": 5
+        },
+        {
+          "title": "DEF-PLN-060 · cada KPI coincide con su listado (jefe@nexus.local)",
+          "ok": true,
+          "tags": [
+            "nexus.local)"
+          ],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3252,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "03_pruebas/DEF-PLN-060_ui_jefe.json [{\"label\":\"Pendiente\",\"kpi\":6,\"listado\":6},{\"label\":\"En preparación\",\"kpi\":0,\"listado\":0},{\"label\":\"En empaque\",\"kpi\":5,\"listado\":5},{\"label\":\"Lista para retiro\",\"kpi\":9,\"listado\":9},{\"label\":\"Incidencias\",\"kpi\":8,\"listado\":8}]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T03:23:26.184Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ca7d56e4f311b9ba5d3c-a766da93a83add7acd9d",
+          "file": "rf-ui-regresion.spec.ts",
+          "line": 49,
+          "column": 7
+        },
+        {
+          "title": "DEF-PLN-060 · cada KPI coincide con su listado (cliente1@nexus.local)",
+          "ok": true,
+          "tags": [
+            "nexus.local)"
+          ],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3234,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "03_pruebas/DEF-PLN-060_ui_cliente1.json [{\"label\":\"Pendiente\",\"kpi\":1,\"listado\":1},{\"label\":\"En preparación\",\"kpi\":0,\"listado\":0},{\"label\":\"En empaque\",\"kpi\":0,\"listado\":0},{\"label\":\"Lista para retiro\",\"kpi\":0,\"listado\":0},{\"label\":\"Incidencias\",\"kpi\":1,\"listado\":1}]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T03:23:29.462Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ca7d56e4f311b9ba5d3c-eefdeb11ba15e460cd75",
+          "file": "rf-ui-regresion.spec.ts",
+          "line": 49,
+          "column": 7
+        },
+        {
+          "title": "DEF-PLN-040 · estado actual (sin cambios)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2037,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "03_pruebas/DEF-PLN-040_estado_actual.json {\"caracteresEscritos\":1005,\"caracteresAceptadosUI\":1005,\"servidorSinItems\":{\"status\":422,\"body\":{\"error\":\"validation_error\",\"fields\":[{\"field\":\"items\",\"message\":\"agrega al menos un producto\"},{\"field\":\"addressLine\",\"message\":\"máximo 200 caracteres\"}],\"message\":\"Revisa los datos marcados\"}}}\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T03:23:32.721Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ca7d56e4f311b9ba5d3c-72e53cf3040f7f667afd",
+          "file": "rf-ui-regresion.spec.ts",
+          "line": 72,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T03:22:58.916Z",
+    "duration": 36071.447,
+    "expected": 7,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

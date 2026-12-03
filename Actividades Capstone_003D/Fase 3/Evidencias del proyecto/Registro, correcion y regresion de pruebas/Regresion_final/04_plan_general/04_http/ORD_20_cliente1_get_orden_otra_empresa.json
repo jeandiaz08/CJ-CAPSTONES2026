@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-03T03:15:32.721Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/518"
+  },
+  "response": {
+    "status": 404,
+    "body": {
+      "error": "not_found",
+      "message": "No encontrado"
+    }
+  }
+}

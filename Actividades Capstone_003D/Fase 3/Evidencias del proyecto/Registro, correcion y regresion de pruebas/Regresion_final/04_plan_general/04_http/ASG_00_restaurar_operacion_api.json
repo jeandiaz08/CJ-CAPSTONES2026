@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-03T03:30:13.178Z",
+  "request": {
+    "method": "PUT",
+    "path": "/v1/ops-settings/operation",
+    "body": {
+      "operationStart": "06:30",
+      "operationDays": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "priorityOverridesDeadline": false
+    }
+  },
+  "response": {
+    "status": 422,
+    "body": {
+      "error": "invalid",
+      "message": "El inicio de operación debe ser anterior al primer corte (00:20)."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-03T03:15:32.444Z",
+  "request": {
+    "method": "PATCH",
+    "path": "/v1/orders/504",
+    "body": {
+      "destination": {
+        "recipientName": "QA EDI_20",
+        "recipientPhone": "",
+        "recipientEmail": "",
+        "addressLine": "Av. Matta 100",
+        "commune": "Santiago",
+        "regionCode": "RM"
+      },
+      "reason": "QA EDI_20"
+    }
+  },
+  "response": {
+    "status": 409,
+    "body": {
+      "error": "not_editable",
+      "message": "La orden está «Preparada»: ya fue enviada a preparación y no se modifica desde Nexus (Invas no cambia por esto)."
+    }
+  }
+}

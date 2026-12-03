@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ok 1 ..\test\qa\specs-final\08-ing20-sku.spec.ts:5:5 › ING_20 SKU inexistente con datos válidos (2.5s)
+
+  1 passed (4.3s)

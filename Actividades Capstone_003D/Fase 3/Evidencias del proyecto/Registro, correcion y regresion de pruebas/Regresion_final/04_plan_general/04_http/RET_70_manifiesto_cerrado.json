@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-03T03:36:07.734Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/dispatch/manifests/35"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "id": 35,
+      "courier": "blueexpress",
+      "status": "closed",
+      "createdBy": "user:2 Jefe de Operaciones Demo",
+      "createdAt": "2026-12-03T00:36:05.63901-03:00",
+      "closedBy": "user:2 Jefe de Operaciones Demo",
+      "closedAt": "2026-12-03T00:36:07.620487-03:00",
+      "pickerName": "Pedro Conductor QA",
+      "pickerId": "12.345.678-5",
+      "vehiclePlate": "QA12CD",
+      "transportCompany": "Transportes QA",
+      "lines": [
+        {
+          "orderId": 627,
+          "companyId": 900001,
+          "externalRef": "48257769227",
+          "recipientName": "Tomás Contreras",
+          "addressLine": "Av. Pajaritos 2010",
+          "commune": "Maipú",
+          "status": "delivered",
+          "packages": [
+            {
+              "id": 199,
+              "code": "NX-627-2",
+              "scanned": true
+            },
+            {
+              "id": 200,
+              "code": "NX-627-1",
+              "scanned": false
+            }
+          ]
+        },
+        {
+          "orderId": 628,
+          "companyId": 900030,
+          "externalRef": "48257769228",
+          "recipientName": "Javiera Morales",
+          "addressLine": "Vicuña Mackenna 7110",
+          "commune": "La Florida",
+          "status": "delivered",
+          "packages": [
+            {
+              "id": 205,
+              "code": "NX-628-2",
+              "scanned": true
+            },
+            {
+              "id": 206,
+              "code": "NX-628-1",
+              "scanned": true
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "orders": 2,
+        "packages": 4,
+        "scanned": 3,
+        "companies": [
+          {
+            "id": 900001,
+            "name": "Andes Outdoor SpA",
+            "orders": 1,
+            "packages": 2
+          },
+          {
+            "id": 900030,
+            "name": "Casa Bella Ltda (demo)",
+            "orders": 1,
+            "packages": 2
+          }
+        ]
+      }
+    }
+  }
+}

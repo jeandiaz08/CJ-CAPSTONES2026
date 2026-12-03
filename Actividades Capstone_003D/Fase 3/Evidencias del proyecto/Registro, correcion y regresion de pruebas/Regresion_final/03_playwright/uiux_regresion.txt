@@ -1,0 +1,12 @@
+
+Running 7 tests using 1 worker
+
+  ok 1 ..\test\qa\specs-final-uiux\uiux-regresion.spec.ts:49:5 › DEF-PLN-090 menú Excel dentro del viewport (7.3s)
+  ok 2 ..\test\qa\specs-final-uiux\uiux-regresion.spec.ts:101:5 › DEF-PLN-090 otros menús desplegables (4.6s)
+  ok 3 ..\test\qa\specs-final-uiux\uiux-regresion.spec.ts:135:5 › DEF-PLN-100 íconos y acciones (1.1s)
+  ok 4 ..\test\qa\specs-final-uiux\uiux-regresion.spec.ts:172:5 › DEF-PLN-110 menú de perfil responsive (19.9s)
+  ok 5 ..\test\qa\specs-final-uiux\uiux-regresion.spec.ts:240:5 › DEF-PLN-110 inicio y cierre de sesión (5.1s)
+  ok 6 ..\test\qa\specs-final-uiux\uiux-regresion.spec.ts:261:5 › UX_D rueda sobre el panel lateral (44.4s)
+  ok 7 ..\test\qa\specs-final-uiux\uiux-regresion.spec.ts:316:5 › UX_D táctil, panel sin desborde y modal móvil (25.5s)
+
+  7 passed (1.9m)

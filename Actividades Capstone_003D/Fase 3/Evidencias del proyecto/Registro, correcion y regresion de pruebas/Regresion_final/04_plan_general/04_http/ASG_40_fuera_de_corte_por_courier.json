@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-03T03:30:12.001Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders?view=asignacion&situation=fuera_corte&limit=200"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 599,
+          "companyId": 1,
+          "externalRef": "NX-261203-395B7C0E",
+          "channel": "manual",
+          "source": "manual",
+          "courier": "chilexpress",
+          "recipientName": "QA ASG_40 fuera de corte",
+          "addressLine": "Av. Matta 100",
+          "commune": "Santiago",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-03T00:30:01.287593-03:00",
+          "updatedAt": "2026-12-03T00:30:01.493464-03:00"
+        }
+      ],
+      "limit": 200,
+      "offset": 0,
+      "total": 1
+    }
+  }
+}

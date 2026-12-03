@@ -1,0 +1,145 @@
+{
+  "at": "2026-12-03T03:37:58.612Z",
+  "stage": "final",
+  "base": "http://localhost",
+  "data": [
+    {
+      "viewport": "1440x900",
+      "inicio": {
+        "pageY": 900,
+        "pageMax": 3104,
+        "innerTop": 0,
+        "innerMax": 55,
+        "overscrollY": "auto"
+      },
+      "aMedias": {
+        "pageY": 900,
+        "pageMax": 3104,
+        "innerTop": 55,
+        "innerMax": 55,
+        "overscrollY": "auto"
+      },
+      "alFinal": {
+        "pageY": 3104,
+        "pageMax": 3104,
+        "innerTop": 55,
+        "innerMax": 55,
+        "overscrollY": "auto"
+      },
+      "masAllaDelFinal": {
+        "pageY": 3104,
+        "pageMax": 3104,
+        "innerTop": 55,
+        "innerMax": 55,
+        "overscrollY": "auto"
+      },
+      "ruedaArriba": {
+        "pageY": 3104,
+        "pageMax": 3104,
+        "innerTop": 0,
+        "innerMax": 55,
+        "overscrollY": "auto"
+      },
+      "vueltaArriba": {
+        "pageY": 0,
+        "pageMax": 3104,
+        "innerTop": 0,
+        "innerMax": 55,
+        "overscrollY": "auto"
+      },
+      "sinOrdenSeleccionada_pageY": 600
+    },
+    {
+      "viewport": "1366x768",
+      "inicio": {
+        "pageY": 900,
+        "pageMax": 3236,
+        "innerTop": 0,
+        "innerMax": 187,
+        "overscrollY": "auto"
+      },
+      "aMedias": {
+        "pageY": 900,
+        "pageMax": 3236,
+        "innerTop": 100,
+        "innerMax": 187,
+        "overscrollY": "auto"
+      },
+      "alFinal": {
+        "pageY": 2900,
+        "pageMax": 3236,
+        "innerTop": 187,
+        "innerMax": 187,
+        "overscrollY": "auto"
+      },
+      "masAllaDelFinal": {
+        "pageY": 3236,
+        "pageMax": 3236,
+        "innerTop": 187,
+        "innerMax": 187,
+        "overscrollY": "auto"
+      },
+      "ruedaArriba": {
+        "pageY": 3236,
+        "pageMax": 3236,
+        "innerTop": 87,
+        "innerMax": 187,
+        "overscrollY": "auto"
+      },
+      "vueltaArriba": {
+        "pageY": 0,
+        "pageMax": 3236,
+        "innerTop": 0,
+        "innerMax": 187,
+        "overscrollY": "auto"
+      },
+      "sinOrdenSeleccionada_pageY": 600
+    },
+    {
+      "viewport": "1280x720",
+      "inicio": {
+        "pageY": 900,
+        "pageMax": 3284,
+        "innerTop": 0,
+        "innerMax": 235,
+        "overscrollY": "auto"
+      },
+      "aMedias": {
+        "pageY": 900,
+        "pageMax": 3284,
+        "innerTop": 100,
+        "innerMax": 235,
+        "overscrollY": "auto"
+      },
+      "alFinal": {
+        "pageY": 2900,
+        "pageMax": 3284,
+        "innerTop": 235,
+        "innerMax": 235,
+        "overscrollY": "auto"
+      },
+      "masAllaDelFinal": {
+        "pageY": 3284,
+        "pageMax": 3284,
+        "innerTop": 235,
+        "innerMax": 235,
+        "overscrollY": "auto"
+      },
+      "ruedaArriba": {
+        "pageY": 3284,
+        "pageMax": 3284,
+        "innerTop": 135,
+        "innerMax": 235,
+        "overscrollY": "auto"
+      },
+      "vueltaArriba": {
+        "pageY": 0,
+        "pageMax": 3284,
+        "innerTop": 0,
+        "innerMax": 235,
+        "overscrollY": "auto"
+      },
+      "sinOrdenSeleccionada_pageY": 600
+    }
+  ]
+}

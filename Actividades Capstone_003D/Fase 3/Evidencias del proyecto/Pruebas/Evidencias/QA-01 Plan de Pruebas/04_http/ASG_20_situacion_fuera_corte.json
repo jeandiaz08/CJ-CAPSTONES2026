@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-02T02:54:16.194Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders?view=asignacion&situation=fuera_corte&limit=1"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 4712,
+          "companyId": 900044,
+          "externalRef": "48257769207",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "starken",
+          "recipientName": "Tomás Contreras",
+          "recipientPhone": "+56912349207",
+          "recipientEmail": "tomás@correo.cl",
+          "addressLine": "Av. Vitacura 3600",
+          "commune": "Vitacura",
+          "regionCode": "RM",
+          "dispatchType": "express",
+          "warehouse": "principal",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 1,
+          "items": [
+            {
+              "sku": "CB-2002",
+              "quantity": 2
+            },
+            {
+              "sku": "CB-2003",
+              "quantity": 3
+            }
+          ],
+          "createdAt": "2026-11-17T06:37:00-03:00",
+          "updatedAt": "2026-11-17T06:37:00-03:00"
+        }
+      ],
+      "limit": 1,
+      "offset": 0,
+      "total": 1512
+    }
+  }
+}

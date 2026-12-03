@@ -1,0 +1,75 @@
+-- Estado inicial (solo lectura) 2026-12-01T22:57:37-03:00
+  id  | external_ref |        company         |    courier    |    status    | prev_status  |     updated_at      
+------+--------------+------------------------+---------------+--------------+--------------+---------------------
+ 4705 | 48257769200  | Andes Outdoor SpA      | recibelo      | pending      |              | 2026-11-17 16:51:51
+ 4706 | 48257769201  | Casa Bella Ltda (demo) | mercadoenvios | pending      |              | 2026-11-17 16:48:51
+ 4707 | 48257769202  | TecnoPlus SpA (demo)   | blueexpress   | pending      |              | 2026-11-17 16:45:51
+ 4708 | 48257769203  | Andes Outdoor SpA      | mercadoenvios | validating   |              | 2026-11-17 16:37:51
+ 4709 | 48257769204  | Casa Bella Ltda (demo) | chilexpress   | validating   |              | 2026-11-17 16:34:51
+ 4710 | 48257769205  | TecnoPlus SpA (demo)   | recibelo      | validated    |              | 2026-11-17 15:31:51
+ 4711 | 48257769206  | Andes Outdoor SpA      | recibelo      | validated    |              | 2026-11-17 15:28:51
+ 4712 | 48257769207  | Casa Bella Ltda (demo) | starken       | validated    |              | 2026-11-17 06:37:00
+ 4713 | 48257769208  | TecnoPlus SpA (demo)   | blueexpress   | validated    |              | 2026-11-17 06:38:00
+ 4714 | 48257769209  | Andes Outdoor SpA      | blueexpress   | validated    |              | 2026-11-17 11:25:00
+ 4715 | 48257769210  | Casa Bella Ltda (demo) | recibelo      | validated    |              | 2026-11-17 10:25:00
+ 4716 | 48257769211  | TecnoPlus SpA (demo)   | mercadoenvios | validated    |              | 2026-11-17 06:41:00
+ 4717 | 48257769212  | Andes Outdoor SpA      | recibelo      | validated    |              | 2026-11-17 06:42:00
+ 4718 | 48257769213  | Casa Bella Ltda (demo) | mercadoenvios | picked       |              | 2026-11-17 17:16:54
+ 4719 | 48257769214  | TecnoPlus SpA (demo)   | mercadoenvios | picked       |              | 2026-11-17 17:16:54
+ 4720 | 48257769215  | Andes Outdoor SpA      | recibelo      | picked       |              | 2026-11-17 17:16:54
+ 4721 | 48257769216  | Casa Bella Ltda (demo) | recibelo      | picked       |              | 2026-11-17 17:16:54
+ 4722 | 48257769217  | TecnoPlus SpA (demo)   | blueexpress   | picked       |              | 2026-11-17 11:25:51
+ 4723 | 48257769218  | Andes Outdoor SpA      | blueexpress   | picked       |              | 2026-11-17 11:22:51
+ 4724 | 48257769219  | Casa Bella Ltda (demo) | mercadoenvios | picked       |              | 2026-11-17 11:19:51
+ 4725 | 48257769220  | TecnoPlus SpA (demo)   | mercadoenvios | picked       |              | 2026-11-17 11:16:51
+ 4726 | 48257769221  | Andes Outdoor SpA      | recibelo      | packing      |              | 2026-11-17 10:43:51
+ 4727 | 48257769222  | Casa Bella Ltda (demo) | recibelo      | packing      |              | 2026-11-17 10:40:51
+ 4728 | 48257769223  | TecnoPlus SpA (demo)   | mercadoenvios | packing      |              | 2026-11-17 10:37:51
+ 4729 | 48257769224  | Andes Outdoor SpA      | mercadoenvios | packing      |              | 2026-11-17 10:34:51
+ 4730 | 48257769225  | Casa Bella Ltda (demo) | mercadoenvios | ready_pickup |              | 2026-11-17 09:01:51
+ 4731 | 48257769226  | TecnoPlus SpA (demo)   | mercadoenvios | ready_pickup |              | 2026-11-24 21:46:43
+ 4732 | 48257769227  | Andes Outdoor SpA      | blueexpress   | ready_pickup |              | 2026-11-17 08:55:51
+ 4733 | 48257769228  | Casa Bella Ltda (demo) | blueexpress   | ready_pickup |              | 2026-11-24 21:46:43
+ 4734 | 48257769229  | TecnoPlus SpA (demo)   | recibelo      | ready_pickup |              | 2026-11-17 08:49:51
+ 4735 | 48257769230  | Andes Outdoor SpA      | mercadoenvios | handed_over  |              | 2026-11-16 14:46:51
+ 4736 | 48257769231  | Casa Bella Ltda (demo) | mercadoenvios | handed_over  |              | 2026-11-16 14:43:51
+ 4737 | 48257769232  | TecnoPlus SpA (demo)   | mercadoenvios | incident     | ready_pickup | 2026-11-17 09:40:51
+ 4738 | 48257769233  | Andes Outdoor SpA      | recibelo      | incident     | packing      | 2026-11-17 09:37:51
+ 4739 | 48257769234  | Casa Bella Ltda (demo) | blueexpress   | incident     | pending      | 2026-11-17 09:34:51
+ 4740 | 48257769235  | TecnoPlus SpA (demo)   | starken       | incident     | validated    | 2026-11-17 09:31:51
+ 4741 | 48257769236  | Andes Outdoor SpA      | chilexpress   | incident     | picking      | 2026-11-17 09:28:51
+ 4742 | 48257769237  | Casa Bella Ltda (demo) | mercadoenvios | voided       | validating   | 2026-11-17 12:05:51
+ 4743 | 48257769238  | TecnoPlus SpA (demo)   | blueexpress   | voided       | validating   | 2026-11-17 12:02:51
+ 4744 | 48257769239  | Andes Outdoor SpA      | recibelo      | voided       | validating   | 2026-11-17 11:59:51
+ 4745 | 48257769240  | Casa Bella Ltda (demo) | recibelo      | cancelled    | pending      | 2026-11-17 00:16:51
+ 4746 | 48257769241  | TecnoPlus SpA (demo)   | mercadoenvios | cancelled    | pending      | 2026-11-17 00:13:51
+ 4747 | 48257769242  | Andes Outdoor SpA      | mercadoenvios | handed_over  |              | 2025-09-17 17:16:51
+ 4748 | 48257769243  | Casa Bella Ltda (demo) | blueexpress   | voided       | validating   | 2025-10-17 17:16:51
+ 4749 | 48257769244  | TecnoPlus SpA (demo)   | starken       | incident     | pending      | 2025-08-17 17:16:51
+ 4750 | 48257769245  | Andes Outdoor SpA      | mercadoenvios | handed_over  |              | 2026-09-17 17:16:51
+(46 rows)
+
+    status    | count 
+--------------+-------
+ validated    |  1509
+ voided       |   104
+ picked       |     9
+ incident     |     8
+ handed_over  |     7
+ ready_pickup |     7
+ pending      |     6
+ packing      |     5
+ validating   |     4
+ cancelled    |     2
+(10 rows)
+
+   id   |          name          | active 
+--------+------------------------+--------
+      1 | Empresa Demo Uno SpA   | t
+      2 | Empresa Demo Dos Ltda  | t
+ 900001 | Andes Outdoor SpA      | t
+ 900044 | Casa Bella Ltda (demo) | t
+ 900045 | TecnoPlus SpA (demo)   | t
+ 900046 | Montaña Sur SpA (demo) | f
+(6 rows)
+

@@ -1,0 +1,5601 @@
+{
+  "at": "2026-12-03T03:04:41.598Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/activity?section=orders&kind=system&limit=200"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "items": [
+        {
+          "id": "oe-1367",
+          "occurredAt": "2026-12-03T11:27:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "255",
+            "label": "48257769209"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1366",
+          "occurredAt": "2026-12-03T11:26:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "255",
+            "label": "48257769209"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1365",
+          "occurredAt": "2026-12-03T11:25:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "255",
+            "label": "48257769209"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1370",
+          "occurredAt": "2026-12-03T10:27:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "256",
+            "label": "48257769210"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "lo espejo",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1369",
+          "occurredAt": "2026-12-03T10:26:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "256",
+            "label": "48257769210"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1368",
+          "occurredAt": "2026-12-03T10:25:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "256",
+            "label": "48257769210"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "recibelo",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1376",
+          "occurredAt": "2026-12-03T08:06:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "258",
+            "label": "48257769212"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1373",
+          "occurredAt": "2026-12-03T08:03:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "257",
+            "label": "48257769211"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1364",
+          "occurredAt": "2026-12-03T08:03:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "no_wave",
+          "actionLabel": "Regla sin ola disponible",
+          "entity": {
+            "type": "order",
+            "id": "254",
+            "label": "48257769208"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "reason": "Ninguna regla de ola coincide",
+          "details": {
+            "courier": "blueexpress",
+            "packages": 0
+          },
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1360",
+          "occurredAt": "2026-12-03T08:00:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "no_wave",
+          "actionLabel": "Regla sin ola disponible",
+          "entity": {
+            "type": "order",
+            "id": "253",
+            "label": "48257769207"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "reason": "Ninguna regla de ola coincide",
+          "details": {
+            "courier": "starken",
+            "packages": 0
+          },
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1363",
+          "occurredAt": "2026-12-03T07:35:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "254",
+            "label": "48257769208"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1359",
+          "occurredAt": "2026-12-03T07:32:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "253",
+            "label": "48257769207"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1375",
+          "occurredAt": "2026-12-03T07:24:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "258",
+            "label": "48257769212"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1372",
+          "occurredAt": "2026-12-03T07:22:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "257",
+            "label": "48257769211"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1362",
+          "occurredAt": "2026-12-03T07:06:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "254",
+            "label": "48257769208"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1358",
+          "occurredAt": "2026-12-03T07:04:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "253",
+            "label": "48257769207"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1374",
+          "occurredAt": "2026-12-03T06:42:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "258",
+            "label": "48257769212"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1371",
+          "occurredAt": "2026-12-03T06:41:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "257",
+            "label": "48257769211"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1361",
+          "occurredAt": "2026-12-03T06:38:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "254",
+            "label": "48257769208"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1357",
+          "occurredAt": "2026-12-03T06:37:00-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "253",
+            "label": "48257769207"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1674",
+          "occurredAt": "2026-12-03T00:04:25.787651-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "259",
+            "label": "48257769213"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "reason": "Invas confirmó la preparación",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "picking",
+            "packages": 0,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1673",
+          "occurredAt": "2026-12-03T00:04:25.779323-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "260",
+            "label": "48257769214"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "reason": "Invas confirmó la preparación",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "picking",
+            "packages": 0,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1672",
+          "occurredAt": "2026-12-03T00:04:25.772836-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "261",
+            "label": "48257769215"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "lo espejo",
+          "reason": "Invas confirmó la preparación",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "picking",
+            "packages": 0,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1671",
+          "occurredAt": "2026-12-03T00:04:25.766079-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "262",
+            "label": "48257769216"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "reason": "Invas confirmó la preparación",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "picking",
+            "packages": 0,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "ua-8",
+          "occurredAt": "2026-12-03T00:02:12.348609-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "users",
+          "action": "linked",
+          "actionLabel": "Vinculado con Keycloak",
+          "entity": {
+            "type": "user",
+            "id": "6",
+            "label": "Cliente Demo Dos"
+          },
+          "companyId": 2,
+          "companyName": "Empresa Demo Dos Ltda",
+          "details": {
+            "targetRole": "cliente"
+          },
+          "detailLines": []
+        },
+        {
+          "id": "ua-7",
+          "occurredAt": "2026-12-03T00:02:11.934962-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "users",
+          "action": "linked",
+          "actionLabel": "Vinculado con Keycloak",
+          "entity": {
+            "type": "user",
+            "id": "5",
+            "label": "Cliente Demo Uno"
+          },
+          "companyId": 1,
+          "companyName": "Empresa Demo Uno SpA",
+          "details": {
+            "targetRole": "cliente"
+          },
+          "detailLines": []
+        },
+        {
+          "id": "ua-6",
+          "occurredAt": "2026-12-03T00:02:11.467707-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "users",
+          "action": "linked",
+          "actionLabel": "Vinculado con Keycloak",
+          "entity": {
+            "type": "user",
+            "id": "4",
+            "label": "Analista Demo"
+          },
+          "details": {
+            "targetRole": "analista"
+          },
+          "detailLines": []
+        },
+        {
+          "id": "ua-5",
+          "occurredAt": "2026-12-03T00:02:10.345221-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "users",
+          "action": "linked",
+          "actionLabel": "Vinculado con Keycloak",
+          "entity": {
+            "type": "user",
+            "id": "7",
+            "label": "Admin Lectura Demo"
+          },
+          "details": {
+            "targetRole": "admin"
+          },
+          "detailLines": []
+        },
+        {
+          "id": "ua-4",
+          "occurredAt": "2026-12-02T23:53:25.791575-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "users",
+          "action": "linked",
+          "actionLabel": "Vinculado con Keycloak",
+          "entity": {
+            "type": "user",
+            "id": "3",
+            "label": "Empaque Demo"
+          },
+          "details": {
+            "targetRole": "empaque"
+          },
+          "detailLines": []
+        },
+        {
+          "id": "ua-3",
+          "occurredAt": "2026-12-02T23:50:34.260479-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "users",
+          "action": "linked",
+          "actionLabel": "Vinculado con Keycloak",
+          "entity": {
+            "type": "user",
+            "id": "2",
+            "label": "Jefe de Operaciones Demo"
+          },
+          "details": {
+            "targetRole": "jefe_operaciones"
+          },
+          "detailLines": []
+        },
+        {
+          "id": "ua-2",
+          "occurredAt": "2026-12-02T23:48:51.860094-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "users",
+          "action": "linked",
+          "actionLabel": "Vinculado con Keycloak",
+          "entity": {
+            "type": "user",
+            "id": "1",
+            "label": "Admin Demo"
+          },
+          "details": {
+            "targetRole": "admin"
+          },
+          "detailLines": []
+        },
+        {
+          "id": "oe-1668",
+          "occurredAt": "2026-12-02T23:44:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "306",
+            "label": "20001"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1346",
+          "occurredAt": "2026-12-02T23:44:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "249",
+            "label": "48257769203"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1348",
+          "occurredAt": "2026-12-02T23:43:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "250",
+            "label": "48257769204"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "chilexpress",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "ChileExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1342",
+          "occurredAt": "2026-12-02T23:39:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "246",
+            "label": "48257769200"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "recibelo",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1588",
+          "occurredAt": "2026-12-02T23:36:51.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "293",
+            "label": "30002"
+          },
+          "companyId": 1,
+          "companyName": "Empresa Demo Uno SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1343",
+          "occurredAt": "2026-12-02T23:36:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "247",
+            "label": "48257769201"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1666",
+          "occurredAt": "2026-12-02T23:34:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "304",
+            "label": "20003"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1589",
+          "occurredAt": "2026-12-02T23:34:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "294",
+            "label": "30001"
+          },
+          "companyId": 1,
+          "companyName": "Empresa Demo Uno SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1344",
+          "occurredAt": "2026-12-02T23:33:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "248",
+            "label": "48257769202"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1667",
+          "occurredAt": "2026-12-02T23:29:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "305",
+            "label": "20002"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1345",
+          "occurredAt": "2026-12-02T23:25:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "249",
+            "label": "48257769203"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1347",
+          "occurredAt": "2026-12-02T23:22:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "250",
+            "label": "48257769204"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "chilexpress",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "ChileExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1587",
+          "occurredAt": "2026-12-02T23:19:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "293",
+            "label": "30002"
+          },
+          "companyId": 1,
+          "companyName": "Empresa Demo Uno SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1664",
+          "occurredAt": "2026-12-02T23:17:41.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "303",
+            "label": "20004"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1661",
+          "occurredAt": "2026-12-02T23:16:01.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "302",
+            "label": "20005"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "picking",
+            "packages": 0,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1665",
+          "occurredAt": "2026-12-02T23:14:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "304",
+            "label": "20003"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1655",
+          "occurredAt": "2026-12-02T23:13:31.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "301",
+            "label": "20006"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "picking",
+            "packages": 0,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1351",
+          "occurredAt": "2026-12-02T23:11:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "251",
+            "label": "48257769205"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "lo espejo",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1355",
+          "occurredAt": "2026-12-02T23:10:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "252",
+            "label": "48257769206"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1381",
+          "occurredAt": "2026-12-02T23:08:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "259",
+            "label": "48257769213"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1391",
+          "occurredAt": "2026-12-02T23:07:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "261",
+            "label": "48257769215"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1386",
+          "occurredAt": "2026-12-02T23:07:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "260",
+            "label": "48257769214"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1396",
+          "occurredAt": "2026-12-02T23:06:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "262",
+            "label": "48257769216"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1408",
+          "occurredAt": "2026-12-02T23:05:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "264",
+            "label": "48257769218"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "picking",
+            "packages": 0,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1402",
+          "occurredAt": "2026-12-02T23:05:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "263",
+            "label": "48257769217"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "picking",
+            "packages": 0,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1420",
+          "occurredAt": "2026-12-02T23:04:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "266",
+            "label": "48257769220"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "picking",
+            "packages": 0,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1414",
+          "occurredAt": "2026-12-02T23:04:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "265",
+            "label": "48257769219"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "picking",
+            "packages": 0,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1619",
+          "occurredAt": "2026-12-02T22:50:36.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "297",
+            "label": "20010"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "picking",
+            "packages": 1,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1350",
+          "occurredAt": "2026-12-02T22:45:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "251",
+            "label": "48257769205"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1354",
+          "occurredAt": "2026-12-02T22:43:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "252",
+            "label": "48257769206"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1663",
+          "occurredAt": "2026-12-02T22:41:01.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "303",
+            "label": "20004"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1660",
+          "occurredAt": "2026-12-02T22:37:41.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "302",
+            "label": "20005"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1654",
+          "occurredAt": "2026-12-02T22:32:41.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "301",
+            "label": "20006"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1618",
+          "occurredAt": "2026-12-02T22:29:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "297",
+            "label": "20010"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validated",
+            "packages": 1,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1556",
+          "occurredAt": "2026-12-02T22:20:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "void",
+          "actionLabel": "Anulada (sin stock)",
+          "entity": {
+            "type": "order",
+            "id": "283",
+            "label": "48257769237"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "reason": "Sin stock: AO-1003 (falta 1)",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "voided"
+          },
+          "statusChange": "En validación → Anulada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1559",
+          "occurredAt": "2026-12-02T22:19:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "void",
+          "actionLabel": "Anulada (sin stock)",
+          "entity": {
+            "type": "order",
+            "id": "284",
+            "label": "48257769238"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "reason": "Sin stock: CB-2002 (faltan 2)",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "voided"
+          },
+          "statusChange": "En validación → Anulada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1349",
+          "occurredAt": "2026-12-02T22:19:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "251",
+            "label": "48257769205"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "recibelo",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1562",
+          "occurredAt": "2026-12-02T22:18:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "void",
+          "actionLabel": "Anulada (sin stock)",
+          "entity": {
+            "type": "order",
+            "id": "285",
+            "label": "48257769239"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Sin stock: TP-3004 (falta 1)",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "voided"
+          },
+          "statusChange": "En validación → Anulada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1353",
+          "occurredAt": "2026-12-02T22:16:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "252",
+            "label": "48257769206"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1426",
+          "occurredAt": "2026-12-02T22:11:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "267",
+            "label": "48257769221"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "picking",
+            "packages": 0,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1440",
+          "occurredAt": "2026-12-02T22:10:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "269",
+            "label": "48257769223"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "picking",
+            "packages": 1,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1433",
+          "occurredAt": "2026-12-02T22:10:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "268",
+            "label": "48257769222"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "picking",
+            "packages": 0,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1447",
+          "occurredAt": "2026-12-02T22:09:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "270",
+            "label": "48257769224"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "picking",
+            "packages": 1,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1547",
+          "occurredAt": "2026-12-02T22:07:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "incident",
+          "actionLabel": "Pasó a Incidencia",
+          "entity": {
+            "type": "order",
+            "id": "281",
+            "label": "48257769235"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "lo espejo",
+          "reason": "Invas no respondió tras 5 intentos",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "incident"
+          },
+          "statusChange": "Validada → Incidencia",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1401",
+          "occurredAt": "2026-12-02T22:07:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "263",
+            "label": "48257769217"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1407",
+          "occurredAt": "2026-12-02T22:06:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "264",
+            "label": "48257769218"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1647",
+          "occurredAt": "2026-12-02T22:05:36.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "300",
+            "label": "20007"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "picking",
+            "packages": 1,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1413",
+          "occurredAt": "2026-12-02T22:05:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "265",
+            "label": "48257769219"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1662",
+          "occurredAt": "2026-12-02T22:04:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "303",
+            "label": "20004"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1419",
+          "occurredAt": "2026-12-02T22:04:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "266",
+            "label": "48257769220"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1616",
+          "occurredAt": "2026-12-02T21:46:51.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "297",
+            "label": "20010"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validating",
+            "packages": 1,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1646",
+          "occurredAt": "2026-12-02T21:29:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "300",
+            "label": "20007"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validated",
+            "packages": 1,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1552",
+          "occurredAt": "2026-12-02T21:28:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "282",
+            "label": "48257769236"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "chilexpress",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "ChileExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1615",
+          "occurredAt": "2026-12-02T21:25:36.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "297",
+            "label": "20010"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "pending",
+            "packages": 1,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1658",
+          "occurredAt": "2026-12-02T21:21:01.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "302",
+            "label": "20005"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1379",
+          "occurredAt": "2026-12-02T21:16:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "259",
+            "label": "48257769213"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1425",
+          "occurredAt": "2026-12-02T21:15:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "267",
+            "label": "48257769221"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1432",
+          "occurredAt": "2026-12-02T21:14:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "268",
+            "label": "48257769222"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validated",
+            "packages": 0,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1384",
+          "occurredAt": "2026-12-02T21:14:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "260",
+            "label": "48257769214"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1439",
+          "occurredAt": "2026-12-02T21:13:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "269",
+            "label": "48257769223"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validated",
+            "packages": 1,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1389",
+          "occurredAt": "2026-12-02T21:13:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "261",
+            "label": "48257769215"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "lo espejo",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1539",
+          "occurredAt": "2026-12-02T21:11:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "279",
+            "label": "48257769233"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "picking",
+            "packages": 1,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1446",
+          "occurredAt": "2026-12-02T21:11:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "270",
+            "label": "48257769224"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validated",
+            "packages": 1,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1394",
+          "occurredAt": "2026-12-02T21:11:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "262",
+            "label": "48257769216"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1652",
+          "occurredAt": "2026-12-02T21:11:01.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "301",
+            "label": "20006"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1614",
+          "occurredAt": "2026-12-02T21:04:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "297",
+            "label": "20010"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "packages": 1,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1637",
+          "occurredAt": "2026-12-02T20:59:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "299",
+            "label": "20008"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "picking",
+            "labelCode": "ST-20008",
+            "packages": 1,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1627",
+          "occurredAt": "2026-12-02T20:49:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "298",
+            "label": "20009"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "picking",
+            "labelCode": "ST-20009",
+            "packages": 2,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1657",
+          "occurredAt": "2026-12-02T20:42:41.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "302",
+            "label": "20005"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1555",
+          "occurredAt": "2026-12-02T20:36:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "283",
+            "label": "48257769237"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1558",
+          "occurredAt": "2026-12-02T20:34:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "284",
+            "label": "48257769238"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1561",
+          "occurredAt": "2026-12-02T20:32:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "285",
+            "label": "48257769239"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1651",
+          "occurredAt": "2026-12-02T20:30:11.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "301",
+            "label": "20006"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1636",
+          "occurredAt": "2026-12-02T20:24:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "299",
+            "label": "20008"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validated",
+            "labelCode": "ST-20008",
+            "packages": 1,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1378",
+          "occurredAt": "2026-12-02T20:20:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "259",
+            "label": "48257769213"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1383",
+          "occurredAt": "2026-12-02T20:18:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "260",
+            "label": "48257769214"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1644",
+          "occurredAt": "2026-12-02T20:16:51.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "300",
+            "label": "20007"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validating",
+            "packages": 1,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1388",
+          "occurredAt": "2026-12-02T20:16:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "261",
+            "label": "48257769215"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1538",
+          "occurredAt": "2026-12-02T20:14:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "279",
+            "label": "48257769233"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validated",
+            "packages": 1,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1393",
+          "occurredAt": "2026-12-02T20:13:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "262",
+            "label": "48257769216"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1626",
+          "occurredAt": "2026-12-02T20:12:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "298",
+            "label": "20009"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validated",
+            "labelCode": "ST-20009",
+            "packages": 2,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1546",
+          "occurredAt": "2026-12-02T20:11:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "281",
+            "label": "48257769235"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "lo espejo",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1399",
+          "occurredAt": "2026-12-02T20:10:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "263",
+            "label": "48257769217"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1405",
+          "occurredAt": "2026-12-02T20:08:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "264",
+            "label": "48257769218"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1411",
+          "occurredAt": "2026-12-02T20:06:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "265",
+            "label": "48257769219"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1656",
+          "occurredAt": "2026-12-02T20:04:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "302",
+            "label": "20005"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1417",
+          "occurredAt": "2026-12-02T20:04:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "266",
+            "label": "48257769220"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "lo espejo",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1454",
+          "occurredAt": "2026-12-02T19:56:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "271",
+            "label": "48257769225"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "picking",
+            "labelCode": "OW257769225",
+            "packages": 1,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1528",
+          "occurredAt": "2026-12-02T19:55:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "278",
+            "label": "48257769232"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "picking",
+            "labelCode": "OW257769232",
+            "packages": 1,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1464",
+          "occurredAt": "2026-12-02T19:55:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "272",
+            "label": "48257769226"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "picking",
+            "labelCode": "OW257769226",
+            "packages": 1,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1474",
+          "occurredAt": "2026-12-02T19:53:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "273",
+            "label": "48257769227"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "picking",
+            "labelCode": "OW257769227",
+            "packages": 2,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1484",
+          "occurredAt": "2026-12-02T19:52:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "274",
+            "label": "48257769228"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "picking",
+            "labelCode": "OW257769228",
+            "packages": 2,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1494",
+          "occurredAt": "2026-12-02T19:50:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "275",
+            "label": "48257769229"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "picking",
+            "labelCode": "OW257769229",
+            "packages": 1,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1650",
+          "occurredAt": "2026-12-02T19:49:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "301",
+            "label": "20006"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1643",
+          "occurredAt": "2026-12-02T19:40:36.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "300",
+            "label": "20007"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "pending",
+            "packages": 1,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1377",
+          "occurredAt": "2026-12-02T19:25:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "259",
+            "label": "48257769213"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1423",
+          "occurredAt": "2026-12-02T19:23:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "267",
+            "label": "48257769221"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1382",
+          "occurredAt": "2026-12-02T19:22:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "260",
+            "label": "48257769214"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1430",
+          "occurredAt": "2026-12-02T19:21:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "268",
+            "label": "48257769222"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1437",
+          "occurredAt": "2026-12-02T19:19:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "269",
+            "label": "48257769223"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validating",
+            "packages": 1,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1387",
+          "occurredAt": "2026-12-02T19:19:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "261",
+            "label": "48257769215"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "recibelo",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1444",
+          "occurredAt": "2026-12-02T19:16:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "270",
+            "label": "48257769224"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validating",
+            "packages": 1,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1392",
+          "occurredAt": "2026-12-02T19:16:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "262",
+            "label": "48257769216"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1634",
+          "occurredAt": "2026-12-02T19:14:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "299",
+            "label": "20008"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validating",
+            "labelCode": "ST-20008",
+            "packages": 1,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1527",
+          "occurredAt": "2026-12-02T19:13:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "278",
+            "label": "48257769232"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validated",
+            "labelCode": "OW257769232",
+            "packages": 1,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1398",
+          "occurredAt": "2026-12-02T19:11:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "263",
+            "label": "48257769217"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1404",
+          "occurredAt": "2026-12-02T19:09:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "264",
+            "label": "48257769218"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1453",
+          "occurredAt": "2026-12-02T19:07:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "271",
+            "label": "48257769225"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validated",
+            "labelCode": "OW257769225",
+            "packages": 1,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1410",
+          "occurredAt": "2026-12-02T19:06:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "265",
+            "label": "48257769219"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1463",
+          "occurredAt": "2026-12-02T19:05:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "272",
+            "label": "48257769226"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validated",
+            "labelCode": "OW257769226",
+            "packages": 1,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1642",
+          "occurredAt": "2026-12-02T19:04:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "300",
+            "label": "20007"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "packages": 1,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1416",
+          "occurredAt": "2026-12-02T19:04:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "266",
+            "label": "48257769220"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1473",
+          "occurredAt": "2026-12-02T19:03:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "273",
+            "label": "48257769227"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validated",
+            "labelCode": "OW257769227",
+            "packages": 2,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1483",
+          "occurredAt": "2026-12-02T19:01:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "274",
+            "label": "48257769228"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validated",
+            "labelCode": "OW257769228",
+            "packages": 2,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1493",
+          "occurredAt": "2026-12-02T18:59:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "275",
+            "label": "48257769229"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validated",
+            "labelCode": "OW257769229",
+            "packages": 1,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1624",
+          "occurredAt": "2026-12-02T18:58:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "298",
+            "label": "20009"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "validating",
+            "labelCode": "ST-20009",
+            "packages": 2,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1554",
+          "occurredAt": "2026-12-02T18:53:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "283",
+            "label": "48257769237"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1550",
+          "occurredAt": "2026-12-02T18:52:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "282",
+            "label": "48257769236"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "chilexpress",
+            "fromStatus": "validating",
+            "packages": 0,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "ChileExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1557",
+          "occurredAt": "2026-12-02T18:50:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "284",
+            "label": "48257769238"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1560",
+          "occurredAt": "2026-12-02T18:47:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "285",
+            "label": "48257769239"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1633",
+          "occurredAt": "2026-12-02T18:39:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "299",
+            "label": "20008"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "pending",
+            "labelCode": "ST-20008",
+            "packages": 1,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1422",
+          "occurredAt": "2026-12-02T18:27:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "267",
+            "label": "48257769221"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1429",
+          "occurredAt": "2026-12-02T18:24:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "268",
+            "label": "48257769222"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1436",
+          "occurredAt": "2026-12-02T18:22:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "269",
+            "label": "48257769223"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "pending",
+            "packages": 1,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1623",
+          "occurredAt": "2026-12-02T18:21:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "298",
+            "label": "20009"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "pending",
+            "labelCode": "ST-20009",
+            "packages": 2,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1536",
+          "occurredAt": "2026-12-02T18:19:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "279",
+            "label": "48257769233"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validating",
+            "packages": 1,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1443",
+          "occurredAt": "2026-12-02T18:19:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "270",
+            "label": "48257769224"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "pending",
+            "packages": 1,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1545",
+          "occurredAt": "2026-12-02T18:15:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "281",
+            "label": "48257769235"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "starken",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1397",
+          "occurredAt": "2026-12-02T18:13:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "263",
+            "label": "48257769217"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1403",
+          "occurredAt": "2026-12-02T18:10:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "264",
+            "label": "48257769218"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1409",
+          "occurredAt": "2026-12-02T18:07:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "265",
+            "label": "48257769219"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1632",
+          "occurredAt": "2026-12-02T18:04:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "299",
+            "label": "20008"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "labelCode": "ST-20008",
+            "packages": 1,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1415",
+          "occurredAt": "2026-12-02T18:04:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "266",
+            "label": "48257769220"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1525",
+          "occurredAt": "2026-12-02T17:50:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "278",
+            "label": "48257769232"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validating",
+            "labelCode": "OW257769232",
+            "packages": 1,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1622",
+          "occurredAt": "2026-12-02T17:44:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "298",
+            "label": "20009"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "starken",
+            "labelCode": "ST-20009",
+            "packages": 2,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1549",
+          "occurredAt": "2026-12-02T17:34:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "282",
+            "label": "48257769236"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "chilexpress",
+            "fromStatus": "pending",
+            "packages": 0,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "ChileExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1421",
+          "occurredAt": "2026-12-02T17:31:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "267",
+            "label": "48257769221"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1451",
+          "occurredAt": "2026-12-02T17:28:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "271",
+            "label": "48257769225"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "lo espejo",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validating",
+            "labelCode": "OW257769225",
+            "packages": 1,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1428",
+          "occurredAt": "2026-12-02T17:28:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "268",
+            "label": "48257769222"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1461",
+          "occurredAt": "2026-12-02T17:25:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "272",
+            "label": "48257769226"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validating",
+            "labelCode": "OW257769226",
+            "packages": 1,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1435",
+          "occurredAt": "2026-12-02T17:25:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "269",
+            "label": "48257769223"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 1,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1471",
+          "occurredAt": "2026-12-02T17:23:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "273",
+            "label": "48257769227"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validating",
+            "labelCode": "OW257769227",
+            "packages": 2,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1535",
+          "occurredAt": "2026-12-02T17:22:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "279",
+            "label": "48257769233"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "pending",
+            "packages": 1,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1442",
+          "occurredAt": "2026-12-02T17:22:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "270",
+            "label": "48257769224"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 1,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1481",
+          "occurredAt": "2026-12-02T17:20:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "274",
+            "label": "48257769228"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "validating",
+            "labelCode": "OW257769228",
+            "packages": 2,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1491",
+          "occurredAt": "2026-12-02T17:18:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "275",
+            "label": "48257769229"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "validating",
+            "labelCode": "OW257769229",
+            "packages": 1,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1524",
+          "occurredAt": "2026-12-02T17:09:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "278",
+            "label": "48257769232"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "pending",
+            "labelCode": "OW257769232",
+            "packages": 1,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1450",
+          "occurredAt": "2026-12-02T16:38:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "271",
+            "label": "48257769225"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "pending",
+            "labelCode": "OW257769225",
+            "packages": 1,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1460",
+          "occurredAt": "2026-12-02T16:35:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "272",
+            "label": "48257769226"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "pending",
+            "labelCode": "OW257769226",
+            "packages": 1,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1470",
+          "occurredAt": "2026-12-02T16:33:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "273",
+            "label": "48257769227"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "pending",
+            "labelCode": "OW257769227",
+            "packages": 2,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1480",
+          "occurredAt": "2026-12-02T16:30:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "274",
+            "label": "48257769228"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "fromStatus": "pending",
+            "labelCode": "OW257769228",
+            "packages": 2,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1523",
+          "occurredAt": "2026-12-02T16:28:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "278",
+            "label": "48257769232"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "labelCode": "OW257769232",
+            "packages": 1,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1490",
+          "occurredAt": "2026-12-02T16:27:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "start_validation",
+          "actionLabel": "Validación iniciada",
+          "entity": {
+            "type": "order",
+            "id": "275",
+            "label": "48257769229"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "fromStatus": "pending",
+            "labelCode": "OW257769229",
+            "packages": 1,
+            "toStatus": "validating"
+          },
+          "statusChange": "Pendiente → En validación",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1534",
+          "occurredAt": "2026-12-02T16:25:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "279",
+            "label": "48257769233"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "packages": 1,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1542",
+          "occurredAt": "2026-12-02T16:22:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "280",
+            "label": "48257769234"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1544",
+          "occurredAt": "2026-12-02T16:19:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "281",
+            "label": "48257769235"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "starken",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Starken",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1548",
+          "occurredAt": "2026-12-02T16:16:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "282",
+            "label": "48257769236"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "chilexpress",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "ChileExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1449",
+          "occurredAt": "2026-12-02T15:49:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "271",
+            "label": "48257769225"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "mercadoenvios",
+            "labelCode": "OW257769225",
+            "packages": 1,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1459",
+          "occurredAt": "2026-12-02T15:46:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "272",
+            "label": "48257769226"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "labelCode": "OW257769226",
+            "packages": 1,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1469",
+          "occurredAt": "2026-12-02T15:43:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "273",
+            "label": "48257769227"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "labelCode": "OW257769227",
+            "packages": 2,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1479",
+          "occurredAt": "2026-12-02T15:40:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "274",
+            "label": "48257769228"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "blueexpress",
+            "labelCode": "OW257769228",
+            "packages": 2,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "BlueExpress",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1489",
+          "occurredAt": "2026-12-02T15:37:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "275",
+            "label": "48257769229"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "recibelo",
+            "labelCode": "OW257769229",
+            "packages": 1,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1504",
+          "occurredAt": "2026-12-02T08:36:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "276",
+            "label": "48257769230"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "picking",
+            "labelCode": "OW257769230",
+            "packages": 1,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1516",
+          "occurredAt": "2026-12-02T08:34:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "pick_confirmed",
+          "actionLabel": "Preparación confirmada",
+          "entity": {
+            "type": "order",
+            "id": "277",
+            "label": "48257769231"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "picking",
+            "labelCode": "OW257769231",
+            "packages": 1,
+            "toStatus": "picked"
+          },
+          "statusChange": "En preparación → Preparada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1563",
+          "occurredAt": "2026-12-02T07:04:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "286",
+            "label": "48257769240"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "recibelo",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Recíbelo",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1565",
+          "occurredAt": "2026-12-02T07:01:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "create",
+          "actionLabel": "Orden creada",
+          "entity": {
+            "type": "order",
+            "id": "287",
+            "label": "48257769241"
+          },
+          "companyId": 900015,
+          "companyName": "TecnoPlus SpA (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "packages": 0,
+            "toStatus": "pending"
+          },
+          "statusChange": "Pendiente",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1503",
+          "occurredAt": "2026-12-02T06:24:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "276",
+            "label": "48257769230"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "lo espejo",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validated",
+            "labelCode": "OW257769230",
+            "packages": 1,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1515",
+          "occurredAt": "2026-12-02T06:22:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "wave_confirmed",
+          "actionLabel": "Ola confirmada por Invas",
+          "entity": {
+            "type": "order",
+            "id": "277",
+            "label": "48257769231"
+          },
+          "companyId": 900014,
+          "companyName": "Casa Bella Ltda (demo)",
+          "warehouse": "principal",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validated",
+            "labelCode": "OW257769231",
+            "packages": 1,
+            "toStatus": "picking"
+          },
+          "statusChange": "Validada → En preparación",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        },
+        {
+          "id": "oe-1501",
+          "occurredAt": "2026-12-02T01:59:21.774761-03:00",
+          "actor": {
+            "name": "Sistema",
+            "kind": "system"
+          },
+          "module": "orders",
+          "action": "validate",
+          "actionLabel": "Validada",
+          "entity": {
+            "type": "order",
+            "id": "276",
+            "label": "48257769230"
+          },
+          "companyId": 900001,
+          "companyName": "Andes Outdoor SpA",
+          "warehouse": "lo espejo",
+          "reason": "Stock disponible en Invas",
+          "details": {
+            "courier": "mercadoenvios",
+            "fromStatus": "validating",
+            "labelCode": "OW257769230",
+            "packages": 1,
+            "toStatus": "validated"
+          },
+          "statusChange": "En validación → Validada",
+          "courierName": "Mercado Envíos",
+          "detailLines": []
+        }
+      ],
+      "limit": 200,
+      "offset": 0,
+      "total": 221
+    }
+  }
+}

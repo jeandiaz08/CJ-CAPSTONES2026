@@ -1,0 +1,214 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8] [cursor=pointer]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary "Menú principal" [ref=e13]:
+      - generic [ref=e14]:
+        - img "NexusWST" [ref=e16]
+        - generic [ref=e17]:
+          - strong [ref=e18]: WeStorage
+          - generic [ref=e19]: NexusWST
+        - button "Colapsar menú" [ref=e20] [cursor=pointer]:
+          - img [ref=e21] [cursor=pointer]
+      - navigation [ref=e23]:
+        - link "Home" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img [ref=e26] [cursor=pointer]
+          - generic [ref=e29] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e31]:
+          - img [ref=e32]
+          - generic [ref=e35]: Dashboard
+        - button "Órdenes" [ref=e37]:
+          - img [ref=e38]
+          - generic [ref=e41]: Órdenes
+          - img [ref=e42]
+        - button "Inventario" [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e56]: Inventario
+          - img [ref=e57]
+        - link "Recepciones" [disabled] [ref=e60]:
+          - img [ref=e61]
+          - generic [ref=e65]: Recepciones
+        - link "Productos" [ref=e67] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e68] [cursor=pointer]
+          - generic [ref=e73] [cursor=pointer]: Productos
+        - link "Logística" [disabled] [ref=e75]:
+          - img [ref=e76]
+          - generic [ref=e81]: Logística
+        - link "Ayuda" [disabled] [ref=e83]:
+          - img [ref=e84]
+          - generic [ref=e87]: Ayuda
+      - button "Menú de usuario" [ref=e89] [cursor=pointer]:
+        - img [ref=e91] [cursor=pointer]
+        - generic [ref=e94] [cursor=pointer]:
+          - strong [ref=e95] [cursor=pointer]: Jefe de Operaciones Demo
+          - generic [ref=e96] [cursor=pointer]: Jefe de Operaciones
+        - img [ref=e97] [cursor=pointer]
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - heading "Órdenes" [level=1] [ref=e104]
+        - generic [ref=e105]:
+          - status [ref=e106]: ● En vivo
+          - button "Notificaciones" [ref=e108] [cursor=pointer]:
+            - img [ref=e109] [cursor=pointer]
+      - navigation "Vistas de órdenes" [ref=e112]:
+        - link "Listado" [ref=e113] [cursor=pointer]:
+          - /url: /ordenes/todas/listado
+        - link "Asignación de órdenes" [ref=e114] [cursor=pointer]:
+          - /url: /ordenes/todas/asignacion
+      - generic [ref=e116]:
+        - generic "Cortes de asignación" [ref=e117]:
+          - article [ref=e118]:
+            - generic [ref=e119]: "Hora corte: 08:00"
+            - heading "Corte 1" [level=2] [ref=e120]
+            - generic [ref=e122]:
+              - img "Recíbelo" [ref=e123]
+              - generic [ref=e124]: Llega 09:15
+          - article [ref=e125]:
+            - generic [ref=e126]: "Hora corte: 10:00"
+            - heading "Corte 2" [level=2] [ref=e127]
+            - generic [ref=e128]:
+              - generic [ref=e129]:
+                - img "Mercado Envíos" [ref=e130]
+                - generic [ref=e131]: Llega 10:15
+              - generic [ref=e132]:
+                - img "Recíbelo" [ref=e133]
+                - generic [ref=e134]: Llega 10:15
+          - article [ref=e135]:
+            - generic [ref=e136]: "Hora corte: 11:00"
+            - heading "Corte 3" [level=2] [ref=e137]
+            - generic [ref=e138]:
+              - generic [ref=e139]:
+                - img "BlueExpress" [ref=e140]
+                - generic [ref=e141]: Llega 11:15
+              - generic [ref=e142]:
+                - img "Starken" [ref=e143]
+                - generic [ref=e144]: Llega 11:30
+        - article [ref=e147]:
+          - heading "Hora límite último corte" [level=2] [ref=e148]
+          - strong [ref=e149]:
+            - text: 12:00
+            - img [ref=e150]
+          - paragraph [ref=e152]: No se asignan después de esta hora
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - generic [ref=e155]: Buscar n° de orden
+          - textbox "Buscar n° de orden" [ref=e156]
+        - button "Filtros" [ref=e157] [cursor=pointer]:
+          - img [ref=e158] [cursor=pointer]
+          - text: Filtros
+        - button "Limpiar filtros" [ref=e160] [cursor=pointer]:
+          - img [ref=e161] [cursor=pointer]
+          - text: Limpiar filtros
+      - generic [ref=e165]:
+        - heading "Órdenes por asignar" [level=2] [ref=e166]
+        - button "Configurar asignaciones" [ref=e168] [cursor=pointer]:
+          - img [ref=e169] [cursor=pointer]
+          - text: Configurar asignaciones
+        - button "Asignar a ola de Invas" [ref=e180] [cursor=pointer]:
+          - text: Asignar a ola de Invas
+          - img [ref=e181] [cursor=pointer]
+      - generic [ref=e182]:
+        - region "Listado de órdenes" [ref=e183]:
+          - generic [ref=e191]:
+            - generic [ref=e192]: 0 órdenes · 0 seleccionadas
+            - generic [ref=e193]:
+              - text: Por página
+              - combobox "Por página" [ref=e194]:
+                - option "20" [selected]
+                - option "50"
+                - option "100"
+            - button "Anterior" [disabled] [ref=e195]
+            - button "Siguiente" [disabled] [ref=e196]
+        - complementary [ref=e197]:
+          - paragraph [ref=e198]: Selecciona una orden para ver su detalle
+    - generic [ref=e201]:
+      - img [ref=e202]
+      - generic [ref=e205]: Hora límite actualizada.
+      - button "Cerrar aviso" [ref=e206] [cursor=pointer]:
+        - img [ref=e207] [cursor=pointer]
+  - dialog "Configurar cortes" [ref=e211]:
+    - generic [ref=e212]:
+      - heading "Configurar cortes" [level=2] [ref=e213]
+      - button "Cerrar" [ref=e214] [cursor=pointer]:
+        - img [ref=e215] [cursor=pointer]
+    - generic [ref=e218]:
+      - generic [ref=e219]:
+        - generic [ref=e220]:
+          - paragraph [ref=e221]: Cada corte indica qué couriers pasan y a qué hora llegan.
+          - button "Agregar corte" [ref=e222] [cursor=pointer]:
+            - img [ref=e223] [cursor=pointer]
+            - text: Agregar corte
+        - list [ref=e224]:
+          - listitem [ref=e225]:
+            - generic [ref=e226]: 08:00
+            - generic [ref=e227]:
+              - strong [ref=e228]: Corte 1
+              - generic [ref=e229]: Recíbelo · llega 09:15
+            - generic [ref=e230]:
+              - button "Editar corte 1" [ref=e231] [cursor=pointer]:
+                - img [ref=e232] [cursor=pointer]
+              - button "Desactivar corte 1" [ref=e235] [cursor=pointer]:
+                - img [ref=e236] [cursor=pointer]
+          - listitem [ref=e239]:
+            - generic [ref=e240]: 10:00
+            - generic [ref=e241]:
+              - strong [ref=e242]: Corte 2
+              - generic [ref=e243]: Mercado Envíos · llega 10:15 | Recíbelo · llega 10:15
+            - generic [ref=e244]:
+              - button "Editar corte 2" [ref=e245] [cursor=pointer]:
+                - img [ref=e246] [cursor=pointer]
+              - button "Desactivar corte 2" [ref=e249] [cursor=pointer]:
+                - img [ref=e250] [cursor=pointer]
+          - listitem [ref=e253]:
+            - generic [ref=e254]: 11:00
+            - generic [ref=e255]:
+              - strong [ref=e256]: Corte 3
+              - generic [ref=e257]: BlueExpress · llega 11:15 | Starken · llega 11:30
+            - generic [ref=e258]:
+              - button "Editar corte 3" [ref=e259] [cursor=pointer]:
+                - img [ref=e260] [cursor=pointer]
+              - button "Desactivar corte 3" [ref=e263] [cursor=pointer]:
+                - img [ref=e264] [cursor=pointer]
+        - generic [ref=e267]:
+          - generic [ref=e268]:
+            - generic [ref=e269]: Hora límite del último corte
+            - textbox "Hora límite del último corte" [ref=e270]: 12:00
+          - button "Guardar hora límite" [disabled] [ref=e271]
+          - paragraph [ref=e272]: No se asignan órdenes después de esta hora.
+        - generic [ref=e273]:
+          - generic [ref=e274]:
+            - generic [ref=e275]: Inicio de operación
+            - textbox "Inicio de operación" [ref=e276]: 06:30
+          - group "Días de operación" [ref=e277]:
+            - generic [ref=e278]: Días de operación
+            - generic "Lunes" [ref=e279] [cursor=pointer]:
+              - checkbox "Lunes" [checked] [ref=e280]
+              - generic [ref=e281] [cursor=pointer]: L
+            - generic "Martes" [ref=e282] [cursor=pointer]:
+              - checkbox "Martes" [checked] [ref=e283]
+              - generic [ref=e284] [cursor=pointer]: M
+            - generic "Miércoles" [ref=e285] [cursor=pointer]:
+              - checkbox "Miércoles" [checked] [ref=e286]
+              - generic [ref=e287] [cursor=pointer]: X
+            - generic "Jueves" [ref=e288] [cursor=pointer]:
+              - checkbox "Jueves" [checked] [ref=e289]
+              - generic [ref=e290] [cursor=pointer]: J
+            - generic "Viernes" [ref=e291] [cursor=pointer]:
+              - checkbox "Viernes" [checked] [ref=e292]
+              - generic [ref=e293] [cursor=pointer]: V
+            - generic "Sábado" [ref=e294] [cursor=pointer]:
+              - checkbox "Sábado" [ref=e295]
+              - generic [ref=e296] [cursor=pointer]: S
+            - generic "Domingo" [ref=e297] [cursor=pointer]:
+              - checkbox "Domingo" [ref=e298]
+              - generic [ref=e299] [cursor=pointer]: D
+          - button "Guardar horario" [disabled] [ref=e300]
+          - paragraph [ref=e301]: Lo retenido sale el próximo día de operación a esta hora, por corte, prioridad y antigüedad.
+      - button "Cerrar" [ref=e303] [cursor=pointer]
+```

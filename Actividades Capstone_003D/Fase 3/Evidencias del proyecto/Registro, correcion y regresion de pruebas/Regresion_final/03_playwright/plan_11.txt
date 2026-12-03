@@ -1,0 +1,32 @@
+
+Running 1 test using 1 worker
+
+  x  1 ..\test\qa\specs-final\11-capturas-complementarias.spec.ts:5:5 › LOG_90 / VAL_20 / VAL_40 capturas en pantalla (3.0m)
+
+
+  1) ..\test\qa\specs-final\11-capturas-complementarias.spec.ts:5:5 › LOG_90 / VAL_20 / VAL_40 capturas en pantalla 
+
+    [31mTest timeout of 180000ms exceeded.[39m
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+       at qa-common.ts:21
+
+      19 | export async function shot(page: Page, caseId: string, name: string, fullPage = false) {
+      20 |   const file = path.join(SHOTS, `${caseId}_${name}.png`);
+    > 21 |   await page.screenshot({ path: file, fullPage });
+         |              ^
+      22 |   return path.relative(EVID, file);
+      23 | }
+      24 |
+        at shot (E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs-final\qa-common.ts:21:14)
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs-final\11-capturas-complementarias.spec.ts:13:13
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\regresion_final_2026-12-03\03_playwright\plan_11\test-results\11-capturas-complementaria-8945b-VAL-40-capturas-en-pantalla\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\regresion_final_2026-12-03\03_playwright\plan_11\test-results\11-capturas-complementaria-8945b-VAL-40-capturas-en-pantalla\error-context.md
+
+  1 failed
+    ..\test\qa\specs-final\11-capturas-complementarias.spec.ts:5:5 › LOG_90 / VAL_20 / VAL_40 capturas en pantalla 

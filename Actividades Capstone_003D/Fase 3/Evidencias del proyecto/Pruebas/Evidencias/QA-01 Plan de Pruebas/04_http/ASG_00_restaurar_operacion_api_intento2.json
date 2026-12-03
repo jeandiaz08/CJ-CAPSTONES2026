@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-02T03:50:03.680Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "PUT",
+    "path": "/api/orders/v1/ops-settings/operation",
+    "body": {
+      "operationStart": "06:30",
+      "operationDays": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "priorityOverridesDeadline": false
+    }
+  },
+  "response": {
+    "status": 204,
+    "contentType": "",
+    "body": ""
+  }
+}

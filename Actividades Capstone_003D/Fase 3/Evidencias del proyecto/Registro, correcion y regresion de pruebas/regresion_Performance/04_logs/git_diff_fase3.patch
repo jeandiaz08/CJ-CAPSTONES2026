@@ -1,0 +1,209 @@
+diff --git a/NexsusWST/frontend-web/src/features/home/components/HomeView.tsx b/NexsusWST/frontend-web/src/features/home/components/HomeView.tsx
+index b840b3e..3c66c2c 100644
+--- a/NexsusWST/frontend-web/src/features/home/components/HomeView.tsx
++++ b/NexsusWST/frontend-web/src/features/home/components/HomeView.tsx
+@@ -5,7 +5,7 @@ import Link from "next/link";
+ import { NotificationBell } from "@/components/NotificationBell";
+ import { PageHeader } from "@/components/PageHeader";
+ import { LiveBadge } from "@/components/StatusBadge";
+-import { useOrdersSocket } from "@/hooks/useOrdersSocket";
++import { LIVE_REFRESH_MS, useOrdersSocket } from "@/hooks/useOrdersSocket";
+ import { useAuth } from "@/state/auth";
+ import { homeCards, quickLinks } from "../homeConfig";
+ import { HomeCards } from "./HomeCards";
+@@ -15,7 +15,7 @@ import { Reminders } from "./Reminders";
+ export function HomeView() {
+   const { session, companyId } = useAuth();
+   const [refresh, setRefresh] = useState(0);
+-  const live = useOrdersSocket(useCallback(() => setRefresh((n) => n + 1), []));
++  const live = useOrdersSocket(useCallback(() => setRefresh((n) => n + 1), []), LIVE_REFRESH_MS);
+   const user = session?.user;
+   if (!user) return null;
+   const cards = homeCards(user);
+diff --git a/NexsusWST/frontend-web/src/features/packing/hooks/usePackingQueue.ts b/NexsusWST/frontend-web/src/features/packing/hooks/usePackingQueue.ts
+index d55c06c..6491b76 100644
+--- a/NexsusWST/frontend-web/src/features/packing/hooks/usePackingQueue.ts
++++ b/NexsusWST/frontend-web/src/features/packing/hooks/usePackingQueue.ts
+@@ -1,7 +1,7 @@
+ "use client";
+ 
+ import { useCallback, useEffect, useRef, useState } from "react";
+-import { useOrdersSocket } from "@/hooks/useOrdersSocket";
++import { LIVE_REFRESH_MS, useOrdersSocket } from "@/hooks/useOrdersSocket";
+ import { getPackingQueue, type Order } from "@/services/orders";
+ 
+ // Cola de empaque en vivo. Conserva las tarjetas mientras refresca: las que ya no
+@@ -30,6 +30,6 @@ export function usePackingQueue(companyId: number | null) {
+     reload();
+   }, [reload]);
+ 
+-  const live = useOrdersSocket(() => reload());
++  const live = useOrdersSocket(() => reload(), LIVE_REFRESH_MS);
+   return { orders, loading, error, reload, live };
+ }
+diff --git a/NexsusWST/frontend-web/src/features/registry/hooks/useActivity.ts b/NexsusWST/frontend-web/src/features/registry/hooks/useActivity.ts
+index 2838405..38c85fd 100644
+--- a/NexsusWST/frontend-web/src/features/registry/hooks/useActivity.ts
++++ b/NexsusWST/frontend-web/src/features/registry/hooks/useActivity.ts
+@@ -1,7 +1,7 @@
+ "use client";
+ 
+ import { useCallback, useEffect, useRef, useState } from "react";
+-import { useOrdersSocket } from "@/hooks/useOrdersSocket";
++import { LIVE_REFRESH_MS, useOrdersSocket } from "@/hooks/useOrdersSocket";
+ import { listActivity, type ActivityFilters, type ActivityItem } from "@/services/activity";
+ 
+ // Acciones de un apartado; se refrescan con los avisos del WebSocket sin vaciar la tabla.
+@@ -33,6 +33,6 @@ export function useActivity(filters: ActivityFilters) {
+     reload();
+   }, [reload]);
+ 
+-  const live = useOrdersSocket(() => reload());
++  const live = useOrdersSocket(() => reload(), LIVE_REFRESH_MS);
+   return { items, total, loading, error, reload, live };
+ }
+diff --git a/NexsusWST/frontend-web/src/features/registry/hooks/useRegistry.ts b/NexsusWST/frontend-web/src/features/registry/hooks/useRegistry.ts
+index e2d5c8c..0899af1 100644
+--- a/NexsusWST/frontend-web/src/features/registry/hooks/useRegistry.ts
++++ b/NexsusWST/frontend-web/src/features/registry/hooks/useRegistry.ts
+@@ -1,7 +1,7 @@
+ "use client";
+ 
+ import { useCallback, useEffect, useRef, useState } from "react";
+-import { useOrdersSocket } from "@/hooks/useOrdersSocket";
++import { LIVE_REFRESH_MS, useOrdersSocket } from "@/hooks/useOrdersSocket";
+ import { listRegistry, type RegistryEntry, type RegistryFilters } from "@/services/registry";
+ 
+ // Registro de órdenes que se refresca solo con los avisos del WebSocket, sin vaciar la tabla.
+@@ -33,6 +33,6 @@ export function useRegistry(filters: RegistryFilters, companyId: number | null)
+     reload();
+   }, [reload]);
+ 
+-  const live = useOrdersSocket(() => reload());
++  const live = useOrdersSocket(() => reload(), LIVE_REFRESH_MS);
+   return { rows, total, loading, error, reload, live };
+ }
+diff --git a/NexsusWST/frontend-web/src/hooks/useOrders.ts b/NexsusWST/frontend-web/src/hooks/useOrders.ts
+index 9ad5795..a004bfa 100644
+--- a/NexsusWST/frontend-web/src/hooks/useOrders.ts
++++ b/NexsusWST/frontend-web/src/hooks/useOrders.ts
+@@ -3,7 +3,7 @@
+ import { useCallback, useEffect, useRef, useState } from "react";
+ import { listOrders, type Order, type OrderFilters } from "@/services/orders";
+ import { useAuth } from "@/state/auth";
+-import { useOrdersSocket } from "./useOrdersSocket";
++import { LIVE_REFRESH_MS, useOrdersSocket } from "./useOrdersSocket";
+ 
+ // Lista de órdenes que se refresca sola cuando llega un aviso por WebSocket.
+ export function useOrders(filters: OrderFilters) {
+@@ -36,6 +36,6 @@ export function useOrders(filters: OrderFilters) {
+     reload();
+   }, [reload]);
+ 
+-  const live = useOrdersSocket(() => reload());
++  const live = useOrdersSocket(() => reload(), LIVE_REFRESH_MS);
+   return { orders, total, loading, error, reload, live };
+ }
+diff --git a/NexsusWST/frontend-web/src/hooks/useOrdersSocket.ts b/NexsusWST/frontend-web/src/hooks/useOrdersSocket.ts
+index 172b18e..3429c2a 100644
+--- a/NexsusWST/frontend-web/src/hooks/useOrdersSocket.ts
++++ b/NexsusWST/frontend-web/src/hooks/useOrdersSocket.ts
+@@ -18,6 +18,12 @@ let retry: ReturnType<typeof setTimeout> | undefined;
+ let currentUser: number | null = null;
+ const RETRY_MS = 3000;
+ 
++// Vistas que vuelven a consultar la API con cada aviso: una importación masiva emite miles de
++// avisos en segundos y una consulta por aviso agota las conexiones del navegador
++// (ERR_INSUFFICIENT_RESOURCES, DEF-PERF-01). Con este intervalo, el primer aviso recarga al
++// instante y los siguientes se agrupan en UNA recarga al final del intervalo.
++export const LIVE_REFRESH_MS = 1000;
++
+ function setConnected(c: boolean) {
+   connected = c;
+   statusListeners.forEach((l) => l(c));
+@@ -65,7 +71,9 @@ function disconnect() {
+   setConnected(false);
+ }
+ 
+-export function useOrdersSocket(onEvent: Listener) {
++// throttleMs > 0: como máximo una llamada por intervalo (la primera al instante y la última
++// siempre llega, con el aviso más reciente). Sin throttleMs, una llamada por aviso.
++export function useOrdersSocket(onEvent: Listener, throttleMs = 0) {
+   const { session } = useAuth();
+   const [isConnected, setIsConnected] = useState(connected);
+   const handler = useRef(onEvent);
+@@ -75,7 +83,25 @@ export function useOrdersSocket(onEvent: Listener) {
+ 
+   useEffect(() => {
+     if (userId == null) return;
+-    const l: Listener = (e) => handler.current(e);
++    let last = 0;
++    let pending: OrderChanged | null = null;
++    let timer: ReturnType<typeof setTimeout> | undefined;
++    const deliver = (e: OrderChanged) => {
++      last = Date.now();
++      handler.current(e);
++    };
++    const l: Listener = (e) => {
++      if (throttleMs <= 0) return handler.current(e);
++      const wait = last + throttleMs - Date.now();
++      if (wait <= 0 && !timer) return deliver(e);
++      pending = e;
++      timer ??= setTimeout(() => {
++        timer = undefined;
++        const next = pending;
++        pending = null;
++        if (next) deliver(next);
++      }, Math.max(wait, 0));
++    };
+     listeners.add(l);
+     statusListeners.add(setIsConnected);
+     if (currentUser !== userId) {
+@@ -83,11 +109,12 @@ export function useOrdersSocket(onEvent: Listener) {
+       void connect(userId);
+     }
+     return () => {
++      clearTimeout(timer);
+       listeners.delete(l);
+       statusListeners.delete(setIsConnected);
+       if (listeners.size === 0) disconnect();
+     };
+-  }, [userId]);
++  }, [userId, throttleMs]);
+ 
+   return isConnected;
+ }
+diff --git a/NexsusWST/frontend-web/src/hooks/usePreparedCount.ts b/NexsusWST/frontend-web/src/hooks/usePreparedCount.ts
+index 78eaaf8..99a1817 100644
+--- a/NexsusWST/frontend-web/src/hooks/usePreparedCount.ts
++++ b/NexsusWST/frontend-web/src/hooks/usePreparedCount.ts
+@@ -3,7 +3,7 @@
+ import { useCallback, useEffect, useState } from "react";
+ import { getSummary } from "@/services/orders";
+ import { useAuth } from "@/state/auth";
+-import { useOrdersSocket } from "./useOrdersSocket";
++import { LIVE_REFRESH_MS, useOrdersSocket } from "./useOrdersSocket";
+ 
+ // Órdenes Preparadas pendientes de empacar, en vivo, para el contador del sidebar.
+ export function usePreparedCount(enabled: boolean) {
+@@ -21,6 +21,6 @@ export function usePreparedCount(enabled: boolean) {
+   useEffect(() => {
+     load();
+   }, [load]);
+-  useOrdersSocket(() => load());
++  useOrdersSocket(() => load(), LIVE_REFRESH_MS);
+   return enabled ? count : 0;
+ }
+diff --git a/NexsusWST/frontend-web/tests/home.test.jsx b/NexsusWST/frontend-web/tests/home.test.jsx
+index 23df0c5..235d0d4 100644
+--- a/NexsusWST/frontend-web/tests/home.test.jsx
++++ b/NexsusWST/frontend-web/tests/home.test.jsx
+@@ -7,7 +7,7 @@ const h=vi.hoisted(()=>({session:null,calls:[],notes:[],nextId:10,summary:{},int
+ vi.mock('@/state/auth',()=>({useAuth:()=>({session:h.session,companyId:h.session?.user.companies?.[0]??null})}));
+ vi.mock('@/components/Toast',()=>({showToast:(m,t)=>h.toasts.push([m,t??'success'])}));
+ vi.mock('@/components/NotificationBell',()=>({NotificationBell:()=>null}));
+-vi.mock('@/hooks/useOrdersSocket',()=>({useOrdersSocket:()=>true}));
++vi.mock('@/hooks/useOrdersSocket',()=>({useOrdersSocket:()=>true,LIVE_REFRESH_MS:1000}));
+ vi.mock('@/services/api',()=>({ApiError:class extends Error{},apiErrorMessage:e=>e.message,withCompany:(p,c)=>c==null?p:p+'?company_id='+c,
+   api:async(service,path,init)=>{
+     const method=init?.method??'GET';h.calls.push([service,method,path,init?.body?JSON.parse(init.body):undefined]);

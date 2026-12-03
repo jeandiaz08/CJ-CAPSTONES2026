@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-02T02:54:07.112Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/companies",
+    "body": {
+      "name": "QA Empresa 2612020251",
+      "taxId": "77343291-0",
+      "email": "qa@empresa.cl",
+      "phone": "+56 9 1234 5678",
+      "waveCode": "PM",
+      "wmsCode": "QA0251"
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "active": true,
+      "createdAt": "2026-12-01T23:54:07.094139-03:00",
+      "email": "qa@empresa.cl",
+      "id": 900050,
+      "name": "QA Empresa 2612020251",
+      "phone": "+56 9 1234 5678",
+      "profilesCount": 0,
+      "taxId": "77.343.291-0",
+      "updatedAt": "2026-12-01T23:54:07.094139-03:00",
+      "waveCode": "PM",
+      "wmsCode": "QA0251"
+    }
+  }
+}

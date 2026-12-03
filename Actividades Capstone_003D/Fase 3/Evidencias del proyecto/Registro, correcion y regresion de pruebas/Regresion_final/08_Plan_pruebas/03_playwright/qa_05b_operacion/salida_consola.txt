@@ -1,0 +1,70 @@
+
+Running 6 tests using 1 worker
+
+Internal error: step id not found: fixture@104
+  ok 1 ..\test\qa\specs\05-operacion-ui.spec.ts:45:7 › Operación › ASG_30 prioridad de una orden (8.7s)
+Internal error: step id not found: fixture@42
+  ok 2 ..\test\qa\specs\05-operacion-ui.spec.ts:65:7 › Operación › ASG_40 cortes por courier y «Fuera de corte» (14.4s)
+Internal error: step id not found: fixture@45
+  ok 3 ..\test\qa\specs\05-operacion-ui.spec.ts:84:7 › Operación › INC_10 listado de incidencias (9.7s)
+  x  4 ..\test\qa\specs\05-operacion-ui.spec.ts:100:7 › Operación › INC_20 resolver incidencia por dirección (#48257769234) (3.0m)
+Internal error: step id not found: fixture@133Internal error: step id not found: fixture@133
+  ok 5 ..\test\qa\specs\05-operacion-ui.spec.ts:125:7 › Operación › EDI_30 + ORD_50 cancelar orden y verla cambiar en vivo en otra ventana (19.6s)
+Internal error: step id not found: fixture@406
+  x  6 ..\test\qa\specs\05-operacion-ui.spec.ts:165:7 › Operación › ORD_60 conexión perdida y reconexión (servicio de Órdenes detenido) (3.2m)
+
+
+  1) ..\test\qa\specs\05-operacion-ui.spec.ts:100:7 › Operación › INC_20 resolver incidencia por dirección (#48257769234) 
+
+    [31mTest timeout of 180000ms exceeded.[39m
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+       at qa-common.ts:21
+
+      19 | export async function shot(page: Page, caseId: string, name: string, fullPage = false) {
+      20 |   const file = path.join(SHOTS, `${caseId}_${name}.png`);
+    > 21 |   await page.screenshot({ path: file, fullPage });
+         |              ^
+      22 |   return path.relative(EVID, file);
+      23 | }
+      24 |
+        at shot (E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\qa-common.ts:21:14)
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\05-operacion-ui.spec.ts:119:15
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_05b_operacion\test-results\05-operacion-ui-Operación--c7c11--por-dirección-48257769234-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_05b_operacion\test-results\05-operacion-ui-Operación--c7c11--por-dirección-48257769234-\error-context.md
+
+  2) ..\test\qa\specs\05-operacion-ui.spec.ts:165:7 › Operación › ORD_60 conexión perdida y reconexión (servicio de Órdenes detenido) 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32mtrue[39m
+    Received: [31mfalse[39m
+
+      186 |     await p.context().close();
+      187 |     expect(reconnecting).toBe(true);
+    > 188 |     expect(live).toBe(true);
+          |                  ^
+      189 |   });
+      190 | });
+      191 |
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\05-operacion-ui.spec.ts:188:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_05b_operacion\test-results\05-operacion-ui-Operación--bf733-rvicio-de-Órdenes-detenido-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    ..\test\qa\specs\05-operacion-ui.spec.ts:100:7 › Operación › INC_20 resolver incidencia por dirección (#48257769234) 
+    ..\test\qa\specs\05-operacion-ui.spec.ts:165:7 › Operación › ORD_60 conexión perdida y reconexión (servicio de Órdenes detenido) 
+  4 passed (7.2m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_05b_operacion\html-report[39m
+[36m[39m
+EXIT=1

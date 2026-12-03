@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-02T02:40:06.448Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders/6373"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "documents": [],
+      "events": [
+        {
+          "id": 30504,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Ingreso manual",
+          "occurredAt": "2026-12-01T23:39:52.743993-03:00"
+        },
+        {
+          "id": 30505,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-01T23:39:54.04745-03:00"
+        },
+        {
+          "id": 30506,
+          "type": "status_change",
+          "event": "incident",
+          "fromStatus": "validating",
+          "toStatus": "incident",
+          "actor": "system:validador",
+          "reason": "Comuna «Comuna Inexistente QA» no reconocida. Corrige la comuna del destino",
+          "occurredAt": "2026-12-01T23:39:54.057064-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 0,
+        "label": {
+          "strategy": "api",
+          "status": "none"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": null,
+        "id": 6373,
+        "companyId": 1,
+        "externalRef": "NX-261201-F6466D95",
+        "channel": "manual",
+        "source": "manual",
+        "courier": "starken",
+        "recipientName": "QA VAL_20",
+        "addressLine": "Av. Matta 100",
+        "commune": "Comuna Inexistente QA",
+        "dispatchType": "domicilio",
+        "warehouse": "principal",
+        "status": "incident",
+        "statusLabel": "Incidencia",
+        "prevStatus": "validating",
+        "incidentKind": "datos",
+        "incidentLabel": "Datos inconsistentes",
+        "priority": false,
+        "note": "Comuna «Comuna Inexistente QA» no reconocida. Corrige la comuna del destino",
+        "validationAttempts": 0,
+        "editable": true,
+        "itemsEditable": true,
+        "version": 3,
+        "items": [
+          {
+            "sku": "SKU-001",
+            "quantity": 1
+          }
+        ],
+        "createdAt": "2026-12-01T23:39:52.743993-03:00",
+        "updatedAt": "2026-12-01T23:39:54.057064-03:00"
+      },
+      "packages": [],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

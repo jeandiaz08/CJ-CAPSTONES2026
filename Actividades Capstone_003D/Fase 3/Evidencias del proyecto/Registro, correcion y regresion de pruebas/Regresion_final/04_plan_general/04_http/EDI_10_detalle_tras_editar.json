@@ -1,0 +1,128 @@
+{
+  "at": "2026-12-03T03:15:31.447Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/570"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [],
+      "events": [
+        {
+          "id": 3063,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Ingreso manual",
+          "occurredAt": "2026-12-03T00:15:18.65294-03:00"
+        },
+        {
+          "id": 3064,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:15:19.76692-03:00"
+        },
+        {
+          "id": 3065,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:15:19.782454-03:00"
+        },
+        {
+          "id": 3066,
+          "type": "edit",
+          "event": "edit",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Motivo: QA EDI_10: cambio de dirección; Dirección: «Av. Providencia 1550» → «Av. Providencia 2020»",
+          "occurredAt": "2026-12-03T00:15:29.496447-03:00"
+        },
+        {
+          "id": 3067,
+          "type": "status_change",
+          "event": "edit_revalidate",
+          "fromStatus": "validated",
+          "toStatus": "pending",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Edición: se valida de nuevo",
+          "occurredAt": "2026-12-03T00:15:29.496447-03:00"
+        },
+        {
+          "id": 3068,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:15:29.785357-03:00"
+        },
+        {
+          "id": 3069,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-03T00:15:29.842621-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 0,
+        "label": {
+          "strategy": "api",
+          "status": "none"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": "fuera_corte",
+        "id": 570,
+        "companyId": 1,
+        "externalRef": "NX-261203-A51FADA7",
+        "channel": "manual",
+        "source": "manual",
+        "courier": "blueexpress",
+        "recipientName": "QA ING_10 2612030315",
+        "recipientPhone": "+56 9 1234 5678",
+        "recipientEmail": "qa.ing10@correo.cl",
+        "addressLine": "Av. Providencia 2020",
+        "commune": "Providencia",
+        "regionCode": "RM",
+        "dispatchType": "domicilio",
+        "warehouse": "principal",
+        "status": "validated",
+        "statusLabel": "Validada",
+        "priority": false,
+        "validationAttempts": 0,
+        "editable": true,
+        "itemsEditable": true,
+        "version": 7,
+        "items": [
+          {
+            "sku": "SKU-001",
+            "quantity": 1
+          }
+        ],
+        "createdAt": "2026-12-03T00:15:18.65294-03:00",
+        "updatedAt": "2026-12-03T00:15:29.842621-03:00"
+      },
+      "packages": [],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

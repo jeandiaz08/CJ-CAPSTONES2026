@@ -1,0 +1,43 @@
+
+Running 10 tests using 1 worker
+
+  ok  1 ..\test\qa\specs-final\04-empaque.spec.ts:53:7 › Empaque › EMP_10 cola de empaque: solo Preparadas, prioridad y antigüedad, chips por courier (2.2s)
+  ok  2 ..\test\qa\specs-final\04-empaque.spec.ts:79:7 › Empaque › EMP_20 tomar orden en simultáneo (6.0s)
+  ok  3 ..\test\qa\specs-final\04-empaque.spec.ts:105:7 › Empaque › EMP_30 lector por SKU (278ms)
+  ok  4 ..\test\qa\specs-final\04-empaque.spec.ts:127:7 › Empaque › EMP_40 + EMP_50 finalizar empaque y etiqueta (BlueExpress) (3.3s)
+  ok  5 ..\test\qa\specs-final\04-empaque.spec.ts:165:7 › Empaque › RET_30 orden sin etiqueta bloqueada en Retiro (recién empacada, etiqueta pendiente) (1.9s)
+  ok  6 ..\test\qa\specs-final\04-empaque.spec.ts:185:7 › Empaque › EMP_50 etiqueta: aviso cuando llega (reintento del simulador) y Recíbelo «Buscar en oficina» (1.0m)
+  ok  7 ..\test\qa\specs-final\04-empaque.spec.ts:219:7 › Empaque › EMP_60 reportar diferencia (3.5s)
+  ok  8 ..\test\qa\specs-final\04-empaque.spec.ts:242:7 › Empaque › EMP_70 Mi empaque en tablet (768 px) (2.2s)
+  ok  9 ..\test\qa\specs-final\04-empaque.spec.ts:265:7 › Empaque › RET_60 sin permiso Despacho: no ve Retiro y la API responde 403 (3.9s)
+  x  10 ..\test\qa\specs-final\04-empaque.spec.ts:286:7 › Empaque › LOG_90 usuario deshabilitado con sesión abierta y orden tomada (3.0m)
+
+
+  1) ..\test\qa\specs-final\04-empaque.spec.ts:286:7 › Empaque › LOG_90 usuario deshabilitado con sesión abierta y orden tomada 
+
+    [31mTest timeout of 180000ms exceeded.[39m
+
+    Error: page.waitForTimeout: Target page, context or browser has been closed
+
+      299 |     await u.getByRole("button", { name: "Agregar un bulto" }).click().catch(() => undefined);
+      300 |     const r = await resp;
+    > 301 |     await u.waitForTimeout(2000);
+          |             ^
+      302 |     await shot(u, "LOG_90", "02_accion_tras_deshabilitar");
+      303 |     await u.reload();
+      304 |     await u.waitForLoadState("networkidle");
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs-final\04-empaque.spec.ts:301:13
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\regresion_final_2026-12-03\03_playwright\plan_04\test-results\04-empaque-Empaque-LOG-90--03fa1-sión-abierta-y-orden-tomada\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\regresion_final_2026-12-03\03_playwright\plan_04\test-results\04-empaque-Empaque-LOG-90--03fa1-sión-abierta-y-orden-tomada\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\regresion_final_2026-12-03\03_playwright\plan_04\test-results\04-empaque-Empaque-LOG-90--03fa1-sión-abierta-y-orden-tomada\error-context.md
+
+  1 failed
+    ..\test\qa\specs-final\04-empaque.spec.ts:286:7 › Empaque › LOG_90 usuario deshabilitado con sesión abierta y orden tomada 
+  9 passed (4.5m)

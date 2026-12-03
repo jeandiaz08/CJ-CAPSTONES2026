@@ -1,0 +1,150 @@
+{
+  "at": "2026-12-02T02:32:44.888Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/orders/6367"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "documents": [
+        {
+          "id": 951,
+          "orderId": 6367,
+          "kind": "factura",
+          "filename": "QA_ING50_factura_1MB.pdf",
+          "contentType": "application/pdf",
+          "sizeBytes": 1048576,
+          "sha256": "31f8bd6ebb4626ab76a14c1503744746191a1301f287fd333f7a9b77f2157527",
+          "uploadedBy": "user:2 Jefe de Operaciones Demo",
+          "uploadedAt": "2026-12-01T23:28:43.628553-03:00"
+        }
+      ],
+      "events": [
+        {
+          "id": 30475,
+          "type": "created",
+          "event": "create",
+          "fromStatus": "",
+          "toStatus": "pending",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Ingreso manual",
+          "occurredAt": "2026-12-01T23:28:27.334113-03:00"
+        },
+        {
+          "id": 30476,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-01T23:28:28.053247-03:00"
+        },
+        {
+          "id": 30477,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-01T23:28:28.073014-03:00"
+        },
+        {
+          "id": 30490,
+          "type": "document",
+          "event": "attach",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "factura: QA_ING50_factura_1MB.pdf",
+          "occurredAt": "2026-12-01T23:28:43.631436-03:00"
+        },
+        {
+          "id": 30491,
+          "type": "edit",
+          "event": "edit",
+          "fromStatus": "",
+          "toStatus": "",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Motivo: QA EDI_10: cambio de dirección; Dirección: «Av. Providencia 1550» → «Av. Providencia 2020»",
+          "occurredAt": "2026-12-01T23:32:43.16452-03:00"
+        },
+        {
+          "id": 30492,
+          "type": "status_change",
+          "event": "edit_revalidate",
+          "fromStatus": "validated",
+          "toStatus": "pending",
+          "actor": "user:2 Jefe de Operaciones Demo",
+          "reason": "Edición: se valida de nuevo",
+          "occurredAt": "2026-12-01T23:32:43.16452-03:00"
+        },
+        {
+          "id": 30493,
+          "type": "status_change",
+          "event": "start_validation",
+          "fromStatus": "pending",
+          "toStatus": "validating",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-01T23:32:44.054672-03:00"
+        },
+        {
+          "id": 30494,
+          "type": "status_change",
+          "event": "validate",
+          "fromStatus": "validating",
+          "toStatus": "validated",
+          "actor": "system:validador",
+          "reason": "",
+          "occurredAt": "2026-12-01T23:32:44.066777-03:00"
+        }
+      ],
+      "order": {
+        "packagesCount": 0,
+        "label": {
+          "strategy": "api",
+          "status": "none"
+        },
+        "courierMaxPackages": null,
+        "assignmentSituation": "fuera_corte",
+        "id": 6367,
+        "companyId": 1,
+        "externalRef": "NX-261201-2E7FEF99",
+        "channel": "manual",
+        "source": "manual",
+        "courier": "blueexpress",
+        "recipientName": "QA ING_10 2612020228",
+        "recipientPhone": "+56 9 1234 5678",
+        "recipientEmail": "qa.ing10@correo.cl",
+        "addressLine": "Av. Providencia 2020",
+        "commune": "Providencia",
+        "regionCode": "RM",
+        "dispatchType": "domicilio",
+        "warehouse": "principal",
+        "status": "validated",
+        "statusLabel": "Validada",
+        "priority": false,
+        "validationAttempts": 0,
+        "editable": true,
+        "itemsEditable": true,
+        "version": 7,
+        "items": [
+          {
+            "sku": "SKU-001",
+            "quantity": 1
+          }
+        ],
+        "createdAt": "2026-12-01T23:28:27.334113-03:00",
+        "updatedAt": "2026-12-01T23:32:44.066777-03:00"
+      },
+      "packages": [],
+      "tracking": {
+        "available": false,
+        "events": []
+      }
+    }
+  }
+}

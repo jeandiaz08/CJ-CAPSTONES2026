@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-02T02:55:35.597Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/orders/6370/priority",
+    "body": {
+      "priority": true,
+      "reason": "QA ASG_30: cliente urgente"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "packagesCount": 0,
+      "label": {
+        "strategy": "api",
+        "status": "none"
+      },
+      "courierMaxPackages": null,
+      "assignmentSituation": "fuera_corte",
+      "id": 6370,
+      "companyId": 1,
+      "externalRef": "QA-ING30-12012305-3",
+      "channel": "manual",
+      "source": "bulk",
+      "courier": "chilexpress",
+      "recipientName": "Paula Rivas QA",
+      "addressLine": "Irarrázaval 2500",
+      "commune": "Ñuñoa",
+      "dispatchType": "domicilio",
+      "warehouse": "principal",
+      "customerNotes": "QA ING_30 fila válida 3",
+      "status": "validated",
+      "statusLabel": "Validada",
+      "priority": true,
+      "validationAttempts": 0,
+      "editable": true,
+      "itemsEditable": true,
+      "version": 4,
+      "items": [
+        {
+          "sku": "SKU-001",
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2026-12-01T23:28:37.017965-03:00",
+      "updatedAt": "2026-12-01T23:55:35.572525-03:00"
+    }
+  }
+}

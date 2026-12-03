@@ -1,0 +1,13 @@
+NAME                  IMAGE                              STATUS
+nexuswst-adminer-1    adminer:latest                     Up 30 minutes
+nexuswst-core-1       nexuswst-core                      Up 30 minutes (healthy)
+nexuswst-frontend-1   nexuswst-frontend                  Up 30 minutes
+nexuswst-keycloak-1   quay.io/keycloak/keycloak:26.8.1   Up 30 minutes (healthy)
+nexuswst-mailpit-1    axllent/mailpit:v1.32.0            Up 30 minutes (healthy)
+nexuswst-orders-1     nexuswst-orders                    Up 30 minutes (healthy)
+nexuswst-postgres-1   postgres:17-alpine                 Up 3 hours (healthy)
+nexuswst-redis-1      redis:7.4-alpine                   Up 4 hours (healthy)
+nexuswst-traefik-1    traefik:v3.6                       Up 30 minutes
+nexuswst-frontend:latest 195203418512 2026-12-02 01:38:39 -0300 -03
+nexuswst-core:latest 61c44b5ab9db 2026-12-02 01:37:31 -0300 -03
+nexuswst-orders:latest c5fda9a4e36b 2026-12-02 01:37:31 -0300 -03

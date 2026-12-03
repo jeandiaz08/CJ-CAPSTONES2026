@@ -1,0 +1,46 @@
+
+Running 1 test using 1 worker
+
+  x  1 ..\test\qa\specs-final\07-ord10-reproduccion.spec.ts:5:5 › ORD_10 reproducción: filtros en URL, recarga, KPI y paginación (3.0m)
+
+
+  1) ..\test\qa\specs-final\07-ord10-reproduccion.spec.ts:5:5 › ORD_10 reproducción: filtros en URL, recarga, KPI y paginación 
+
+    [31mTest timeout of 180000ms exceeded.[39m
+
+    Error: locator.click: Test timeout of 180000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('button', { name: 'Siguiente' })[22m
+    [2m    - locator resolved to <button disabled class="btn ghost">Siguiente</button>[22m
+    [2m  - attempting click action[22m
+    [2m    2 × waiting for element to be visible, enabled and stable[22m
+    [2m      - element is not enabled[22m
+    [2m    - retrying click action[22m
+    [2m    - waiting 20ms[22m
+    [2m    2 × waiting for element to be visible, enabled and stable[22m
+    [2m      - element is not enabled[22m
+    [2m    - retrying click action[22m
+    [2m      - waiting 100ms[22m
+    [2m    342 × waiting for element to be visible, enabled and stable[22m
+    [2m        - element is not enabled[22m
+    [2m      - retrying click action[22m
+    [2m        - waiting 500ms[22m
+
+
+      28 |   await shot(page, "ORD_10", "R3_tras_recarga");
+      29 |   // 3) Paginación con el filtro
+    > 30 |   await page.getByRole("button", { name: "Siguiente" }).click();
+         |                                                         ^
+      31 |   steps.urlPagina2 = await expect(page).toHaveURL(/page=1/, { timeout: 10_000 }).then(() => page.url()).catch(() => `NO CAMBIÓ: ${page.url()}`);
+      32 |   // 4) KPI
+      33 |   await page.getByRole("button", { name: "Limpiar filtros" }).click();
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs-final\07-ord10-reproduccion.spec.ts:30:57
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\regresion_final_2026-12-03\03_playwright\plan_07\test-results\07-ord10-reproduccion-ORD--a4ecc-RL-recarga-KPI-y-paginación\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\regresion_final_2026-12-03\03_playwright\plan_07\test-results\07-ord10-reproduccion-ORD--a4ecc-RL-recarga-KPI-y-paginación\error-context.md
+
+  1 failed
+    ..\test\qa\specs-final\07-ord10-reproduccion.spec.ts:5:5 › ORD_10 reproducción: filtros en URL, recarga, KPI y paginación 

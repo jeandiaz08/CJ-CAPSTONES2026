@@ -1,0 +1,72 @@
+# ANTES: next.config.ts de HEAD 48c3b9e (sin headers()); dependencias ya en Next 16.4.6. Captura tomada revirtiendo solo next.config.ts.
+# Fecha: 2026-12-02T02:30:21-03:00  Base: http://localhost
+
+=== GET http://localhost/
+HTTP/1.1 307 Temporary Redirect
+Location: http://localhost/login
+
+=== GET http://localhost/login
+HTTP/1.1 200 OK
+Cache-Control: no-store
+Content-Type: text/html; charset=utf-8
+
+=== GET http://localhost/ordenes/todas/listado
+HTTP/1.1 307 Temporary Redirect
+Location: http://localhost/login?[parámetros omitidos]
+
+=== GET http://localhost/_next/static/chunks/webpack.js
+HTTP/1.1 200 OK
+Cache-Control: no-cache, must-revalidate
+Content-Type: application/javascript; charset=UTF-8
+
+=== GET http://localhost/_next/static/css/app/layout.css
+HTTP/1.1 200 OK
+Cache-Control: no-cache, must-revalidate
+Content-Type: text/css; charset=UTF-8
+
+=== GET http://localhost/fonts/inter-400.woff2
+HTTP/1.1 200 OK
+Cache-Control: public, max-age=0
+Content-Type: font/woff2
+
+=== GET http://localhost/api/auth/session
+HTTP/1.1 200 OK
+Cache-Control: private, no-cache, no-store
+Content-Type: application/json
+Set-Cookie: authjs.csrf-token=[REDACTADO]; Path=/; HttpOnly; SameSite=Lax
+Set-Cookie: authjs.callback-url=[REDACTADO]; Path=/; HttpOnly; SameSite=Lax
+
+=== GET http://localhost/bff/core/v1/auth/me
+HTTP/1.1 401 Unauthorized
+Cache-Control: no-store
+Content-Type: application/json
+
+=== GET http://localhost/api/core/health
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Xss-Protection: 1; mode=block
+
+=== GET http://localhost/api/orders/health
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Xss-Protection: 1; mode=block
+
+=== GET http://localhost/auth/realms/nexuswst/protocol/openid-connect/auth?…
+HTTP/1.1 200 OK
+Cache-Control: no-store, must-revalidate, max-age=0
+Content-Security-Policy: frame-src 'self'; frame-ancestors 'self'; object-src 'none';
+Content-Type: text/html;charset=utf-8
+Referrer-Policy: strict-origin-when-cross-origin
+Set-Cookie: AUTH_SESSION_ID=[REDACTADO];Version=1;Path=/auth/realms/nexuswst/;Secure;HttpOnly;SameSite=None
+Set-Cookie: KC_AUTH_SESSION_HASH=[REDACTADO];Version=1;Path=/auth/realms/nexuswst/;Max-Age=60;Secure;SameSite=None
+Set-Cookie: KC_RESTART=[REDACTADO];Version=1;Path=/auth/realms/nexuswst/;Secure;HttpOnly;SameSite=None
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Xss-Protection: 1; mode=block

@@ -1,0 +1,58 @@
+
+Running 10 tests using 1 worker
+
+Internal error: step id not found: fixture@107
+  ok  1 ..\test\qa\specs\04-empaque.spec.ts:51:7 › Empaque › EMP_10 cola de empaque: solo Preparadas, prioridad y antigüedad, chips por courier (8.9s)
+Internal error: step id not found: fixture@63
+  ok  2 ..\test\qa\specs\04-empaque.spec.ts:77:7 › Empaque › EMP_20 tomar orden en simultáneo (24.4s)
+  ok  3 ..\test\qa\specs\04-empaque.spec.ts:103:7 › Empaque › EMP_30 lector por SKU (385ms)
+  ok  4 ..\test\qa\specs\04-empaque.spec.ts:125:7 › Empaque › EMP_40 + EMP_50 finalizar empaque y etiqueta (BlueExpress) (7.5s)
+Internal error: step id not found: fixture@45
+  ok  5 ..\test\qa\specs\04-empaque.spec.ts:163:7 › Empaque › RET_30 orden sin etiqueta bloqueada en Retiro (recién empacada, etiqueta pendiente) (12.4s)
+Internal error: step id not found: fixture@53
+  ok  6 ..\test\qa\specs\04-empaque.spec.ts:183:7 › Empaque › EMP_50 etiqueta: aviso cuando llega (reintento del simulador) y Recíbelo «Buscar en oficina» (41.7s)
+Internal error: step id not found: fixture@53
+  ok  7 ..\test\qa\specs\04-empaque.spec.ts:217:7 › Empaque › EMP_60 reportar diferencia (11.4s)
+Internal error: step id not found: fixture@64
+  ok  8 ..\test\qa\specs\04-empaque.spec.ts:240:7 › Empaque › EMP_70 Mi empaque en tablet (768 px) (10.7s)
+Internal error: step id not found: fixture@44
+  x   9 ..\test\qa\specs\04-empaque.spec.ts:263:7 › Empaque › RET_60 sin permiso Despacho: no ve Retiro y la API responde 403 (9.7s)
+  -  10 ..\test\qa\specs\04-empaque.spec.ts:284:7 › Empaque › LOG_90 usuario deshabilitado con sesión abierta y orden tomada
+
+
+  1) ..\test\qa\specs\04-empaque.spec.ts:263:7 › Empaque › RET_60 sin permiso Despacho: no ve Retiro y la API responde 403 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m403[39m
+    Received: [31m400[39m
+
+      278 |     note("RET_60", "sin permiso", { menuRetiro, url, listaRetiroVisible: dispatchVisible, apiCouriers: couriers.status, apiGenerar: gen.status, apiCerrar: close.status });
+      279 |     expect(dispatchVisible).toBe(0);
+    > 280 |     expect(gen.status).toBe(403);
+          |                        ^
+      281 |     expect(close.status).toBe(403);
+      282 |   });
+      283 |
+        at E:\uni\8ºSemestre\Capstone\CJ-CAPSTONES2026\NexsusWST\test\qa\specs\04-empaque.spec.ts:280:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_04b_empaque\test-results\04-empaque-Empaque-RET-60--d39e7-etiro-y-la-API-responde-403\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_04b_empaque\test-results\04-empaque-Empaque-RET-60--d39e7-etiro-y-la-API-responde-403\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_04b_empaque\test-results\04-empaque-Empaque-RET-60--d39e7-etiro-y-la-API-responde-403\error-context.md
+
+  1 failed
+    ..\test\qa\specs\04-empaque.spec.ts:263:7 › Empaque › RET_60 sin permiso Despacho: no ve Retiro y la API responde 403 
+  1 did not run
+  8 passed (2.2m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_04b_empaque\html-report[39m
+[36m[39m
+EXIT=1

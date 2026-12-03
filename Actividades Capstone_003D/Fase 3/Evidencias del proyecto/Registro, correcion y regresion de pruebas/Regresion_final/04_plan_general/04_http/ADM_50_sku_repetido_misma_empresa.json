@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-03T03:25:52.328Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/products",
+    "body": {
+      "companyId": 900029,
+      "sku": "QA-ART-2612030324",
+      "description": "Otro",
+      "type": "simple",
+      "waveCode": null
+    }
+  },
+  "response": {
+    "status": 409,
+    "body": {
+      "error": "duplicate",
+      "fields": [
+        {
+          "field": "sku",
+          "message": "Ese SKU ya existe para el cliente."
+        }
+      ],
+      "message": "Ese SKU ya existe para el cliente."
+    }
+  }
+}

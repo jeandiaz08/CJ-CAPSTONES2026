@@ -1,0 +1,18 @@
+
+Running 13 tests using 1 worker
+
+  ok  1 ..\test\qa\specs-final\01-login-nav.spec.ts:13:7 › Inicio de sesión › LOG_10 inicio de sesión con correo (Jefe de Operaciones) (1.6s)
+  ok  2 ..\test\qa\specs-final\01-login-nav.spec.ts:31:7 › Inicio de sesión › LOG_30 credenciales inválidas (2.1s)
+  ok  3 ..\test\qa\specs-final\01-login-nav.spec.ts:54:7 › Inicio de sesión › LOG_40 validaciones del formulario de inicio (1.5s)
+  ok  4 ..\test\qa\specs-final\01-login-nav.spec.ts:75:7 › Inicio de sesión › LOG_60 botón Continuar con Microsoft sin configuración (909ms)
+  ok  5 ..\test\qa\specs-final\01-login-nav.spec.ts:84:7 › Inicio de sesión › LOG_70 ruta protegida sin sesión (863ms)
+  ok  6 ..\test\qa\specs-final\01-login-nav.spec.ts:103:7 › Inicio de sesión › LOG_80 cerrar sesión (2.6s)
+  ok  7 ..\test\qa\specs-final\01-login-nav.spec.ts:151:9 › Navegación › NAV_10 menú por perfil: admin@nexus.local (1.5s)
+  ok  8 ..\test\qa\specs-final\01-login-nav.spec.ts:151:9 › Navegación › NAV_10 menú por perfil: admin.lectura@nexus.local (1.5s)
+  ok  9 ..\test\qa\specs-final\01-login-nav.spec.ts:151:9 › Navegación › NAV_10 menú por perfil: jefe@nexus.local (1.3s)
+  ok 10 ..\test\qa\specs-final\01-login-nav.spec.ts:151:9 › Navegación › NAV_10 menú por perfil: empaque@nexus.local (1.2s)
+  ok 11 ..\test\qa\specs-final\01-login-nav.spec.ts:151:9 › Navegación › NAV_10 menú por perfil: cliente1@nexus.local (1.3s)
+  ok 12 ..\test\qa\specs-final\01-login-nav.spec.ts:159:7 › Navegación › NAV_20 URL no autorizada (Cliente en /ordenes/empaque) (3.5s)
+  ok 13 ..\test\qa\specs-final\01-login-nav.spec.ts:177:7 › Navegación › NAV_30 menú colapsable e ítems deshabilitados (Jefe) (2.1s)
+
+  13 passed (24.0s)

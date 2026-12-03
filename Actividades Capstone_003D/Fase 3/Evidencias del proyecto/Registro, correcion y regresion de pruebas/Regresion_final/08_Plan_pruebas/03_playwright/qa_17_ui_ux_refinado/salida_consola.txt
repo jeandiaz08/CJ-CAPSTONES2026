@@ -1,0 +1,15 @@
+
+Running 2 tests using 1 worker
+
+Internal error: step id not found: fixture@44Internal error: step id not found: fixture@228Internal error: step id not found: fixture@228Internal error: step id not found: fixture@228Internal error: step id not found: fixture@228Internal error: step id not found: fixture@228
+  ok 1 ..\test\qa\specs\14-ui-ux-refinado.spec.ts:23:7 › UI/UX refinado › UX_C alturas bajas, apaisado y submenús abiertos (16.1s)
+Internal error: step id not found: fixture@150Internal error: step id not found: fixture@150Internal error: step id not found: fixture@150
+  ok 2 ..\test\qa\specs\14-ui-ux-refinado.spec.ts:56:7 › UI/UX refinado › UX_D rueda sobre el contenido interno del panel (17.8s)
+
+  2 passed (41.1s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ..\test\evidencias\plan_pruebas_2026-12-01\03_playwright\qa_17_ui_ux_refinado\html-report[39m
+[36m[39m
+EXIT=0

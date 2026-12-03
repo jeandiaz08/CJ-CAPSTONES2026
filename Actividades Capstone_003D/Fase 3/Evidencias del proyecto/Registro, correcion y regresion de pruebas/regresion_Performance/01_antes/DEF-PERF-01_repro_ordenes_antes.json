@@ -1,0 +1,37 @@
+{
+  "requests": {
+    "carga /bff/core/v1/auth/me": 2,
+    "carga /bff/orders/v1/orders/summary": 6,
+    "carga /bff/orders/v1/ws-ticket": 1,
+    "carga /bff/orders/v1/orders": 2,
+    "carga /bff/core/v1/clients": 2,
+    "carga /bff/core/v1/catalogs/couriers": 2,
+    "carga /bff/orders/v1/meta": 2,
+    "rafaga /bff/orders/v1/orders/summary": 3000,
+    "rafaga /bff/orders/v1/orders": 3000
+  },
+  "failed": {
+    "rafaga /bff/orders/v1/orders net::ERR_INSUFFICIENT_RESOURCES": 2097,
+    "rafaga /bff/orders/v1/orders/summary net::ERR_INSUFFICIENT_RESOURCES": 2088
+  },
+  "ws": {
+    "carga": 1,
+    "rafaga": 0
+  },
+  "documents": 1,
+  "console": [
+    "rafaga error: Failed to load resource: net::ERR_INSUFFICIENT_RESOURCES",
+    "... (4185 total)"
+  ],
+  "pageErrors": [],
+  "urlAfterLoad": "http://localhost/ordenes/todas/listado",
+  "homeVisible": 0,
+  "burstSeconds": 15.287,
+  "totalSeconds": 67.068,
+  "consoleCount": 2,
+  "totals": {
+    "cargaRequests": 17,
+    "rafagaRequests": 6000,
+    "rafagaFailed": 4185
+  }
+}

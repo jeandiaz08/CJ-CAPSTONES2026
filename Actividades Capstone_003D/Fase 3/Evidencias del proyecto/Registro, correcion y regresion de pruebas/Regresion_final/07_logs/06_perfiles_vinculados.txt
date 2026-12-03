@@ -1,0 +1,8 @@
+Primer ingreso de las cuentas demo por Core (precondicion tras reiniciar la base) 2026-12-03 00:02:09
+admin@nexus.local {"status":200,
+admin.lectura@nexus.local {"status":200,
+jefe@nexus.local {"status":200,
+empaque@nexus.local {"status":200,
+analista@nexus.local {"status":200,
+cliente1@nexus.local {"status":200,
+cliente2@nexus.local {"status":200,

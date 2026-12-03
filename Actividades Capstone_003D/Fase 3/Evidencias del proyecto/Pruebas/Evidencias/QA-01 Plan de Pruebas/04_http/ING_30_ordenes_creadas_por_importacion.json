@@ -1,0 +1,170 @@
+{
+  "at": "2026-12-02T02:33:17.216Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders?view=all&q=QA-ING30&limit=10"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 6371,
+          "companyId": 1,
+          "externalRef": "QA-ING30-12012305-5",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Sku Inexistente QA",
+          "addressLine": "Av. Grecia 200",
+          "commune": "Ñuñoa",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "QA ING_30 inválida: SKU inexistente",
+          "status": "incident",
+          "statusLabel": "Incidencia",
+          "prevStatus": "validating",
+          "incidentKind": "datos",
+          "incidentLabel": "Datos inconsistentes",
+          "priority": false,
+          "note": "Productos inexistentes o inactivos en el catálogo del cliente: NO-EXISTE-999. Corrige el SKU o crea el producto",
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "NO-EXISTE-999",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:28:37.026711-03:00",
+          "updatedAt": "2026-12-01T23:28:38.07322-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 6370,
+          "companyId": 1,
+          "externalRef": "QA-ING30-12012305-3",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "chilexpress",
+          "recipientName": "Paula Rivas QA",
+          "addressLine": "Irarrázaval 2500",
+          "commune": "Ñuñoa",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "QA ING_30 fila válida 3",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:28:37.017965-03:00",
+          "updatedAt": "2026-12-01T23:28:38.125217-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 6369,
+          "companyId": 1,
+          "externalRef": "QA-ING30-12012305-2",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "starken",
+          "recipientName": "Diego Soto QA",
+          "recipientPhone": "+56 9 3333 4444",
+          "addressLine": "Los Leones 456",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "QA ING_30 fila válida 2",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-002",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-12-01T23:28:37.007883-03:00",
+          "updatedAt": "2026-12-01T23:28:38.146009-03:00"
+        },
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": "fuera_corte",
+          "id": 6368,
+          "companyId": 1,
+          "externalRef": "QA-ING30-12012305-1",
+          "channel": "manual",
+          "source": "bulk",
+          "courier": "blueexpress",
+          "recipientName": "Carla Muñoz QA",
+          "recipientPhone": "+56 9 1111 2222",
+          "recipientEmail": "carla.qa@correo.cl",
+          "addressLine": "Av. Providencia 1234",
+          "commune": "Providencia",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "customerNotes": "QA ING_30 fila válida 1",
+          "status": "validated",
+          "statusLabel": "Validada",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": true,
+          "itemsEditable": true,
+          "version": 3,
+          "items": [
+            {
+              "sku": "SKU-001",
+              "quantity": 1
+            }
+          ],
+          "createdAt": "2026-12-01T23:28:37.000935-03:00",
+          "updatedAt": "2026-12-01T23:28:38.095917-03:00"
+        }
+      ],
+      "limit": 10,
+      "offset": 0,
+      "total": 4
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-02T02:12:24.599Z",
+  "user": "jefe@nexus.local",
+  "request": {
+    "method": "GET",
+    "path": "/api/orders/v1/orders?q=48257769245&limit=5"
+  },
+  "response": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "body": {
+      "data": [
+        {
+          "packagesCount": 0,
+          "label": {
+            "strategy": "api",
+            "status": "none"
+          },
+          "courierMaxPackages": null,
+          "assignmentSituation": null,
+          "id": 4750,
+          "companyId": 900001,
+          "externalRef": "48257769245",
+          "channel": "mercadolibre",
+          "source": "webhook",
+          "courier": "mercadoenvios",
+          "recipientName": "Ignacio Lagos",
+          "recipientPhone": "+56912349245",
+          "addressLine": "Apoquindo 3000",
+          "commune": "Las Condes",
+          "regionCode": "RM",
+          "dispatchType": "domicilio",
+          "warehouse": "principal",
+          "status": "handed_over",
+          "statusLabel": "Entregada al courier",
+          "priority": false,
+          "validationAttempts": 0,
+          "editable": false,
+          "itemsEditable": false,
+          "version": 1,
+          "items": [
+            {
+              "sku": "AO-1002",
+              "quantity": 2
+            }
+          ],
+          "createdAt": "2026-09-15T17:16:51.266824-03:00",
+          "updatedAt": "2026-09-17T17:16:51.266824-03:00",
+          "handedOverAt": "2026-09-17T17:16:51.266824-03:00"
+        }
+      ],
+      "limit": 5,
+      "offset": 0,
+      "total": 1
+    }
+  }
+}

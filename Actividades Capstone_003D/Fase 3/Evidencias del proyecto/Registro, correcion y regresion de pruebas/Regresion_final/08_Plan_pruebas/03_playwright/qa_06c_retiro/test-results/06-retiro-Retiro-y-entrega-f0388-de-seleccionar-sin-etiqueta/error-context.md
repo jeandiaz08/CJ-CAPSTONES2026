@@ -1,0 +1,110 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8] [cursor=pointer]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary "Menú principal" [ref=e13]:
+      - generic [ref=e14]:
+        - img "NexusWST" [ref=e16]
+        - generic [ref=e17]:
+          - strong [ref=e18]: WeStorage
+          - generic [ref=e19]: NexusWST
+        - button "Colapsar menú" [ref=e20] [cursor=pointer]:
+          - img [ref=e21] [cursor=pointer]
+      - navigation [ref=e23]:
+        - link "Home" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img [ref=e26] [cursor=pointer]
+          - generic [ref=e29] [cursor=pointer]: Home
+        - link "Dashboard" [disabled] [ref=e31]:
+          - img [ref=e32]
+          - generic [ref=e35]: Dashboard
+        - button "Órdenes" [ref=e37]:
+          - img [ref=e38]
+          - generic [ref=e41]: Órdenes
+          - img [ref=e42]
+        - button "Inventario" [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e56]: Inventario
+          - img [ref=e57]
+        - link "Recepciones" [disabled] [ref=e60]:
+          - img [ref=e61]
+          - generic [ref=e65]: Recepciones
+        - link "Productos" [ref=e67] [cursor=pointer]:
+          - /url: /productos
+          - img [ref=e68] [cursor=pointer]
+          - generic [ref=e73] [cursor=pointer]: Productos
+        - link "Logística" [disabled] [ref=e75]:
+          - img [ref=e76]
+          - generic [ref=e81]: Logística
+        - link "Ayuda" [disabled] [ref=e83]:
+          - img [ref=e84]
+          - generic [ref=e87]: Ayuda
+      - button "Menú de usuario" [ref=e89] [cursor=pointer]:
+        - img [ref=e91] [cursor=pointer]
+        - generic [ref=e94] [cursor=pointer]:
+          - strong [ref=e95] [cursor=pointer]: Jefe de Operaciones Demo
+          - generic [ref=e96] [cursor=pointer]: Jefe de Operaciones
+        - img [ref=e97] [cursor=pointer]
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - heading "Retiro y entrega" [level=1] [ref=e104]
+        - generic [ref=e105]:
+          - status [ref=e106]: ● En vivo
+          - button "Notificaciones" [ref=e108] [cursor=pointer]:
+            - img [ref=e109] [cursor=pointer]
+      - navigation "Vistas de órdenes" [ref=e112]:
+        - link "Entrega de órdenes" [ref=e113] [cursor=pointer]:
+          - /url: /ordenes/retiro?courier=recibelo
+      - generic [ref=e114]:
+        - article [ref=e116]:
+          - generic [ref=e117]: Lista para el retiro
+          - generic [ref=e118]:
+            - strong [ref=e119]: "6"
+            - img [ref=e120]
+        - group "Couriers:" [ref=e123]:
+          - heading "Couriers:" [level=2] [ref=e124]
+          - generic [ref=e125]:
+            - button "BlueExpress BlueExpress 1 órdenes listas" [ref=e126] [cursor=pointer]:
+              - img "BlueExpress" [ref=e127] [cursor=pointer]
+              - generic [ref=e128] [cursor=pointer]: BlueExpress
+              - strong [ref=e129] [cursor=pointer]: "1"
+            - button "Mercado Envíos Mercado Envíos 3 órdenes listas" [ref=e130] [cursor=pointer]:
+              - img "Mercado Envíos" [ref=e131] [cursor=pointer]
+              - generic [ref=e132] [cursor=pointer]: Mercado Envíos
+              - strong [ref=e133] [cursor=pointer]: "3"
+            - button "Starken Starken 2 órdenes listas" [ref=e134] [cursor=pointer]:
+              - img "Starken" [ref=e135] [cursor=pointer]
+              - generic [ref=e136] [cursor=pointer]: Starken
+              - strong [ref=e137] [cursor=pointer]: "2"
+      - generic [ref=e138]:
+        - region "Lista de retiro Recíbelo" [ref=e139]:
+          - generic [ref=e140]:
+            - heading "Lista de retiro Recíbelo" [level=2] [ref=e141]:
+              - text: Lista de retiro
+              - generic [ref=e142]: •
+              - text: Recíbelo
+            - generic [ref=e143]: 0 órdenes – 0 bultos esperados
+          - generic [ref=e144]:
+            - img [ref=e145]
+            - generic [ref=e150]: Código de la etiqueta
+            - textbox "Código de la etiqueta" [active] [ref=e151]
+            - generic [ref=e152]: Cada lectura marca el bulto
+          - status [ref=e153]
+          - paragraph [ref=e154]: No hay órdenes Listas para retiro de Recíbelo.
+        - complementary "Conteo al retirar" [ref=e155]:
+          - heading "Conteo al retirar" [level=2] [ref=e156]
+          - generic [ref=e157]:
+            - generic [ref=e158]:
+              - generic [ref=e159]: Esperados
+              - strong [ref=e160]: "0"
+            - generic [ref=e161]:
+              - generic [ref=e162]: Marcados
+              - strong [ref=e163]: "0"
+          - generic [ref=e164]:
+            - paragraph [ref=e165]: Órdenes seleccionadas 0 de 0
+            - button "Generar manifiesto" [disabled] [ref=e166]
+```

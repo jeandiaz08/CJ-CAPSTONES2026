@@ -1,0 +1,49 @@
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate>0.99' rate=100.00%
+
+    http_req_duration
+    ✓ 'p(95)<2000' p(95)=71.34ms
+
+      {fase:recuperacion}
+      ✓ 'p(95)<2000' p(95)=60.42ms
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+      {fase:recuperacion}
+      ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 14470   48.113213/s
+    checks_succeeded...: 100.00% 14470 out of 14470
+    checks_failed......: 0.00%   0 out of 14470
+
+    ✓ Estado HTTP 200
+    ✓ Respuesta JSON
+
+    HTTP
+    http_req_duration..............: avg=58.48ms min=10.81ms med=57.5ms max=113.34ms p(90)=66.68ms p(95)=71.34ms p(99)=86.3ms 
+      { expected_response:true }...: avg=58.48ms min=10.81ms med=57.5ms max=113.34ms p(90)=66.68ms p(95)=71.34ms p(99)=86.3ms 
+      { fase:recuperacion }........: avg=55.84ms min=46.84ms med=55.6ms max=64.79ms  p(90)=59.53ms p(95)=60.42ms p(99)=63.47ms
+    http_req_failed................: 0.00%  0 out of 7235
+      { fase:recuperacion }........: 0.00%  0 out of 368
+    http_reqs......................: 7235   24.056607/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.05s   min=1.01s   med=1.05s  max=1.11s    p(90)=1.06s   p(95)=1.07s   p(99)=1.08s  
+    iterations.....................: 7235   24.056607/s
+    vus............................: 1      min=1         max=80
+    vus_max........................: 80     min=80        max=80
+
+    NETWORK
+    data_received..................: 115 MB 383 kB/s
+    data_sent......................: 36 MB  118 kB/s
+
+
+

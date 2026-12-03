@@ -1,0 +1,7 @@
+
+Running 2 tests using 1 worker
+
+  ok 1 ..\test\qa\specs-final\02-ordenes.spec.ts:40:7 › Ingreso, consulta y edición de órdenes › ING_10 crear orden manual (3.1s)
+  ok 2 ..\test\qa\specs-final\02-ordenes.spec.ts:147:7 › Ingreso, consulta y edición de órdenes › ING_50 adjuntar documentos (2.1s)
+
+  2 passed (8.6s)

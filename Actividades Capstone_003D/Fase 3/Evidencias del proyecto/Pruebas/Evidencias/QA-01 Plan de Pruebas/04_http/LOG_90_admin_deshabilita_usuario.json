@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-02T02:41:46.983Z",
+  "request": {
+    "method": "POST",
+    "path": "/v1/profiles/933/disable?scope=internal",
+    "body": {
+      "reason": "QA LOG_90: usuario deshabilitado con sesión abierta"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "id": 933,
+      "email": "",
+      "username": "qa.bodega.2612020235",
+      "hasEmail": false,
+      "name": "QA Bodega 2612020235",
+      "role": "empaque",
+      "permissions": [],
+      "companies": [],
+      "allCompanies": true,
+      "active": false,
+      "linked": true,
+      "lastLoginAt": "2026-12-01T23:40:49.213217-03:00",
+      "phone": "",
+      "jobTitle": "",
+      "companyId": 0,
+      "companyName": "",
+      "createdAt": "2026-12-01T23:36:17-03:00"
+    }
+  }
+}
