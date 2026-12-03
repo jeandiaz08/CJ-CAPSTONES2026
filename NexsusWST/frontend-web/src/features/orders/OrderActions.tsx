@@ -38,7 +38,7 @@ export function OrderActions({ order, onDone, compact }: { order: Order; onDone?
           onClick={() => {
             const reason = order.priority ? "" : (prompt("Motivo de la prioridad (queda en el historial):") ?? "");
             if (!order.priority && !reason) return;
-            run(() => setPriority(order.id, !order.priority, reason));
+            void run(() => setPriority(order.id, !order.priority, reason)); // run maneja sus errores
           }}
         >
           <Star size={15} fill={order.priority ? "currentColor" : "none"} />
@@ -57,7 +57,7 @@ export function OrderActions({ order, onDone, compact }: { order: Order; onDone?
               reason = prompt(a.event === "hand_over" ? "Nombre de quien retira (courier)" : `${a.label}: indica el motivo`) ?? "";
               if (!reason) return;
             }
-            run(() => applyEvent(order, a.event, reason));
+            void run(() => applyEvent(order, a.event, reason)); // run maneja sus errores
           }}
         >
           {a.label}

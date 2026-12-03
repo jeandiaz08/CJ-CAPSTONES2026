@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { CirclePlus, Download, FileSpreadsheet, Filter, FilterX } from "lucide-react";
+import { CirclePlus, FileSpreadsheet, Filter, FilterX, Upload } from "lucide-react";
 import { ConfirmDialog } from "@/components/ConfirmDialog";
 import { DropdownMenu } from "@/components/DropdownMenu";
 import { Modal } from "@/components/Modal";
@@ -135,8 +135,8 @@ export function CompaniesTab() {
         <button className="btn ghost" onClick={() => setFiltersOpen(true)}><Filter size={18} />Filtros{activeFilters ? ` (${activeFilters})` : ""}</button>
         <button className="btn ghost" onClick={clearAll}><FilterX size={18} />Limpiar filtros</button>
         <DropdownMenu className="excel-actions" triggerClassName="btn excel" trigger={<><FileSpreadsheet size={18} aria-hidden="true" />Excel acciones</>} items={[
-          { label: `Exportar seleccionadas${checks.size ? ` (${checks.size})` : ""}`, icon: <Download size={18} aria-hidden="true" />, disabled: checks.size === 0, onSelect: () => download({ ids: [...checks] }) },
-          { label: "Exportar empresas (filtros actuales)", icon: <Download size={18} aria-hidden="true" />, disabled: total === 0, onSelect: () => download(apiFilters) },
+          { label: `Exportar seleccionadas${checks.size ? ` (${checks.size})` : ""}`, icon: <Upload size={18} aria-hidden="true" />, disabled: checks.size === 0, onSelect: () => download({ ids: [...checks] }) },
+          { label: "Exportar empresas (filtros actuales)", icon: <Upload size={18} aria-hidden="true" />, disabled: total === 0, onSelect: () => download(apiFilters) },
         ]} />
         {canManage && <button className="btn order-primary" onClick={() => setEditing("new")}><CirclePlus size={18} />Nueva empresa</button>}
       </div>

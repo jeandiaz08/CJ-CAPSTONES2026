@@ -165,7 +165,7 @@ export function WaveRulesModal({ companies, couriers, onClose, onChanged }: {
   };
   const drop = () => {
     setDragging(null);
-    if (draft) commit(draft);
+    if (draft) void commit(draft); // commit maneja sus errores
   };
   const toggle = async (rule: WaveRule) => {
     setError(null);

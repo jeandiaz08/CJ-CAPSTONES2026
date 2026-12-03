@@ -56,7 +56,8 @@ async function handle(req: Request, { params }: Context) {
   const search = new URL(req.url).search;
   const target = `${base}/${path.map(encodeURIComponent).join("/")}${search}`;
   const replayable = BODYLESS.includes(req.method) || !(req.headers.get("content-type") ?? "").startsWith("multipart/");
-  const body = BODYLESS.includes(req.method) ? undefined : replayable ? await req.text() : req.body;
+  // arrayBuffer y no text(): reenviar los bytes tal cual (text() reescribe lo que no sea UTF-8).
+  const body = BODYLESS.includes(req.method) ? undefined : replayable ? await req.arrayBuffer() : req.body;
 
   let upstream: Response;
   try {

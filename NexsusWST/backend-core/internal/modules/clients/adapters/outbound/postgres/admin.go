@@ -12,6 +12,7 @@ import (
 
 	"github.com/nexuswst/backend-core/internal/modules/clients/domain"
 	"github.com/nexuswst/backend-core/internal/modules/clients/ports"
+	"github.com/nexuswst/backend-core/internal/shared/likeq"
 )
 
 // Empresas para Clientes › Administración clientes (Tarea 07). Cada cambio deja su fila en
@@ -44,7 +45,7 @@ func (r *Repository) AdminList(ctx context.Context, f ports.CompanyFilter) ([]do
 		where = append(where, fmt.Sprintf(cond, len(args)))
 	}
 	if q := strings.TrimSpace(f.Query); q != "" {
-		args = append(args, q)
+		args = append(args, likeq.Escape(q))
 		n := len(args)
 		cond := fmt.Sprintf("(c.name ILIKE '%%' || $%d || '%%' OR c.tax_id ILIKE '%%' || $%d || '%%'", n, n)
 		// «76123456» encuentra «76.123.456-0».

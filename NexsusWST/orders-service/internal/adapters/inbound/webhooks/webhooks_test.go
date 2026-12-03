@@ -13,6 +13,7 @@ import (
 	"crypto/sha256"
 	"encoding/hex"
 	"encoding/json"
+	"errors"
 	"io"
 	"log/slog"
 	"net/http"
@@ -39,9 +40,13 @@ type memIntegrations struct {
 	integrations map[int64]ports.Integration
 	inbox        []*inboxRow
 	tracking     []ports.TrackingEvent
+	getErr       error // simula la base caída
 }
 
 func (m *memIntegrations) Get(_ context.Context, id int64) (ports.Integration, error) {
+	if m.getErr != nil {
+		return ports.Integration{}, m.getErr
+	}
 	i, ok := m.integrations[id]
 	if !ok {
 		return i, domain.ErrNotFound
@@ -348,5 +353,38 @@ func TestWebhookDuplicateTrackingEventIsStoredOnce(t *testing.T) {
 	// El seguimiento se registra tal como llega: no cambia el estado interno de la orden (RF-25).
 	if f.orders.list[0].Status != domain.StatusHandedOver {
 		t.Fatalf("el evento del courier cambió el estado de la orden: %s", f.orders.list[0].Status)
+	}
+}
+
+// QA-07 IC-05: con la base caída el aviso responde 500 (el proveedor reintenta), no 401;
+// un aviso de más de 1 MB responde 413 en vez de fallar la firma por recorte.
+func TestWebhookTransientErrorsAreNotAuthFailures(t *testing.T) {
+	f := newFixture(t)
+	f.repo.getErr = errors.New("conexión rechazada")
+	status, _ := f.post(t, "/webhooks/generic/1", orderBody, map[string]string{"X-Nexus-Signature": sign("s3cr3t", orderBody)})
+	if status != 500 {
+		t.Fatalf("base caída: status %d, se esperaba 500", status)
+	}
+
+	f = newFixture(t)
+	big := `{"externalRef":"` + strings.Repeat("x", 1<<20) + `"}`
+	status, _ = f.post(t, "/webhooks/generic/1", big, map[string]string{"X-Nexus-Signature": sign("s3cr3t", big)})
+	if status != 413 || len(f.repo.inbox) != 0 {
+		t.Fatalf("aviso grande: status %d bandeja=%d, se esperaba 413 sin guardar", status, len(f.repo.inbox))
+	}
+}
+
+func TestProcessInboxKeepsItemOnTransientError(t *testing.T) {
+	f := newFixture(t)
+	status, out := f.post(t, "/webhooks/generic/1", orderBody, map[string]string{"X-Nexus-Signature": sign("s3cr3t", orderBody)})
+	if status != 200 {
+		t.Fatalf("status %d", status)
+	}
+	f.repo.getErr = errors.New("conexión rechazada")
+	if err := f.svc.ProcessInbox(context.Background(), int64(out["received"].(float64))); err == nil {
+		t.Fatal("con la base caída ProcessInbox debe devolver el error para reintentar")
+	}
+	if f.repo.inbox[0].status == "error" {
+		t.Fatal("el aviso no debe quedar descartado como «integración inexistente» por un error transitorio")
 	}
 }

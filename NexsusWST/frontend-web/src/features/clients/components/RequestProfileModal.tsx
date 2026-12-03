@@ -4,9 +4,9 @@ import { useId, useState, type ReactNode } from "react";
 import { FormModal } from "@/components/FormModal";
 import { ApiError, apiErrorMessage } from "@/services/api";
 import { createRequest, type ProfileRequest } from "@/services/clients";
+import { EMAIL_RE } from "@/lib/validation";
 
 type Field = "name" | "email" | "phone" | "jobTitle" | "reason";
-const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
 // «Solicitar nuevo perfil» (Cliente, Tarea 07 Fase 5). Obligatorios: nombre, correo (el perfil Cliente
 // siempre tiene correo) y motivo u observación. El perfil será Cliente, de la empresa del Cliente.
@@ -22,7 +22,7 @@ export function RequestProfileModal({ onClose, onSent }: { onClose: () => void; 
     const e: Partial<Record<Field, string>> = {};
     if (!form.name.trim()) e.name = "El nombre es obligatorio.";
     if (!form.email.trim()) e.email = "El correo es obligatorio: el perfil recibe ahí el enlace para definir su contraseña.";
-    else if (!EMAIL.test(form.email.trim())) e.email = "Correo inválido.";
+    else if (!EMAIL_RE.test(form.email.trim())) e.email = "Correo inválido.";
     if (form.phone.trim() && (form.phone.trim().length < 6 || form.phone.trim().length > 30)) e.phone = "Teléfono inválido (entre 6 y 30 caracteres).";
     if (form.reason.trim().length < 5) e.reason = "Indica el motivo u observación (al menos 5 caracteres).";
     setErrors(e);

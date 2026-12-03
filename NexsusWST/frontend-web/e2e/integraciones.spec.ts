@@ -39,14 +39,14 @@ test.describe("Integraciones · Fase 1", () => {
 
     // Un badge por estado; tarjetas fijas sin enlace.
     await expect(card(page, "Mercado Libre").locator(".badge")).toHaveText("Disponible");
-    await expect(card(page, "Shopify").locator(".badge")).toHaveText("Próximamente");
+    await expect(card(page, "Shopify").locator(".badge")).toHaveText("Disponible"); // por consulta (API Mock)
     await expect(card(page, "WooCommerce").locator(".badge")).toHaveText("Próximamente");
     await expect(card(page, "Recíbelo")).toContainText("Buscar en oficina");
     await expect(card(page, "Recíbelo").locator(".badge")).toHaveText("Sin integración");
     await expect(card(page, "Mercado Envíos")).toContainText("Llega por el canal Mercado Libre");
     await expect(card(page, "Invas WMS")).toContainText("Configurado en el servidor");
     await expect(page.getByText("API mock")).toHaveCount(0);
-    await expect(card(page, "Shopify").getByRole("link")).toHaveCount(0);
+    await expect(card(page, "WooCommerce").getByRole("link")).toHaveCount(0);
     await expect(card(page, "Mercado Libre")).toContainText(/\d+ (conexión activa|conexiones activas)/);
 
     // «Ver conexiones» abre la pestaña Clientes filtrada por ese proveedor.
@@ -55,7 +55,7 @@ test.describe("Integraciones · Fase 1", () => {
     expect(new URL(page.url()).searchParams.get("proveedor")).toBe("mercadolibre");
     const rows = page.locator(".connections-list tbody tr");
     await expect(rows.first()).toBeVisible();
-    await expect(page.locator(".connections-list thead th")).toHaveText(["Empresa", "Tipo", "Proveedor", "Estado", "Creada"]);
+    await expect(page.locator(".connections-list thead th")).toHaveText(["Empresa", "Tipo", "Proveedor", "Estado", "Último evento", "Errores 24 h", "Creada"]);
     for (const text of await rows.locator("td:nth-child(3)").allTextContents()) expect(text).toBe("Mercado Libre");
 
     // Panel de la conexión recién creada.
@@ -64,7 +64,8 @@ test.describe("Integraciones · Fase 1", () => {
     await expect(panel.getByRole("heading", { level: 2 })).toHaveText("Empresa Demo Uno SpA · Mercado Libre");
     await expect(panel.locator(".secret-row code").first()).toHaveText(`${BASE}/webhooks/mercadolibre/${id}`);
     await expect(panel.getByLabel("Secreto oculto")).toHaveText(/^•+$/);
-    await expect(panel).toContainText("Aún no disponible.");
+    await expect(panel).toContainText("Sin eventos todavía.");
+    await expect(panel).toContainText("Consulta de órdenes"); // Mercado Libre se puede consultar con token
     await expect(panel.getByRole("button", { name: "Activar", exact: true })).toHaveCount(0);
 
     await panel.getByRole("button", { name: "Desactivar", exact: true }).click();
@@ -112,12 +113,12 @@ test.describe("Integraciones · Fase 2", () => {
     await page.goto("/integraciones?tab=clientes");
     await expect(page.locator(".connections-list tbody tr").first()).toBeVisible();
 
-    // Conectar: valida y solo ofrece los proveedores del backend (sin Shopify).
+    // Conectar: valida y solo ofrece los proveedores del backend (sin WooCommerce).
     await page.getByRole("button", { name: "Conectar cliente" }).click();
     const form = page.locator(".form-modal");
     await form.getByRole("button", { name: "Conectar", exact: true }).click();
     await expect(form).toContainText("Elige la empresa.");
-    await expect(form.getByLabel("Proveedor *").locator("option")).toHaveText(["Selecciona un proveedor", "Mercado Libre", "API Nexus"]);
+    await expect(form.getByLabel("Proveedor *").locator("option")).toHaveText(["Selecciona un proveedor", "Shopify", "Mercado Libre", "API Nexus"]);
     await form.getByLabel("Empresa *").selectOption({ label: "Empresa Demo Uno SpA" });
     await form.getByLabel("Tipo *").selectOption("courier");
     await expect(form.getByLabel(/Courier por defecto/)).toHaveCount(0);

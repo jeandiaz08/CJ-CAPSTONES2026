@@ -1,0 +1,3 @@
+BEGIN;
+ALTER TABLE orders DROP CONSTRAINT IF EXISTS orders_address_line_max;
+COMMIT;

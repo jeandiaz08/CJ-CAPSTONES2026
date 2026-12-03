@@ -249,13 +249,25 @@ Contiene estos campos:
 | Método | Ruta | Detalle |
 | --- | --- | --- |
 | GET | `/v1/orders` | Filtros: `status=a,b`, `view=` (vacío = bandeja: todo lo que **no** está en el Registro histórico · `registro` = Canceladas y órdenes con más de 1 año sin cambiar de estado, ver «Registro histórico» · `all`), `q` (n°, referencia, destinatario o código courier), `courier`, `channel`, `source=manual\|bulk\|webhook`, `situation=en_cola\|invas_agotado\|fuera_corte\|sin_regla` (valor desconocido: 422), `from`/`to` (AAAA-MM-DD), `priority=true`, `without_wave=true`, `incident_kind`, `ids=1,2`, `sort=recent\|oldest\|updated\|priority` (por defecto, lo más reciente primero; en `view=asignacion`, el orden de la cola: corte, prioridad y antigüedad), `limit` (≤200), `offset`. Respuesta `{data, total, limit, offset}` |
-| GET | `/v1/orders/summary` | Conteo por estado de todas las órdenes del alcance; respeta `company_id` y no aplica los demás filtros |
+| GET | `/v1/orders/summary` | Conteo por estado de las órdenes de la bandeja del alcance: el mismo conjunto que `GET /v1/orders` sin `view` (no incluye las del Registro, RF-10). Respeta `company_id` y no aplica los demás filtros |
 | GET | `/v1/orders/export` | Mismos filtros; `format=xlsx` (defecto) o `csv`. Con `ids=` exporta **los seleccionados**. Máx. 10.000 filas |
 | GET | `/v1/orders/warehouses` | Bodegas distintas que ya aparecen en órdenes del alcance. Solo Jefe/Admin. Sugerencias para las reglas de ola. |
 | POST | `/v1/orders` | `{companyId, externalRef?, courier, recipientName, recipientPhone?, recipientEmail?, addressLine, commune, regionCode?, dispatchType?, customerNotes?, items[{sku, quantity}]}` → 201 Pendiente. Sin `externalRef` se genera `NX-…`. Roles: admin, jefe, cliente. |
 | POST | `/v1/orders/import` | multipart: `file` (.xlsx o .csv, máx. 5 MB) + `companyId`. **201** todo creado · **207** parte con errores: `{ordersCreated, orderIds, totalRows, failedRows, errors[{row, ref, message}]}`. Varias filas con la misma referencia = una orden con varios productos. |
 | GET | `/v1/orders/import/template` | Plantilla `.xlsx` con hoja «Instrucciones», listas desplegables de couriers, tipos de despacho y comunas activas y filas de ejemplo; con `company_id` agrega los SKU activos de esa empresa. `?format=csv`: mismas columnas y ejemplos, sin listas. Las filas cuya referencia empieza con `EJEMPLO-` no se importan. |
 | GET | `/v1/orders/{id}` | `{order, events[], packages[], documents[], tracking{available, events[]}}` |
+
+**Largo de la dirección (DEF-PLN-040, 02-12-2026).** `addressLine` (columna `orders.address_line`) admite **200 caracteres** como máximo. Se cuentan caracteres, no bytes («ñ» y las tildes cuentan 1), después de quitar los espacios sobrantes. Nunca se recorta: si se pasa, se rechaza.
+
+| Operación | Cuándo se valida | Si supera 200 |
+| --- | --- | --- |
+| `POST /v1/orders` | Siempre, también con `retiro_oficina` | 422 `validation_error` con `fields: [{field: "addressLine", message: "máximo 200 caracteres"}]`; no se crea |
+| `POST /v1/orders/import` | Cada orden del archivo | Esa orden no se crea y va en `errors[]`: `filas N: addressLine: máximo 200 caracteres`. Las demás se crean (207) |
+| `PATCH /v1/orders/{id}` | Solo si la dirección cambia | 422 con el mismo `fields`; no se guarda ningún cambio |
+| `POST /v1/orders/{id}/resolve` con `corrections.addressLine` | Solo si la dirección cambia | 422 con el mismo `fields`; la incidencia no se resuelve |
+
+- **Canales externos (`source='webhook'`): sin límite al ingresar**, para no dejar pedidos fuera. Sus direcciones largas no bloquean la edición de otros campos, pero al **cambiar** la dirección la nueva sí debe cumplir los 200.
+- **Base de datos:** la migración Órdenes `000015_address_line_max` agrega el CHECK `orders_address_line_max` (`source = 'webhook' OR char_length(address_line) <= 200`). La columna sigue siendo TEXT y no se modifica ningún dato. Si ya existiera una orden manual o de carga masiva más larga, la migración se detiene; la consulta previa está en el comentario de `000015_address_line_max.up.sql`.
 
 ### Registro histórico (Tarea 06, RF-28) — Administrador, Jefe de Operaciones y Cliente (su empresa)
 
@@ -336,10 +348,10 @@ Se lee de la vista `activity_log` (migración Órdenes `000009_activity_log`), q
 | Método | Ruta | Detalle |
 | --- | --- | --- |
 | GET | `/v1/dispatch/couriers` | Órdenes y bultos listos por courier |
-| POST | `/v1/dispatch/manifests` | `{courier, orderIds?}` → manifiesto abierto. Las comunas sin cobertura salen y pasan a Incidencia (`excluded[]`). |
-| GET | `/v1/dispatch/manifests[?status=open\|closed]`, `/v1/dispatch/manifests/{id}` | Detalle con líneas y bultos escaneados. El detalle trae `summary {orders, packages, scanned, companies[{id, name, orders, packages}]}` (H-13-T09); las líneas movidas o canceladas no cuentan |
+| POST | `/v1/dispatch/manifests` | `{courier, orderIds?}` → manifiesto abierto. Las comunas sin cobertura salen y pasan a Incidencia (`excluded[]`). Sin etiqueta no se entrega: con `orderIds`, si alguna no tiene etiqueta lista (`none`, `pending`, `failed`) responde **422** con la lista; sin `orderIds`, esas órdenes quedan en `excluded[]`. Los courier «Buscar en oficina» no llevan etiqueta y no se bloquean. |
+| GET | `/v1/dispatch/manifests[?status=open\|closed&courier=&companyId=&limit=&offset=]`, `/v1/dispatch/manifests/{id}` | La lista responde `{data[], total, limit, offset}` (por defecto 20, máximo 100, del más nuevo al más antiguo). Alcance por empresas del token (RF-03): solo los manifiestos con órdenes de esas empresas y, dentro de cada uno, solo esas órdenes; un detalle sin órdenes de tus empresas responde 404. Detalle con líneas y bultos escaneados. El detalle trae `summary {orders, packages, scanned, companies[{id, name, orders, packages}]}` (H-13-T09); las líneas movidas o canceladas no cuentan |
 | POST | `/v1/dispatch/manifests/{id}/scan` | `{code}` marca un bulto (manual o con lector) |
-| POST | `/v1/dispatch/manifests/{id}/close` | `{pickerName, pickerId?, vehiclePlate?, notes?, dispatchAnyway?[{orderId, reason}]}` → `{delivered[], pending[], incomplete[]}`. Las órdenes con bultos faltantes no se entregan y quedan para el siguiente retiro, salvo las de `dispatchAnyway` («Despachar igual», H-13-T08). |
+| POST | `/v1/dispatch/manifests/{id}/close` | `{pickerName, pickerId?, vehiclePlate?, transportCompany?, notes?, observations?[{orderId, text}], dispatchAnyway?[{orderId, reason}]}` → `{delivered[], pending[], incomplete[], noLabel[]}`. Las órdenes con bultos faltantes no se entregan y quedan para el siguiente retiro, salvo las de `dispatchAnyway` («Despachar igual», H-13-T08). Se revisa de nuevo la etiqueta: si ya no está lista, la orden queda pendiente (`noLabel[]`, también en `pending[]`) y «Despachar igual» no la salta. `transportCompany` (hasta 120) queda en el manifiesto; cada observación (hasta 500, solo órdenes del manifiesto, las vacías se ignoran) queda como evento de la orden y sale en el registro de acciones como «Observación de la entrega». Compatibilidad: si no vienen esos campos, se leen de `notes` las líneas «Empresa del transporte: X» y «Observación · #ref · texto». |
 
 **«Despachar igual» (H-13-T08, PV-09).** Lo autoriza quien tenga el **permiso Despacho**, sin importar el perfil (403 sin el permiso), igual que para cerrar el manifiesto. Cada orden necesita un motivo de al menos 5 caracteres, debe estar incluida en el manifiesto, tener bultos sin escanear y al menos uno escaneado (si no, 422 y el manifiesto no se cierra). La orden pasa a «Entregada al courier» y queda en `incomplete[]`. En su historial (`GET /v1/orders/{id}`) el evento trae `details`:
 
@@ -359,9 +371,16 @@ Además se crea un aviso interno (`kind: despacho_incompleto`) para el Jefe y el
 
 | Método | Ruta | Detalle |
 | --- | --- | --- |
-| GET | `/v1/integrations` | Sin secretos |
-| POST | `/v1/integrations` | `{companyId, provider, kind: channel\|courier, channel?, defaultCourier?}` → devuelve `secret` **una sola vez** y `webhookPath` |
+| GET | `/v1/integrations` | Sin secretos ni tokens. Cada conexión trae `syncMode` (`poll` \| `webhook`), `hasAccessToken`, `lastSyncAt`, `lastSyncNew`, `lastSyncError?` y la actividad de las últimas 24 h: `lastEventAt`, `events24h`, `errors24h` |
+| POST | `/v1/integrations` | `{companyId, provider, kind: channel\|courier, channel?, defaultCourier?, accessToken?}` → devuelve `secret` **una sola vez** y `webhookPath`. `accessToken` solo en `shopify` y `mercadolibre` (se guarda cifrado; nunca se devuelve) |
 | POST | `/v1/integrations/{id}/rotate-secret` · `/enable` · `/disable` | |
+| PUT | `/v1/integrations/{id}/access-token` | `{accessToken}` guarda el token del canal del cliente; `""` lo quita (la conexión deja de consultarse) |
+| POST | `/v1/integrations/{id}/sync` | Consulta el canal ahora → `{newOrders, seen, error?}`. 422 si la conexión no se consulta o no tiene token; 409 si está deshabilitada |
+| GET | `/v1/integrations/{id}/events` | Últimos 20 avisos u órdenes consultadas: `[{id, externalId, status: received\|processed\|duplicate\|error, error?, orderId, attempts, receivedAt, processedAt}]` (sin el cuerpo) |
+
+**Consulta periódica de canales (API Mock de Ismael, reunión del 12-11-2026).** Shopify y Mercado Libre no avisan por webhook en el mock: Nexus consulta cada `CHANNEL_SYNC_EVERY` (5 min) las órdenes pagadas de cada conexión activa con token (`GET /admin/api/2026-10/orders.json` con `X-Shopify-Access-Token`; `GET /marketplace/orders/search` con Bearer y el despacho en `GET /marketplace/shipments/{id}`). Cada orden **nueva** entra por la misma bandeja que los webhooks (`webhook_inbox` → trabajo `process_webhook`): no se duplica (una orden ya consultada no vuelve a entrar y la orden tiene clave empresa + canal + referencia) y pasa por la validación automática. Referencia de la orden: el `id` de Shopify; en Mercado Libre `results[].orders[].id`. Courier: el de la conexión (`defaultCourier`); en Mercado Libre, `mercadoenvios` si la conexión no tiene uno. Los webhooks siguen funcionando igual.
+
+**Blue Express e Invas por API (credenciales globales en `.env`).** Con `BLUEXPRESS_ACCESS_TOKEN` y `BLUEXPRESS_API_KEY`, la etiqueta de las órdenes `blueexpress` se emite en `POST /cmkin/customer/corp/emission/v1/emission`: se guarda el número de seguimiento real y, si el courier no entrega el PDF, Nexus arma la etiqueta con ese seguimiento. Los demás couriers siguen simulados. Con `INVAS_USER` e `INVAS_PASSWORD`, al asignar la ola se carga la Orden de Salida en `POST /api/invas/rest/os/upload` (`idOs` = `NX-{orden}`; si Invas ya la tiene, 409, se da por cargada). Stock, olas y avance de preparación siguen **simulados**: el API Mock no los expone.
 
 **Webhook de entrada** `POST /webhooks/{provider}/{id}` (sin JWT):
 

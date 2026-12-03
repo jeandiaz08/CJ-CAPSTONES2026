@@ -3,6 +3,7 @@ package application
 import (
 	"context"
 	"errors"
+	"strings"
 	"testing"
 
 	"github.com/nexuswst/orders-service/internal/domain"
@@ -52,6 +53,8 @@ func TestCheckDispatchAnyway(t *testing.T) {
 		{"admin sin permiso Despacho", who(tenant.RoleAdmin), []DispatchAnyway{{OrderID: 1, Reason: "se reenvía"}}, domain.ErrForbidden},
 		{"motivo vacío", jefe, []DispatchAnyway{{OrderID: 1, Reason: "   "}}, domain.ErrInvalid},
 		{"motivo muy corto", jefe, []DispatchAnyway{{OrderID: 1, Reason: "ok"}}, domain.ErrInvalid},
+		{"motivo de más de 500 caracteres (QA-07 IC-04)", jefe, []DispatchAnyway{{OrderID: 1, Reason: strings.Repeat("á", maxDispatchReason+1)}}, domain.ErrInvalid},
+		{"motivo de 500 caracteres justos", jefe, []DispatchAnyway{{OrderID: 1, Reason: strings.Repeat("á", maxDispatchReason)}}, nil},
 		{"orden fuera del manifiesto", jefe, []DispatchAnyway{{OrderID: 99, Reason: "se reenvía"}}, domain.ErrInvalid},
 		{"orden movida a otro courier", jefe, []DispatchAnyway{{OrderID: 4, Reason: "se reenvía"}}, domain.ErrInvalid},
 		{"orden completa no necesita", jefe, []DispatchAnyway{{OrderID: 2, Reason: "se reenvía"}}, domain.ErrInvalid},

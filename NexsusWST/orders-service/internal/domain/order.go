@@ -10,6 +10,7 @@ import (
 	"slices"
 	"strings"
 	"time"
+	"unicode/utf8"
 )
 
 var (
@@ -219,9 +220,25 @@ func (d *Draft) Normalize() ValidationErrors {
 	return nil
 }
 
+// MaxAddressLine: largo máximo (en caracteres) de «Calle y número» en lo que se digita o importa.
+// Las órdenes de canales (source webhook) quedan fuera: un rechazo dejaría el pedido sin ingresar.
+// La base lo repite en orders_address_line_max (migración 000015).
+const MaxAddressLine = 200
+
+func addressTooLong(address string) ValidationErrors {
+	if utf8.RuneCountInString(address) <= MaxAddressLine {
+		return nil
+	}
+	return ValidationErrors{{Field: "addressLine", Message: fmt.Sprintf("máximo %d caracteres", MaxAddressLine)}}
+}
+
 // NewOrder crea una orden Pendiente a partir de un borrador válido.
 func NewOrder(d Draft, source string) (Order, error) {
-	if errs := d.Normalize(); errs != nil {
+	errs := d.Normalize()
+	if source != "webhook" {
+		errs = append(errs, addressTooLong(d.AddressLine)...)
+	}
+	if len(errs) > 0 {
 		return Order{}, errs
 	}
 	return Order{CompanyID: d.CompanyID, ExternalRef: d.ExternalRef, Channel: d.Channel, Courier: d.Courier,
@@ -338,7 +355,11 @@ func (o Order) applyChanges(c Changes) (Order, []string, error) {
 	if c.Items != nil {
 		d.Items = append([]Item(nil), (*c.Items)...)
 	}
-	if errs := d.Normalize(); errs != nil {
+	errs := d.Normalize()
+	if d.AddressLine != o.AddressLine { // una dirección larga que llegó del canal no bloquea otros cambios
+		errs = append(errs, addressTooLong(d.AddressLine)...)
+	}
+	if len(errs) > 0 {
 		return o, nil, errs
 	}
 	var diff []string

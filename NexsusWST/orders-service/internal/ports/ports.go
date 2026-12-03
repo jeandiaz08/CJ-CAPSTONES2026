@@ -218,20 +218,37 @@ type Document struct {
 }
 
 type Manifest struct {
-	ID           int64          `json:"id"`
-	Courier      string         `json:"courier"`
-	Status       string         `json:"status"`
-	CreatedBy    string         `json:"createdBy"`
-	CreatedAt    time.Time      `json:"createdAt"`
-	ClosedBy     string         `json:"closedBy,omitempty"`
-	ClosedAt     *time.Time     `json:"closedAt,omitempty"`
-	PickerName   string         `json:"pickerName,omitempty"`
-	PickerID     string         `json:"pickerId,omitempty"`
-	VehiclePlate string         `json:"vehiclePlate,omitempty"`
-	Notes        string         `json:"notes,omitempty"`
-	Lines        []ManifestLine `json:"lines"`
+	ID           int64      `json:"id"`
+	Courier      string     `json:"courier"`
+	Status       string     `json:"status"`
+	CreatedBy    string     `json:"createdBy"`
+	CreatedAt    time.Time  `json:"createdAt"`
+	ClosedBy     string     `json:"closedBy,omitempty"`
+	ClosedAt     *time.Time `json:"closedAt,omitempty"`
+	PickerName   string     `json:"pickerName,omitempty"`
+	PickerID     string     `json:"pickerId,omitempty"`
+	VehiclePlate string     `json:"vehiclePlate,omitempty"`
+	// TransportCompany: empresa del transporte de quien retira (Traspaso Órdenes A3).
+	TransportCompany string         `json:"transportCompany,omitempty"`
+	Notes            string         `json:"notes,omitempty"`
+	Lines            []ManifestLine `json:"lines"`
 	// Summary lo calcula la aplicación al leer el manifiesto.
 	Summary *ManifestSummary `json:"summary,omitempty"`
+}
+
+// ManifestFilter: CompanyIDs nil = todas; con empresas, solo los manifiestos
+// que tienen al menos una orden de ellas.
+type ManifestFilter struct {
+	Status, Courier string
+	CompanyIDs      []int64
+	Limit, Offset   int
+}
+
+// ManifestObservation es una observación de una orden al entregarla (p. ej. un
+// producto que faltó dentro de un bulto).
+type ManifestObservation struct {
+	OrderID int64  `json:"orderId"`
+	Text    string `json:"text"`
 }
 
 type ManifestLine struct {
@@ -284,6 +301,8 @@ type FulfillmentRepository interface {
 	Packages(ctx context.Context, orderID int64) ([]domain.Package, error)
 	ReplacePackages(ctx context.Context, orderID int64, p []domain.Package, actor string, userID int64) ([]domain.Package, error)
 	PackingQueue(ctx context.Context, companyIDs []int64, userID int64, includeDisabled bool) ([]domain.Order, error)
+	// PackingClaimsOfInactiveUsers: órdenes «En empaque» tomadas por un usuario hoy inactivo (H-02).
+	PackingClaimsOfInactiveUsers(ctx context.Context, limit int) ([]domain.Order, error)
 
 	// Etiqueta de la orden. Reclamar deja un plazo para que nadie más la pida a la vez.
 	RequestLabel(ctx context.Context, o domain.Order, actor string) error
@@ -301,11 +320,14 @@ type FulfillmentRepository interface {
 	ReadyByCourier(ctx context.Context, companyIDs []int64) ([]CourierQueue, error)
 	CreateManifest(ctx context.Context, courier string, orderIDs []int64, actor string) (Manifest, error)
 	Manifest(ctx context.Context, id int64) (Manifest, error)
-	Manifests(ctx context.Context, status string, limit int) ([]Manifest, error)
+	// Manifests lista por filtro y devuelve el total para paginar (Traspaso Órdenes A2).
+	Manifests(ctx context.Context, f ManifestFilter) ([]Manifest, int, error)
 	ScanPackage(ctx context.Context, manifestID int64, code, actor string) (ManifestLine, error)
 	SetLineStatus(ctx context.Context, manifestID, orderID int64, status, movedTo string) error
 	OpenManifestOf(ctx context.Context, orderID int64) (int64, error)
-	CloseManifest(ctx context.Context, m Manifest, actor string) error
+	// CloseManifest cierra el manifiesto y guarda, en la misma transacción, las
+	// observaciones por orden como eventos de la orden (Traspaso Órdenes A4).
+	CloseManifest(ctx context.Context, m Manifest, obs []ManifestObservation, actor string) error
 
 	SaveImport(ctx context.Context, companyID int64, filename string, total, created int, errs []RowError, actor string) (int64, error)
 }
@@ -343,6 +365,47 @@ type Integration struct {
 	SecretEnc      string    `json:"-"`
 	CreatedBy      string    `json:"createdBy"`
 	CreatedAt      time.Time `json:"createdAt"`
+
+	// Consulta periódica (Shopify y Mercado Libre del API Mock): token del canal
+	// del cliente, cifrado; nunca se devuelve. Ver ChannelSync.
+	AccessTokenEnc string     `json:"-"`
+	HasAccessToken bool       `json:"hasAccessToken"`
+	LastSyncAt     *time.Time `json:"lastSyncAt"`
+	LastSyncError  string     `json:"lastSyncError,omitempty"`
+	LastSyncNew    *int       `json:"lastSyncNew"`
+}
+
+// IntegrationStats - actividad de la conexión para la pantalla (M9): sale de webhook_inbox.
+type IntegrationStats struct {
+	LastEventAt *time.Time `json:"lastEventAt"`
+	Events24h   int        `json:"events24h"`
+	Errors24h   int        `json:"errors24h"`
+}
+
+// InboxEvent - un aviso o una orden consultada, sin el cuerpo (puede traer datos personales).
+type InboxEvent struct {
+	ID          int64      `json:"id"`
+	ExternalID  string     `json:"externalId"`
+	Status      string     `json:"status"` // received, processed, duplicate, error
+	Error       string     `json:"error,omitempty"`
+	OrderID     *int64     `json:"orderId"`
+	Attempts    int        `json:"attempts"`
+	ReceivedAt  time.Time  `json:"receivedAt"`
+	ProcessedAt *time.Time `json:"processedAt"`
+}
+
+// PolledOrder - orden pagada que entrega el canal al consultarlo, ya llevada al
+// borrador de Nexus. ExternalID identifica la orden en el canal (sin duplicados).
+type PolledOrder struct {
+	ExternalID string
+	Draft      domain.Draft
+}
+
+// ChannelPoller - consulta de órdenes pagadas de un canal con el token del cliente
+// (Shopify, Mercado Libre). Solo lectura (DAS §5.4).
+type ChannelPoller interface {
+	Supports(provider string) bool
+	PollOrders(ctx context.Context, provider, accessToken string) ([]PolledOrder, error)
 }
 
 type InboxItem struct {
@@ -368,6 +431,13 @@ type IntegrationRepository interface {
 	Tracking(ctx context.Context, orderID int64) ([]TrackingEvent, error)
 	FindOrderByRef(ctx context.Context, companyID int64, ref string) (int64, error)
 	FindOrderByCourierCode(ctx context.Context, courier, code string) (int64, error)
+
+	// Consulta periódica y actividad (API Mock, M9).
+	SetAccessToken(ctx context.Context, id int64, enc string) error
+	MarkSync(ctx context.Context, id int64, newOrders int, errMsg string) error
+	KnownExternalIDs(ctx context.Context, integrationID int64, ids []string) (map[string]bool, error)
+	Stats(ctx context.Context, integrationIDs []int64) (map[int64]IntegrationStats, error)
+	Events(ctx context.Context, integrationID int64, limit int) ([]InboxEvent, error)
 }
 
 type Notification struct {

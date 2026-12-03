@@ -142,10 +142,10 @@ export function ProductsView() {
   const excelItems = [
     ...(canWrite ? [
       { label: "Descargar plantilla", icon: <FileDown size={18} aria-hidden="true" />, onSelect: () => run(downloadProductsTemplate, "Plantilla descargada.") },
-      { label: "Importar productos", icon: <Upload size={18} aria-hidden="true" />, onSelect: () => setImporting(true) },
+      { label: "Importar productos", icon: <Download size={18} aria-hidden="true" />, onSelect: () => setImporting(true) },
     ] : []),
-    { label: `Exportar seleccionados${checks.size ? ` (${checks.size})` : ""}`, icon: <Download size={18} aria-hidden="true" />, disabled: checks.size === 0, onSelect: () => run(() => exportProducts({ ids: [...checks] }), "Exportación descargada.") },
-    { label: "Exportar (filtros actuales)", icon: <Download size={18} aria-hidden="true" />, disabled: total === 0, onSelect: () => run(() => exportProducts(apiFilters), "Exportación descargada.") },
+    { label: `Exportar seleccionados${checks.size ? ` (${checks.size})` : ""}`, icon: <Upload size={18} aria-hidden="true" />, disabled: checks.size === 0, onSelect: () => run(() => exportProducts({ ids: [...checks] }), "Exportación descargada.") },
+    { label: "Exportar (filtros actuales)", icon: <Upload size={18} aria-hidden="true" />, disabled: total === 0, onSelect: () => run(() => exportProducts(apiFilters), "Exportación descargada.") },
   ];
   const formWaves = (current?: string | null): WaveOption[] => waveOptions(waveList, current);
   const detail = product

@@ -5,9 +5,9 @@ import { FormModal } from "@/components/FormModal";
 import { ApiError, apiErrorMessage } from "@/services/api";
 import { createProfile, updateProfile, type Profile, type ProfileInput, type ProfileScope } from "@/services/clients";
 import { INTERNAL_ROLES, PERMISSION_LABELS, PROFILE_ROLE_LABELS, ROLE_PERMISSIONS } from "../access";
+import { EMAIL_RE } from "@/lib/validation";
 
 type Field = "name" | "companyId" | "email" | "username" | "phone" | "jobTitle" | "role" | "permissions" | "reason";
-const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 const USERNAME = /^[a-z0-9][a-z0-9._-]{2,39}$/;
 export type CompanyChoice = { id: number; name: string; active: boolean };
 
@@ -73,7 +73,7 @@ export function ProfileFormModal({ scope, profile, initial, companies, title, su
         if (!form.username.trim()) e.username = "Sin correo, el nombre de usuario es obligatorio.";
         else if (!USERNAME.test(form.username.trim().toLowerCase())) e.username = "De 3 a 40 caracteres: minúsculas, números, punto, guion o guion bajo; empieza con letra o número.";
       } else if (!form.email.trim()) e.email = internal ? "Indica el correo o marca «Usuario sin correo»." : "El correo es obligatorio: el perfil recibe ahí el enlace para definir su contraseña.";
-      else if (!EMAIL.test(form.email.trim())) e.email = "Correo inválido.";
+      else if (!EMAIL_RE.test(form.email.trim())) e.email = "Correo inválido.";
     }
     if (form.phone.trim() && (form.phone.trim().length < 6 || form.phone.trim().length > 30)) e.phone = "Teléfono inválido (entre 6 y 30 caracteres).";
     if (withReason && form.reason.trim().length < 5) e.reason = "Indica el motivo u observación (al menos 5 caracteres).";

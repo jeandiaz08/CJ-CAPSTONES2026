@@ -6,6 +6,7 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 
 	"github.com/nexuswst/backend-core/internal/modules/clients/domain"
+	"github.com/nexuswst/backend-core/internal/shared/likeq"
 )
 
 type Repository struct{ db *pgxpool.Pool }
@@ -18,7 +19,7 @@ func (r *Repository) List(ctx context.Context, ids []int64, search string) ([]do
 		FROM companies
 		WHERE ($1::bigint[] IS NULL OR id = ANY($1))
 		  AND ($2 = '' OR name ILIKE '%' || $2 || '%' OR tax_id ILIKE '%' || $2 || '%')
-		ORDER BY name`, ids, search)
+		ORDER BY name`, ids, likeq.Escape(search))
 	if err != nil {
 		return nil, err
 	}

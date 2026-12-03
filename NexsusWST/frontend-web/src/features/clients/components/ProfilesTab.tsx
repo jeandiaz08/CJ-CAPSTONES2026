@@ -145,10 +145,10 @@ export function ProfilesTab({ scope, tab = "perfiles" }: { scope: ProfileScope; 
   const excelItems = [
     ...(canManage ? [
       { label: "Descargar plantilla", icon: <FileDown size={18} aria-hidden="true" />, onSelect: () => run(() => downloadProfilesTemplate(scope), "Plantilla descargada.") },
-      { label: "Importar perfiles", icon: <Upload size={18} aria-hidden="true" />, onSelect: () => setImporting(true) },
+      { label: "Importar perfiles", icon: <Download size={18} aria-hidden="true" />, onSelect: () => setImporting(true) },
     ] : []),
-    { label: `Exportar seleccionados${checks.size ? ` (${checks.size})` : ""}`, icon: <Download size={18} aria-hidden="true" />, disabled: checks.size === 0, onSelect: () => run(() => exportProfiles(scope, { ids: [...checks] }), "Exportación descargada.") },
-    { label: "Exportar (filtros actuales)", icon: <Download size={18} aria-hidden="true" />, disabled: total === 0, onSelect: () => run(() => exportProfiles(scope, apiFilters), "Exportación descargada.") },
+    { label: `Exportar seleccionados${checks.size ? ` (${checks.size})` : ""}`, icon: <Upload size={18} aria-hidden="true" />, disabled: checks.size === 0, onSelect: () => run(() => exportProfiles(scope, { ids: [...checks] }), "Exportación descargada.") },
+    { label: "Exportar (filtros actuales)", icon: <Upload size={18} aria-hidden="true" />, disabled: total === 0, onSelect: () => run(() => exportProfiles(scope, apiFilters), "Exportación descargada.") },
   ];
   // Nadie solicita su propia activación o desactivación (el servidor responde 403).
   const requestAction = (p: Profile) => canRequest && p.id !== session?.user.id

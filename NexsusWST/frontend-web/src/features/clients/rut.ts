@@ -1,3 +1,4 @@
+import { groupThousands } from "@/lib/validation";
 // RUT chileno (módulo 11), igual que el Core (clients/domain/rut.go). El servidor vuelve a validar.
 export function normalizeRut(raw: string): string | null {
   const clean = raw.replace(/[.\-\s]/g, "").toUpperCase();
@@ -11,5 +12,5 @@ export function normalizeRut(raw: string): string | null {
   const r = 11 - (sum % 11);
   const expected = r === 11 ? "0" : r === 10 ? "K" : String(r);
   if (dv !== expected) return null;
-  return `${String(Number(body)).replace(/\B(?=(\d{3})+(?!\d))/g, ".")}-${dv}`;
+  return `${groupThousands(String(Number(body)))}-${dv}`;
 }

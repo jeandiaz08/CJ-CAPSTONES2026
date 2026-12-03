@@ -83,9 +83,14 @@ func (s *Service) ImportOrders(ctx context.Context, id tenant.Identity, companyI
 		return ""
 	}
 
+	type skuRow struct {
+		sku string
+		row int
+	}
 	type group struct {
 		draft domain.Draft
 		rows  []int
+		skus  []skuRow
 		bad   []ports.RowError
 	}
 	groups := map[string]*group{}
@@ -126,10 +131,38 @@ func (s *Service) ImportOrders(ctx context.Context, id tenant.Identity, companyI
 			continue
 		}
 		g.draft.Items = append(g.draft.Items, domain.Item{SKU: sku, Quantity: qty})
+		g.skus = append(g.skus, skuRow{sku, rowNum})
 	}
 
 	if res.TotalRows == 0 {
 		return ImportResult{}, fail(domain.ErrInvalid, "El archivo no tiene filas de datos. Usa la plantilla y reemplaza los ejemplos.")
+	}
+
+	// La plantilla pide «SKU de un producto activo de la empresa» (CU-01: los productos existen en
+	// Nexus): la fila se informa aquí y no se crea una orden que el validador pasaría a Incidencia.
+	// Solo existencia en el catálogo; el stock lo decide la validación (sin stock → Anulada).
+	var skus []string
+	for _, ref := range orderKeys {
+		for _, sr := range groups[ref].skus {
+			if !slices.Contains(skus, sr.sku) {
+				skus = append(skus, sr.sku)
+			}
+		}
+	}
+	if len(skus) > 0 {
+		missing, err := s.Catalog.MissingSKUs(ctx, companyID, skus)
+		if err != nil {
+			return ImportResult{}, err
+		}
+		for _, ref := range orderKeys {
+			g := groups[ref]
+			for _, sr := range g.skus {
+				if slices.Contains(missing, sr.sku) {
+					g.bad = append(g.bad, ports.RowError{Row: sr.row, Ref: ref,
+						Message: fmt.Sprintf("el SKU %s no existe o está inactivo en el catálogo de la empresa", sr.sku)})
+				}
+			}
+		}
 	}
 
 	uid := id.UserID
@@ -137,6 +170,7 @@ func (s *Service) ImportOrders(ctx context.Context, id tenant.Identity, companyI
 		g := groups[ref]
 		rowsTxt := joinInts(g.rows)
 		if len(g.bad) > 0 { // una orden incompleta no se crea a medias
+			slices.SortStableFunc(g.bad, func(a, b ports.RowError) int { return a.Row - b.Row })
 			res.Errors = append(res.Errors, g.bad...)
 			continue
 		}
@@ -295,7 +329,7 @@ func (s *Service) ImportTemplate(ctx context.Context, id tenant.Identity, compan
 		{"destinatario", "Sí", "Nombre de quien recibe (máx. 120 caracteres)."},
 		{"telefono", "No", "Ejemplo: +56 9 1234 5678."},
 		{"correo", "No", "Ejemplo: nombre@correo.cl."},
-		{"direccion", "Sí", "Calle y número. Con retiro_oficina puede quedar vacía."},
+		{"direccion", "Sí", "Calle y número (máx. 200 caracteres). Con retiro_oficina puede quedar vacía."},
 		{"comuna", "Sí", "Nombre de la lista «Comuna»."},
 		{"region", "No", "Código de región. Ejemplo: RM."},
 		{"notas", "No", "Notas del cliente (máx. 500 caracteres)."},

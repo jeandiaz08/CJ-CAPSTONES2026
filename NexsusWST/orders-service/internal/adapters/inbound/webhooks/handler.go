@@ -24,6 +24,9 @@ import (
 	"github.com/nexuswst/orders-service/internal/shared/httpx"
 )
 
+// maxBody - tamaño máximo de un aviso.
+const maxBody = 1 << 20
+
 type Handler struct {
 	svc *application.Service
 	log *slog.Logger
@@ -44,9 +47,14 @@ func (h *Handler) receive(w http.ResponseWriter, r *http.Request) {
 		httpx.Error(w, http.StatusNotFound, "not_found", "integración no encontrada")
 		return
 	}
-	body, err := io.ReadAll(io.LimitReader(r.Body, 1<<20))
+	body, err := io.ReadAll(io.LimitReader(r.Body, maxBody+1))
 	if err != nil {
 		httpx.Error(w, http.StatusBadRequest, "bad_request", "cuerpo ilegible")
+		return
+	}
+	if len(body) > maxBody {
+		// Antes se recortaba sin avisar y la firma fallaba con un 401 engañoso (QA-07 IC-05).
+		httpx.Error(w, http.StatusRequestEntityTooLarge, "too_large", "el aviso supera 1 MB")
 		return
 	}
 	token := r.Header.Get("X-Nexus-Token")

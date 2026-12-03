@@ -333,7 +333,7 @@ func (s *Profiles) update(ctx context.Context, actor tenant.Identity, scope doma
 		rollback()
 		return ProfileView{}, err
 	}
-	_ = s.svc.users.Audit(ctx, &actor.UserID, id, "updated", diff)
+	s.svc.audit(ctx, &actor.UserID, id, "updated", diff)
 	return s.Get(ctx, scope, id)
 }
 

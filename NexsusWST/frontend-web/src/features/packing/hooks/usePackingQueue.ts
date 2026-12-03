@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useOrdersSocket } from "@/hooks/useOrdersSocket";
+import { LIVE_REFRESH_MS, useOrdersSocket } from "@/hooks/useOrdersSocket";
 import { getPackingQueue, type Order } from "@/services/orders";
 
 // Cola de empaque en vivo. Conserva las tarjetas mientras refresca: las que ya no
@@ -30,6 +30,6 @@ export function usePackingQueue(companyId: number | null) {
     reload();
   }, [reload]);
 
-  const live = useOrdersSocket(() => reload());
+  const live = useOrdersSocket(() => reload(), LIVE_REFRESH_MS);
   return { orders, loading, error, reload, live };
 }

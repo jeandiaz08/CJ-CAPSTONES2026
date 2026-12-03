@@ -4,7 +4,7 @@ import { act } from 'react';
 import { PROVIDERS, supportedProviders } from '@/features/integrations/providers';
 
 // Tarea 10: Integraciones (tarjetas por proveedor, conexiones por empresa, conectar y rotar).
-const h = vi.hoisted(() => ({ calls: [], integrations: [], fail: null, failCreate: null }));
+const h = vi.hoisted(() => ({ calls: [], integrations: [], events: {}, fail: null, failCreate: null }));
 vi.mock('@/state/auth', () => ({ ROLE_LABELS: {}, useAuth: () => ({ session: { user: { id: 1, role: 'admin', permissions: [], name: 'X' } }, companyId: null, logout: () => {} }) }));
 vi.mock('@/components/NotificationBell', () => ({ NotificationBell: () => null }));
 vi.mock('@/services/api', () => {
@@ -24,6 +24,15 @@ vi.mock('@/services/api', () => {
         h.integrations = [...h.integrations, created];
         return { ...created, secret: 'SECRETO-NUEVO-50' };
       }
+      const ev = path.match(/^\/v1\/integrations\/(\d+)\/events$/);
+      if (ev) return { data: h.events[ev[1]] ?? [] };
+      if (path.match(/^\/v1\/integrations\/\d+\/sync$/)) return { newOrders: 2, seen: 3 };
+      const tok = path.match(/^\/v1\/integrations\/(\d+)\/access-token$/);
+      if (tok) {
+        const has = !!JSON.parse(init.body).accessToken;
+        h.integrations = h.integrations.map((i) => (i.id === Number(tok[1]) ? { ...i, hasAccessToken: has, syncMode: has ? 'poll' : 'webhook' } : i));
+        return h.integrations.find((i) => i.id === Number(tok[1]));
+      }
       const rot = path.match(/^\/v1\/integrations\/(\d+)\/rotate-secret$/);
       if (rot) return { ...h.integrations.find((i) => i.id === Number(rot[1])), secret: 'SECRETO-ROTADO-' + rot[1] };
       const m = path.match(/^\/v1\/integrations\/(\d+)\/(enable|disable)$/);
@@ -34,7 +43,8 @@ vi.mock('@/services/api', () => {
 });
 
 const conn = (id, extra = {}) => ({ id, companyId: 1, provider: 'mercadolibre', kind: 'channel', channel: 'mercadolibre', defaultCourier: '', active: true,
-  createdBy: 'user:7 Ana Pérez', createdAt: '2026-11-02T13:00:00Z', webhookPath: `/webhooks/${extra.provider ?? 'mercadolibre'}/${id}`, ...extra });
+  createdBy: 'user:7 Ana Pérez', createdAt: '2026-11-02T13:00:00Z', webhookPath: `/webhooks/${extra.provider ?? 'mercadolibre'}/${id}`,
+  syncMode: 'webhook', hasAccessToken: false, lastSyncAt: null, lastSyncNew: null, lastEventAt: null, events24h: 0, errors24h: 0, ...extra });
 const settle = async () => { for (let i = 0; i < 8; i++) await act(async () => { await new Promise((r) => setTimeout(r, 15)); }); };
 const click = async (e) => { expect(e, 'no encontrado').toBeTruthy(); await act(async () => e.click()); await settle(); };
 const setValue = async (el, v) => {
@@ -45,10 +55,11 @@ const button = (root, text) => [...root.querySelectorAll('button, a')].find((b) 
 const card = (root, name) => [...root.querySelectorAll('.integration-card')].find((c) => c.querySelector('h3').textContent === name);
 
 describe('Lista única de proveedores', () => {
-  it('los soportados son los que acepta el backend; Shopify queda «Próximamente»', () => {
-    expect(supportedProviders('channel').map((p) => p.code)).toEqual(['mercadolibre', 'generic']);
+  it('los soportados son los que acepta el backend (Shopify por consulta del API Mock)', () => {
+    expect(supportedProviders('channel').map((p) => p.code)).toEqual(['shopify', 'mercadolibre', 'generic']);
     expect(supportedProviders('courier').map((p) => p.code).sort()).toEqual(['blueexpress', 'chilexpress', 'generic', 'starken']);
-    expect(PROVIDERS.find((p) => p.code === 'shopify').status).toBe('soon');
+    expect(PROVIDERS.find((p) => p.code === 'shopify').status).toBe('supported');
+    expect(PROVIDERS.find((p) => p.code === 'woocommerce').status).toBe('soon');
   });
 });
 
@@ -81,7 +92,7 @@ describe('Integraciones', () => {
     expect([...host.querySelectorAll('section[aria-label]')].map((s) => s.getAttribute('aria-label'))).toEqual(['Canales', 'Couriers', 'Integraciones']);
     const badge = (name) => card(host, name).querySelector('.badge').textContent;
     expect(['Shopify', 'WooCommerce', 'Mercado Libre', 'API Nexus', 'Chilexpress', 'Mercado Envíos', 'Recíbelo', 'Invas WMS'].map(badge))
-      .toEqual(['Próximamente', 'Próximamente', 'Disponible', 'Disponible', 'Disponible', 'Sin integración', 'Sin integración', 'Disponible']);
+      .toEqual(['Disponible', 'Próximamente', 'Disponible', 'Disponible', 'Disponible', 'Sin integración', 'Sin integración', 'Disponible']);
     expect(host.textContent).not.toContain('API mock');
     expect(card(host, 'Courier genérico')).toBeUndefined();
 
@@ -98,9 +109,10 @@ describe('Integraciones', () => {
     expect(card(host, 'Mercado Envíos').querySelector('footer').textContent).toBe('Llega por el canal Mercado Libre');
     expect(card(host, 'Invas WMS').textContent).toContain('estados de preparación');
     expect(card(host, 'Invas WMS').querySelector('footer').textContent).toContain('Configurado en el servidor');
-    expect(card(host, 'Shopify').classList.contains('is-soon')).toBe(true);
+    expect(card(host, 'WooCommerce').classList.contains('is-soon')).toBe(true);
     expect(host.querySelectorAll('.integration-card button, .integration-card input').length).toBe(0);
-    expect(button(card(host, 'Shopify'), 'Ver conexiones')).toBeUndefined();
+    expect(button(card(host, 'WooCommerce'), 'Ver conexiones')).toBeUndefined();
+    expect(button(card(host, 'Shopify'), 'Ver conexiones')).toBeTruthy();
   });
 
   it('tarjetas: buscar por nombre', async () => {
@@ -109,14 +121,18 @@ describe('Integraciones', () => {
     expect([...host.querySelectorAll('.integration-card h3')].map((x) => x.textContent)).toEqual(['Starken']);
   });
 
-  it('clientes: columnas (sin «Último evento» ni «Errores 24 h») y filas', async () => {
+  it('clientes: columnas (con «Último evento» y «Errores 24 h») y filas', async () => {
+    h.integrations[0] = { ...h.integrations[0], lastEventAt: '2026-11-18T15:30:00Z', events24h: 5, errors24h: 2 };
     await mount('tab=clientes');
-    expect([...host.querySelectorAll('.connections-list th')].map((t) => t.textContent)).toEqual(['Empresa', 'Tipo', 'Proveedor', 'Estado', 'Creada']);
+    expect([...host.querySelectorAll('.connections-list th')].map((t) => t.textContent)).toEqual(['Empresa', 'Tipo', 'Proveedor', 'Estado', 'Último evento', 'Errores 24 h', 'Creada']);
     const rows = [...host.querySelectorAll('.connections-list tbody tr')].map((r) => [...r.querySelectorAll('td')].map((c) => c.textContent));
     expect(rows.length).toBe(6);
     expect(rows[0].slice(0, 4)).toEqual(['Andes Outdoor SpA', 'Canal', 'Mercado Libre', 'Activa']);
-    expect(rows[0][4]).toContain('Ana Pérez');
-    expect(rows[0][4]).not.toContain('user:');
+    expect(rows[0][4]).toBe('18/11/2026 12:30 hrs');
+    expect(rows[0][5]).toBe('2');
+    expect(rows[1].slice(4, 6)).toEqual(['—', '0']);
+    expect(rows[0][6]).toContain('Ana Pérez');
+    expect(rows[0][6]).not.toContain('user:');
     expect(rows[2].slice(0, 4)).toEqual(['Casa Bella Ltda', 'Canal', 'Mercado Libre', 'Inactiva']);
     expect(rows[5].slice(1, 3)).toEqual(['Courier', 'Courier genérico']);
     expect(button(host, 'Conectar cliente')).toBeTruthy();
@@ -166,7 +182,8 @@ describe('Integraciones', () => {
     expect(copied).toEqual([url]);
     expect(panel.querySelector('code[aria-label="Secreto oculto"]').textContent).toMatch(/^•+$/);
     expect(panel.textContent).toContain('Últimos eventos');
-    expect(panel.textContent).toContain('Aún no disponible.');
+    expect(panel.textContent).toContain('Sin eventos todavía.');
+    expect(panel.textContent).not.toContain('Consulta de órdenes'); // API Nexus llega por webhook
     expect(button(panel, 'Desactivar')).toBeTruthy();
     expect(button(panel, 'Activar')).toBeUndefined();
     await remount('tab=clientes&conexion=3');
@@ -208,7 +225,7 @@ describe('Integraciones', () => {
     await click(button(host, 'Conectar cliente'));
     const fields = () => [...document.querySelectorAll('.form-modal select')];
     expect([...fields()[0].options].map((o) => o.textContent)).toEqual(['Selecciona una empresa', 'Andes Outdoor SpA', 'Casa Bella Ltda']); // sin la inactiva
-    expect([...fields()[2].options].map((o) => o.textContent)).toEqual(['Selecciona un proveedor', 'Mercado Libre', 'API Nexus']); // sin Shopify
+    expect([...fields()[2].options].map((o) => o.textContent)).toEqual(['Selecciona un proveedor', 'Shopify', 'Mercado Libre', 'API Nexus']); // sin WooCommerce
     await click(modalButton('Conectar'));
     expect(document.querySelector('.form-modal').textContent).toContain('Elige la empresa.');
     expect(document.querySelector('.form-modal').textContent).toContain('Elige el proveedor.');
@@ -265,5 +282,53 @@ describe('Integraciones', () => {
     expect(document.body.textContent).not.toContain('SECRETO-ROTADO-1');
     expect(storageDump()).not.toContain('SECRETO-ROTADO-1');
     expect(host.querySelector('.clients-panel code[aria-label="Secreto oculto"]').textContent).toMatch(/^•+$/);
+  });
+
+  it('Shopify por consulta: token al conectar, sin guardarlo en el navegador', async () => {
+    await mount('tab=clientes');
+    await click(button(host, 'Conectar cliente'));
+    const fields = () => [...document.querySelectorAll('.form-modal select')];
+    await setValue(fields()[0], '1'); await setValue(fields()[2], 'shopify');
+    const token = document.querySelector('.form-modal input[type="password"]');
+    expect(token, 'campo del token').toBeTruthy();
+    await setValue(token, ' token_mock_cliente_16 ');
+    await click(modalButton('Conectar'));
+    expect(h.calls.find(([m, p]) => m === 'POST' && p === '/v1/integrations')[2]).toEqual({ companyId: 1, kind: 'channel', provider: 'shopify', accessToken: 'token_mock_cliente_16' });
+    expect(storageDump()).not.toContain('token_mock_cliente_16');
+    // API Nexus no pide token.
+    await click(modalButton('Listo'));
+    await click(button(host, 'Conectar cliente'));
+    await setValue(fields()[2], 'generic');
+    expect(document.querySelector('.form-modal input[type="password"]')).toBeNull();
+  });
+
+  it('panel de una conexión consultada: última consulta, sincronizar ahora, token y últimos eventos', async () => {
+    h.integrations.push(conn(7, { provider: 'shopify', channel: 'shopify', syncMode: 'poll', hasAccessToken: true,
+      lastSyncAt: '2026-11-18T15:00:00Z', lastSyncNew: 3, lastSyncError: 'el canal rechazó el token de acceso', events24h: 4, errors24h: 1 }));
+    h.events['7'] = [
+      { id: 2, externalId: '3802188688770', status: 'error', error: 'la comuna es obligatoria', orderId: null, attempts: 1, receivedAt: '2026-11-18T15:00:01Z', processedAt: '2026-11-18T15:00:02Z' },
+      { id: 1, externalId: '3802188688769', status: 'processed', orderId: 41, attempts: 1, receivedAt: '2026-11-18T15:00:01Z', processedAt: '2026-11-18T15:00:02Z' },
+    ];
+    await mount('tab=clientes&conexion=7');
+    const panel = host.querySelector('.clients-panel');
+    expect(panel.textContent).toContain('Nexus consulta el canal cada pocos minutos');
+    expect(panel.textContent).toContain('18/11/2026 12:00 hrs · 3 nuevas');
+    expect(panel.textContent).toContain('el canal rechazó el token de acceso');
+    expect(panel.textContent).toContain('Últimas 24 h: 4 eventos · 1 con error');
+    expect([...panel.querySelectorAll('.connection-events .badge')].map((b) => b.textContent)).toEqual(['Error', 'Orden creada']);
+    expect(panel.textContent).toContain('la comuna es obligatoria');
+    expect(panel.querySelector('.connection-events a').getAttribute('href')).toBe('/ordenes/41');
+
+    await click(button(panel, 'Sincronizar ahora'));
+    expect(h.calls.filter(([m]) => m === 'POST')).toEqual([['POST', '/v1/integrations/7/sync', undefined]]);
+    expect(panel.textContent).toContain('2 órdenes nuevas de 3 pagadas.');
+
+    await setValue(panel.querySelector('input[type="password"]'), 'token_nuevo');
+    await click(button(panel, 'Guardar'));
+    expect(h.calls.filter(([m]) => m === 'PUT')).toEqual([['PUT', '/v1/integrations/7/access-token', { accessToken: 'token_nuevo' }]]);
+    expect(panel.querySelector('input[type="password"]').value).toBe('');
+    await click(button(host.querySelector('.clients-panel'), 'Quitar'));
+    expect(h.calls.filter(([m]) => m === 'PUT').at(-1)).toEqual(['PUT', '/v1/integrations/7/access-token', { accessToken: '' }]);
+    expect(storageDump()).not.toContain('token_nuevo');
   });
 });
