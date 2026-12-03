@@ -32,5 +32,7 @@ describe("actorName", () => {
     expect(actorName("user:7")).toBe("Usuario #7");
     expect(actorName("user:7    ")).toBe("Usuario #7");
     expect(actorName("system:validador")).toBe("Sistema");
+    expect(actorName("user:abc")).toBe("user:abc");
+    expect(actorName("user:12Ana")).toBe("Ana");
   });
 });
