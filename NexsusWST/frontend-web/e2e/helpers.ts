@@ -15,7 +15,6 @@ export const password = (email: string) => {
 
 export async function login(page: Page, email: string) {
   await page.goto("/login");
-  await page.getByRole("button", { name: "Ingresar" }).click();
   await page.waitForURL(/\/auth\/realms\//);
   await page.fill('input[name="username"]', email);
   await page.fill('input[name="password"]', password(email));
